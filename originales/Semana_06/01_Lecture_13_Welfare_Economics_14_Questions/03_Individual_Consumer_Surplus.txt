@@ -1,0 +1,170 @@
+
+So armed with this idea, we can then
+measure what we're gonna call consumer surplus.
+
+Consumer surplus we're going to define
+as the benefit a consumer gets from consuming a good
+above and beyond what they paid.
+So it's consumer benefit above the price paid.
+
+That's what we're gonna call consumer surplus.
+The consumer benefit above the price paid.
+
+So to think about this, let's do the example of my daughter
+and Katy Perry songs.
+She'd be insulted now.
+She's much beyond Katy Perry, but the notes
+are a couple years old.
+OK.
+So let's continue with my daughter and Katy Perry songs.
+Suppose Katy Perry songs cost $1.
+I know they're usually $1.29 on iTunes, but imagine they're $1.
+They're $1 on Amazon.
+OK.
+Now let's say that her willingness
+to pay off her demand curve for a Katy Perry song is $1,
+and she can buy it for $1.
+Then we say she has derived no consumer surplus.
+She was willing to pay $1, and she got it for $1.
+However, if she was willing to pay $2 for that Katy Perry song
+and got it for $1, then she derived $1 of consumer surplus.
+So to measure consumer surplus we need two things.
+We need the willingness to pay and we need the market price.
+Well, market price is given to consumers.
+In a competitive market, consumers
+have no influence over the price.
+And what's willingness to pay?
+Where does that come from?
+
+What concept have we used from very early on in this course
+to measure willingness to pay?
+The demand curve.
+So armed with the demand curve and a price
+we can measure consumer surplus.
+OK.
+So let's go to figure 13.1.
+Here's my daughter's demand for Katy Perry songs.
+
+Now this is tricky because it's discrete.
+Really this line should be a step function, not a line,
+so just bear with me.
+Imagine she can buy continuous shares of Katy Perry
+songs, the little bit by Juicy J or whatever.
+
+Actually, it's really fascinating.
+So I've discovered this really venue.
+And if you guys ever want to get off campus--
+I never did when I was an undergrad,
+but if you do-- in Allston there is a place called the Brighton
+Music Hall, which is a super place to see concerts.
+And I go there all the time.
+And what's really cool about it is it's so small,
+you can chat with the band.
+So I talked with the band-- the guy, this band member,
+this independent band from Seattle,
+all about how the music business works.
+And basically, he told me all about how iTunes works,
+and all that.
+And it turns out that the way you make money now
+in the music business is not through any of this.
+I mean, Katy Perry does.
+But if you're not Katy Perry, like music,
+it's all through selling your songs
+to ads and TV shows and movies.
+Apparently, that's where all the money is now.
+That touring, record stuff, for indie bands,
+that's not-- so basically, this guy
+had sold a song to Scream 4, and so he was set.
+OK?
+So basically, it's pretty interesting.
+Anyway, so here's the consumer surplus.
+So let's say my daughter was willing to pay-- this measures
+her willingness to pay.
+So for the first song, for the zeroth song,
+she was willing to pay $5.
+It's not a concept.
+Let's see.
+Oh, I see.
+I know where I was going with that little segue.
+So I asked him, how does it work with how much guys get paid?
+I'm fascinated by the sort of-- you see on this thing,
+featuring Juicy J, or whatever.
+So what they do is there's actually--
+when Juicy J is on the Katy Perry song,
+he doesn't get a percent of the song.
+They just pay a fixed sum.
+You negotiate a fixed sum.
+Between the featuring artist and the main artist,
+they just pay a fixed sum.
+If a song turns out to be huge, then basically,
+the risk on whether the song is huge
+is borne by the primary singer, not by the featuring.
+The featuring gets a fixed amount.
+If it's too much, then the primary singer loses money.
+If it's too little, the featuring guy
+doesn't make so much money.
+So I thought that was kind of interesting.
+Anyway, OK, so back to this, so my daughter's
+willing to pay 0 for the fifth Katy Perry song.
+She's willing to pay $1 for the fourth.
+She's willing to pay-- I'm sorry.
+She's willing to pay $5 for the zeroth Katy Perry song.
+She's willing to pay $4 for the first Katy Perry song,
+$3 for the second Katy Perry song,
+$2 for the third Katy Perry song,
+$1 for the fourth Katy Perry song,
+and zero dollars for the fifth Katy Perry song.
+So what you see is that's her willingness to pay.
+The price of a Katy Perry song as $1.
+So what she will do, and what the positive analysis
+we've done so far, is we will say she'll buy four Katy Perry
+songs.
+That you should know how to do.
+That's the positive analysis we've
+done so far, which is that she would buy four Katy Perry
+songs at $1.
+What we haven't talked about so far
+is the fact that she is very happy,
+because she only pays $1.
+But for that first Katy Perry song,
+she was willing to pay $4.
+For the zeroth, she was willing to pay $5.
+So all that area, that entire shaded triangle,
+is her consumer surplus, because she
+paid for the fourth song, what she was only
+willing to pay for the fourth song,
+but it was much less than she was
+willing to pay for the first through third songs.
+So she earned surplus on those songs, OK?
+So consumer surplus is the amount under the demand
+curve above the price line.
+And it exists because the consumer is
+paying for the marginal unit.
+But as long as they wanted more than that marginal unit,
+they're getting surplus on all the earlier units.
+OK?
+So consumer surplus exists because the willingness to pay
+is above the price.
+OK?
+And so the key is, once again, diminishing marginal utility.
+If I have diminishing marginal utility,
+and my demand curve slopes down, that
+means I will buy when the last unit equals the price.
+As long as that last unit isn't the first unit,
+that means I earn surplus on earlier units.
+OK?
+So because my marginal utility diminishes,
+and I'm buying where the last unit equals the price,
+that means so if the fourth pizza is worth $8 to me,
+and that's what I pay for it, and that
+means the first through third pizzas
+were worth, by definition, more than $8 to me,
+so by definition I made surplus on it.
+OK?
+Questions about that?
+OK.
+So the bottom line is, since marginal utility diminishing
+means that the last unit is worth less than the first unit,
+then I must, by definition, make surplus on the first unit, OK?
+That's the logic.
+That's individual consumer surplus.

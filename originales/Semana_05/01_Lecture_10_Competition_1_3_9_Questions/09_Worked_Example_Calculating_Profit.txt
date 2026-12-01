@@ -1,0 +1,152 @@
+
+Now what are your profits at that sixth unit?
+Well, we can say-- if you look at figure 10-3,
+we can sort of see how we compute your profits.
+So the way it works is you have some price.
+There's a straight line.
+Price is nine.
+Yeah, I'm sorry.
+Why would your cost increase?
+Oh, why would cost increase?
+What's an example of good when you produce that much more,
+it will cost that much more to produce?
+Oh, well because we have-- actually,
+I think that always happens.
+And why does that always happen?
+Could someone else help with this?
+Why do the marginal costs increase?
+Yeah.
+Diminishing marginal returns.
+Because diminishing marginal product of labor.
+This is the short run.
+You've got one shovel.
+You just hired another guy.
+That guy does less.
+Remember, marginal cost is wage over marginal product.
+You just hired another guy.
+That other guy isn't as productive.
+He just sits around.
+There's only-- you got six guys shoveling already.
+So it's actually-- so cost naturally
+actually rises with quantity.
+That's a natural feature of diminishing marginal product.
+But it's a good question.
+We need to really make sure-- this is hard stuff.
+I find this, quite frankly, the hardest part of the course.
+So you really need to understand the basics here.
+So other questions about that?
+Let's look at the diagram.
+So we have a situation with rising marginal costs
+for the reason I just explained to this gentleman.
+You have rising marginal costs.
+Those marginal costs intersect the price at a quantity of six.
+So you choose to produce six units that
+are sold at a price of nine.
+What's your profits?
+Well, we compute profits.
+Profits are about price minus average cost.
+Profits are price minus average cost times the number of units
+produced.
+Well, you're selling six units at a price of nine.
+At that point, your average cost per unit,
+the distance between price and average cost, is 2.83.
+You multiply that by six, and you get a total profit of 17.
+So your total profit is that amount, 17.
+And that's how you compute the level of your profit.
+So your profit is maximized when price equals marginal cost.
+And the way to think about that is
+if you go beyond that point, the next unit loses money.
+And the amount of your profits is this shaded area.
+You take-- so two steps.
+You take where mc equals price to find the quantity you sell.
+But then use that quantity and the relation between price
+and average cost to get your profits.
+
+Questions about that?
+Quick test, see if you understand this.
+Imagine I suddenly put in a tax.
+Imagine I suddenly said, there's going to be a tax of $1.50 per
+unit you sell.
+Now, someone raise their hand and tell me.
+My old cost function was cost equals 10 plus 0.75q squared.
+I now add a tax which is $1.50 on every unit you sell.
+What's the new cost function?
+Can someone tell me?
+I'll write down the new cost function.
+It's $1.50 on every unit you sell.
+What's the new cost function?
+
+You don't get credit if you yell it out.
+Raise your hand and tell me.
+Yeah.
+Would it be 10 plus 0.75q squared plus 1 to the t times
+q?
+It's $1.50.
+So it's 1.5 times q.
+Yes, it would.
+We have a winner.
+That's exactly what it would be.
+That's the new cost function because there's essentially
+a new marginal cost.
+So what's your new marginal cost?
+Your new marginal cost is 1.5q plus 1.5.
+There's essentially a new marginal cost that every unit
+you sell, you're going to have to send $1.50
+to the government.
+Every unit you sell, you have to send $1.50 to the government.
+So you have a new marginal cost of 1.5.
+That's a total cost of 1.5q, a new marginal cost of 1.5.
+What does that do to our decision process?
+Well, let's look at figure 10-4.
+
+Now the marginal cost has risen.
+It shifted up to this new line, mc plus t.
+Yeah, I'm sorry.
+Shouldn't the price also increase?
+That's an excellent point.
+See if anyone remembers this from our old lecture on tax
+incidence.
+Why won't the price increase?
+Why won't the-- yeah?
+If it's perfectly competitive, people aren't willing to pay--
+Perfectly elastic demand.
+The incidence of the tax is always on the producer.
+So my competitors don't pay the tax but I do?
+Well, this is-- essentially, yes.
+I'm essentially assuming a firm specific tax here.
+So it's a perfectly elastic demand facing the firm.
+I'm assuming the firm-- this is some shock to the firm,
+a firm specific tax.
+Maybe a tariff for an imported good.
+Yeah, you could do that, or you could just say, there's some--
+or you could just say, my truck breaks down,
+something like that.
+I cheated, and the government's penalizing me and saying,
+we're going to make you pay this penalty per unit you sell.
+OK?
+So the price in the market doesn't change.
+Obviously, if the tax on the whole market and demand
+was elastic for the whole market, the price would change.
+The marginal cost shifts-- marginal cost curve shifts up.
+And now marginal cost equals price at five units.
+You can solve and see that-- so the marginal cost,
+1.5q plus 1.5 equals 9, means that q star-- that's a nine,
+not a q-- 1.5q equals 9.
+That means that q star equals 5.
+So the optimal quantity produced has dropped.
+It's optimal to produce less because the marginal cost
+of production is higher, while the price is the same.
+The marginal cost has risen.
+So you're going to produce less.
+You're going to produce five.
+And your profits are going to shrink.
+They're going to shrink in two ways.
+First of all, the profit per unit
+will shrink because average cost is closer to price.
+And we're selling fewer units.
+We're only selling five.
+So the profit shrinks in that larger dark gray area
+to the smaller crossed hatched area.
+And that's what happens to your profits.
+
+Questions about that?

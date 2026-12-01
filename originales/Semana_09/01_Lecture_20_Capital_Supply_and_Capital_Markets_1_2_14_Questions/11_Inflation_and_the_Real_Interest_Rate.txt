@@ -1,0 +1,140 @@
+
+OK.
+Now, one awkward piece of this conversation
+is through the whole conversation,
+you might say to yourself, you're probably saying, well,
+$703,000.
+That's great, but when I'm retired,
+shit's going to be really expensive.
+So how do I even think about this number?
+I mean, I've totally ignored inflation.
+So far in this conversation, I've
+completely ignored inflation.
+I've ignored the fact that, yeah, you get a bunch of money,
+but stuff's really expensive when you retire.
+So how do you think about what that's really worth?
+So inflation is defined as the percentage change in the price
+level year over year.
+So inflation is the percentage change in the price level.
+
+Well, what is the price level?
+What does that mean?
+There's an infinite number of prices in society.
+What does it mean, the price level?
+Well, what we do in economics is we
+measure a price index, what we call the consumer price index,
+the CPI.
+The CPI is the cost at a point in time
+of a given bundle of goods.
+So what the people at CPI do is they go out,
+and they sample thousands of goods every month,
+the same goods, and see what the prices are.
+And by holding the bundle constant,
+they can get an index of what's happened
+to overall prices in the economy.
+Some prices may be going up.
+Some may be going down.
+But by holding the bundle constant,
+they get an overall index of what's happening
+to prices in the economy.
+And you can see in figure 20-4, this shows the consumer price
+index, which basically, we really
+had very, very little inflation in this country
+for the first 60 years of the 20th century.
+Then, inflation really sort of picked up--
+picked up especially in the '70s.
+It's been slow lately, but it's sort of-- the level's rising
+fast, but if you look at the percentage over percentage
+change--
+Actually, Donnie, we should make a note to add that next year.
+We should show this also, percentage
+over percentage change.
+You'll see that the percentage change was very fast
+in the 1970s and early 1980s, and then it
+slowed down a lot since.
+Now, so that is sort of a measure of what stuff costs.
+Now, the trick is when I use the interest rate so far,
+i, what I'm using is what we call the nominal interest rate.
+I'm using what we call the nominal interest rate.
+That is the rate of interest that you actually get paid.
+Nominal means-- it's what you see.
+But I don't really care about that as the consumer.
+I don't care about how much money I get next year.
+What do I care about?
+
+I consider how much I can consume next year,
+not how much money I have next year.
+And that's why what I care about is the real interest
+rate-- the real interest rate, r,
+which is defined as the nominal interest
+rate minus the rate of inflation--
+the nominal straight minus the rate of inflation.
+In the book, he uses pi.
+But that's confusing, because pi's also profit,
+so just a little bit confusing.
+
+So basically, think about it this way.
+Suppose I'm going to save $100 at a 10% interest rate.
+And I want to consume.
+And suppose I'm Marshawn Lynch.
+All I care about is eating Skittles.
+Suppose next year I want to buy Skittles,
+and that's all I care about.
+That's what I'm going to use my money on.
+I want to save $100 to buy as many Skittles as I can
+next year.
+And let's say the price of Skittles is $1 a bag.
+So today's Skittles are $1 a bag.
+And I want to save-- and my choices, I
+can consume 100 bags of Skittles today, or I could save my money
+and have $110 tomorrow.
+So it's a 10% interest rate.
+The nominal interest rate is 10%.
+So I can have $100 today and $110 tomorrow.
+Now, if the price of Skittles doesn't change,
+then that means I can have 100 bags of Skittles today
+or 110 bags of Skittles tomorrow.
+But what if there's 10% inflation?
+Well, if there's 10% inflation, that means the price
+of Skittles will rise to $1.10.
+Now if I save and get a 10% interest,
+how many bags of Skittles can I buy?
+
+100.
+I can buy the same number of bags of Skittles
+tomorrow as I bought today.
+Think about it.
+I put my money in the bank.
+I got 10% interest, like three times or five
+times that they're paying today--
+seems like a great deal.
+And yet, I go out tomorrow to buy Skittles,
+and I still am only getting 100 bags.
+Why?
+Because the price level went up as well.
+So I don't care that the bank gave me 10% interest.
+What I care about is how many Skittles I can buy.
+And the answer is if the nominal interest
+rate equals the inflation rate, then
+I can't buy any more Skittles.
+So the example I gave, the real interest rate would be 0.
+The real interest rate is what I care about.
+It's how many more goods can I consume next year.
+And that's going to be the function
+of the nominal interest rate minus what happens to the price
+level, the inflation rate.
+Questions about that?
+So think about it.
+Think about I get $10 from the bank.
+That $10, how much happier with $110 than $100?
+Depends on what I can buy with $110 versus $100.
+Think about a simple case.
+Imagine the inflation rate was 20%, and the bank paid me 10%.
+Then I'd be sadder if I saved, because I'd be taking $110,
+trying to buy Skittles at $1.20 a bag,
+and I'd end up with 91 bags of Skittles OK instead of the 100
+I could've had today.
+So basically, what I care about is the real interest
+rate, which is the nominal interest rate minus inflation.
+All right?
+Questions about that?

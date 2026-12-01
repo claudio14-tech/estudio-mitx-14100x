@@ -1,0 +1,172 @@
+
+Now armed with these two concepts,
+we are prepared to prove what is modestly
+called the first fundamental theorem of welfare
+economics, which is that competitive markets maximize
+competition and maximizes social welfare.
+
+This is the fundamental theorem that drives microeconomics.
+The competition maximizes social welfare.
+Well, what is social welfare?
+I haven't defined that yet.
+Well social welfare, we're just going to say,
+is the sum of producer surplus plus consumer surplus.
+
+Social welfare, the welfare of society,
+is the surplus earned by producers plus the surplus
+earned by consumers.
+Now you might say this is a silly measure.
+If you're Bernie Sanders, you might say,
+I don't care about this.
+If you're someone else on the Republican side,
+you might say I don't care about that.
+Whatever.
+The bottom line is, that's how it's defined for now.
+And we're going to come back later to different weights
+on these two different parts.
+But for now, we're just going to add them up.
+This is the size of the pie.
+We're making the pie as big as possible.
+We are trying to maximize the entire size of the pie, which
+is what consumers get in surplus and producers get in surplus,
+and we're going to show you now is that the competitive market
+makes that as big as possible.
+
+Let's look at figure 13.6 to show you.
+Figure 13.6 has supply and demand curve.
+We learned, way back in the first lecture,
+that the competitive outcome is where supply equals demand.
+If there's no interference in the market,
+you can have the competitive outcome
+where supply equals demand, that will be at q1 units per year
+at a price of p1.
+So that's the competitive outcome.
+What I hope you will see is that that outcome is also
+the outcome that maximizes the sum of those two
+triangles, which are consumer surplus and producer surplus.
+And to see that, let's do a simple example.
+Imagine that the government mandated a price ceiling at p2.
+Imagine the government mandated a price ceiling at p2.
+So it mandated that firms cannot charge more than p2.
+Well we know, from the second lecture in this course,
+that that means that firms are going
+to go down the supply curve and only produce
+q2 units at a price of p2.
+So the market will produce q2 units at a price of p2.
+That's what we've done so far, that's the positive analysis.
+Now let's do the normative analysis.
+What does that do to the well being of society?
+Well what does that do to consumer surplus?
+Consumer surplus used to be r plus v. Used
+to be r plus v. Right?
+What is consumer surplus now?
+Someone raise their hand and tell me,
+by these letters, what is consumer surplus now?
+
+Someone raise their hand and tell me.
+Yeah?
+r plus s?
+r plus s.
+Because it's the amount above the price line,
+below the demand curve, up to the quantity that sold.
+q2 units are sold at a price of p2.
+So q2 consumers are each getting a surplus,
+and that surplus is that dark shaded area, r plus s.
+So what we've done is we've subtracted v and we've added s.
+
+It's gone up.
+S is bigger than v. Consumers are better off.
+That was the whole idea of the policy.
+Right?
+We've capped the price, so consumers are better off.
+What's happened to producer surplus?
+Producer surplus used to be s plus u plus t.
+
+What-- someone raise their hand and tell me--
+what is producer surplus now?
+Raise your hand.
+Someone raise their hand and tell me,
+what is producer surplus now?
+
+Once again, if you know the answer, raise your hand
+and tell me.
+Don't whisper it.
+Yeah?
+t.
+Producer surplus now is t.
+It's the area under the price line,
+above the supply curve, which is t.
+So producers have lost s and u and are left with t.
+So what has happened to social welfare?
+Social welfare has gone from r plus s plus t plus u plus v
+to r plus s plus t.
+We've lost u.
+We've lost v. They're gone.
+Why are they gone?
+Why are u and v gone?
+They're gone because there were transactions
+that made both parties better off that aren't happening.
+We call this dead weight loss.
+
+We see the area u plus v is dead weight loss.
+Transactions that would have made both parties better off
+are not happening and that is a loss to society.
+A net reduction in welfare from trades that are not made.
+Is the reduction in welfare from trades not made.
+
+And I sort of talked about this intuitively
+in the second lecture, but now we're proving it graphically.
+Which is to show you that when there are trades that
+make both parties better off, as there are between q2 and q1,
+and they don't happen, then society loses.
+Society loses because that's just
+gone. v plus u is vapor now.
+It's gone.
+It's gone because there are q-- between q2 and q1
+were sales that both producers and consumers were
+happy to have happen that have not happened.
+And therefore, total social welfare has shrunk.
+And this brings us back to the earlier
+lectures about why things like the minimum wage in a perfectly
+competitive market are bad for the economy.
+We can see that in figure 13.7.
+We start in the labor market with an initial equilibrium
+at a wage of w1 and an amount of labor at l1.
+Now we put in the minimum wage, which is higher than w1.
+Once you if its lower than w1, it has no effect.
+It's higher than w1.
+That means that only l sub 2 workers are demanded.
+So the total amount of labor in the market falls to l sub 2.
+What that means is workers who used
+to have a-- the workers are now producers, right?
+That's you, you're now the producers in this case.
+--used to have a surplus of e plus d.
+That used to be your surplus. e plus d.
+Now it's b plus d.
+So you've gotten rid of the little triangle, e,
+and added the big rectangle, b.
+Go workers.
+
+Firms, who are now consumers, used to have surplus of a plus
+b plus c.
+They now only have surplus of a.
+So two things have happened.
+The firms have transferred the rectangle, b, to the workers.
+So b has just shifted.
+Its still in the pie, it's just who controls it in the pie.
+So we've shifted that rectangle, b, away from the firms,
+to the workers.
+And we've lost c plus e of economic efficiency.
+This gives you a hint about the whole debate
+or trade off at the minimum wage.
+Which is, is transferring b to workers worth losing c plus e?
+That's the whole debate right there.
+Is transferring b to workers from firms
+worth society losing, the pie shrinking,
+by the amount c plus e?
+So we've now given you the tools to do
+a welfare analysis of policies like the minimum wage.
+You now can talk about whether minimum wage
+is a good idea or a bad idea based
+on this kind of intuition.
+OK, questions about that?

@@ -1,0 +1,211 @@
+
+OK, so now we're going to do this
+both graphically and mathematically.
+So we're going to consider the case of American Airlines.
+You're American Airlines, you're deciding this--
+you're competing with United.
+And let's say the demand curve for each company--
+American and United, I'll make the problem symmetric.
+You don't have to, but it makes it a lot easier--
+make the problem symmetric.
+So the demand curve for each company
+is the form p equals 339 minus q-- little q
+because it's for each company.
+That's the demand curve.
+And q is going to be thousands of passengers-- this is
+like thousands of passengers.
+
+OK, so that's q.
+And to make life really easy, we're
+going to assume marginal cost is $147.
+We assume marginal cost is $147-- and that's
+true for both firms, and it's everywhere constant.
+I'm going to make this example as easy as possible.
+
+So if we know that if American was
+a monopolist, if American was a monopolist, what would it do?
+It would compute its marginal revenue.
+
+It would compute its marginal revenue,
+and that would be saying that-- so we get revenue,
+remember revenue is going to be P q.
+So revenue is going to be 339 q minus q squared.
+So marginal revenue is going to be 339 minus 2q--
+just like we do for the monopoly examples.
+We'd set this equal the marginal cost, which is 147,
+and we'd solve.
+And we'd get to the monopoly quantity--
+the quantity that American would fly if it was a monopolist,
+would be 96 flights.
+
+And its price-- remember we read off the demand curve.
+To get the price we go back to the demand curve.
+So the price of American will be $243.
+So that would be the monopoly outcome.
+That's what they would do if they were monopolist.
+The problem is, they're not-- from American's perspective,
+they're not.
+They've got to consider what United is going to do.
+So what they do is they then solve for residual demand.
+We can illustrate this-- so first,
+let's show this graphically.
+Figure 16-1 shows graphically what I just did.
+Figure 16-1 shows you've got a demand curve-- 339 minus q.
+We solve for the marginal revenue curve,
+just like I showed you how to do for monopolies.
+We set that marginal revenue equal to marginal cost.
+That intersection occurs at 96,000 flights.
+And then reading off the demand curve,
+the monopoly price is $243.
+So 16-1 should be something you're very used to,
+or you've got to get yourself very used to by next week.
+Now, however, now let's go to 16-2.
+
+American realizes that it's not alone--
+that United is going to make some flights, too.
+So suppose that American-- just for now--
+suppose American thinks United's going to fly 64,000 flights.
+Suppose American thinks that's what
+United's going to do-- my best guess is
+they're going to fly 64.
+
+What is my best strategy, given that they're
+going to fly 64,000 flights?
+My best strategy starts by creating a residual demand
+curve.
+My residual demand curve is 339 minus q minus 64.
+Because United's going to absorb 64,000 flights-- so
+that's in my residual demand.
+That's my leftover demand for me, American, given
+that United's in the market.
+
+So that's 275 minus q.
+
+Now I say, well, if that's my residual demand,
+what is the optimal amount I should produce?
+Well then I just solved the same problem.
+I set marginal revenue equal to the marginal cost.
+So I set 275 minus 2q, which is marginal revenue, equal to 147.
+And this tells me that now the quantity I want to fly,
+American, is 64, with a price of $211.
+Once again, we can see this graphically in figure 16-2.
+
+American faces some demand curve,
+but now it's considering residual demand curve-- which
+is what?
+That's D super R. What's left for me, given that United
+is going to fly 64 flights?
+That's D super R.
+Now it says, well, where does this residual--
+from this residual demand curve, I'm
+going to create a residual marginal revenue
+curve, MR super R. That's going to be 275 minus 2q.
+Where that residual margin revenue
+curve hits marginal cost is my new production level at 64.
+And at that production level, I can
+charge a price-- which I read off the demand curve of $211.
+Stop there-- questions about the math so far?
+Or the graphics so far?
+
+Now what's strange-- question?
+What's strange about what we've done so far is we said,
+somehow American knows how much United's going to fly.
+But of course, American doesn't know
+how much United's going to fly.
+That's just one example-- they guess they're going to fly 64.
+In fact, what American has to do is
+solve for every possible amount that United could fly.
+They have to form their dominant strategy, which
+is to consider for every possible amount United could
+fly, what do I want to do?
+So we're going to call that American's reaction curve.
+More often called best response curve.
+
+Which is, what's my best response, given
+what United's going to do?
+And we can see that in figure 16-3.
+
+Figure 16-3 shows American's best response curve.
+We're path-breaking here, we're going to use these boards.
+
+16-3 shows American's best response curve.
+So for example, if United flies nothing, if qU equals 0,
+how many does American want to fly?
+Well, we solved that already.
+If U equals 0, what is qA?
+qA is 96.
+
+We also solved if qU is 64, what is qA?
+qA is 64.
+We can do this problem over and over again, and ultimately
+solve for every possible quantity
+United flies-- what's American's profit-maximizing number
+of flights, and price?
+And we can solve that, and then we
+get to American's best response curve.
+Indeed, once United is flying 192,000 flights,
+American wants 0.
+So that's its best response curve.
+If United flies 0, it flies 96,000.
+If United flies 192,000, it flies 0.
+And there's a line between.
+So literally, all we've done is just
+solved for their profit-maximizing residual
+demand for every-- solved for profit maximization,
+given the residual demand at every possible level
+of United flights.
+So what you see is-- now, I've set this problem up
+symmetrically.
+So likewise, you should be able to show yourself
+that United solves the exact same mathematical problem
+that American does.
+They face the same demand curve, same marginal cost.
+And so they have a best response curve,
+which is symmetric to the American best response curve.
+So United best response curve is such
+that if American flies 192,000, they don't fly at all.
+If America flies 0, they fly 96,000.
+And so that's United's best response curve.
+And what you see is where these intersect
+is the Cournot equilibrium.
+Let's go back to the definition of Cournot equilibrium--
+messily written here.
+The Cournot-- where did I write my Cournot equilibrium.
+Is that here?
+Yeah, Cournot equilibrium-- the set
+of quantities for each firm such that holding the other firm's
+quantity constant, no firm can obtain a higher profit
+by choosing a different quantity.
+Look here-- that point 64-64 is the point at which
+neither American nor United can choose-- given that United's
+going to fly 64, American can't do better than flying 64.
+Given that American's going to fly 64,
+United can't do better than flying 64.
+So that is the Cournot equilibrium--
+that is the point at which they're both satisfied.
+The point at which they can't do any better,
+given what the other person is doing.
+So for example, let's take a simple example.
+Imagine that American says, screw it,
+we're flying 96,000 flights.
+We're going to fly 96,000 flights,
+so we're going to charge a price of $243.
+Well, what does United do?
+Well, United-- if they are happy at that point,
+their marginal cost's $147, right?
+So basically, if American is charging
+$243, United's happy to come in and start
+doing some flights for $242, $241, $240--
+they're happy to do that.
+So it's not a stable equilibrium.
+Because United is not happy, given what American's doing.
+Likewise, if United tried to fly 96,000 flights,
+American would do the same thing.
+The only point was which don't want
+to undercut each other is the Cournot equilibrium.
+They're both happy there-- they're both making money,
+and you can't make any more money
+by deviating from that point.
+Because if you deviate from that point,
+then you will not be profit-maximizing.
+That's the profit-maximizing point for both.

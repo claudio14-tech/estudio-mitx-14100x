@@ -1,0 +1,252 @@
+
+But all that said, I haven't touched on the second piece.
+That's all about coverage and disparities.
+I haven't touched on cost control.
+In the long run that's the bigger problem.
+Indeed, I like to say in the long run there's only
+two things you guys have to worry about,
+global warming and health care costs, because either way
+you're underwater.
+OK.
+Those are the two big issues that
+really swamp everything else in your lifetime.
+Two big policy issues.
+OK.
+I'm not going to get into global warming.
+You can take my course if you want to hear more about that.
+But let's talk about health care costs.
+They're rising rapidly, unsustainably.
+But we have this problem that overall it's been productive.
+So we've got this problem that we spent 17% of GDP.
+It's improved our health enough.
+It's been worth it.
+We could have gotten there with 12% of GDP.
+Looking backwards I can tell you what
+we could have done differently.
+No Viagra.
+OK, less back surgery.
+OK, stuff like that would have basically gotten us
+the same quality of life at a lot lower costs.
+Not insuring Viagra.
+And having people pay for their own back surgery.
+But I'm being facetious.
+There's lots of things we can look back and say
+it was wasted.
+Going forward it's hard to know what we can do.
+It's hard to know ex ante what's going to be productive
+and what's not.
+It's easy to look back, in hindsight,
+and say, well, this was a waste.
+It's hard to have the foresight to say what's a waste
+and what's not.
+That's why in controlling health care costs
+you have to be very careful.
+Let me put this another way.
+If in 1950 we've said we're going to cap health care
+spending at 5% of GDP, we'd have much less waste today
+than we do, and millions of Americans would be suffering.
+So to say something like we're going
+to cap health care at 17% of GDP would be a mistake.
+We have to proceed in a much less blunt, more sensible way.
+And [INAUDIBLE] control health care costs
+we have to do four things simultaneously.
+This is my four legged chair now.
+I get to move from a stool to a chair.
+Four things simultaneously to control health care costs.
+The first is consumer engagement.
+
+I was at dinner with some of you students the other night.
+I got a phone call.
+I guess last night.
+No Monday night.
+My wife had fallen down.
+She actually had badly hurt her hand.
+So what did we do?
+We went to the emergency room to get an X-ray.
+And of course it was fine.
+She fell down.
+It happens.
+Her hand's fine.
+It hurts today.
+It's going to get better.
+Now, why did we do that?
+Well, we weighed the costs and benefits.
+The cost was I had to leave a lovely dinner a little early.
+And I had to spend my evening in the emergency room.
+And it cost me like $20.
+The benefit was we resolved some slight amount
+of uncertainty about whether her hand was broken or not.
+But the truth is that uncertainty
+would have resolved by the next day if we hadn't gone.
+Let's say that X-ray cost me what it actually cost
+the hospital, which was $1,000?
+Would I have rushed to do it that night?
+I might have said, let's wait.
+Let's wait a day.
+You know, what's the harm?
+Let's see how it's like tomorrow.
+And we would have noticed the next day it was getting better
+and she didn't need to go for the X-ray.
+That was wasted health care spending.
+Why did it happen?
+Because I wasn't facing the true price of my actions.
+OK, it's another form of externality.
+Once again we want to set marginal costs
+equal to marginal benefit.
+But we want the marginal cost to society
+to equal the marginal benefit to society.
+The marginal benefit was pretty low.
+The marginal cost to me was equally low.
+So I did it.
+But the marginal cost to society was very high.
+So I shouldn't have done it.
+Now, not should have for my private incentives
+I should have.
+But from society's [INAUDIBLE], I shouldn't have.
+We need consumers to be more engaged
+in our health care decisions.
+That means they need to pay more,
+so they understand and face the true financial consequences.
+Not the whole $1,000, because that wouldn't be insurance.
+But more than $20.
+And they need to understand what prices are.
+Because the truth is we had a choice
+of which place we would have gone for that X-ray.
+We didn't choose the cheapest place.
+We chose the closest place.
+If I was paying I would have found the cheapest place.
+It wasn't a rush.
+To go another half hour drive and get a cheaper place,
+that would've been fine.
+OK, so consumers need to be more engaged
+in their health care decisions.
+The second feature we need is we need to change
+provider reimbursement.
+
+Right now we have what's called a fee for service
+medical system.
+What that means is whatever the doctor does to you,
+they get paid for.
+So let's go back now to the doctor's incentives
+when I brought my wife in on Monday night.
+They could have said, look, these guys
+are clearly hypochondriacs.
+Her hand's going to be fine.
+I should tell them to go home.
+Or should they?
+If they do the X-ray they get paid.
+I go home and they don't get paid.
+So they'll say, sure, let's do the X-ray.
+It's no cost, no harm.
+You know, unless we do a million of them
+you're not going to get cancer from it.
+It's no harm.
+It's cheap to you and I make money.
+That's a fee for service health care system.
+What we should move to is something which we prefer
+called a value based health care system, where basically
+providers are paid not on what they do but on healthy
+they make you.
+So an example is what we call a capitated.
+
+Capitated health care system.
+What that means is I would belong to an insurance
+company, which would be a whole bunch of providers
+that get together, and they get one check per year
+from my wife.
+They'd say, she's an X year old.
+I can't tell you her age.
+She's an X year old woman.
+And X year old women on average cost
+Y. So we are going to give you guys a check for Y.
+And then if you want to spend a lot of money on her, go ahead,
+but it's out of your pocket.
+If you spend less on her then you get to keep the profits.
+Suddenly you've turned the incentives on its head.
+Suddenly the incentive is for providers to do less,
+because they make more money.
+Now, at the same time we don't want them to do too much less.
+So we say the amount of money we give you
+depends on how she turns out.
+If she turns out to be very sick we're going to give you less.
+But basically we're going to pay you
+a fixed amount based not on what you do,
+but how healthy she turns out to be.
+That's a value based system.
+And that's a lot more sensible way to reimburse.
+OK.
+The third feature we need is we need effectiveness research.
+
+Or sort of effectiveness policy.
+We do lots of things in health care
+that we don't even know if they work or not.
+But insurers, they pay for them.
+So they just do it.
+You know, insurers pay, so providers just do it.
+We need a policy which says don't do
+things which are ineffective.
+England has something called the NICE, the National something,
+something, something, that has cost effectiveness
+standards that says, look, this is not worth the money.
+You shouldn't do it.
+A system like that is important to be thinking about.
+And then finally, we need to focus on wellness.
+
+We need to focus on the fact that, I hate to say this
+as a health care economist who works on health care,
+but the truth is the health care you
+get is only the third most important thing that
+determines your health.
+Number one is your genes.
+Number two is what you do with your body.
+And number three is the health care you get.
+So no health care you get matters nearly as much
+as smoking, or drinking excessively, or getting shot.
+These things matter much more for your health than
+whether or not you had the marginal doctor visit.
+So wellness is the other thing we need to work on.
+All these things need to be addressed if we're going
+to lower health care costs.
+All of them are political nightmares.
+Consumer engagement, telling people they
+have to pay more for health care, not so popular.
+Provider reimbursement, telling doctors they're
+going to make less money.
+Not so popular.
+Effectiveness.
+Telling people we're going to regulate
+what health care you can get?
+Not so popular.
+Wellness, telling people we're going to tell you
+that you, for instance, have to pay money if you get too heavy,
+we're going to tax you if you're fat.
+Not so popular.
+OK, these are basically very, very, very difficult topics.
+And that's why when we think about health care cost control,
+the two words I want you to keep in mind is to be humble
+and to be patient.
+Humble meaning that we don't quite
+know exactly what to do yet.
+We know the areas, but we don't have the detailed answers.
+Patient means it's going to take time to get it right.
+OK, humble and patient are not two words
+you use to describe American politicians.
+So it's a difficult thing to face in our political system.
+But your generation can be working on these topics,
+and helping us figure out are there ways, are there nudges,
+are there benign paternalism ways we
+can get to [INAUDIBLE] these goals
+within politically realistic boundaries?
+Any questions about that?
+OK.
+That is a lot of health care to cover in 40 minutes, 30
+minutes, 35 minutes.
+So I'm going to stop there.
+Obviously if you want to learn more about the Affordable Care
+Act you can read my comic book, called Ambitiously Health Care
+Reform.
+It's like $9 on Amazon.
+Or you can take my class, 1441, where we'll talk
+a lot more about health care.
+Or Jeff Harris's class, 1421, which
+is a whole semester on health care topics.

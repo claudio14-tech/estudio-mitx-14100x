@@ -1,0 +1,133 @@
+Okay, thank you, Davis, thank you so much. So welcome everyone to Residation 6. And today
+we'll be covering content that is relevant to the material of Week 6. So let's begin.
+Our first topic is about definite integrals. So especially its application for finding
+the area under the curve. Now, I do want to put a disclaimer here that you don't strictly need to
+know integral calculus for this course, but it is a helpful tool to know anyway, because if you're
+doing some kind of welfare analysis, or you're trying to look at opportunity sets or something,
+so calculating the area under curves comes into play a lot when you're doing any applied examples
+in economics. So it's a useful tool to know anyway. I do personally don't see any problem with
+drawing a rough sketch of a graph. It's something that I have always relied on if I'm solving
+something myself, but in case there are any students who prefer a more formulaic approach
+to doing things, then this is something that would come in handy for them. Also,
+while we're discussing this, we're also going to come across concepts which are helpful
+to know anyway when we start applying it to certain topics in Week 6, particularly
+welfare analysis. So let's begin. Integrals are also called anti-derivatives. So when you're
+taking the integral of a function, you're basically doing the reverse of what you would do if you were
+differentiating it. So generally, it's stylized like this, where there's this kind of symbol,
+and then you say that I'm integrating f of x with respect to x. So generally, it would be the case
+where y equals f of x in that kind of a situation. This is what you're doing, and this in this state
+would be an indefinite integral because you're not imposing any limit on it yet. So let's look at it
+a bit further. That what this becomes is the anti-derivative of f of x plus c, which is a constant.
+So let's do a particular example. If we're given a function, f of x equals x, just this. So then,
+if we were to take the integral of that, it would be
+x squared. We're increasing the power, and then instead of multiplying, we're dividing by it as
+well. x squared over 2 plus c, which is a constant. And now, let's do just one more example. So if you
+have f of x equals n, where n is any constant. It doesn't vary with x. It remains the same. So if
+we were to take the integral of this, then that would be f of x equals n x plus c. There is
+a constant over here because there's always a value of x associated with any constant where x
+is raised to the power zero. So it's effectively one. So you have a constant. So over here,
+you have basically just added 1 to 0. So these are, as I said, indefinite integrals because we did
+not impose any limits on them. So let's see that if we were to impose a limit on the values that
+x can take, so the values that we are inputting into the function, if we impose an upper and a
+lower limit on that, then if we solve our integral, we would get the area under the curve. So let's
+do that. Generally, if we have a function f of x and we want to know the area under the curve
+between the values b and a, we would say that the area under the curve formed by this would be
+given by the antiderivative of f of x evaluated at b minus the antiderivative of f of x evaluated at
+a because it's the lower limit. And in this case, the constants of the two antiderivatives would
+cancel out. So when we are calculating the area under the curve, we can ignore the constants.
+Okay. So let's say that again, let's continue with our example, which we have graphed over here as
+well. So if we have a function f of x equals x and we say that we want to find the area under the
+blue shaded area over here, we want to find this, then we're going to say that the limits on x, the
+upper limit is six and the lower limit is zero. So the area under the curve, which is bound
+by these, but in this interval, we want to find that. So for that, we're going to do
+the integral of f of x, upper limit six, lower limit zero with respect to x. So that is going
+to give us, so first, basically what we're doing is we're evaluating x square over two plus C
+in this, in these bounds, six and zero. So this is what we're going to do. We're going to plug these
+in and then subtract the upper, subtract the lower from the upper. So that's going to be
+six square over two plus C minus zero over two plus C. So as you can see, these will cancel out.
+And then you are left with 36 over two, which is 18. So the blue shaded area in this graph that we
+see here is 18. And we were able to find that with integration. We can also just use the formula of
+a triangle. So, all we would have to do in that case is use half into base into height. So we
+would just need six, six, and then we'd get the same result as that. So this is to say that if you
+were to take the graphical approach, then you can also just use any geometric formulas at your
+disposal. That's perfectly fine as well. This is just the more formal approach to doing that sort
+of thing. Okay. Now let's move on to some applications, which is our subtopics. So we're
+going to talk about consumer and producer surplus. Okay. So we have these demand and supply equations.
+We have the equation for quantity demanded is minus two P plus 12 and quantity supplied is two P.
+And now we're going to find our equilibrium price and quantity, and then we're going to
+see what the consumer surplus, producer surplus, and total surplus are in these economies. In
+this economy now, or this market. And the thing is that if you were to graph this out and then
+map out where the triangle for the consumer surpluses and for producer surpluses calculate
+equilibrium price and quantity, and use those as your guidelines for calculating consumer surplus
+and producer surplus, that's perfectly fine as well. But over here, we're going to see how we'll
+use integration to do that. So first let's get our equilibrium price and quantity, which is minus,
+we set quantity demanded equal to quantity supplied, and that is going to be minus two P plus 12
+equals two P, that gives us 12 equals four P, P equals three. And then that means that our quantity,
+so I'm using the supply equation here, that is six. So we're working with three and six is our
+price and quantity, P star, Q star. Now we, first of all, in order to use integration, as you can
+see here that we are plotting price on the vertical axis and quantity on the horizontal axis. So in
+order to make things clear, what I'm going to do is take the inverse demand function and the inverse
+supply function. Even if you don't do that, you'll still get the same answer, but just to avoid any
+confusion with how it translates on the graph to make them compatible with one another, the equation
+that we're going to do and how it shows up on the plot. I'm just taking the
+inverse functions for both. So for quantity demanded, we have to express, in the demand
+function, we have to express a price in terms of quantity. So that's going to give us our inverse
+demand function, which is going to be, so let's do that, minus 12 equals minus two P. And then we
+have 12 minus Qd and then finally we get six minus 0.5 Qd, or we could even call this Q, it's fine.
+And then similarly for supply, that's very straightforward. So we have P equals 0.5 Qs.
+Okay, so these are our inverse functions. Now we can integrate them and we can impose the limit of
+that we have for our equilibrium price and quantity. But there is an additional thing
+that we have to look at, which I will explain. So now our next thing that we do is, let's try
+finding consumer surplus. With consumer surplus, you have, so think of consumer surplus as the excess
+benefit received over the price paid. So whatever excess there is in a consumer's willingness to pay
+for a good versus the price that they received, if they get an advantage over that, if they receive
+a lower price than what they're willing to pay, then that is their surplus. So consumer surplus is
+in that we have to first see the area under the demand curve, and also
+we have to subtract from that the revenue that the producers have received. Okay, so the revenues
+that the producers are going to get is going to be price multiplied by quantity, and that is 3
+into 6, which is 18. So when we calculate the area under the demand curve in that interval, then from
+that we'll subtract this revenue and then we'll get the surplus that the consumers have. So
+taking our demand equation, which is minus 0.5 Q squared plus 6 Q, now let's integrate that.
+So it's going to be, we integrate this Q squared plus 6 Q, that gives us minus 0.5,
+sorry, it's not Q squared yet, confused over there, sorry about that. So it is Q
+and yeah, okay, Q. So this is going to be Q squared over 2 plus 6 Q plus C.
+And then we can simplify this further, so it's going to be minus 0.25 Q squared plus 6 Q plus C.
+And then we impose our upper and lower limit on it. So the upper and lower limits are going to be,
+we're evaluating this over the interval 6 and 0. So that is going to be minus 0.25, we plug in 6
+plus 6 and into 6 plus C. Okay. So when, since our other lower limit is 0, so then the term that is
+supposed to be subtracted from this is also going to be 0, except for the constant and those two are
+going to cancel out. So what we're left with is this. So let's simplify that. That gives us
+minus 9 plus 36, which is 27. Okay. So we have 27 as the area under the curve. Now for consumer
+surplus itself, that is going to be 27 minus 18. And that is going to give us nine. So that's our
+consumer surplus. Okay. Now let's consider producer surplus. So for that, we're going to take our,
+the integral over the interval that we have 0.5 Q with respect to quantity. And then let's take
+the integral of that. So it's going to be 0.5 Q squared over 2 plus C evaluated for 6 and 0.
+And so let's plug these in. Again, we're going to ignore the zero and the constants are going to
+cancel out. So that's going to give us 0.5 to 6 squared over 2. And then we finally have
+our producer surplus, sorry, the area under the supply curve, which is going to be nine.
+Okay. Now what's different about producer surplus is that we have their total revenue,
+but from that we have to subtract what it costs them to supply these goods. And so that is what
+the area under the supply curve is measuring because as we know, the supply curve is a
+stand-in for the marginal cost. So we're going to subtract this from the revenue and then we're
+going to see the producer surplus, which is actually their profit. So that is going to be,
+we have their revenue is, wait, let me see that. So 18 is the revenue and then we subtract this
+from that. So we get nine. So consumer surplus and producer surplus are both nine. And that means
+that the total surplus is nine plus nine equals 18. Okay. So this is how we get our total surplus.
+Now we're going to do a further application of that and how welfare is affected by different
+kinds of controls in terms of taxes and quotas. But before we do that,
+I just want to ask, does anyone have any questions?
+Okay. No, that's perfectly fine. Then let's continue. Okay. So let's suppose that we're
+continuing with the same system of equations that we had before. So we have QD, which is equal to
+minus two P plus 12. Then we have one to be supplied, which is two P. Okay. Now in this,
+suppose that the government imposes a per unit tax of a dollar 50 on the suppliers. Okay. So
+the suppliers have to pay a dollar 50 tax on every unit that they sell. So what's that going to do
+as depicted in this figure over here is that it is going to cause the supply curve to shift upward
+by the amount of the tax. Okay. Now there's a vertical shift on the supply curve. Now with
+that, we have different welfare implications. So we're going to see how we will back out those
+different values. So we already have our original equilibrium. And so the perfectly efficient case
+that we had and what the total surplus that resulted.
+[BLANK_AUDIO]
+[BLANK_AUDIO]
+[BLANK_AUDIO]
+[BLANK_AUDIO]
+[0iss

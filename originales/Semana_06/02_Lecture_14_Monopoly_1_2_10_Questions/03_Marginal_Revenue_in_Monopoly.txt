@@ -1,0 +1,204 @@
+
+Or we can write this as p2, because they sold one more
+unit of p2-- so 1 times p2, which gives us p2, minus p1
+minus p2, times q1.
+
+So that is their marginal revenue.
+It's no longer so simple as just using price.
+It's got two components.
+It's got two components.
+More generally you can write, if revenue is p times q but q is
+itself a function of p, because demand's downward sloping,
+then we can rewrite marginal revenue as p plus p plus q,
+times dpdq.
+PGQP Yes, times dpdq.
+
+Oh, I see.
+Yes, of course.
+That's what I did wrong.
+So it's q times p of q.
+That's what I did wrong.
+I see.
+So it's p plus qdpdq.
+That's what I did wrong.
+I set the initial line up right.
+I had this line right.
+I just had the initial line wrong.
+So price of function of quantity, because basically,
+if you want to sell another unit,
+you have to lower your price, of course.
+That's what I did wrong.
+Price of function of quantity.
+If you want to sell the unit, you have to lower your price,
+so it's p plus qdpdq is the marginal revenue.
+So what this means is, if you want to sell another unit,
+your marginal revenue is two components.
+The first component is the fact you sell another unit,
+so you get p.
+The second component is you have to lower your price
+on all your previous units.
+So while this is positive, since this demand slopes down,
+this is negative.
+While this is positive, as demand slopes down,
+that is negative.
+The intuition here is what I like to call the "monopoly
+poisoning effect."
+It's not a technical term.
+It's what I like to think of it as.
+The monopoly poisoning effect, which
+is by selling another unit I poison all my previous sales.
+Because in order to sell it, I've got to lower my price,
+and by lowering my price that means I make less money
+on all my previous sales.
+So the monopolist has this tricky feature
+of marginal revenue.
+It's not just price anymore.
+It's now got this extra unit, and what's driving this,
+of course, is my uniform pricing assumption--
+the fact that, in other words, if it's uniform pricing,
+I've got to charge the same price to every one;
+that if I want to sell one more unit
+I'm going to give a price break to everyone I sold to before.
+So the marginal revenue is now much more confusing
+than it was before.
+It's not just simply price.
+It's now price plus quantity times dpdq.
+
+Why is this not true in perfect competition?
+What happens the second term in perfect competition?
+This is 0 in perfect competition,
+because they're a price taker.
+Mathematically, this is true.
+This is just the derivation.
+As difficult as it was for me, this is mathematically true.
+The difference for perfect competition is that term is 0,
+but it's not 0 for monopolists because they
+face a downward sloping demand curve.
+So there's this poisoning effect.
+So what that means is that we can graph the monopolist's
+marginal revenue curve as in figure 14.3-- that, just like
+the competitive firm has a marginal cost curve
+but then just the price that's given by the market,
+the monopolist has not only a marginal cost
+curve but a marginal revenue curve.
+So here's one example.
+Demand is 24 minus q.
+
+So in this example, price equals 24 minus q.
+We can invert this to rewrite this as-- no,
+we can just leave it.
+We can just say revenues are p times q,
+so p times q equals 24q minus q squared.
+I just multiplied through by q.
+So marginal revenues are 24 minus 2q.
+So marginal revenues are 24 minus 2q,
+which as you can see starts at the same point
+as the original demand curve but now has a steeper slope.
+So the marginal revenue curve lies inside the demand curve.
+Now, in fact, it starts at the same point
+is an artifact of the way we set this up,
+and the fact that basically it's twice as steep
+is sort of an artifact in the structure of this.
+But the general structures could be
+that marginal revenue curve will be steeper
+than the demand curve.
+The general structure is that the marginal revenue
+curve will be steeper than the demand curve.
+Now, know for a second the important relationship
+between marginal revenue and the elasticity of demand.
+So we're going to take this equation.
+Now let's take this equation, which
+is marginal revenue is p plus q times dpdq.
+Now, let's remember the definition,
+and what we're going to do is we're
+going to take that equation and we're going to multiply
+and divide by p-- multiply and divide this equation by p.
+So you get p plus q times dpdq.
+
+If you multiply and divide the equation by p,
+you're going to get p plus pq times dpdq over p, which
+you can rewrite as p plus p, times dpdq,
+times q over p-- dpdq times q over p.
+Now, this term should look familiar.
+This is the inverse of the elasticity of demand.
+Flip this around, dqdp times p over q.
+That's the elasticity of demand.
+So we can rewrite this equation as p times
+1 plus 1 over the last elasticity of demand--
+p times 1 plus 1 over the elasticity of demand.
+
+So marginal revenue equals p times 1
+plus 1 over the last elasticity of demand.
+Now, think about the implications of this.
+What is the elasticity of demand facing
+a firm in a perfectly competitive market?
+The elasticity of demand facing a firm in a perfectly
+competitive market is what?
+Don't raise your hand.
+Tell me.
+What's the elasticity of demand facing
+a firm in a perfectly competitive-- yeah?
+No, bigger than that.
+Negative infinity.
+It's perfectly elastic.
+It's even bigger than that.
+It's perfectly elastic.
+Negative infinity-- so what's marginal revenue?
+P. So once again, this shows the extreme.
+Now, on the other hand, if you take
+a firm that's got an elasticity of demand of negative 1,
+what is the marginal revenue?
+0.
+So if elasticity of demand is negative 1,
+marginal revenue is 0, why is that?
+If the elasticity of demand is negative 1,
+why is the marginal revenue 0?
+
+The elasticity of demand is negative 1.
+What's the intuition for why the marginal revenue is 0?
+So what we're saying is a monopolist
+who sells another unit makes no money if the elasticity
+of demand is negative 1.
+Why's that?
+Yeah?
+Because the c and b areas on that graph
+are going to be equal.
+They're going to be equal.
+The amount you're going to lose from lowering your price
+is going to equal the amount you're
+going to gain from selling another unit,
+because the elasticity of demand is negative 1.
+So you're going to get a marginal revenue of 0
+if the elasticity of demand is negative 1,
+because the poisoning effect is exactly
+going to cancel out the benefit of selling another unit.
+So this handy formula lets you understand how basically you
+can get marginal revenue as a function--
+this marginal revenue curve as a function
+of the underlying demand curve, the function
+of the elasticity of demand.
+Yeah?
+If they know that, then why do people
+increase their [INAUDIBLE]?
+Well, so basically that's the question.
+If the elasticity of demand was minus 1, then
+you'd say, well, what pins down--
+if the marginal revenue is 0, then
+presumably the marginal cost is greater than 0.
+So I presumably would want to reduce the level of production.
+And what happens when I reduce the level of production?
+As I reduce the level of production,
+I'll move back up that demand curve, and the marginal revenue
+is going to raise back above 1, go back above 0.
+So I'll equalize marginal revenue, marginal cost.
+
+So basically you can see that you're
+going to get what the monopoly is going to make
+and what the marginal revenue is going
+to be as a function of how elastic demand is.
+The key is for the firm-- this is
+the elasticity facing the firm.
+And remember, in the competitive market, that's one little guy.
+In a monopoly market, that's the whole market,
+and that's the key difference.
+Questions about that?

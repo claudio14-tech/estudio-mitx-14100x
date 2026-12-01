@@ -1,0 +1,244 @@
+So this is our third recitation and we will be covering content that is relevant to the material of week three. So let's get started. Our first topic, we're going to be talking about a couple of cases of non standard consumer preferences.
+So, so far mostly we've seen really well behaved standard preferences, where you have interior solutions and we have discussed corner solutions as well in the lectures and our previous recitation as well but not in as much detail and there are a couple of salient cases of non standard preferences
+which are important to cover. So we're going to go over that. And so, so far we've seen that mostly we can derive an individual's optimal consumption bundle by imposing the optimality condition where we said the marginal rate of substitution, equal to
+the marginal rate of transformation but with non standard consumer preferences that equality condition may not hold so we're going to see how that plays out in a couple of cases. So the first thing that we're going to see are substitutes when your two goods, that you're considering
+the consumer in question has a preference over them, that they consider them to be substitutes. So if x and y are substitutes that means that an individual uses them in place of one another so they can substitute one for the other.
+And in this figure over here we can see a few examples of indifference curves that correspond to a substitute utility function so in the key, you can see corresponding to different colors there are different utility levels of
+different indifference curves, and these for substitutes in difference curves manifest as street downward sloping lines, and as you can see so what's on the right hand side of the equation in the legend is the utility level so higher out, further out indifference curves
+correspond to higher utility levels as we know so there is, you know, that something that is similar to what we have seen so far. So generally, they are of the following form that you have two goods utility function U of x y.
+And so usually it can be in the form A x, A is any constant multiplied by x, and B y. And so in absolute terms, the MRS of this is going to be
+A over B, and what you can notice about this here is that it doesn't have either a term for x or y or both in it so it is a constant and a constant MRS is a telltale sign that
+an individual's preferences are such that they consider these two goods to be substitutes. Okay, so if you get a constant MRS that is your sign that it is, you're dealing with substitutes, and then secondly, another thing, if your MRS equals
+one in absolute terms, that means you are dealing with perfect substitutes. Okay, so now we're going to do this for a few functions we're going to
+examine a few functions from this lens, a few utility functions to build our intuition about substitute preferences. So, first, let's do a very simple example.
+We have u of x y equals x plus y, and then our MRS for that, first let's get our marginal utilities, the partial derivative of this with respect to x is one partial derivative of this with respect to y is also one so our MRS is one.
+That's why we can conclude that these are perfect substitutes over here.
+Then let's do another one. So we have u of x y equals cube root of x plus y.
+So in this, let's take our partial derivatives, marginal utility of x. Okay, so let's state this in another way to make it simpler. Let's state the function in a different way.
+So, because there is an outer function and an inner function, we're going to use the chain rule of differentiation. So that's going to be your derivative of the outer function is one over three, x plus y minus two over three, and then the derivative of the inner function with respect to x is one.
+So that gives you one over three multiplied by
+x plus y whole squared,
+cube root of that. And similarly, you are going to have the marginal utility of y, which, if you were to use the chain rule of differentiation, you would see is the exact same thing as what we got above here. So once we derive our marginal rate of substitution, that is going to be one because the marginal utilities of both goods are the same.
+So this is also a case of perfect substitutes.
+Now,
+let's practice another.
+So, we have this function, which is u of x y equals three x y raised to the power five.
+And again, because we have an outer function and an inner function, we're going to use the chain rule again. So the partial derivative with respect to x, the marginal utility of x is going to be the derivative of the outer function
+multiplied by the derivative of the inner function with respect to x, which is going to be three y.
+So we have 15 y into three x y raised to the power four. And then for the marginal utility of y, we have a derivative of the outer function,
+which is five three x y raised to the power four and the derivative of the inner function, which is three x. That is going to give us 15 x
+raised to the power four. Now, we can see that both of these have 15 in common, they also have this term in common. So when we go on to derive our MRS, then these two are going to cancel out. So we can ignore them.
+And what we're left with is MRS
+x, sorry, y.
+So our MRS is y over x. This is what we get. Now, since this expression contains our variables y and x, so it varies with different levels of x and y, doesn't remain constant, therefore, these are not substitutes at all.
+And finally, let's do an other just one more example to fix ideas.
+So we have the following function, u x of y is equal to three x plus four y raised to the power four. Now marginal utility of x, the derivative of the outer function four three x plus four y.
+x plus four y raised to the power three multiplied by three, and that gives us 12 three x plus four y raised to the power three. And for marginal utility of y, again, we're going to do derivative of the outer function three x plus four y
+raised to the power three and multiply by four. So we have 16, and the same term as above, since these terms appear in both marginal utilities, they're going to cancel out when we do our MRS.
+So we're going to have 12 over 16 that is going to be three over four. Again, this is a constant so we have perfect, we have substitutes, but not perfect substitutes, because it's not equal to one.
+So what that tells you is that this individual is indifferent between three fourths of y and one unit of x, so they do consider them to be substitutes, but not perfect substitutes.
+So, any questions, up to this point.
+Okay, okay, then if no one has any questions, then let's move on to our next sub topic, where if we have substitutes, then how do we mathematically solve for our constraint choice. So if one has preferences over substitutes, then what is their optimal
+bundle going to be and how we're going to solve for that. So let's do an applied example. So Saeed has an income of $100, and he has preferences over two goods, lentils and chicken and his utility function is such that
+his utility equals 2C plus L. And so chicken costs $5 per kilogram and lentils costs two and a half dollars per kilogram. So, let's see what his marginal utilities are for chicken.
+His marginal utility is two.
+And for lentils his marginal utility is one.
+Now,
+if we assume that we have chicken on the vertical axis, then we can say that Saeed's MRS is one over two, and his MRT is
+it is 2.5 over five. So that is also one over two.
+Now what that tells you is that his marginal utility per dollar of both lentils and chicken in this situation are equal to each other. So he is indifferent, effectively between chicken and lentils.
+So what he could end up doing is that he could spend all of his budget on chicken, he could spend all of his budget on lentils, or he could choose a combination of the two. So currently he is indifferent between the two because
+their marginal, he is indifferent in terms of the choice that he is going to make. So, and that is because when we add our other bit of information, which is our marginal rate of transformation, then we see that his marginal utility per dollar for both is equal.
+So let's consider a situation where the price of lentils rises to
+four per kilogram. So $4 per kilogram, then what's going to happen is that his MRT
+becomes four over five. And his, so we know that his,
+this is his marginal rate of transformation and his marginal rate of substitution on the other hand, is half. So we can deduce from this, that his marginal utility per dollar for chicken is going to be
+two over half. And for lentils it's one over four, since two over half is greater than one over four and he considers chicken and lentils to be substitutes, not perfect substitutes but substitutes. So then he is going to allocate all his budget towards consuming chicken only.
+Now, from this question arises that when in case of substitutes, there is a price change.
+How do you decompose the income and substitution effects from that?
+Well, in this case it depends on what his initial consumption bundle is. So let's suppose that previously when he was in different, when the conditions were such that he was indifferent between lentils and chicken, then he was spending his entire budget on lentils.
+And then when the price of lentils went up, he shifted totally to chicken. And so, in this case, the entire change is a substitution effect because he substituted away from lentils entirely to chicken.
+So, that is what it depends on. It's pretty straightforward so basically in this case what do you have to do is the takeaway is that you have to look at where the marginal utility per dollar is higher.
+Now, before I move on to our next case of non-standard consumer preferences. Are there any questions?
+Okay, okay so let's move on to compliments. So, two goods are considered to be compliments when they are consumed together. So they effectively complement each other.
+And the general form of utility function with compliments is that it's a minimum function. So we're going to discuss what that means in a second.
+In this figure, you can see a kinked indifference curve for left shoes and right shoes. So, a left shoe is complimentary to a right shoe, they are to be had together.
+If you have three left shoes and only two right shoes, then the extra left shoe is of no use to you without an extra right shoe. And so, why is this a minimum function?
+Well, the ratio in which left shoes and right shoes are consumed are one to one. So for every left shoe you require one right shoe. So over here, let's see at this point, this individual for whom we've plotted this indifference curve has four right shoes and four left shoes.
+So, what the utility function is of this form, that it is the minimum of number of left shoes and number of right shoes. So what does that mean, that we are going to at this point that we've highlighted above we have four left shoes and four right shoes.
+The minimum of these is four, so this individual utility from these four pairs of shoes is going to be four. Now let's suppose that we look at this point, instead, where we have six left shoes.
+So, over here, as you can see, because this is a kinked indifference curve, at six left shoes, this individual, even if they were to increase the numbers of left shoes that they have, they're still going to get the same utility as they did from four right shoes.
+So, in order to go on a higher utility curve, they would have to corresponding with six, the additional two shoes, they would have to get two right shoes as well.
+So they would need to be on a higher indifference curve. So the point of this is that being on the same indifference curve, they cannot increase the quantity of one of the either goods away from where the kink occurs.
+So, let's see this mathematically, what's going on. So suppose that now instead of four left shoes, this individual has six right shoes like this point over here, and they have four right shoes.
+So, the minimum of these is four. So it's still, it has not affected their utility, increasing the number of left shoes.
+It's still the same amount of utility so in order to get a higher utility they would have to move to a higher indifference curve, where they have the same number of shoes so then this is going to be higher utility level which is six.
+So, does anyone have any questions about this.
+Before we see how to solve this mathematically.
+Okay, none. Okay, good.
+Let's move to an applied example. So we have in this example, James consumes cups of tea, which we're going to denote by tea and sugar cubes denoted by as as compliments so for every cup of tea requires two sugar cubes.
+So, one cup of tea is $2, and the price of one sugar cube is 50 cents, and he has in total $12 to spend. So, now, let's first think of James's budget line.
+So, that is going to be that $2 per price per one cup of tea. So that's going to be two into t plus 50 cents for one sugar cubes so that is going to be .5 s equals 12.
+Now, this is the tricky part so in terms of quantity, we know that James requires twice the amount of whatever his amount of tea cups are, he needs to double that amount in terms of the sugar cubes that he needs.
+So, if we just think of t as a quantity, then the quantity s has to be equal to 2 t.
+Right, even though it's not the most intuitive thing but this is what do you have to keep in mind that you have to keep the ratios consistent. So, in just in terms of numbers, you know that the number of cups of tea that you have, you will have double the number of sugar cubes.
+So, keeping that in mind.
+The logical thing to do is to in this, if we were to get an expression in terms of t, because we're solving for two unknowns.
+So this is what we're going to do.
+We will substitute for
+s, we're going to put in 2 t.
+Because it's double the number of your cups of tea. Right, and this is going to give you 2 t plus 1 t equals 12. So it'll be 3 t equals 12.
+So, cups of tea.
+James's optimal consumption bundle involves four cups of tea and then
+it's obvious for us that he is going to have eight sugar cubes with that, and you can also verify this by plugging these amounts back into his budget line.
+So you're going to have 2, 4 plus half 8, and this should equal 12. So you're going to have 8 plus 4 equals 12.
+Okay, now let's suppose that
+the price of due to a sugar shortage, the price of sugar cubes increases to $1.
+So now sugar cubes are $1 as opposed to being half a dollar. And so this is going to cause James's budget line to pivot inward along whichever axis sugar cubes are plotted on.
+And what is the budget equation that's going to result from this? It's going to be 2 t plus 1 s equals 12.
+And so, so effectively we have 2 t plus s equals 12, and then we're going to add our,
+we're going to plug in, we said that we need double the amount of tea cups for our sugar cubes. So as many tea cups as they are, double that, that's your number of sugar cubes.
+So that is going to be 2 t equals 12, 4 t equals 12. So then you have 3. So you have 3 cups of tea. And just, just one second Kashish, I will get to you.
+Okay, so you have three cups of tea and then we know that we're going to have six sugar cubes. With that. So if you were to add these up, it should equal
+James's budget which is 12. So that is going to be
+6 plus 6 equals 12. Again. Yes.
+Kashish, you have a question. Yeah. Hi Aisha. Good morning.
+Can you please show me the question again? Yeah, because I'm confused. I thought that one tea cup requires two sugar cubes like
+So isn't he, isn't it like for tea equals to 2s, like rather than, sorry, I'm confused. Like why are we substituting s equals to 2t, I was thinking that it should be the other way.
+Yeah, yeah, exactly. So it does seem it seems counterintuitive. But that is because you, if you just think of them in terms of their number of units,
+then for one cup of tea you have two sugar cubes. So if you're just
+calculating the quantity, then when we put in 2t, it's a stand in for the quantity in algebraic terms for s.
+So because we have to maintain their ratios. That's why we're doing that. So it, we're not saying that one sugar cube is equal to 2 cups of tea. No, we're not saying that we are just saying that one sugar cube is equal to twice the amount of tea cups.
+Okay, yeah. Does that I know that this is a bit hard to grab one's brain around that it certainly gave me, you know, a number on my head to but you know this is if you, it will make sense, you know, the longer you stay with it.
+So I think that working with minimum functions, like if you play around with this kind of L shaped curve, then, you know that would help build your intuition about why this is.
+Just know that it's not that we're equating them in terms of value, we are just putting a stand in, or like a placeholder for quantity.
+Also, one thing by solving the questions I noticed like, is that true like the complements are always kind of multiplicative and substitutes are always additive. Like you can always, you know, the function is always in addition, I don't know if that's the that's
+the that is really good thing to notice that's absolutely true so with preferences that involve substitutes your utility function will definitely have a plus sign in it so it will be a linear function and it is going to be, you know your two goods
+are being added in some form with some constants as we discussed the, as we said previously that the general form is, you know, a x plus b y. That is like the general form and then you can have some outer function over it like square root or something like that.
+So you can have that but yes there is going to be an addition sign and then with the, if you are given complements a function in mathematical terms then that's going to be a minimum function.
+So it's going to have that operator on it the minimum operator, so it's going to be a u of x y equals min. And then, whichever constant you have for both goods that's going to be here.
+So in this case, it's going to be for James's case in this question it's going to be minimum, it's, I'm writing it over here min
+2t and s.
+It's going to be on this one.
+Does that make sense. Yeah. Thank you.
+Great.
+Let's move to our next part of this discussion. So, what we were talking about James, James's new consumption bundle for his complements are going to be three cups of tea and six sugar cubes.
+And when with complements when you're thinking of decomposing the income and substitution effect, you have to think of it intuitively. So in this case, what has happened.
+We have moved from this bundle of four cups and eight sugar cubes to three cups and six sugar cubes. And so this move from one bundle to another. There isn't any substitution involved in it, because following the increase of the price of sugar cubes
+he did not substitute sugar for tea, but he actually reduces overall consumption of both of them so the entire effect is an income effect because he has become effectively poorer, because of the increase in the price of sugar and that has
+curtailed his consumption of these two goods that he consumes as a package. So there is no substitution effect. The whole effect is an income effect.
+Okay. So, does anyone have any questions before me move on from non standard consumer preferences.
+No. Okay. So, let's go to our next topic, which is about the welfare implications of changing budget lines. So, we have discussed the area under the budget line before, and you can think of it as like an indication of what an individual's
+opportunity set is or what their welfare is because tangential to these budget lines are utility curves that are accessible to them. So, in that way it does give you an indication of what their welfare is going to be what opportunity sets are available to them.
+So let's see with limited information how much we can comment on an individual's welfare and this is also related to one of the questions and your problem set as well for this week.
+So, let's do an applied example. So, Cooper spends all his weekly income of $20 on popcorn and Cola, both of which cost $5 each. So now, this question tells us that he's consuming two of each so we know what his old consumption Monday list so that is two of each.
+And then, he has a job change where he starts working at a cinema concession stand. So his income drops to $15 so it is lower than before, but now popcorn only costs him $2 and 50 cents so he there is at least that reduction in price.
+So, in this figure, the red budget line corresponds to his previous situation where he had $20 in income, and he was facing the prices, the previous prices. So, he is.
+Going to consume two of each on this one. And now that his situation has changed that is the blue line in this figure. So,
+now what you can see that beyond this intersection point there are two different regions there is this region over here and this region over here.
+And so,
+if we look to the intersection point, we can see that in this region, he has in his budget line, his new budget line is above his old budget line. So that means that potentially higher in difference curves are now accessible to him which means higher utility
+levels are accessible to him. And then there is of course a region where it is below, but it doesn't change the fact that he can access higher utility.
+You know his preference. If his preferences were inclined so that he would end up doing that. So, in this way, if Cooper were to have standard preferences, then we would say that his welfare has improved.
+But what if he didn't have standard preferences so what if his preferences were instead kinked.
+And what that would mean is that he must consume Cola and popcorn together at the ratio one one. So, this would be this L shaped curve would be his indifference curve.
+And so, even when his budget line changes, it doesn't really change the consumption possibilities available to him. If these two goods are compliments because he must consume them in one to one ratio, if he changes one or the other if he deviates from the king, then his
+utility is not it's either not going to have any effect or it's going to result in lower utility. So in that way, if his preferences are non standard if they are king preferences, if he considers these two goods to be perfect compliments then in this way his welfare has
+not changed from his old situation, if he had standard preferences, then it would change.
+Another way. Now this is a very important piece of information what his preferences are. And so, if we know that his preferences are standard, then there's another bit of information that we can look at as well, which is the area under these two budget lines.
+So his area under his old budget line is these are two triangles so that would be half
+into four into four, which would be eight and then his new the area under his new budget line is half into six into three, which is nine so clearly he has even more area, more opportunities under his new budget line.
+If he had standard preferences and not came to preferences.
+Okay.
+So, this is that any questions about that.
+No. Okay.
+And let's move to our last topic which is our labor leisure choice. So we're going to look at it mathematically. And the purpose of this example is to, you know, walk through the labor leisure choice with a bit of a different utility function than what
+we're used to seeing it and also,
+as we will see in the supplied example there's also a passive source of income as well which doesn't require any effort so what implications does that have. So, we're going to see how to set that up and everything.
+So, we in this example we have Julia her preferences over leisure and consumption are given by this utility function over here.
+And so, apart from hours for sleeping, she has 112 hours weekly to work at the rate of $30 an hour, or she can spend those hours in leisure, and she also earns $400 weekly by renting a room in her house.
+And she also has a source of passive income, which doesn't require any effort on her part.
+So, let's see what her optimal consumption is going to be and with leisure, as we saw in the lectures that we use a trick in labor leisure choice that we with our upper bound of how many hours, we have, we back out the number of hours worked because
+labor is an economic bad it's considered to be an economic bad but leisure is considered to be an economic good. So then that allows us to use the same framework of constraint optimization, as we have been using with goods to determine how much an individual
+is going to work so let's see how that works on. So, let's do Julia's budget line equation, which is going to be so see is going to be the amount of budget that is available to her for consumption.
+And that is going to be W which is our wage rate into 112 that's the number of hours, and L is the number of hours spent in leisure, plus 400 which is her passive income from the rental and her house, and that is going to be
+30 into 112 minus L plus 400.
+And now, so we have this condition over here. And now let's derive her MRS for both which is going to be marginal utility of consumption, which is L minus 60, and her marginal utility of labor, which is C minus 400.
+And her, the optimality condition for her labor leisure choice is going to be W equals MRS we set the wage rate equal to the marginal rate of substitution that is going to be 30 equals C minus 400 over L minus 60.
+And then, her T.
+Let's do some algebraic manipulation to simplify that. So that is going to be C minus 400.
+And we're going to have 30 L minus 1800 equals C minus 400, which is going to give us C 30 L minus 1800 plus 400.
+And that is going to be 30 L minus 1400. So now here we have an expression for C in terms of L.
+So let's hold on to that. Now, we are going to take our budget line equation and we're going to simplify that even further.
+So we have 112 minus L plus 400, that is going to be 3360
+minus 30 L.
+And then,
+that is plus 400.
+And finally, we have an expression for C in terms of L which is 3760 minus 30 L.
+And now we have two expressions for C. So we're going to set them equal to each other and back out the number of hours of leisure. So that is going to be 30 L minus 1400 equals 3760 minus 30 L.
+That is going to be 60 L equals 3760 plus 1400.
+60 L is equal to 5160, which is going to be, finally, it's going to give us 86. So now we know that, given these current conditions,
+Julia's optimal number of leisure hours is 86. Now, what that means is that she is going to be spending 112 minus 86, 26 hours working.
+And what is she going to have available to her for consumption?
+She's going to have her wage rate multiplied by the number of hours she's working plus 400
+and that is going to equal 780 plus 400, which will be
+$1180. So now we have her optimal hours of leisure, optimal hours of working.
+And now let's consider a situation where her wage rate goes up. So instead of $30 an hour, she's earning $40 an hour.
+And let's see what happens to her labor leisure choice. So let's begin by looking at her new budget that is going to be available to her for consumption.
+So that's going to be C equals her wage rate, number of hours worked plus her passive income, and that's going to give us 4480 minus 40 L plus 400.
+And finally, we have an expression for C, which is 4880 minus L.
+Actually, that should be minus 40 L.
+Yeah, so then her new optimality condition is, so let's do that. We're going to set W equals her MRS that is 40 and that is going to be C plus 400 L minus 60.
+Let's simplify that 40 into L minus 60 C minus 400.
+And that is going to simplify to C equals 40 L minus 2000.
+And now if we set the two C's equal to each other, then we can back out the number of hours that she's going to spend in leisure in these new conditions with her new wage rate.
+So that let's set them equal. So we have 4880 minus 40 L equals 40 L minus 2000.
+And that is going to be 80 L equals 4880 plus 2000 and 80 L is equal to 6480 L equals 81.
+So she has reduced her hours of leisure in her new optimal bundle given her new wage rate.
+So she has reduced her number of hours of leisure by five hours.
+So she's going to spend 31 hours working and 81 hours in leisure.
+Now this change in her number of leisure hours, let's back out the substitution effect from that and then whatever is left is going to be her income effect.
+So let's do that decomposition.
+So for that we need to basically first get her utility level with the new wage, her previous utility level that she had with her old bundle, but with the new wage.
+So that is how we're, this is what we're going to do that when we have our optimality condition where we set wage equal to the marginal rate of substitution, then we are within that we are going to use that to input into her utility, her previous level of utility with that.
+So let's see how that pans out. Let's do that.
+So let's start with her utility function, which is UC minus 400 L minus 60.
+And that is going to be so, first let's see what her utility level was previously.
+And that was, we just have to plug in the values that we've already gotten.
+So that is going to be one one eight zero minus 400. And this is going to be 86 minus 60, and that is going to finally leave us with 2280. These are the number of utils that she was getting before.
+So we're going to use this and put this in our new optimality condition. So, now see, this is what we're going to do we have our utility level, C minus 400 L minus 60.
+We have the utility level that we're interested in. And then in this we are going to substitute the optimality condition expression for C.
+That's what we're going to enter over here. So that is going to be 40 L minus 2000 minus 400.
+And that is going to be multiplied by L minus 60. And then in this, if we simplify this a bit, we're going to have 40 L minus 2400 L minus 60.
+We take 40 common over here we are left with L minus 60 into L minus 60.
+We can divide these two so that's going to give us 507 over here. And we can say L minus 60 squared.
+And so we will have L minus 60 equals under root 507.
+And so as per the substitution effect, only with the substitution effect having taken place before the income effect, this is going to be her optimal number of leisure hours.
+So that is going to be square root of 507 plus 60. And this is approximately approximately equal to 82.5.
+So what this tells us is that from the five hours that she reduced of leisure of that 3.48 are her substitution effect and the remaining 1.52 hours that she reduced that is her income effect.
+Okay, so that is all that I had for today's recitation and if anyone has any questions, please feel free to ask.
+But we do have only four minutes left. Just let me know if you have any questions.
+Hi.
+Hi. It's me again. So I have, I want to like confirm a bit on the welfare section, as I understand to determine like the amount of welfare, we have to like find under the curve.
+I understand, correct?
+Sorry, Jay, can you repeat that to find, okay, sure.
+To find the welfare of each individual that we represented on the graph. And I saw you, so by calculating the area under budget line.
+So my question is like to find the welfare, how much the welfare that each individual would receive or increase, we have to calculate the area under the curve.
+Okay, so Jay, with that, that is just the area under the curve is a bit of supporting information. So the more concrete thing that I would suggest if you're ever in a situation where you have to work on a question like this first bit of very important information is what the consumers preferences are so you have to be sure whether they are
+linked or non-kinda. So that is something very, very important. And then you're in a position after that to comment on what happens to their welfare. So if there is there, these two things are related to each other if they're new budget curve has a section where it is definitely above the old budget curve,
+then that means that they do, they are able to get more welfare so their welfare has improved that is a graphical way of looking at it. And then the mathematical way of looking at it is to compare the areas between the two budget lines.
+And so these bits of information together, you know these, this is evidence that suggests different scenarios based on what the individuals preferences are kinked or non-kinked.
+Okay. I have further question. But you're saying to look at whether is the new, the new, the new budget lies above or below right? Above in the example that you showed that one is above right?
+Yeah, so over here.
+After this intersection point there's like this whole chunk, which is above the old budget curve, right? So if this individual's preferences are standard preferences then they stand to have higher end difference curves.
+Yeah, yeah, yeah. Thank you very much.
+Does anyone have any questions?
+No? Okay, well.
+So, if you have any questions after this then you're welcome to post them in the forum, and you can also discuss that in the student run discord group, if you like, so if you have anything that you want to ask them, let us know.
+Okay, thank you. Thank you.
+I hope everyone has a great rest of your day.
+Like I said if you have any questions just let us know.
+Thank you.
+Bye, Valeria.
+Bye bye.
+Bye, bye. Bye, bye.

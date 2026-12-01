@@ -1,0 +1,146 @@
+
+Now, I want to take-- remember when I talked earlier on,
+the last lecture, I talked about two different kinds
+of economics.
+I talked about theoretical economics
+and empirical economics.
+And I want to take a minute.
+What we've been doing so far in this course
+is purely theoretical, talking about models
+of how the economy works.
+I want take a minute to dive into an empirical exercise,
+which is to talk about how gas price ceilings could teach us
+what people's time is worth.
+That's kind of an abstract question,
+what your time is worth, OK?
+But it turns out to be a fundamental question
+for the main thing that economists
+do in the real world, which is cost benefit analysis.
+
+What most economists in the world, not academic economists,
+but real world economists spend most of their time doing
+is what's called cost benefit analysis.
+It's understanding the trade off when
+you make a decision between the cost and the benefits.
+And a major place this applies is in physical infrastructure,
+like building roads and bridges and subways and things
+like that.
+OK?
+So for example, the state of California
+just had a major vote on a high speed train, OK?
+Now, to evaluate the costs and benefits of that,
+the costs are you got to build the high speed train.
+It's all those costs.
+The benefits are people save a lot of time getting from San
+Francisco to LA, I think.
+People save a lot of time.
+Well, how do you value that?
+What's that worth?
+I mean, you know what it costs to build the train.
+But the savings is more amorphous-- it's people's time.
+So this moves from the realm of philosophical
+to the realm of the very relevant,
+which is, if you're going to decide if it's a good idea
+to build this train, you've got to figure out
+what people's time is worth.
+Well, that turns out to be pretty hard, OK?
+However, what economists are very good at
+is thinking about clever ways that we can figure out
+what people's time is worth.
+So one way is you can ask people.
+We think that's a stupid way to do it
+because we think people don't know and they lie, OK?
+So we think if you ask people, you
+get crazy answers because if I ask you
+what your time is worth, it's a hard thing to answer.
+Economists believe don't ask people questions.
+They believe let their actions reveal what their time's worth.
+So let's not believe what people say.
+Let's believe what people do.
+So how can you let people's actions reveal?
+Well, it turns out gas prices provide an excellent way
+to do that.
+And this is a study that was done
+of gas price ceilings in California
+back in the early '70s, OK?
+It turns out that when people wait on line, OK,
+they are essentially telling us how they value their time.
+If they value their time a lot, then they're
+not going to be willing to wait in line to save money on gas.
+If they don't value their time much,
+then they're going to be willing to wait on line to save money
+on gas.
+So basically, think about the decision to wait on line.
+The benefit is you get cheaper gas.
+The cost is your time.
+So we can use that to understand what people's time is worth.
+So what this study did-- so what this study did
+was it compared two types of gas stations.
+It turned out the gas price ceiling
+the government put into effect only applied
+to national chains.
+Like Chevron, was a big gas seller back then.
+But local mom and pop gas stations
+did not have the gas price ceiling.
+So consumers effectively had a choice.
+You can go to Chevron, pay the lower price, and wait on line,
+or go to Joe's gas, pay a higher price, and not wait on line.
+So people could actually tell us through their choice
+what their time is worth.
+Right?
+If you went to Chevron, you were clearly telling us
+you were willing to give up time to get a lower price.
+If you went to Joe's, you weren't.
+And therefore, the difference in the price
+can tell what people's time is worth.
+So just to put numbers on it, OK, for example, this study
+found people were willing to wait 15 minutes longer
+at Chevron than Joe's gas.
+They're willing to wait, on average, 15 minutes longer.
+And they saved, on average, $0.45 a gallon.
+So they're willing to wait 15 minutes, so 0.25 hours.
+And they saved $0.45 per gallon when they did wait.
+And on average, the average gas purchase
+was 10 and a half gallons.
+10.5 gallons was the average gas purchase.
+So people were willing to wait a quarter of an hour to save,
+on average, $4.73.
+OK, they're willing to save-- wait--
+save-- they're willing to wait a quarter of an hour save $4.73.
+So what's their time worth per hour?
+What does that say their time is worth per hour?
+You don't have to be exact math answer.
+How do I figure it out?
+$13.
+That's $19.
+$19.
+If they're willing to wait a quarter of an hour
+to save $4.73, they are saying to me,
+my time is worth $19 an hour.
+If my time was worth more than $19 an hour,
+I wouldn't wait, OK?
+People-- more people would go to Joe's.
+If time was worth less than $19 an hour,
+more people would go to Chevron.
+The fact that this is the new equilibrium
+means that people's time is worth $19 an hour, OK?
+What's really cool about that is that turns out
+to be exactly the average wage workers earn in America.
+OK?
+And that was a few years ago.
+Now it's about $22.
+So basically, people sort of gave the right answer, OK?
+So if you look at the wage a typical worker earned,
+it was about the same as what was revealed by this exercise.
+Kind of cool, OK?
+Now, you might say, well, gee.
+Why did you have to do the exercise then?
+It's a good point.
+But we didn't know that was going to work out.
+The wage might not be the right answer.
+It just was nice.
+You know, if you had gotten $150 an hour from this
+and the wage was $19, you'd think something was wrong.
+OK?
+The fact they're in the same ballpark
+gives you some confidence in this method.

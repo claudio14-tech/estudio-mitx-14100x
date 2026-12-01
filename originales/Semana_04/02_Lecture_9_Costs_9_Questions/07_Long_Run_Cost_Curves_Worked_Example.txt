@@ -1,0 +1,152 @@
+
+Now, let's work a little bit on the math here.
+OK?
+We know that the slope of the isoquant, the slope
+of the isoquant, which we defined last time--
+I realized a while ago.
+But if you remember, the slope of the isoquant
+was the marginal rate of technical substitution,
+the marginal rate of technical substitution, which we defined
+as minus the marginal product of labor
+over the marginal product of capital.
+That was how we defined the marginal rate
+of technical substitution.
+We're setting this equal to the slope of the isocost, which
+is minus w over r.
+
+So that canceling the negatives, that becomes our key efficiency
+condition.
+This is the key for efficiency in production.
+
+The key formula for efficiency in production
+is that you want to set the relate ratio
+of the marginal products equal to the ratio of prices.
+Likewise, I find it more intuitive to rewrite this
+as saying at the efficient point,
+the marginal product of labor per unit of wage
+equals the marginal product of capital
+per unit of rental rate.
+I'll call this a equal bang for the buck relationship,
+that you want to continue to shift around capital labor
+until the next dollar spent on labor
+is just as productive as the next dollar spent on capital.
+If the next dollar spent on labor is more productive,
+you should spend more on labor.
+If it's less productive, you should spend less on labor.
+
+So basically, if you look at the example we're working with,
+which is q equals square root of k times
+l, let's do the same kind of math
+we did for consumer theory.
+What's the marginal product of labor?
+Well, the marginal product of labor
+is the derivative of the production
+function with respect to labor, which
+is going to be 0.5 times k over square root of k times l,
+k times l.
+
+What's a marginal product of capital?
+Well, the marginal product of capital
+is the derivative of this function
+with respect to k, Which is 0.5 times l over square root of k
+times l.
+
+If you take the ratio of those two,
+the marginal rate of technical substitution
+is equal to k over l.
+For this production function, we have the simple form
+for the marginal technical substitution.
+It's not always true.
+Just for this production function,
+it has a nice answer, which is a marginal technical substitution
+is equal to k over l.
+
+So that says-- let's come back over here-- coming back
+over here.
+That says that at the optimum you
+want the marginal rate of technical substitution
+to equal w over r.
+So that says that at the optimum, you want k over l.
+You want k over l to equal 1/2.
+At the optimum, you want k over l to equal 1/2.
+At the optimum, you want to use half as much capital
+as you use labor.
+
+So for example, let's say I said we should produce
+with as much capital as labor.
+We should have capital labor be equal.
+Talk me through why you know that if we started with capital
+equal to labor we would want to increase labor and reduce
+capital?
+If we started with them equal, how would we know we'd want to?
+Let's talk through the thought exercise.
+So we start with them equal.
+We start with k over l is 1.
+So what that says is in production
+I'm trading off one unit of capital for one unit of labor.
+How do I know that's not the right place
+to be in my production function?
+Yeah, in the back.
+Because labor is cheaper than capital.
+Because the market saying, wait a second.
+I got a sale on labor.
+The market's saying that basically, look.
+A unit of labor only costs half as much as a unit of capital.
+So why are you trading off a whole unit of capital
+for a whole unit of labor?
+You should increase your labor and reduce your capital.
+What happens to the marginal product of labor
+as labor increases?
+It falls, just like marginal utilities, marginal products,
+once again, same parallel.
+The marginal product of labor will fall.
+But as you trade off capital for labor
+and you get more workers and less machines,
+the marginal product of capital will rise.
+
+So the marginal technical substitution will fall,
+and you'll end up at the point where it equals 1/2.
+So you move from 1 to 1/2.
+It's the same thought exercise we went through with consumers
+and why you want that point where
+MRS equals MRT, same sort of thought exercise about why
+you want to end up at that same place.
+So this is the kind of thing you need
+to work through for yourself.
+Start in the case where you have the same amount of capital
+as labor and talk through the intuition of why at that point
+you'd say, well, gee.
+If i have the same amount of capital as labor.
+That means that if I shift a little bit towards labor,
+that's going to mean that my marginal rate
+of technical substitution is going to fall.
+And we get a better deal.
+We get a better deal because the market
+is charging a different price of capital labor
+than I'm using right now.
+And I'm going to keep doing it until the ratio, which
+I'm using them is equal to what the market's charging,
+which is 1/2.
+Just like I want to shift pizza in movies,
+until the ratio of my marginal of utility of each
+is equal to the relative price of each.
+K and l are essentially the marginal utilities
+of capital and labor.
+They're the marginal products.
+The marginal product is essentially
+the marginal utility.
+OK?
+Questions about that?
+All right.
+This is hard stuff.
+I've tried in the past introducing this lecture
+by saying it's the most boring lecture of semester.
+And then I've had students tell me I shouldn't do that.
+So I'll do it halfway.
+This is really hard stuff because for me, you guys
+ask for more math.
+I find math boring.
+Basically, this is just cranking through what we've
+done before with consumers.
+Now, we're doing it with producers.
+OK?

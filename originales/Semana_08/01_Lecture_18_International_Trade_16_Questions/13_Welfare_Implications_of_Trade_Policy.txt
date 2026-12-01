@@ -1,0 +1,134 @@
+
+Now, that may be cold comfort if you're
+a producer in the rose industry or a consumer in the computer
+industry.
+You might say that's all well and good for some MIT class,
+but my rose-producing father lost his job, and that's bad.
+So that leads to the last topic I'm going to discuss, which is,
+how does all this influence international trade policy?
+
+How does this influence international trade policy?
+How does this affect what we do?
+And indeed, for years, people have argued-- industries
+where people can do it cheaper in other countries.
+And for that reason, for a long time in the US,
+we have had trade protections of the form of tariffs and quotas.
+
+Tariffs are import-specific taxes.
+
+Quotas are import limits.
+
+These are policies that have been
+put in place to restrict trade in order-- now,
+producers like exports.
+They say, sure, let's export.
+We don't want imports, because that's going to kill jobs.
+So we put in restrictions on imports in an effort
+to try to preserve jobs.
+So what we want to talk about now is, why is that a bad idea?
+And to do so, let's go to the case of a tariff,
+to figure 18-9 and figure 18-10.
+Figure 18-9 is the mechanics of a tariff,
+and figure 18-10 is the welfare implications of a tariff.
+Let's talk about the mechanics of a tariff.
+Now we're going to imagine we started in a situation
+with trade.
+So this is the market for roses.
+Let's say the rose producers successfully lobbied.
+And they've said, we need to have a tariff
+on the import of roses.
+Those Colombians are killing our jobs.
+We need to have a tariff on the import of roses.
+So we're starting in the position
+where American consumers are consuming
+c1 and American producers are producing q1.
+And we have the imports before the tariff.
+That situation we're in today.
+International trade has led us to import
+a lot of roses, which I argued before was a good thing.
+But rose producers would disagree.
+Well, let's say they successfully
+lobby for a tariff.
+And let's say that tariff is such
+that it rises the price from pw to pt.
+What it does is every rose that's imported,
+you have to pay a tax.
+That tax essentially raises the price
+of imported roses from pw to pt.
+Well, at a price pt, now, consumers
+don't want as many roses.
+They're going to consume c2 roses.
+Producers now want to produce more roses.
+My father can reopen his rose-producing shop.
+Producers reproduce more roses.
+And so there's q2 roses produced.
+Imports have shrunk, which is exactly the idea.
+So this policy has achieved its goal.
+A tax on imports of roses which raises the price from pw to pt
+achieves its goal of reducing imports.
+The policy has worked in terms of reducing imports,
+and that was the goal.
+But what has the policy done to welfare, figure 18-10.
+
+Now, here, we're just going to focus on
+the-- we're not doing the whole size of surplus
+and producer/consumer surplus, because that's convoluted.
+We'll focus on the change due to this policy.
+This is something we do a lot in economics--
+sort of an incremental policy analysis.
+Relative to where we were before, what has changed?
+So before, we had a situation-- so let's actually
+ask, what's changed?
+Well, when we move from c1 to c2,
+what's happened to consumer surplus?
+Well, consumers have lost the entirety of the trapezoid ABCD.
+Why have they lost that?
+Look at this for second.
+They used to consume c1 at pw.
+Now, they consume c2 at pt.
+Just like when we first learned about consumer surplus,
+consumer surplus has fallen for two reasons.
+Remember surplus with my lecture.
+It's fallen for two reasons-- first
+of all, fewer units being consumed;
+second of all, less surplus per unit.
+So consumer surplus has fallen by that entire trapezoid.
+What has producer surplus gone up by?
+Producer surplus has gone up by only A. Producers have gained
+A. They used to have that little triangle below A. Now they've
+gained the trapezoid A.
+However, we're not done, because now there's a third actor.
+And who's that third actor?
+The government.
+Because a tariff collects revenues.
+We didn't just raise the price and throw
+the money in the ocean.
+We collected new tax revenues.
+So the government collects taxes on the remaining imports.
+So on the imports, which is the difference between q2 and c2,
+the government gets a tax, which is the difference between pt
+and pw.
+So the government tax revenue is c2 minus q2 times pt minus pw.
+And that's that rectangle.
+Because there's still imports.
+If there were no imports, the government
+wouldn't collect any tax revenue.
+But I set up this example so imports still happen.
+They're just smaller.
+So the government gets the rectangle C.
+So initially, your impression would
+be that B, C, and D were all lost, right?
+Because producers got A, but consumers gained -- lost ABCD.
+In fact, C is not lost.
+C goes to the government.
+But still, B and D are lost.
+We're worse off because consumers
+have lost A, B, C, and D. Producers only got
+A. They're happier, but they only
+got A. The government's a little happy.
+It got C, but society's worse off.
+And that's why trade policy is bad for welfare.
+OK?
+That's why trade policy is bad for welfare.
+OK?
+Questions about that?

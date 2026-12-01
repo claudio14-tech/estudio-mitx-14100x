@@ -1,0 +1,183 @@
+
+And we're going to talk about why it's not a big problem, not
+necessarily a big problem.
+And the reason is because of the principle
+of comparative advantage.
+
+The principle of comparative advantage-- OK?
+And the way we're going to see that
+is to actually dive into the Rose example for a second.
+So to set this up, imagine a world
+with two countries, the US and Colombia.
+Imagine there's just the two countries, the US and Colombia.
+And let's say that there's only two goods, roses and computers.
+So the MIT versus Harvard, let's say.
+Rose and computers-- I don't know quite where to put that.
+Anyway, there's two goods, roses and computers.
+And let's say that it's relatively expensive to produce
+roses in the US, but relatively cheap to produce computers
+because we have the technological know-how.
+And vice versa, it's relatively cheap to produce roses
+in Colombia, but relatively expensive to produce computers.
+So what we say is that the US has a comparative advantage
+in computers.
+
+And Colombia has a comparative advantage in roses.
+What a comparative advantage means
+is that basically the opportunity cost
+of producing the good is lower.
+So comparative advantage means relatively lower opportunity
+cost.
+So the opportunity cost of producing a rose in the US
+in terms of computers is high.
+It costs a lot of money to produce a rose.
+If we took that money to produce computers,
+we would produce computers instead.
+In Colombia, the opportunity cost
+of producing a rose relative to computers
+is low because a computer is very expensive to produce
+and roses are cheap.
+So, basically, comparative advantage
+is relative opportunity cost.
+So a country has a comparative advantage in a good
+if they have a relatively low opportunity
+cost of producing that good.
+
+Now, to understand this, let's take a look at these figures.
+And these figures are not from-- the figures
+I'm going to use in this lecture not from Perloff.
+His coverage of this topic isn't that great.
+They are from an undergraduate principles
+textbook by Krugman and Wells.
+Paul Krugman, you may know him as a New York Times columnist,
+but he actually won his Nobel Prize
+for being the most famous international economist
+of his generation.
+And his coverage of this stuff is very good in his textbook.
+So that's what I'll rely on here.
+
+Now, you remember production possibility frontiers.
+We talked about them.
+We talked about economies of scope.
+A production possibility frontier
+represents the trade-off between producing one good
+and producing another.
+If you're a country-- we did a company, but in this case,
+if you're a country, you can produce two goods,
+and there's a trade-off for you producing them.
+So, for example, panel A shows the production possibility
+frontier for the US between producing computers
+and producing roses.
+So the y-axis is computers.
+On the x-axis is roses.
+The US can produce-- if we devote our entire economy
+to roses, we can produce 1,000 boxes.
+If we devote our entire economy to computers,
+we can produce 2000 computers.
+And we're going to assume there's
+a linear combination between.
+There's no real reason there could
+be economies of scope between computers and roses, right?
+Nobody thinks if you get better at computers
+would make you better at roses, or vice versa.
+So, we're going to assume no economies of scope.
+A linear production possibility frontier.
+So in this diagram, Panel A, there
+are no economies of scope.
+There's a linear production possibly
+frontier for the US between producing 1,000 roses and 2,000
+computers.
+Questions about that?
+
+Now, let's look at Colombia.
+Let's say that Columbia's different.
+It's cheaper for them to produce roses.
+So their production possibly frontier is such that if they
+-- if they devote their entire economy to producing roses,
+they'll produce 2,000 boxes of roses.
+But if they devoted their entire economy to computers,
+there would only be 1,000 computers.
+And we'll also assume it's linear in between.
+So both countries, we're going to assume
+there's no economies of scope, a linear production possibility
+frontier.
+But we're going to assume there's differences
+in their productivity.
+The US is relatively more productive in computers,
+where it has what we call a comparative advantage
+in computers.
+Colombia has a comparative advantage in roses.
+And we can see that because basically, Colombia
+can produce, if they do just roses,
+they do better than we do.
+If you just computers, we do better than they do.
+And there's some trade-off in between.
+
+That's the production side of the equation.
+That's our two production possibly frontier.
+Now, let's make one further assumption,
+which is let's assume what the tastes are of individuals.
+Let's assume that people in both countries
+want basically to choose the middle of the budget
+constraint.
+Let's say people in the US, given this production
+possibility frontier, their optimal consumption would be
+500 roses and 1,000 computers.
+I'm just assuming, that's the point, C_US.
+I'm just assuming that that's our tastes.
+That we would prefer 500 boxes of roses and 1,000 computers.
+And let's assume that Colombians,
+given this production possibility frontier,
+they'd prefer 1,000 roses and 500 computers.
+Now, I'm not necessarily saying our tastes are any different.
+But I'm saying facing these different production
+possibility frontiers, this is what we choose.
+This may be the same underlying utility function.
+We can't tell, because I've just got one point on a budget
+constraint.
+The budget constraints are different.
+So there's no way to tell whether these people have
+different tastes or just reacting differently
+to different budget constraints.
+Indeed, I'm going to assume that actually they
+have the same tastes.
+It's just that they're choosing different outcomes
+because the different budget constraints.
+So I'm assuming people in Colombia
+and the US have the same tastes.
+But facing these different budget constraints,
+they choose different bundles.
+So you can see here, look at panel A and panel
+B. This lays out the details.
+And we're going to call the situation-- this
+is a situation with no trading.
+We call this situation autarky, which is kind of a cool word
+too.
+Autarky, sounds kind of aggressive.
+Autarky is a situation with no trading.
+In that situation, the US produces 500 boxes
+of roses and 1,000 computers, and people consume 500 boxes
+of roses and 1,000 computers.
+They have to.
+Consumption has to equal production within each country
+because there's no trading.
+So within each country, consumption equals production
+because there's no trading.
+So in the US they're producing 500 roses and 1,000 computers.
+And likewise, consuming 500 roses and 1,000 computers.
+In Colombia, the opposite.
+Once again, with no trading, what's produced
+has to be what's consumed.
+So we're going to assume that that's where we end up.
+Are there questions about how we ended there?
+What assumptions I made-- this is
+very important and very hard.
+Any questions about the assumptions
+I made and how we got there?
+So what I assumed simply was A, that the US has
+a comparative advantage in computers,
+and Colombia has a comparative advantage in roses.
+And B, that given those comparative advantages,
+and given equal tastes for computers and roses,
+these are the points the two countries would choose.
+That's all I've assumed.

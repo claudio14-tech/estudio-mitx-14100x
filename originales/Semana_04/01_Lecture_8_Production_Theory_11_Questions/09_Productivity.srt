@@ -1,0 +1,983 @@
+1
+00:00:00,500 --> 00:00:03,520
+Now the last thing I want to cover
+
+2
+00:00:03,520 --> 00:00:07,460
+comes to a comment that was made earlier,
+
+3
+00:00:07,460 --> 00:00:11,120
+which is the issue of productivity
+
+4
+00:00:11,120 --> 00:00:12,432
+and technological change.
+
+5
+00:00:17,160 --> 00:00:21,150
+And here we will come back to the Debbie Downer
+
+6
+00:00:21,150 --> 00:00:23,215
+of economics, Thomas Malthus.
+
+7
+00:00:26,125 --> 00:00:28,300
+Malthus is a guy who must not have been treated
+
+8
+00:00:28,300 --> 00:00:30,210
+very well by his parents or something,
+
+9
+00:00:30,210 --> 00:00:32,910
+because this guy was really depressed.
+
+10
+00:00:32,910 --> 00:00:33,660
+OK?
+
+11
+00:00:33,660 --> 00:00:37,580
+And basically, Malthus' point was, look,
+
+12
+00:00:37,580 --> 00:00:40,400
+let's think about the production of food.
+
+13
+00:00:40,400 --> 00:00:41,130
+OK?
+
+14
+00:00:41,130 --> 00:00:42,588
+Think about the production of food.
+
+15
+00:00:42,588 --> 00:00:43,521
+He wrote this in 1798.
+
+16
+00:00:43,521 --> 00:00:45,770
+We weren't producing a whole lot of interesting stuff.
+
+17
+00:00:45,770 --> 00:00:47,603
+Food was kind of the main thing we produced.
+
+18
+00:00:47,603 --> 00:00:49,800
+So let's think about the production of food.
+
+19
+00:00:49,800 --> 00:00:52,200
+He said, think about the inputs to food.
+
+20
+00:00:52,200 --> 00:00:54,720
+He said, the inputs for food are fundamentally--
+
+21
+00:00:54,720 --> 00:00:59,330
+the inputs for food are labor, which
+
+22
+00:00:59,330 --> 00:01:01,450
+is flexible-- you can change how much labor you
+
+23
+00:01:01,450 --> 00:01:03,900
+have working on a farm-- and land, which is not.
+
+24
+00:01:03,900 --> 00:01:07,000
+We are endowed with this certain Earth.
+
+25
+00:01:07,000 --> 00:01:10,010
+Unless Matt Damon's successful, we're not going to get to Mars.
+
+26
+00:01:10,010 --> 00:01:10,510
+OK?
+
+27
+00:01:10,510 --> 00:01:12,480
+We've got basically this certain Earth.
+
+28
+00:01:12,480 --> 00:01:14,420
+It's a fixed amount of land.
+
+29
+00:01:14,420 --> 00:01:15,180
+OK?
+
+30
+00:01:15,180 --> 00:01:19,750
+And so what Malthus pointed out is, when it comes to farming,
+
+31
+00:01:19,750 --> 00:01:21,815
+the short run is the long run.
+
+32
+00:01:21,815 --> 00:01:24,440
+He said, look, in the long run, we talk about all of our inputs
+
+33
+00:01:24,440 --> 00:01:25,540
+being variable.
+
+34
+00:01:25,540 --> 00:01:27,770
+But in the long run, land is not variable.
+
+35
+00:01:27,770 --> 00:01:28,670
+Land is fixed.
+
+36
+00:01:28,670 --> 00:01:31,390
+There's a fixed amount of land on this Earth.
+
+37
+00:01:31,390 --> 00:01:34,270
+So he said, we've got the following problem.
+
+38
+00:01:34,270 --> 00:01:38,330
+We've got population constantly growing.
+
+39
+00:01:38,330 --> 00:01:40,210
+OK?
+
+40
+00:01:40,210 --> 00:01:43,070
+Yet we only have a level of productivity
+
+41
+00:01:43,070 --> 00:01:44,314
+where there's some maximum.
+
+42
+00:01:44,314 --> 00:01:46,730
+At some point, we've maxed out how much we can produce off
+
+43
+00:01:46,730 --> 00:01:49,210
+this land, right?
+
+44
+00:01:49,210 --> 00:01:51,950
+We can have 1,000 workers on each acre picking
+
+45
+00:01:51,950 --> 00:01:56,910
+individual pea pods, but ultimately the land is fixed.
+
+46
+00:01:56,910 --> 00:02:01,410
+Yet population continues to grow, so we are screwed.
+
+47
+00:02:01,410 --> 00:02:03,640
+So his conclusion was, Earth was destined
+
+48
+00:02:03,640 --> 00:02:06,970
+to endless cycles of famine, because basically
+
+49
+00:02:06,970 --> 00:02:09,120
+what would happen is, we'd run out of ability
+
+50
+00:02:09,120 --> 00:02:10,830
+to produce food in this land, we'd
+
+51
+00:02:10,830 --> 00:02:14,820
+have to starve our population back down so we could start
+
+52
+00:02:14,820 --> 00:02:16,840
+another cycle again of using the land to being
+
+53
+00:02:16,840 --> 00:02:18,590
+able to feed people.
+
+54
+00:02:18,590 --> 00:02:19,530
+OK?
+
+55
+00:02:19,530 --> 00:02:21,960
+So that's pretty sad.
+
+56
+00:02:21,960 --> 00:02:22,960
+And he wrote this book.
+
+57
+00:02:22,960 --> 00:02:26,250
+And since Malthus wrote this book in 1798,
+
+58
+00:02:26,250 --> 00:02:28,590
+the world population has risen 800%--
+
+59
+00:02:28,590 --> 00:02:32,330
+actually closer to 1,000% now since Malthus wrote his book.
+
+60
+00:02:32,330 --> 00:02:34,400
+And we're fatter than ever.
+
+61
+00:02:34,400 --> 00:02:35,500
+OK?
+
+62
+00:02:35,500 --> 00:02:38,030
+Granted, there's starvation around the world,
+
+63
+00:02:38,030 --> 00:02:40,360
+although as the Nobel Prize-winning economist Amartya
+
+64
+00:02:40,360 --> 00:02:44,430
+Sen pointed out, famines are not about technology.
+
+65
+00:02:44,430 --> 00:02:46,287
+Famines are about politics.
+
+66
+00:02:46,287 --> 00:02:47,870
+What Sen pointed out is, there's never
+
+67
+00:02:47,870 --> 00:02:50,164
+been a famine in a democracy.
+
+68
+00:02:50,164 --> 00:02:51,330
+Think about it for a minute.
+
+69
+00:02:51,330 --> 00:02:53,510
+What Sen said, if you think about famines,
+
+70
+00:02:53,510 --> 00:02:56,250
+they're always in dictatorships, and they're always about--
+
+71
+00:02:56,250 --> 00:02:57,961
+or places with broken-down government
+
+72
+00:02:57,961 --> 00:02:59,710
+where basically, it's just about not being
+
+73
+00:02:59,710 --> 00:03:01,469
+able to distribute food fairly.
+
+74
+00:03:01,469 --> 00:03:03,260
+There's never been a famine in a democracy.
+
+75
+00:03:03,260 --> 00:03:04,870
+So famines are not about technology.
+
+76
+00:03:04,870 --> 00:03:06,790
+There's plenty of food to feed the world.
+
+77
+00:03:06,790 --> 00:03:11,420
+Famines are about a breakdown of civil society and other reasons
+
+78
+00:03:11,420 --> 00:03:13,950
+that food is not getting distributed fairly.
+
+79
+00:03:13,950 --> 00:03:14,450
+OK.
+
+80
+00:03:14,450 --> 00:03:17,035
+So coming back, by and large, we have
+
+81
+00:03:17,035 --> 00:03:18,910
+plenty of food in the world, despite the fact
+
+82
+00:03:18,910 --> 00:03:21,450
+the population's grown 1,000%.
+
+83
+00:03:21,450 --> 00:03:22,880
+And why is that?
+
+84
+00:03:22,880 --> 00:03:26,030
+What did Malthus miss?
+
+85
+00:03:26,030 --> 00:03:27,290
+The amount of land is fixed.
+
+86
+00:03:27,290 --> 00:03:27,790
+He's right.
+
+87
+00:03:27,790 --> 00:03:29,130
+What did he miss?
+
+88
+00:03:29,130 --> 00:03:30,580
+Technological improvement.
+
+89
+00:03:30,580 --> 00:03:34,100
+What he missed is the fact that land is fixed,
+
+90
+00:03:34,100 --> 00:03:37,450
+but the arability of that land is not.
+
+91
+00:03:37,450 --> 00:03:40,800
+The amount of food you can produce on a given acre of land
+
+92
+00:03:40,800 --> 00:03:42,430
+has gone up enormously.
+
+93
+00:03:42,430 --> 00:03:46,334
+Fertilizers, tractors, all the specialized kind
+
+94
+00:03:46,334 --> 00:03:48,000
+of stuff we can do in farming-- now I've
+
+95
+00:03:48,000 --> 00:03:49,600
+extended the knowledge of my farming
+
+96
+00:03:49,600 --> 00:03:52,030
+with the words "fertilizer" and "tractors."
+
+97
+00:03:52,030 --> 00:03:55,850
+But basically-- seriously, we have disease-resistant seeds.
+
+98
+00:03:55,850 --> 00:03:58,450
+We have better land management practices.
+
+99
+00:03:58,450 --> 00:04:00,390
+And the result is that production of food
+
+100
+00:04:00,390 --> 00:04:02,390
+is actually rising per capita.
+
+101
+00:04:02,390 --> 00:04:04,920
+We're better and better at producing food.
+
+102
+00:04:04,920 --> 00:04:08,550
+Indeed, world food consumption per capita is up 40%
+
+103
+00:04:08,550 --> 00:04:13,950
+since 1950, despite a rapidly growing population.
+
+104
+00:04:13,950 --> 00:04:17,010
+So what Malthus missed, and what we haven't taught so far,
+
+105
+00:04:17,010 --> 00:04:19,690
+is that actually, the right production function
+
+106
+00:04:19,690 --> 00:04:24,830
+is Q is really A times F of L and K,
+
+107
+00:04:24,830 --> 00:04:29,840
+where A is some productivity factor-- that basically, we
+
+108
+00:04:29,840 --> 00:04:35,380
+can improve the quantity over time; that technology changes;
+
+109
+00:04:35,380 --> 00:04:38,480
+that there's some productivity factor which improves-- which
+
+110
+00:04:38,480 --> 00:04:41,590
+can improve over time and which can offset
+
+111
+00:04:41,590 --> 00:04:43,550
+the limitation of technology.
+
+112
+00:04:43,550 --> 00:04:45,120
+So Malthus' point was, we're doomed
+
+113
+00:04:45,120 --> 00:04:47,030
+by the ever-diminishing product of labor.
+
+114
+00:04:47,030 --> 00:04:49,488
+What he missed is, offsetting that ever-diminishing product
+
+115
+00:04:49,488 --> 00:04:53,660
+of labor is the ever-increasing technology in the farm sector.
+
+116
+00:04:53,660 --> 00:04:55,450
+This is not just true in agriculture.
+
+117
+00:04:55,450 --> 00:04:58,150
+Look at one of the most famous examples
+
+118
+00:04:58,150 --> 00:04:59,950
+of production outside of agriculture,
+
+119
+00:04:59,950 --> 00:05:01,930
+which is car production.
+
+120
+00:05:01,930 --> 00:05:04,580
+Basically, before the early 1900s,
+
+121
+00:05:04,580 --> 00:05:08,290
+car production was an incredibly laborious, intensive process
+
+122
+00:05:08,290 --> 00:05:11,050
+where these skilled craftsman went through and built the car.
+
+123
+00:05:11,050 --> 00:05:13,510
+Then Henry Ford came along and said,
+
+124
+00:05:13,510 --> 00:05:16,149
+basically, we can just make a car with interchangeable parts.
+
+125
+00:05:16,149 --> 00:05:18,190
+And we could have people stand at different parts
+
+126
+00:05:18,190 --> 00:05:19,814
+of the conveyor belt and do their part.
+
+127
+00:05:19,814 --> 00:05:23,390
+They can specialize, and we can increase the productivity
+
+128
+00:05:23,390 --> 00:05:24,150
+of producing cars.
+
+129
+00:05:24,150 --> 00:05:26,126
+And that's exactly what he did.
+
+130
+00:05:26,126 --> 00:05:27,500
+Now this seems obvious to us now,
+
+131
+00:05:27,500 --> 00:05:29,630
+but that was totally radical at the time
+
+132
+00:05:29,630 --> 00:05:31,480
+when Henry Ford thought of this.
+
+133
+00:05:31,480 --> 00:05:33,386
+And he basically, almost overnight,
+
+134
+00:05:33,386 --> 00:05:35,510
+could produce a car at half the cost of his rivals.
+
+135
+00:05:35,510 --> 00:05:38,444
+And he revolutionized the way cars are built.
+
+136
+00:05:38,444 --> 00:05:40,860
+Now in fact, we might think, OK, that's all well and good,
+
+137
+00:05:40,860 --> 00:05:42,865
+but the assembly line's the assembly line--
+
+138
+00:05:42,865 --> 00:05:43,740
+we're done with that.
+
+139
+00:05:43,740 --> 00:05:46,030
+But in fact, as Perloff points out in this book,
+
+140
+00:05:46,030 --> 00:05:46,960
+we're far from done.
+
+141
+00:05:46,960 --> 00:05:48,376
+He talks about this company called
+
+142
+00:05:48,376 --> 00:05:52,100
+Tata, which we have a relationship with here at MIT.
+
+143
+00:05:52,100 --> 00:05:55,600
+They produce the Nano, which is a car for $2,500.
+
+144
+00:05:55,600 --> 00:05:56,230
+OK?
+
+145
+00:05:56,230 --> 00:05:57,030
+How does this work?
+
+146
+00:05:57,030 --> 00:05:59,140
+Well, it's much lighter.
+
+147
+00:05:59,140 --> 00:06:01,940
+It's smaller, but it has more room because it does things
+
+148
+00:06:01,940 --> 00:06:04,190
+like pushing the wheel wells to the outside of the car
+
+149
+00:06:04,190 --> 00:06:07,480
+to create more room for passengers to sit in the car.
+
+150
+00:06:07,480 --> 00:06:10,130
+And it minimizes the moving parts so they're easily
+
+151
+00:06:10,130 --> 00:06:14,510
+exchangeable and you can easily fix what's wrong with the car.
+
+152
+00:06:14,510 --> 00:06:17,300
+So basically, for a given amount of capital and labor,
+
+153
+00:06:17,300 --> 00:06:19,240
+we're able to produce more.
+
+154
+00:06:19,240 --> 00:06:21,680
+So this is a constantly ongoing process, this process
+
+155
+00:06:21,680 --> 00:06:24,290
+of technological improvement.
+
+156
+00:06:24,290 --> 00:06:27,840
+And it turns out to be ultimately
+
+157
+00:06:27,840 --> 00:06:31,680
+perhaps the most important question in economics,
+
+158
+00:06:31,680 --> 00:06:35,910
+which is, what determines improvements in productivity?
+
+159
+00:06:35,910 --> 00:06:37,800
+Because really, ultimately, given
+
+160
+00:06:37,800 --> 00:06:41,070
+that the amount of capital and labor-- based on--
+
+161
+00:06:41,070 --> 00:06:42,570
+let me back up.
+
+162
+00:06:42,570 --> 00:06:43,960
+Ultimately what do we care about?
+
+163
+00:06:43,960 --> 00:06:46,606
+In the long run, we care about our standard of living.
+
+164
+00:06:49,870 --> 00:06:55,701
+We care about-- which is essentially Q per capita.
+
+165
+00:06:55,701 --> 00:06:56,200
+OK?
+
+166
+00:06:56,200 --> 00:06:57,950
+Roughly speaking, this is all that matters
+
+167
+00:06:57,950 --> 00:06:59,720
+in the long run-- how much we have
+
+168
+00:06:59,720 --> 00:07:01,470
+over how many people we got.
+
+169
+00:07:01,470 --> 00:07:02,200
+OK?
+
+170
+00:07:02,200 --> 00:07:03,410
+That's what matters.
+
+171
+00:07:03,410 --> 00:07:05,480
+We care about our standard of living.
+
+172
+00:07:05,480 --> 00:07:06,290
+OK?
+
+173
+00:07:06,290 --> 00:07:08,270
+And what drives the standard of living?
+
+174
+00:07:08,270 --> 00:07:11,670
+Well, in the long run, it's the amount of workers,
+
+175
+00:07:11,670 --> 00:07:16,020
+it's the amount of machines, and it's technological progress.
+
+176
+00:07:16,020 --> 00:07:21,530
+Now workers, we know how to make more of them.
+
+177
+00:07:21,530 --> 00:07:23,920
+Capital, we'll talk about where that comes from later.
+
+178
+00:07:23,920 --> 00:07:27,440
+We'll talk about how actually, increased savings by society
+
+179
+00:07:27,440 --> 00:07:29,330
+leads to more capital and more machines.
+
+180
+00:07:29,330 --> 00:07:31,038
+And we'll talk about that towards the end
+
+181
+00:07:31,038 --> 00:07:32,250
+of the semester.
+
+182
+00:07:32,250 --> 00:07:34,850
+But the key thing that we want to focus on now
+
+183
+00:07:34,850 --> 00:07:37,540
+is, what about technological progress?
+
+184
+00:07:37,540 --> 00:07:39,750
+What drives that?
+
+185
+00:07:39,750 --> 00:07:45,030
+Well, what's interesting is that until 1973-- from World War
+
+186
+00:07:45,030 --> 00:07:49,259
+II to 1973, we had very rapidly rising technological processes.
+
+187
+00:07:49,259 --> 00:07:51,550
+This can be measured very readily, because you can just
+
+188
+00:07:51,550 --> 00:07:54,000
+measure for any given amount of workers and capital
+
+189
+00:07:54,000 --> 00:07:55,890
+how much is produced.
+
+190
+00:07:55,890 --> 00:08:01,770
+And from World War II to 1973, productivity grew by about 2.4%
+
+191
+00:08:01,770 --> 00:08:03,120
+a year.
+
+192
+00:08:03,120 --> 00:08:05,780
+So a given worker with a given machine
+
+193
+00:08:05,780 --> 00:08:09,400
+could produce 2.4% more stuff year over year over year.
+
+194
+00:08:09,400 --> 00:08:10,556
+That's impressive.
+
+195
+00:08:10,556 --> 00:08:12,680
+That means that literally by doing nothing but just
+
+196
+00:08:12,680 --> 00:08:14,971
+continuing to have the same workers, the same machines,
+
+197
+00:08:14,971 --> 00:08:17,580
+we're 2.4% richer every single year.
+
+198
+00:08:17,580 --> 00:08:18,570
+OK?
+
+199
+00:08:18,570 --> 00:08:21,940
+But from 1973 to the early 1990s,
+
+200
+00:08:21,940 --> 00:08:25,040
+productivity fell to less than 1% a year-- productivity growth
+
+201
+00:08:25,040 --> 00:08:27,260
+to less than 1% a year.
+
+202
+00:08:27,260 --> 00:08:29,760
+So if you think about it, that means over-- from 1973--
+
+203
+00:08:29,760 --> 00:08:34,370
+so if you take this 20-year from '73 to the early '90s, that
+
+204
+00:08:34,370 --> 00:08:37,010
+means our economy was at least a third smaller than it
+
+205
+00:08:37,010 --> 00:08:37,866
+would have been.
+
+206
+00:08:37,866 --> 00:08:39,740
+Literally, the US economy was a third smaller
+
+207
+00:08:39,740 --> 00:08:41,470
+than it would have been had we continued
+
+208
+00:08:41,470 --> 00:08:42,380
+with that productivity growth.
+
+209
+00:08:42,380 --> 00:08:43,575
+That's a really big difference.
+
+210
+00:08:43,575 --> 00:08:44,075
+OK?
+
+211
+00:08:44,075 --> 00:08:46,231
+Imagine all of you being a third richer.
+
+212
+00:08:46,231 --> 00:08:46,730
+OK?
+
+213
+00:08:46,730 --> 00:08:48,210
+That matters.
+
+214
+00:08:48,210 --> 00:08:48,950
+OK?
+
+215
+00:08:48,950 --> 00:08:51,040
+So what happened?
+
+216
+00:08:51,040 --> 00:08:56,030
+Well, one reason is that basically-- one reason why
+
+217
+00:08:56,030 --> 00:08:59,450
+we were suddenly less productive as a society
+
+218
+00:08:59,450 --> 00:09:03,660
+was that essentially, we saved less.
+
+219
+00:09:03,660 --> 00:09:05,930
+And savings is a key driver, as I'll
+
+220
+00:09:05,930 --> 00:09:08,820
+talk about later, towards accumulating capital
+
+221
+00:09:08,820 --> 00:09:10,540
+and productivity growth.
+
+222
+00:09:10,540 --> 00:09:14,130
+But in general, we don't really have
+
+223
+00:09:14,130 --> 00:09:18,880
+great theories for why there was such a productivity slowdown.
+
+224
+00:09:18,880 --> 00:09:22,140
+However, we do know though the productivity slowdown
+
+225
+00:09:22,140 --> 00:09:27,100
+ended around the early 1990s and picked up again.
+
+226
+00:09:27,100 --> 00:09:31,920
+And until-- from about 1993 till the recession started in 2008,
+
+227
+00:09:31,920 --> 00:09:35,206
+productivity was back to growing about 2.3% a year.
+
+228
+00:09:35,206 --> 00:09:38,230
+So a productivity slowdown started in the mid-'70s, then
+
+229
+00:09:38,230 --> 00:09:40,890
+picked up again starting in the early '90s and was back
+
+230
+00:09:40,890 --> 00:09:42,930
+to a historical rate of about 2.3% a year.
+
+231
+00:09:42,930 --> 00:09:44,430
+Then it got killed in the recession,
+
+232
+00:09:44,430 --> 00:09:46,970
+but that's a temporary-- this is a long-run concept.
+
+233
+00:09:46,970 --> 00:09:49,860
+It's hard to know what to make of a bad few years.
+
+234
+00:09:49,860 --> 00:09:53,250
+But over the long run, it picked back up.
+
+235
+00:09:53,250 --> 00:09:55,070
+Now the question is, why?
+
+236
+00:09:55,070 --> 00:09:56,090
+What happened?
+
+237
+00:09:56,090 --> 00:09:57,500
+And the general answer is, people
+
+238
+00:09:57,500 --> 00:10:01,740
+think it was the IT revolution-- that essentially,
+
+239
+00:10:01,740 --> 00:10:03,485
+the introduction to the computerization,
+
+240
+00:10:03,485 --> 00:10:07,150
+the internetization of the workplace led
+
+241
+00:10:07,150 --> 00:10:11,560
+to a massive increase of productivity per worker.
+
+242
+00:10:11,560 --> 00:10:12,630
+OK?
+
+243
+00:10:12,630 --> 00:10:15,330
+So that's the leading theory for why productivity finally
+
+244
+00:10:15,330 --> 00:10:17,230
+started growing again.
+
+245
+00:10:17,230 --> 00:10:20,590
+Many people call it the Second Industrial Revolution--
+
+246
+00:10:20,590 --> 00:10:23,090
+the Digital Revolution.

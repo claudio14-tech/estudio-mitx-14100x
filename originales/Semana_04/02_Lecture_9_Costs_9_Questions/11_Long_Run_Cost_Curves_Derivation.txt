@@ -1,0 +1,184 @@
+
+So now, since we asked for more math,
+let's do a little more math.
+Let's do the mathematics of how we derive a long run cost
+curve.
+How do we derive a long run cost curve?
+In seven easy steps.
+Step one, write down your production function.
+Q equals square root of K times L. Step two,
+solve for the optimum using our optimization
+condition that I just buried.
+That the marginal rate of tactical substitution
+equals the price ratio.
+So you want to set the marginal rate of technical substitution
+equal to the price ratio.
+So in this case, that's saying that K/L equals W/R, which
+you can rewrite as K/L equals W/R.
+And given that we know W/R is a half in our example,
+we can rewrite this as saying that K equals 1/2 L. Marginal
+rate of technical substitution, which we solve for,
+equals the price ratio.
+We solve for the marginal rate of technical substitution
+as K/L in our case.
+The price ratio is W/R. We know that's a half in our example
+because we set that up.
+So that says that K equals 1/2 L.
+Now rewrite the production function substituting.
+We can rewrite this as Q equals 1/2 times--
+is the square root of 1/2 times L squared.
+I just substituted K in.
+I substituted for K in step one.
+Or in other words, reversing this,
+we can say that L equals square root of 2 times Q.
+And if L equals square root of 2 times Q,
+then K equals square root of 2 over 2 times Q.
+So basically we solved for this.
+We plugged K back into step one to get step three.
+Given this, we can invert to get the amount of labor.
+And given the amount of labor and given
+this formula in step two, we can get the amount of capital.
+We can then, armed with this in step six,
+write our cost function.
+Remember before I just posed cost functions.
+Now I'm going to tell you how to write the cost function.
+The cost function is R times K.
+We know what K is, square root of 2 over 2 times Q.
+So it's R times square root of 2 over 2 times
+Q plus W times L plus W. And we know
+times L. We know what L is, the square root of 2 times Q,
+square root of 2Q.
+So we have just derived the cost function.
+We started with the production function
+and derived the cost function.
+
+We started with the production function,
+and armed with nothing but that, nothing but that
+and this ratio of wage to rental rate,
+we've derived the cost function.
+And finally, plug in the fact that we actually
+know W and R, 5 and 10.
+We know W equals 5 and R equals 10.
+We can plug those in, and finally we
+get the cost equals 10 times square root of 2 times Q.
+And that's our cost function.
+I have now written down cost as a function of quantity.
+So for any quantity you want to produce,
+this is what it's going to cost.
+OK?
+So that is basically how we derive the cost function
+from the production function.
+So if I give you a production function and a ratio of wages
+to rental rates, you can solve for what
+the cost function looks like.
+That's how we take what we did last lecture
+and turn it to what we did this lecture.
+
+The marginal cost for this production function,
+for this particular case, the marginal cost,
+if we solve for marginal cost, we're
+going to get that marginal cost equals
+10 times square root of 2.
+It's just a straight line.
+So unlike what we did earlier in the lecture--
+oh man, I made a mess here-- unlike what we did earlier
+in the lecture, the marginal cost
+is now just a constant straight line for this particular case.
+
+Now, one key insight that I want you to understand here-- well,
+let me stop.
+You guys are better at math than me.
+Questions about this?
+Mistakes I made?
+Did I get it right?
+Yes.
+OK, so one key distinction we want to draw
+is long run costs versus short run costs.
+And the key insight-- this is the kind of economics thinking
+you're going to get good at, and you're already
+getting good at-- is that by definition, costs
+are lower, or at least no higher,
+in the long run than a short run.
+Can anyone tell me intuitively?
+Don't flip to the next graph.
+Don't do it.
+Tell me intuitively why, by definition,
+are costs going to be cheaper in the long run
+than the short run, or no more expensive at least?
+What's the difference?
+How do we know costs are going to be cheaper in the long run?
+Yeah, in the back.
+Technology can only get better.
+Capital, not technology.
+We're talking about capital.
+In the long run, capital you can change.
+So you can by definition, any short
+run outcome you want, you can replicate in the long run,
+plus others.
+So by definition, you have to do at least as well and probably
+better in the long run.
+To see that, go to figure 9-6, which
+shows that the long run average cost is
+a lower envelope of a series of short run average costs.
+
+So here's the example.
+Let's think about a firm that has three possible plant
+sizes, one, two, and three.
+Plant size one has short run average cost one.
+Plant size two has short run average cost two.
+And plant size three has short run average cost three.
+You see those three short run curves?
+They're all different shapes and sizes and stuff.
+
+The smallest plant size is short run average cost one.
+That's a small plant.
+That's very efficient if you want
+to produce small quantities, but it's very inefficient
+if you want to produce large quantities.
+Likewise, plant size three is a big plant.
+That's very efficient for large quantities,
+but very inefficient for small quantities.
+So basically, if you're a firm and you want to produce Q1,
+you want to choose plant size one.
+You want to be in the short run average cost one.
+Because for plant size Q1, short run average cost one,
+short run average cost one is going to be-- let me see.
+What am I doing wrong?
+Short run average cost-- yeah.
+Short run average cost one is going to put you at point A.
+It's a little hard to follow here, but follow along
+with short run average cost one.
+That's the part which is sort of dashed
+and becomes solid at point A. So if you want to produce Q1,
+that's going to cost you 10 if you choose short run average
+cost one.
+It's going to cost you 12 if you choose short run average cost
+two.
+And it will cost you infinity if you choose
+short run average cost three.
+Likewise, if you want to produce Q3,
+that's going to be the lowest on short run average cost three.
+But if you want to produce Q2, by far the best deal
+is to choose short run average cost two.
+So the short run average cost curve you want to choose
+is going to vary based on how much you want to produce.
+In the short run, you're stuck.
+We roll the dice and gave you one of these,
+and you're stuck with it.
+So if I roll the dice and say you get short run average
+cost three because I think your firm is going to kill it,
+and you end up sucking, and you only sell Q1, tough luck.
+You have infinite costs.
+But in the long run, you could say
+I'm shutting down this huge plant
+and building a smaller one, therefore reducing my costs.
+So in the long run by definition,
+you can have lower costs because you can reoptimize over
+another dimension.
+When you give yourself another dimension to reoptimize over,
+you can only do better.
+Here you move from fixed capital to variable capital,
+giving yourself another dimension over which
+you can reoptimize, and therefore only doing better.
+
+Questions about that?

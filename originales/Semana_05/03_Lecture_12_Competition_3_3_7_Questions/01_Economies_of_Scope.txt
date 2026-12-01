@@ -1,0 +1,153 @@
+
+Today, we're going to talk-- we're
+going to start with a little bit of theory
+and then move on to some interesting reality.
+The theory we're going to talk about today
+is we're going to talk about economies of scope.
+Now, we talked about economies of scale a couple lectures ago
+and the notion of what happens if you double production
+or halve production, et cetera.
+Economies of scope are different.
+Economies of scope aren't about whether you make
+your firm bigger or smaller.
+It's about the economies that arrive from combining
+different kinds of production.
+So scope is the scope of what you produce.
+An economy of scope is when, if you produce two goods,
+how does it compare to the efficiency of just producing
+one good.
+And to do this, we're going to introduce
+a concept we call the production possibilities
+frontier to discuss this.
+
+It's a new concept we're going to introduce.
+And the production possibilities frontier
+shows the maximum combination of outputs
+that can be produced for any combination of inputs,
+so max outputs given inputs.
+And we can see a production possibility frontier
+in figure 9-7 A.
+So basically, think about yourself as a firm.
+And your whole life is this class, and you're the firm.
+And what you're producing is the best possible grade
+in this class.
+But in doing so, there's two different things
+that you can spend your time on.
+You can spend your time on problem sets
+or on studying for exams.
+And think about your tradeoff in evaluating
+those two different things you could spend your time on.
+So for example, let's say that if you spent all your time
+on studying for exams, you could get 200 points on exams,
+but you'd get zero on problem sets,
+because you spent no time on problem sets.
+Likewise, imagine if you spent all your time on problem sets
+but didn't study for exams.
+You get 200 points, which is all your problem set points.
+This is not true in this course, but let's just
+assume that's the scoring system.
+The question is what happens if you mix your time.
+Now, in the first graph here, we have a linear production
+possibility frontier.
+What this says is it doesn't matter
+where you spend your time.
+A minute spent on problem sets is
+equally productive to a minute spent on exam studying.
+So you can choose any combination of exam studying
+and problem sets you want.
+As long as you use your time the most efficiently,
+you'll always get 200 points.
+And this really you can be indifferent on where
+you spend your time.
+But an alternative would be a situation
+where doing problem sets makes it easier
+to study for exams, or vice versa.
+That's what we call a situation of economy of scope.
+
+An economy of scope is where doing one thing
+raises your productivity in the other.
+Yeah.
+So is it a good analog to this horizontal
+versus vertical integration?
+
+Not really, because both of them--
+you're saying scale versus scope?
+I think you could think about that.
+You could think of horizontal integration just growing
+and vertical integration merging with other kinds of firms.
+But you can also horizontally integrate in terms of scope
+as well.
+So it's not quite as clear.
+But that's the basic idea.
+Scale is just about getting bigger-- doing what you do
+and getting bigger.
+Scope is about mixing different things you do.
+And that can deliver an economy of scope if doing one thing
+makes you more productive than the other thing,
+as is likely to be the case in problem sets and exams.
+The more you study for an exam, the probably better
+you do on a problem set.
+The more time you spend on a problem set,
+the better you do on an exam.
+So in economies of scope, it's going
+to lead to an outward-bending production possibility frontier
+where you're better off working both on problem sets and exams
+than doing just one or the other.
+So you do just problem sets or just exams, you get 200 points.
+But if you use some of each, you'd get more.
+And that's what we call an economy of scope.
+In the business school world, they call that a synergy.
+Fancy word.
+But we know it's just an economy of scope.
+And this economy of scope is whenever producing goods
+jointly is less expensive than producing them separately,
+or technically, where the cost of producing just q2
+plus the cost of producing just q1-- so this
+is a cost function of q1 and q2.
+In the first case, you produce just q2.
+In the case, you produce just q1 is
+greater than the cost of producing some quantity q1 q2.
+That would be a cost function which
+would indicate economies of scope--
+where producing none of q1 and some q2
+and producing none of q2 and some
+q1 costs more than producing the same amount together.
+That would be an economy of scope, or synergy.
+Now, that's not the only possibility.
+You could also have a diseconomy of scope.
+That's in figure 9-7 B. That's if this was less.
+If producing each independently was
+more efficient than producing them together,
+you have a diseconomy of scope.
+The example here that I like to think of
+is when I was here at MIT, I was on the tennis team.
+And I had never heard of squash, and so I just
+wanted to try squash.
+And I thought, well, that's good.
+When the tennis team is off season, I'll play squash.
+That will make my tennis game better, and when I play tennis,
+it will make my squash game better.
+But it turned out that doesn't work.
+Because in tennis, you don't want to use your wrist,
+and squash is all wrist.
+So I messed up my tennis game by playing squash,
+and by playing tennis, I messed up my squash game.
+And it was actually a diseconomy of scope.
+I was better off just playing one or the other
+and not trying to play both.
+That's a diseconomy of scope.
+So basically, the bottom line is--
+you can think of this as when you do two things at once,
+does it make each mode productive,
+or does it make each less productive?
+And if it's less productive, that
+would be diseconomy of scope.
+And basically, we mention the term vertical integration--
+the basic idea is asking if you're a firm,
+and there's another firm that does something different
+than you, are you both going to benefit
+from buying that other firm and combining,
+or are you actually going to make things worse?
+That's where it comes up.
+Now, in theory, if you're-- let me stop there.
+Questions about this concept?

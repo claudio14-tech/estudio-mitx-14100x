@@ -1,0 +1,209 @@
+Sure. Alright, take it away. Alright everyone, hi. Welcome to our seventh recitation for this course this semester. So today we'll be covering content that is relevant to week seven.
+So let's begin. Our first topic today is prisoners dilemma and we'll be working through how to obtain the Nash equilibrium. So what we learned in this topic is not exclusively limited to prisoners dilemma the strategies that we learned here would help you evaluate any game theoretic framework of this kind.
+So it should help you. So let's begin.
+So in our applied example, we have two roommates who share a grad housing apartment, their names are Nikki and shalini. And so in this, let's consider that the game in this situation is them cleaning their apartment which is a shared resource between them.
+So, whatever one does does affect the other. So they, their payoffs from, you know, deciding to clean or not clean are interdependent on each other so over here, we have a payoff matrix between these two roommates, and the payoff matrix depicts the payoff from each strategy
+based on what the other roommate is doing. So we're going to try and see what is the equilibrium state that these roommates tend to gravitate towards.
+So, first, let's begin with our player one who is Nikki. So, usually, the first player is situated in this position and over the top we have our second player in these two player payoff matrices and you will probably not get anything more complicated,
+you will not be tested on anything more complicated than this but you can have a multiplayer scenario. So over here we have Nikki whose two strategies are to clean and not clean.
+And notice that in these cells we have pairs of payoffs. So, in any given pair of payoffs, the first observation corresponds to the first player so in this case, this payoff 20, the first 20 corresponds to Nikki, and the second one is associated with shalini.
+So now we're going to see what Nikki is going to do holding shalini strategies constant. Okay, so first we have, let's start with this point.
+Let's assume that shalini is going to clean. So we're going to hold shalini strategy of cleaning constant, and then we're going to, starting from here we're going to see whether Nikki is going to clean or not.
+So over here her payoff from cleaning is 20 when shalini cleans. And if shalini cleans and she doesn't, so we're moving down our payoff matrix from that point, then she stands to earn a higher payoff from doing that.
+So, what we can do is we can put a dash to see what her strategy is going to be given shalini decides to clean.
+Okay, now we're going to hold. We're going to look at the other scenario where shalini does not clean, then what is Nikki's optimal strategy to play. So, starting from this point, we can see that if Nikki moves downwards and decides not to clean as well, then she stands to earn a higher payoff from doing that.
+So, then we are, she is going to decide to not clean in that situation as well. So notice that we have two green dashes for Nikki, which are associated with not cleaning.
+And that tells us that Nikki's dominant strategy is to not clean. So, you've seen that in the row, her, she has both in both scenarios she decides to play the not cleaning strategy so that tells us that it is her dominant strategy because she is doing that in any scenario.
+Okay, now, another thing when we are evaluating different payoffs, we have to be careful about how we move. So if we're looking at player one, who is based over here.
+They can either move up or down. Okay, they can only move up or down. So keep that in mind they can never move diagonally, and they cannot move sideways, because we are holding the other players strategy constant so that is something to keep in mind.
+Now let's look at Charlene's case so I'm just going to change my color to purple. And then, let's see. So, we're now going to assume that Nikki cleans in every situation we're holding her strategy of cleaning constant and Charlene decide.
+So we're starting at this point. So let's see what Charlene is going to decide. So we see over here that she, if she also cleans while Nikki is cleaning, then she stands to earn a payoff of 20.
+If she decides to not clean, then she will earn a higher payoff so she's going to decide to not clean. Now, let's hold Nikki's, the other scenario is that Nikki decides to not clean. So then what is Charlene's strategy, if she starts over here, then if you compare these two points, she stands to earn a higher payoff from also deciding not to clean.
+So that's the dash over here. Now, notice that for your second player in this game, you can only move left to right.
+You cannot move up or down or diagonally. Okay, and that is because you have to hold the other players strategy constant. So, now we can see that in both scenarios, Charlene also decides to not clean.
+So that's the final scenario. So what happens is that they both have dashes for both players. So they both have dashes, so they both have to clean. So they both have to clean. So this is going to be the same scenario where the dashes, the dashes for both players occur.
+And I'm doing so, but the possibility that one of them cleans and the other freeloads off of it hurts them way more than the satisfaction that they would get from cleaning so they both tend to avoid that and gravitate towards not cleaning so that is their Nash equilibrium, which is the non cooperative equilibrium.
+This is their, none of them have an incentive to move away from this state, given what the other player is doing. So, this is a strategy that you can use when given a payoff matrix that where both dashes occur is your Nash equilibrium.
+And so, now, this is a game that is played for one period, but you can enforce a cooperative equilibrium by posing a credible threat and the conditions for a threat to be credible the threat being that if one of them deflects by deciding to not clean that the other roommate
+will never clean so they will never cooperate with them ever again. That is a credible threat, and it becomes credible when you have multiple time periods and the roommates are not aware of how many time periods there are, or there are infinite time periods.
+If they are aware of the number of time periods then they do have an incentive to deflect towards the end and earn a higher payoff. So, the time period and the awareness of the players is something that is to be kept in mind when solving these.
+Okay, so does anyone have any questions at this point.
+Okay, then I'm going to take that as a no, and then I'll move forward with our next topic, which is about core no equilibrium when firms compete over quantity. So suppose that we have two identical firms, and these firms, the
+demand curve that faces these forms is as follows. So it is P equals 40 minus Q. So our capital Q is actually what constitutes the capital Q, it is the aggregate quantity produced by firm one and form two.
+So, in order to find the best response function for either firm, we have to find their marginal revenue and set it equal to their marginal cost.
+So, in this situation, this is what we're going to do, let's do firm one first and find forms one form one's best response function. And the reason why it's the best response function is that it depends on the quantity that the other firm is producing.
+So, when we set it up, we have to make it so that it highlights their interdependence. So, let's begin.
+First, let's deal with this make it reflect that we actually have two quantities. So, that would be Q one plus Q two.
+And then simplifying this further, we have 40 minus Q one minus Q two.
+Now, total revenue for firm one is going to be -also another thing that I should specify is that these firms have both of them have a constant marginal cost.
+MC one and MC two they're equal, so they have a constant marginal cost of 10. Okay.
+Now given this information, let's first do the total revenue for firm one which is going to be P multiplied by Q one. So, if we did that we would have 40 minus Q one minus Q two multiplied by Q one, which is going to be 40 Q one minus Q one squared minus Q one.
+Q two.
+Okay, now the marginal revenue for firm one is going to be the derivative of total revenue for firm one with respect to the quantity of firm one so that is going to be 40 minus two Q one minus Q two.
+Okay, now our marginal cost is 30 so let's set them equal to each other. That is going to give us 40 minus two Q one minus Q two equals 10.
+And that is going to give us minus two Q one minus Q two minus 30. Then we just simplify it algebraically.
+So we get this equals to 30. Now we have to take Q one on the left hand side and then get an expression for Q one in terms of Q two to highlight its best response in terms of what Q two is going to do firm to the quantity that it produces.
+So that is going to give us, we're going to end up with Q one equals 15 minus half Q two. Okay, now, notice that this is our best response function for firm one.
+And now notice that because these firms are identical so their best response functions are also going to be symmetric to each other.
+So they're going to work to each other. And how we know that firms are identical because you know it has been specified to us and also the biggest thing is that their cost structures are identical to each other so that's our biggest queue.
+Now we want to go ahead and write a symmetric best response function for form two. We don't need to do this whole exercise perform to. So that would be our best response for form two is going to be Q two equals 15 minus point five Q one.
+Now we want to find the Cournot equilibrium, which is what quantity is each respective form going to produce and the Cournot equilibrium occurs at the intersection of the best response functions of both firms.
+So, remember that, so we have two best response functions, and we are going to solve them some simultaneously. So we have an expression for Q two in terms of Q one.
+So let's go ahead and substitute that into the best response function for form one.
+So what is that going to give us.
+Then we have.
+Okay, so let's substitute that in Q one equals
+15 minus point five and this is where we plug in Q two. So that is going to be 15 minus point five Q one and let's simplify that. So we're going to have seven point five plus point two five Q one.
+And then we're going to end up with point seven five.
+Q one equals seven point five, which is going to give us Q one equals 10.
+So, then, because they are symmetric, we can also conclude that form one and form two are going to produce equal amounts, put them on the market, so they're both producing 10.
+So that means that the total quantity in the market is going to be 20. Sorry, it's going to be 20.
+So 10 plus 10.
+And now, let's do a comparison with another state. So over here the forums are competing against each other.
+So what if they were colluding, or if they were working together and behaving like a monopoly so if they were a cartel, then what would happen. So, that makes things much simpler for us. So, we are going to see the market as a whole.
+Okay.
+So, now, our total revenue.
+We don't need to distinguish between Q one and Q two, we're just going to work with capital Q. So we're going to have price multiplied by quantity.
+And that is going to become 40 Q minus Q squared, which is going to give us marginal revenue when we take the derivative with respect to Q, 40 minus two Q.
+And for the firms, their marginal cost is 10. So let's set this equal to the marginal cost which is our profit maximizing condition.
+So, that is going to give us two Q equals 30 Q equals 15. Okay, so the total quantity that is going to be produced in the market is 15 and the firms because they are symmetric.
+They are identical so they are each going to produce 7.5.
+Amounts of the quantity. So that is how the monopoly situation differs from competitive oligopoly.
+And then we consider another case, which if these firms were behaving like perfectly competitive firms. So, note that when you're evaluating these different competition structures, there is a rule that you have to work around.
+So with monopoly, we have marginal revenue equals marginal cost with identical firms oligopoly, you have each individual marginal revenue equals its marginal costs, which highlights its interdependence with the other firm.
+And then with perfect competition, we have our rule, which is that, let me clear this. So, our rule is price equals marginal cost. So all we have to do when we're evaluating for perfect competition.
+We're going to see that our demand curve is 40 minus Q equals the marginal cost which is 10. So then, that gives us that Q equals 30 so the total quantity being produced in the market and perfect competition would be 30.
+And then that tells us that form one and form two will be producing 15 units each.
+So, yeah, so that is our comparison of these with identical forms. And if anyone has a question up to this point, please feel free to ask.
+Oh, yes. Yeah. Hi, Aisha. So, yeah, are you saying that in a cartel like whatever be the number of firms 567 like they're always going to yield equal quantity.
+If they are symmetric.
+If the forms are identical then yes.
+Okay. Right, any real example that is there, you know, like just to just for the comparison.
+Like a real world example. Yeah, like a real world example.
+A real world example. Well, so OPEC.
+That's, that's a cartel that would be an international cartel.
+And,
+I mean, off the top of my head.
+I'm struggling to think about this, but we can circle back to that. But do you have any questions about the content though.
+No, no, it's good so. And in the questions it would be specified that you know they are identical.
+Absolutely. So all the information you need.
+Either they will use the word identical, or, you know, they will tell you that their cost structures are the same.
+So if they're the same cost function, then, you know, these forms are identical.
+Okay, thank you.
+All right. So does anyone else have any questions.
+Okay, great. Also, if anyone, you know, comes up with an real life example of cartel besides OPEC. Please, you know, drop them in the chat. That would be really helpful.
+Okay, so let's continue with our next subtopic, which is non identical forms. So let's see that we what we're going to do is we will work through an applied example of the Cornell competition.
+And see that, you know, with non identical forms. How does that play out. And so let's begin. So we have two non identical forms. Let's first see what the demand curve prevailing in the market is for this good.
+So that is P equals 60 minus 40 Q.
+Okay, so we know that Q is equal to Q1 and Q2 produced by these two forms.
+Okay. And so these two forms are non identical, which means that their cost functions differ. So for form one, we have C1 of Q1 equals 10 plus 5 Q1.
+And for form two, we have C2 of Q2 equals 10 plus 10 Q2. So clearly these are two different cost functions.
+So now we're going to follow the same procedure to derive the best response function. When you have to solve for a Cornell equilibrium, that is your Q that you need to get to, or however many forms you have, you need best response functions for them and you have to solve them simultaneously to see what their intersection point is.
+And that is going to be the equilibrium in that market where you have an oligopoly. So there is competition based on quantity. So, let's begin. We first get the total revenue for form one, which is going to be price multiplied by quantity.
+So our demand function.
+We express that in terms of
+the aggregate demand. Let's open that up a bit to reflect that there are two forms. So that gives us 60 minus four Q1 minus four Q2.
+Now with total revenue for form one, that is going to be Q1 multiplied by this whole thing,
+which is going to give us 60 Q1 minus four Q1 squared minus four Q1 Q2. Now the marginal revenue for form one, it's going to be 60 minus eight Q1 minus
+four Q2.
+Okay, now let's see what the marginal cost of form one is going to be, which is going to be the derivative of this cost function with respect to Q1. So that is going to be MC1.
+That is five.
+Okay.
+So let's set them equal to each other.
+And that is going to give us 60 minus eight Q1 minus four Q2 equals five, which is going to be minus eight Q1 minus four Q2 equals minus 55.
+Let's simplify this more.
+So, that is going to be 55 minus eight Q1 equals four Q2.
+And that is going to be 55 minus four Q2 equals eight Q1.
+Finally, giving us the best response function in terms of Q2, which is going to be Q1 equals 55 over eight minus
+point five.
+And that is going to be point five Q2.
+Okay, so now we can similarly derive form two's best response function.
+So what is that going to be?
+Now, because they're not symmetric.
+So, we have to go through the whole exercise of doing this for form two as well.
+So, that is going to be, we're going to start with the total revenue for form two, which is going to be price multiplied by Q2.
+So, we plug in the demand curve and multiply it by Q2.
+So, that is going to give us 60 Q2 minus four Q1 Q2 equals four Q2 squared.
+And that is going to be MR2.
+If we differentiate this with respect to the quantity by the second form, then that is going to be MR2 equals 60 minus four Q1 minus eight Q2.
+Now, the marginal cost would be the derivative of the cost function.
+So, marginal cost for form two is going to be 10.
+Okay, now we set these equal to each other.
+So, that is going to give us 60 minus four Q1 minus eight Q2 equals 10, eight Q2 equals 60 minus four Q1 minus 10.
+Then we have eight Q2 equals 50 minus four Q1.
+Finally, we have Q2 is equal to 25 over four minus point five Q1.
+Okay, so now we have best response functions for both non-identical firms.
+So, then we solve for their intersection and then we will determine the Cournot equilibrium.
+So, let's see. Okay, let's clear this and then because we have a function for the quantity produced by the first firm in terms of the quantity produced by the second firm.
+So, we will plug its best response function into that and then back out how much quantity the first firm is going to produce.
+So, let's substitute Q2 into the best response function for Q1 and that is going to give us Q1 equals 55 over eight minus point five.
+And then here we plug in the best response function for firm two, which is going to be 50 divided by eight minus point five Q1.
+So, now we just have to do algebraic manipulation. So, that is going to give us Q1 equals 55 over eight minus 25 over eight plus point two five Q1.
+Q1 is equal to 30 divided by eight plus point two five Q1.
+And point seven five Q1 equals 30 over eight. And then that finally gives us, once we simplify that, 30 multiplied by point seven five.
+So, you simplify that, that is going to give you five. Okay, so form one is going to be producing five units.
+Now, what is form two going to be producing? So, we just substitute this into firm two's best response function. So, let's do that.
+So, we plug in five. We have Q2 equals 50 over eight minus point five Q1. This is form one's best response, form two's best response function.
+So, let's put in 50 divided by eight point five into five, which is going to be 50 divided by eight, two point five.
+And that is going to give us 25, if we simplify this, 25 over four minus two point five, which is going to be five over 10, five, two.
+So, finally, that is going to give us 15 over four.
+Okay, so this is what the two forms are going to be producing. Form one is going to be producing five. Form two is going to be producing 15 over four units.
+Okay, so now we have this, our core no equilibrium. But if, let's suppose that we consider another situation.
+But before I move on to that, does anyone have any questions about finding the core no equilibrium with non identical forms?
+Okay, so I'll take that as a no. And so let's, you know, think about this in another way that we have discussed, you know, cartels.
+But what if, so cartels collusion, it's the same thing. So, what if the government outlawed cartelization so it made collusion illegal, but firms are allowed to take over or acquire each other.
+So we know that form one has a lower marginal cost than form two. And if you when you saw their cost functions you saw that it has a cost advantage.
+Clearly, form one has a cost advantage over form two. So now that acquisition is legalized, it might be interested in buying out form two, acquiring its market share, and establishing a monopoly of itself in the market.
+So, we're going to see that if form one were to do this or was considering to do this, what is the highest amount that it would be willing to pay form two.
+So, this is irrespective of whether the acquisition goes through or not. Right now we're just considering what form one is, what its thought process is going to be, how is it going to rationalize it so we're going to see what is the highest amount that form one would be willing to pay in order to acquire form two and establish a monopoly.
+So in order to do that, we have to look at two scenarios. The first one is the current one in their Cornell competition, where they are both competing in the market.
+So, given this situation where form one is producing five units and form two is producing seven and a half. Sorry, form two is producing 15 over four units, then what is going to be the profit of form one in this scenario so let's see so continuing with that, we have
+That the total number of units that are being produced in this market with the Cornell conditions are five, plus
+15 over four, which gives us 35
+over four, so this is the total quantity that is being produced. Now let's see what is the price that is being charged and
+Remember that firms, so in oligopoly and monopoly firms obey the demand curve. So with this quantity we're going to plug that into the demand curve and see the price that is being charged.
+So let's do that and see. So that gives us price is equal to 60 minus four and then Q is 35 over four, which is going to give us
+60 minus 35, which is 25. So this is our market price with the Cornell conditions and then let's see what is going to be the profit for form one. So form one's total revenue is going to be 25 multiplied by five, which is
+125. Okay, now let's see what form one's costs are. So we plug in the amount that form one is producing into its cost. So total costs are going to be 10 plus five into five, which is going to be 35
+Okay, so the profits, profits, we denote by pi. So profits for form one are going to be its revenue minus its cost, which is going to be 125 minus 35 and that is going to give us 90. So those are the profits for form one in the Cornell situation.
+Now let's think, let's, you know, keep this scenario in mind and put it to the side for a second and think about a situation where form two does not exist in the market. So it's not producing anything Q2 is equal to zero and only form one is operating in the market.
+So what are form one's profits going to be in that scenario. So let's see that.
+In our alternative scenario, let's take form one's best response function, which is, it's not responding at all to Q2 because there is no Q2 so we're going to set it equal to zero. So what that is going to look like is that
+it will be
+Let me see. So,
+Yeah, so that's going to be 55 over 8 minus 0.5 into zero. Okay. And so form one will be producing 55 over eight units if form two was not operating so what will form one's profits be so
+The price in the market. We know what that is.
+Our demand function. And so we're going to plug this quantity as capital Q into the demand function, because it is the only quantity that's being supplied. So that is going to be
+So we have the our demand curve 60 minus four Q, and that is going to become 60 minus four
+into 55 over eight. So that is going to give us 65 over two. That is going to be the price in the market. So now let's see what form one, the only form in this scenario, what is their total revenue going to be
+So their total revenue is going to be the quantity that they are selling multiplied by the price that they are getting for it and that gives us their total revenue as
+3575 over 16. Okay, so I'm leaving it in fractions to also encourage you guys to, you know, keep exact fractions because that's the safest way to enter numeric answers.
+You know, because it leaves no room for error. So it's better than rounding off. So this is our total revenue and now let's see what total costs are going to be
+In the situation for form one. So it's producing 55 over eight. Let's plug that into the cost function for the form. So that is going to be
+Okay, so the cost for the form is 10 minus
+10 plus five Q. Okay, so five Q one. So we're going to plug that in. So it's going to be 10 plus five.
+575 over 16 and the total cost is wait. Sorry, I'm getting this wrong. I have to plug in the quantity for that. So it's going to be 55 over eight.
+Okay. And so if we simplify this, which is going to be 80 plus
+Five multiplied by 55 over
+Eight. So once we simplify this, we have to subtract it from our revenue for this and then that is going to give us our profit in this alternative scenario for
+Form one. Now, what we have to do is when I upload my notes, I'll, you know, clarify what the exact calculations are.
+But the idea is that we would then subtract the profit from this scenario from the scenario of the Cornell outcome. So we're going to see that if the form one was operating solely, then if it what is the profit it's earning from that so the excess of being a monopoly, and then we subtract from it, its profit.
+When it was operating in the Cornell equilibrium. So then that difference is the amount that form one would be willing to pay to acquire form two. So it's the difference between the two profits.
+Okay. So that's what it's going to be. And then does anyone have any questions at this point.
+No, okay.
+Then let's do
+Our next our last topic. So it's a subtopic from our competition and oligopoly, but instead of, you know, instead of
+Quantity these forms are competing in prices. So the price competition that is the Batran model, as we studied in the lectures. So in the context of now a non identical forms. How does that pan out. So let's continue with the situation that we have that we have form one and form to form one has a cost advantage.
+That it has a lower marginal cost, then form two dots. So, with in Batran model, the in the price competition, as we know that the forms can, you know, keep undercutting each other in terms of price until they are both at the point which is close to the
+Perfect competition equilibrium that they are like approaching their marginal cost in terms of the price that they can charge. So they're approaching the zero profit point. So that makes sense with identical forms, but what about non identical forms.
+So, within this particular example, we know that form one has a lower marginal cost so it can afford to charge a lower minimum price than form to can. So what's going to happen is that
+It is going to drive form to to almost zero production, because it will be charging a price just above form tools marginal cost, because it can do that.
+So this is our prediction from the baton model for when firms are competing in terms of prices.
+So, let me reiterate what's going to happen. We know that marginal cost for form one is less than marginal cost for form two. So the price that form one, the minimum price that form one can charge, which is, let's call that P one is going to be less than
+The minimum price that form two can charge, then we also know that form two form one can approach a point where its price is just
+A bit higher. So it could be any point, let's call it epsilon. So it's a bit higher than form two's marginal cost and it would still be doing better in monetary terms than form two does. So what's going to happen is that
+This is a very, it need only have a small markup on that and it is going to make form two's quantity approach zero because then they would not be supplying as much
+Since they are operating very close to their marginal costs in terms of the revenues that they can get. So that is all that I have for today. If anyone has any questions, please
+Let me know. Also, I do want to point out that with next week's assignments, your second midterm is also going to be due. So that is something to keep in mind. And yes, if anyone has any questions.
+Questions.
+[ private loudspeaker ]

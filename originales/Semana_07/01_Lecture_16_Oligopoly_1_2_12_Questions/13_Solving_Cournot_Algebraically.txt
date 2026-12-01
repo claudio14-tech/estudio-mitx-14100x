@@ -1,0 +1,87 @@
+
+So let's show this mathematically.
+How this works mathematically.
+
+I'll just do it here.
+
+How does this work mathematically?
+OK, well let's just solve this in steps.
+OK?
+OK, so the first step is we solve
+for American's residual demand as a general function.
+Well American's residual demand is
+339 minus the quantity it flies minus the quantity United
+flies.
+That's the residual demand facing America-- remember,
+step one was solve for residual demand.
+That's the residual demand for American.
+339 minus what they fly minus what United flies.
+So their revenues for American are--
+the revenues for American-- are 339 times q_a
+minus q_a squared minus q_u q_a.
+This is what makes it all fun.
+This first part we've seen before.
+This is the monopoly profit maximization.
+Here's the cool part.
+This interaction term, which is that my profit maximization is
+going to be a function of what you do.
+So solving this, the marginal revenue for American
+is 339 minus 2q_a minus q_u.
+My marginal revenue is a function of what United does.
+I set this equal to marginal cost, to 147, which is marginal
+cost.
+
+And when I solve, I get that q_a star equals 96 minus 1/2 q_u.
+
+Know what that is?
+That's the best response curve I just showed you graphically.
+I just showed you mathematically how
+to get the curves I just showed you graphically.
+OK?
+Which is the best response, is 96 minus 1/2 times q_u.
+And you can see all the points in the curve
+for all that formula.
+That's how we solve for that.
+OK?
+So now we have a best response curve.
+But we're not done because we have still one equation
+and two unknowns, q_a and q_u.
+But we can solve this system by recognizing that United solves
+the same problem American does.
+Now, what's neat about this case, is it's symmetric.
+So we know what that equation is going to look like.
+We know that q star u is going to be 96 minus 1/2 q_a.
+Now you should-- if it's not symmetric,
+you're going to have to solve for that.
+This is not always true, these two equations are the same.
+Generally we'll give you symmetric problems to make life
+easy, but not always.
+OK?
+But you solve for the best response curve United.
+Now we have two equations and two unknowns.
+So we can solve.
+We can solve, and what we'll obtain
+is-- when we solve these two equations and two unknown--
+we'll obtain the q_a star equals q_u star equals what?
+64.
+Just like the graphical exercise showed us.
+So that's the mathematics of how we solve these Cournot models.
+Now, what's the price in the market?
+
+Well, the price we know is determined by the demand curve.
+The demand curve is 339 minus q_a minus q_u.
+So it's 339 minus 128 for the price of $211.
+That's the price.
+So they will set the same price of $211
+and they'll each sell 64,000 flights.
+OK?
+And that's their Cournot equilibrium
+because there's no incentive to change.
+That's the key about these Nash equilibrium concepts.
+There's no incentive to change.
+They're both happy.
+Or, more importantly, they are both profit maximizing, given
+what the other person is doing.
+There's no deviation they could do
+that would be profit maximizing, given the other firm's
+behavior.

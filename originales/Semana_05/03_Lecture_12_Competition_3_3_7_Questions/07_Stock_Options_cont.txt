@@ -1,0 +1,138 @@
+
+But that's not the only problem.
+It doesn't just lead to gambling.
+The other problem is it leads to cheating--
+[WRITING ON CHALKBOARD]
+
+--which is-- you know, I did a legit example.
+But basically the bottom line is,
+if there are stock options there's
+a huge incentive for fraudulent activity, which
+inflates the value of my stock.
+Now the incentive is still there as well if you have stock.
+This isn't really a stock options versus stock problem.
+This is more a general problem with trying
+to fight the agency problem by compensating managers
+in the form of equity.
+A general problem is it's going to lead
+to incentives to cheat with either stock or stock options.
+OK?
+There's-- but it's, in some sense,
+a little bit easier with stock options.
+And a great example is the problem
+that we call backdating stock options.
+[WRITING ON CHALKBOARD]
+
+Let's say you got-- you know, you're a board of directors.
+You're buddies with the manager.
+You want to reward the manager.
+OK?
+But, you know, if you give him stock, people will get upset.
+It'll cost too much.
+You want to give him options.
+But if you give him options, he's
+not going to make that much money.
+What if you could magically give him
+an option where the strike price wasn't
+today's price but an old price that was much lower?
+Then he'd be guaranteed to make money.
+Well, it would be illegal but, you know.
+So what?
+So in fact, the Wall Street Journal did an investigation
+and found-- looked at circumstances where options
+were issued where the strike price happened to be just
+before a major increase in the stock price--
+just happened to be just before a major increase in the stock
+price.
+And it found all those cases-- and it
+found a number of cases-- so for example, it
+found one case of a boss that got six stock options.
+And each one happened to be dated
+right before a major increase in the stock price.
+The Wall Street Journal computed the odds of that being random
+were one in a billion.
+OK?
+That basically this was clearly cheating.
+But probably the best example-- my favorite example
+was Cablevision-- you all remember Cablevision
+from 30 Rock, right?
+Cablevision-- they had a vice chairman.
+And they gave him stock options from 1997 to 2002.
+So they gave him stock options where, basically, the strike
+price was sometime 1997 to 2002, and he
+could sell them in the future.
+The only problem is he died in 1999.
+So actually gave him the stock options to incentivize him
+after he was dead.
+OK?
+So it's pretty hard to incentivize a corpse.
+So the bottom line was, these were not working
+to-- in the way they should.
+And really the best example-- the outright fraud--
+is the Enron case.
+[WRITING ON CHALKBOARD]
+Enron-- sort of, more ancient history to you guys-- but this
+was a small-time energy company that got very, very
+big by essentially cheating.
+What they did is they essentially
+made up subdivisions of their company and sold to themselves
+and made it look like they were selling to others
+and making money.
+So they'd sell to some subdivision.
+The subdivision would sell back.
+It would look like two transactions--
+like they were making a lot of money, where they weren't
+actually making anything.
+It made their stock price very high.
+And then, once it got high, the executives who
+cooked this up left, took all their money,
+and then the thing collapsed.
+OK?
+And basically what you have is, as long
+as executives can get out before the thing collapses,
+they can make a lot of money.
+Now in practice, we should be able to go after them.
+And with the Enron guys we actually put one of them
+in jail.
+But in practice, we don't do that that much.
+So there's all this sort of gambling
+that can arise from this-- from trying
+to give these incentives.
+OK?
+The other kind of gambling that led
+to the most recent recession was the problem
+of sub-prime mortgages.
+[WRITING ON CHALKBOARD]
+
+OK?
+So basically what happened was bank executives
+got compensated based on how many mortgages they
+were issuing.
+So in the mid-- in the early 2000s
+to mid 2000s what happened was house prices
+were rising fairly steadily.
+And bank executives said, look, we
+can issue mortgages to people who can't really
+afford the house.
+But they'll pay off the mortgage from the increase
+in house value.
+OK?
+So essentially we'll say, look, you're someone who
+can't afford a $100,000 house.
+But we know that your house can be
+worth $150,000 in five years.
+So you take the extra $50,000 and pay off what you owe.
+So as long as your house price keeps going up in value,
+we can essentially keep making money.
+And that worked until the housing market collapsed.
+And then all these people who had mortgages
+they couldn't afford-- who were banking on house prices going
+up-- suddenly had to go bankrupt and foreclose on their homes.
+And those millions and millions of foreclosures--
+all because greedy bank executives
+had essentially given out loans they shouldn't
+have to try to make their portfolio look good
+and try to increase their compensation.
+OK?
+So are there questions about, sort of,
+how this works and the problem that arises?

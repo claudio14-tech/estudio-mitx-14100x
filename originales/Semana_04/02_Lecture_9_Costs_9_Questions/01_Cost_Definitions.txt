@@ -1,0 +1,133 @@
+OK.
+So, today, we're going to continue
+with the next section of the course, which
+is on producer theory.
+We talked about consumer theory.
+That's what the test was on.
+I hope you all enjoyed that.
+And now we're moving on to producer theory.
+We talked last time about production functions
+and the notion of the firm as a black box
+where labor and capital go in and output comes out.
+Now we're going to turn that by talking about costs,
+talking about how we turn the producer
+theory into actual firm costs.
+So we're going to start, unfortunately,
+with a whole set of just basic definitions,
+that you're just going to have to memorize,
+that we're going to use as we think through costs.
+Now, in the short run, we talked about firms
+having two types of inputs-- variable and fixed inputs.
+Variable was labor, fixed was capital.
+Likewise, in the short run, firms
+are going to have fixed costs, which
+are the costs of the fixed input,
+and variable costs, which are the cost of the variable input.
+So fixed costs over the costs of the inputs
+that can't be varied in the short run, like labor.
+Variable costs will be the cost of the inputs that
+can be varied in the short run.
+I'm sorry, that can't, like capital.
+Variable costs will be the costs of inputs
+that can be varied in the short run, like labor.
+And then total costs are going to be fixed
+costs plus variable costs.
+OK.
+So the total cost the firm is going to face
+is going to be their fixed costs, the cost of goods
+that can't vary in the short run, plus their variable costs.
+The key concept we're going to focus on-- because, remember,
+in this course, we always think about marginal concepts,
+the decision over the next unit is marginal cost,
+which is simply the derivative or the discrete change
+in total costs as quantity changes.
+So marginal cost is a key concept,
+which is just how costs change as quantity changes.
+Now, in the short run, how do fixed costs
+change as quantity changes?
+As the firm produces more or less goods,
+how do fixed costs change?
+Eleanor, I see you've got the answer.
+Raise your hand and tell me.
+It doesn't change!
+Because?
+They're fixed.
+So it doesn't matter if I produce more or less
+of the good, it doesn't change.
+So marginal costs, in the short run, short run marginal costs,
+we can rewrite as just the change in variable costs
+over the change in quantity.
+OK.
+Because in the short run, the only thing to change
+is variable costs.
+And then, finally, average costs are just what it sounds like.
+Average costs are just total costs over quantity.
+Remember, of course, keeping track
+between average and marginal.
+Average is the average.
+Marginal is the next unit.
+So we can see this in figure 9.1.
+Here's the cost curve for a cost function, which
+has a fixed cost of 10 and a variable cost of 0.75 q
+squared.
+So we see this in figure 9.1.
+You've got a cost function with a fixed cost of 10
+and a variable cost a 0.75 q squared.
+We can see the marginal cost is just the derivative of this
+function with respect to quantity, which is 1.5q.
+So marginal cost itself is a function
+of how much you produce.
+It's not a constant number.
+It's a function, in this case, of how much you produce.
+The average total cost, the average cost,
+is simply the cost divided by the quantity, which
+is 10 over q plus 0.75 times q.
+Which is at first declining and then rising.
+And why is that?
+That's because the average total cost is the sum of two parts.
+The average fixed cost, which is 10 over q,
+plus the average variable cost, which is 0.75q.
+So, basically, what's happening is your average fixed costs
+are everywhere declining.
+Because you pay the fixed costs no matter what, they're fixed.
+So every unit you produce, the average fixed costs
+are declining.
+Average variable costs are just a constant function
+of quantity.
+You add them up and you get that average total costs first
+decline, then increase.
+The notion is that, for the first couple units,
+the average cost of producing are falling is your covering
+your fixed costs.
+But once you've produced enough, those marginal costs
+start to get large, those variable costs
+start to get large, and average costs rise.
+So the key point to focus on is to note
+that average costs are at a minimum where
+they cross marginal costs.
+The average cost curve is minimized at the point
+where it crosses marginal cost.
+And this is intuitive, if you think about it.
+When average costs are falling, they
+must be below the marginal costs.
+When average costs are rising, they
+must be above the marginal cost.
+Right?
+So, basically, if you think about it,
+if the average cost is greater than the marginal cost,
+then you can always drive average cost down
+by producing more.
+So at points to the left of that intersection.
+Since the marginal cost is below the average cost,
+you can drive average costs down by producing more and more.
+But at points to the right of the intersection.
+Since the marginal cost is above the average cost,
+the more you produce, the more average costs
+are going to go up.
+So, basically, that minimum is going
+to be where the average cost-- the minimum average cost is
+going to be hit, B, where it hits the marginal cost.
+And that's our set of definitions
+that we're going to work with as we discuss firm profit
+maximization.
+Any questions about those definitions?

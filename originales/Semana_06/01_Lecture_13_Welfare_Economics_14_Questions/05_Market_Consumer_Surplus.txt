@@ -1,0 +1,214 @@
+
+Now, we don't really care that much about
+individual consumer surplus for this course.
+We are going to care much more about market consumer surplus.
+But the reason I went through individual consumer surplus
+is it's basically parallel.
+It's the same idea at the market level.
+So let's think about my lectures.
+Let's think about demand for my lectures.
+Let's think about that as a market.
+So let's go to figure 13-2 and think about the demand
+for my lectures.
+Let's say that the first person in the room, that guy that
+shows up at five to 11:00, they recognize
+the genius of my lectures.
+And they would be willing to pay a huge amount
+to hear me lecture.
+The second person, a little bit less, the third person a bit
+less, and by the time we get to the 100th person in the room,
+they're pissed off they can't get a seat.
+They're only willing to pay $100 to hear me lecture.
+Now, let's say that I charged $100 to hear me lecture.
+What that would say is that the 100th person
+would be indifferent between coming in the room
+and going out of the room.
+They flip a coin, right?
+They're indifferent.
+It's worth 100.
+I charge 100.
+They're literally indifferent.
+But the first 99 people all make surplus.
+That first person, they're willing to pay
+a much higher amount.
+But they only have to pay 100 so they're delighted.
+And indeed everyone to the left of person 100
+is happy to be here at a price of 100.
+So that is basically the same idea at the individual level.
+Now it's the market.
+It's easier to see at the market, I think,
+once you think of people.
+Rather than think about the fifth song,
+think about people having different willingness to pay,
+and that basically the market equilibrium is
+determined by the marginal person's willingness to pay.
+As long as the marginal person in the market
+isn't the first person in the market, that means
+there are other people who are deriving surplus.
+Questions about that?
+Now, let's think about two applications.
+First application, what happens if the price changes?
+So suppose you show up on Wednesday
+and I've raised my price to $110 a lecture.
+What happens?
+Let's go to figure 13-3.
+
+So now I've raised my price to $110 a lecture.
+Well, now the 100th person is not
+interested in coming any more.
+They said, look, it was worth $100 to me.
+You're charging a 110, I'm going home and going back to sleep.
+Same with the 99th person, 98th person,
+all the way to person 90.
+Person 90, it was worth 110 to them.
+They're now indifferent, so they flip the coin
+to decide whether to come in or not.
+The first person still makes a surplus.
+So what's happened to consumer surplus?
+Consumer surplus has shrunk for two reasons.
+Two reasons consumer surplus has shrunk.
+First of all, persons 90 to 100, who used to make some surplus,
+are no longer engaged in the transaction.
+So person 90 to 100 have lost surplus
+because they're not engaged in a transaction that
+made them surplus before.
+90 to 99 are no longer engaged in a transaction
+that made them surplus before.
+That is the triangle.
+The triangle is the lost surplus from people
+withdrawing from the market.
+And that's only a triangle because they were working
+along that demand curve.
+But there's also a loss rectangle.
+Can someone raise their hand and tell me what's
+the loss rectangle represent?
+What's the loss rectangle represent?
+
+Come on, guys.
+Yeah.
+The people that are willing to come
+are making $10 less surplus.
+Exactly.
+That first person is still glad to be here.
+But they're $10 less happy to be here.
+I'm sorry.
+That's the wrong way.
+They're not $10 less happy.
+They're willingness to pay hasn't change.
+They're getting $10 less surplus from being here.
+They're willingness to pay is the same,
+but literally, that you just took a transaction that
+made them incredibly happy, made them slightly less happy.
+They still do it, but they're somewhat less happy.
+We see this all the time.
+You go in for your coffee or whatever, and you're hungover
+and you'll pay anything for that coffee.
+And if it's $4, you're sadder than when it's $3.
+But you're still buying it.
+So basically, that's the other source.
+So there's two sources of lost consumer
+surplus when the price goes up.
+One is people leave the market who were in the market.
+That's the triangle.
+Now, once again, they're not leaving the market
+under false pretenses.
+There's no government interventions,
+no distortion causing them to leave the market.
+It's a pure market transaction they've left.
+But they are sadder than they would have been being
+in the market at a lower price.
+Second of all, the people who stay in the market
+have seen lower surplus.
+Questions about that?
+Now, don't flip the page.
+I want someone to tell me, without flipping the page,
+besides price, what is the key underlying parameter that's
+going to determine the size of consumer surplus?
+Yeah?
+Price demand elasticity?
+The elasticity of demand with respect
+to price, exactly, because that's
+going to determine the slope of this curve.
+And the slope of that curve is determining
+the size of consumer surplus.
+Now you can flip the page.
+So now let's show consumer surplus.
+What happens if price demand gets more inelastic?
+So what that means is that people
+are less price-sensitive about seeing my lecture.
+What happens is the consumer surplus shifts.
+The demand curve steepens, as demand gets less elastic.
+And the consumer surplus grows from the dark shaded area
+to the dark shaded area plus that lighted area
+as well, that lighter crosshatch, dotted area
+as well.
+Consumer surplus is larger.
+Indeed for a good with perfectly inelastic demand,
+someone raise their hand and tell me,
+what is consumer surplus?
+If you had a good with perfectly inelastic demand,
+such a thing does not exist, but imagine
+you did, what would consumer surplus be and why?
+Yeah?
+Infinite.
+Infinite, why?
+The demand curve's vertical so the space to the left of it
+is infinite.
+That's a good MIT answer.
+But do we have an intuitive answer for why?
+Why do you think?
+Take a guess.
+So let's take insulin.
+Why do you think the consumer surplus
+is infinite for insulin?
+Yeah?
+Because you're willing to pay however much.
+You'll pay anything for it.
+You're going to die if you don't get it.
+So there's no limit.
+So what that means is you don't care about the price.
+Inelastic means you don't care about the price.
+If they don't care about the price,
+that's because you'll pay anything.
+Therefore consumer surplus is infinite.
+Now once again, it's never infinite
+because you go bankrupt at some point.
+But if it's perfectly-- if Bill Gates was a diabetic,
+he'd have a $70 billion consumer surplus.
+It's infinite for our purposes.
+Basically the point is that the price shifting up and down
+doesn't matter if you're willing to pay anything for the good.
+Likewise, if consumer demand was perfectly elastic,
+what will consumer surplus be and why?
+Perfectly elastic-- think about demand for a fast food
+burger or something.
+Yeah?
+Speak up so everyone can hear you.
+It'll be zero because people are indifferent to that price,
+and then any other price they're not in the market.
+So what happened to the surplus?
+Why is there no surplus?
+Because they're indifferent.
+If I'm indifferent between good A and good B,
+totally indifferent, I can't be getting surplus from good A.
+Otherwise I wouldn't be indifferent, right?
+If I'm indifferent, I must be getting no surplus from good A
+relative to good B.
+So basically, if demand is perfectly elastic,
+that means there are perfect substitutes.
+With a perfect substitute, you can't get surplus.
+
+So basically, the elasticity of demand
+is going to be the key determinant of the extent
+of consumer surplus.
+Inelastic-- more surplus.
+Elastic-- less surplus.
+Any questions about that?
+So the bottom line is that surplus is inversely
+related-- is there some mathematical symbol
+for inversely related to?
+I don't know what it is.
+Whatever, we'll make it up-- to elasticity of demand.
+
+Surplus is inversely related to elasticity of demand.
+As the elasticity of demand goes up, the surplus is going down.

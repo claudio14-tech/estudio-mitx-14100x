@@ -1,0 +1,95 @@
+
+Now what this means is that monopolists have what
+we call market power.
+And market power is what you guys want.
+You producers, that's what you want.
+You want market power.
+Market power is the ability to charge
+a price above marginal cost.
+Charging a price above marginal cost is market power.
+So what we can do, let's return to the condition
+for profit maximization, which was at marginal revenue, which
+equals price times 1 plus 1 over the elasticity of demand
+equals marginal cost.
+That's our profit maximization condition.
+Marginal revenue, you'll use price times
+one plus one of elastic demand equals marginal cost.
+We can rewrite this as marginal cost over price equals 1 plus 1
+over the elasticity of demand.
+
+Now let's define the markup.
+Let's define the markup as price minus marginal cost over price.
+We're going to define the markup as basically
+how much more you're charging than your marginal cost.
+How much more are you charging for this unit
+than your marginal cost, in percentage terms?
+That's your markup.
+So we can say that for this firm the markup equals minus 1
+over the elasticity of demand, if you solve that out.
+Markup equals minus 1 over the elasticity of demand.
+So monopoly firm has a markup of minus 1
+over the elasticity demand.
+What does that mean?
+What that means is the more elastic
+is the demand for the monopolist product,
+the less he can raise his price above marginal cost.
+Indeed, what happens if a monopolist sells
+in a perfectly elastic market?
+So say you are the monopolist in a perfectly elastic market.
+So let's say the market was the market for Eiffel
+towers in France, OK?
+And there's-- and the market for Eiffel Tower's that are made
+of copper.
+And there's Eiffel Tower's made of tin next to you.
+So people are perfectly indifferent in copper and tin.
+What would happen?
+What would happen to the monopolist?
+Zero profits.
+Zero profits.
+Because elasticity demand would be negative infinity.
+So it's always zero profits for every competition
+because the firm demand is always perfectly elastic,
+but market demand can also be perfectly elastic.
+Market demand can also be perfectly elastic,
+and in that case a monopolist would make zero profits.
+So what this says--
+what this gives us is the answer to a question that always
+boggled me a bit when I was in economics,
+which is why don't monopolist just
+charge whatever the hell they want?
+Right?
+You're a monopolist.
+You own the market.
+Why be constrained by any of these rules?
+Just charge infinity.
+And the answer is you're still constrained
+by the fact people have other markets they can go to.
+So monopolist in the insulin market,
+that person can charge infinity.
+A monopolist in the insulin market will charge infinity.
+But a monopolist in a market where
+there's some elasticity of demand
+is constrained, not by competition within that market,
+but by substitution across goods.
+The fact that I can leave that monopolist good
+and go to another good is all that's
+constraining the monopolist.
+If I couldn't leave his good and go to another good then
+the monopolist could just charge me until I'm broke.
+So the key intuition is that basically the thing
+constraining monopolists is the market elasticity of demand,
+how substitutable their good is for other goods.
+Question about that.
+Yeah?
+So it's more a question of scope,
+sort of, for what you're including in the market?
+Yeah, I mean, that's right.
+That's right.
+So, I mean, if you can define--
+it's a question of scope and sort of people's [INAUDIBLE]
+for scope.
+So if you could define a market narrowly enough
+so people would have to have it, then you
+could charge a much bigger profit.
+OK?
+Other questions?

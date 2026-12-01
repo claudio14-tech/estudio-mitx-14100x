@@ -1,0 +1,134 @@
+
+Now let's ask how does this affect labor supply.
+Let's look at three different individuals.
+Let's start with individual A.
+Individual A took more than 1,500 hours of leisure before.
+What do they do?
+Well, that's unambiguous.
+They maximize their utility at a point like D. Both the income
+and substitution effect are working the same way.
+The substitution effect is saying, look,
+for every hour I work, I take home nothing.
+It's 100% tax rate.
+So I'm going to substitute away from work towards leisure.
+The income effect is saying now I'm richer.
+The government is giving me $10,000 no matter what.
+So they work together.
+And unambiguous, they're better off just quitting.
+They increase both their consumption and their leisure
+by quitting and moving to point D. So person A quits and moves
+to point D.
+What about person B?
+Now, person B was taking less than 1,500 hours of leisure
+before.
+But note, their indifference curve
+slices through this new flat segment on a budget constraint.
+Because it slices through, that means
+that point D is on a higher indifference
+curve for them then is point B.
+Because indifference curves can't
+cross since indifference curve through D
+doesn't go through the flat segment.
+But the indifference curve through point B
+does go through the flat segment.
+By definition, we know they're happier at point D
+than point B.
+Once again, if you look at these indifference curves,
+since a difference curve through B goes through the flat
+segment, the one through D doesn't.
+We know by definition, they must be happier at point D.
+So person B actually quits their job.
+That is, they lower their consumption.
+So person B's choosing lower consumption.
+Why?
+Why is person B willing to quit their job
+and lower their consumption and move to point B?
+Why are they willing to do that?
+
+Why are they willing to do that?
+Why are they willing to give up consumption?
+Their consumption was like 11,000 before.
+They're falling to 10,000.
+Why?
+
+Yeah.
+[INAUDIBLE]
+Yeah, they're getting so much more leisure time,
+it's worth it.
+Utility is a function of consumption and leisure.
+They're getting so much more leisure time,
+they're happy to give up some consumption.
+So a welfare programs like this doesn't just
+take guys who weren't working much
+and cause them not to work.
+It even takes some guys who work a little bit
+and cause them not to work.
+So, big reductions in labor supply
+from the welfare program.
+Now let's look at the tax.
+Let's look at person B. Person B now faces a tax rate of 20%.
+That is their after tax wage is falling.
+Here, we have the standard labor supply analysis
+we did before, OK, which is there's a trade off.
+There is income and substitution effect.
+So on the one hand, the price of leisure has fallen.
+The price of leisure has fallen because the price of leisure
+used to be $20 an hour.
+Now, it's $16 an hour.
+On the other hand-- so the price of leisure
+has fallen so they want more leisure.
+On the other hand, they're poor, which
+cause them to want less of everything, including
+less leisure.
+So there's substitution income effects.
+We typically assume substitution effects dominate.
+The evidence we talked about suggest probably
+there's a relatively small effect here--
+some substitution effect-- some, but probably relatively small.
+In any case, what you see is overall,
+look at what has happened to the amount of labor delivered
+in society.
+It's fallen a lot.
+Person A's working a lot less.
+Person B's working a lot less.
+Person C's working somewhat less.
+They're taking more leisure.
+What does that mean?
+That means there's less goods and services being produced.
+The total pie has shrunk.
+And that is the leakage.
+In other words, if we go to the final figure, figure 22.9,
+this shows now what this implies to the labor market.
+Remember, figure 22.8 is where labor supply curves come from.
+It shows how changes in the wage affect my desire to work.
+What you see here is now I'm less-- society has
+less people willing to work.
+That shifts in the supply curve, creating a dead weight loss.
+We started with L1 workers earning a wage W1.
+Now, people are less interested in working.
+Rich people are less interested in working
+because they get taxed.
+Poor people are less interested in working
+because they can quit and get just as much money.
+So the supply of labor is shifted in from S1 to S2.
+The amount of labor has fallen and we've
+created a dead weight loss.
+What is dead weight loss?
+Shrinking the pie.
+Dead weight loss is wasted resources.
+Thus, we have the equity efficiency trade-off.
+Setting up this transfer program has created this dead weight
+loss.
+Was it a good idea?
+That depends on the social welfare function.
+It depends on whether having a smaller pie
+is worth having more in the hands of poor people.
+And what you do in section on Friday
+is worth through a mathematical example
+of taking a social welfare function of each of these forms
+and analyzing a transfer like this.
+So let's stop there.
+We're going to come back on Wednesday
+and talk about what we do in practice
+and how it affects the distribution of income
+in the US.

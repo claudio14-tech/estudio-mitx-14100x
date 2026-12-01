@@ -1,0 +1,135 @@
+
+Imagine, now, the interest rate has gone up from 10% to 20%.
+What does that do to my opportunity set?
+That means now my choice is 80,000 in period one
+or 96,000 in period two.
+My opportunity set has expanded.
+It's pivoted upwards.
+Now it doesn't change-- if I could decide between everything
+this period, it doesn't matter.
+But any dollars I divert to next period are now worth $0.20 per
+dollar diverted not just $0.10.
+So now the budget constraints shifted
+outwards and my opportunity set has expanded.
+What effect does that have on my savings?
+Well, there's income and substitution effects
+of a price change.
+You remember those from the first test--
+income and substitution effects from the first part
+of the course.
+The substitution effect is the price of first period
+consumption has gone up.
+Why is the price of first period consumption gone up?
+Because by buying something today, I'm
+missing an opportunity of getting 20% more of that thing
+tomorrow.
+So the price first period consumption is going up.
+That substitution effect, remember,
+we draw by drawing a parallel budget constraint
+to the new budget constraint tangent
+to the original indifference curve.
+So the substitution effect moves us
+from A over to the tangency of the original difference
+curve with a new budget constraint.
+But then I have an income effect,
+and the income effect goes the other way.
+Why?
+Why does the income effect go the other way?
+Why does the income effect make me want to consume more today?
+Anyone tell me?
+Why does the income effect make me
+want to consume more today-- assuming consumption today is
+a normal good.
+Why do I want to consume more-- why is the income effect that I
+want to consume more today when the interest rate goes up?
+Because naturally with the interest rate,
+I'm going to save more.
+But why, in fact, might that intuition be wrong?
+Why is the income effect going to lead
+you to consume more today?
+Because you're effectively richer.
+Perfectly put-- you're effectively richer.
+You're effectively richer because every dollar--
+as long as you're saving something,
+every dollar you save has just made you richer.
+You're effectively richer.
+And if you're effectively richer,
+you're going to buy more of everything--
+and that includes first period consumption.
+Hard intuitions, let's go through it again.
+When the interest rate goes up, any savings you're doing
+is now worth more.
+That means in a lifetime sense, you
+are now richer because that savings you did is worth more.
+When you're richer, you buy more of everything.
+And one of the things you buy more of
+is first period consumption.
+So the income effect, the interest rate going up,
+is first period consumption actually rises, offsetting
+the substitution effect.
+Now I find this one of the harder concepts to understand.
+So once again, like with labor supply,
+let's think about this in a particular extreme example,
+which is target savings.
+Think of a simple example.
+Now if I said to you, hey, the interest rate goes up,
+what do you do?
+You'd say, well, you save more because your intuition is
+substitution effect dominates.
+But maybe not-- imagine you were saving to buy something.
+When you were kids you saved to buy something.
+You didn't just save for the vague notion of saving,
+unless you were super future-oriented.
+When you were a kid you, like, had something
+you wanted, and you saved to buy it.
+Let's say you're a kid saving to buy something,
+and the interest rate is 10%.
+And suddenly it goes up to 20%.
+Do you save more or do you save less?
+You save less, because to buy the thing you now
+need to save less.
+So let's say you wanted to buy something
+that costs $12 next year.
+Well, before you had to save $11 or $10.90.
+Now you only have to save $10 to get to the same goal.
+So actually, you save less.
+If you have a savings target, then a rise in interest rate
+makes you save less, not more.
+That's the income effect dominating.
+So you've got to get that intuition-- it's just
+like going back to the labor supply intuition.
+Why an income effect actually offsets a substitution effect--
+and if you're a target saver, could actually fully offset it.
+So they actually save less when the interest rate goes up.
+So if we go back to figure 20-1--
+we have assumed, implicitly, in this figure that substitution
+effects dominate.
+We have assumed that higher interest rates call forth
+more savings.
+That's the typical assumption we'll make,
+but it's not necessarily true.
+Indeed, in fact, there exists no great empirical evidence
+to prove that this capital supply curve is upward sloping.
+Turns out to be an incredibly weak area
+of empirical economics.
+It's a hard area and a weak area.
+And it turns out to be true that we don't
+know the shape of this curve.
+We know the shape the labor supply
+curve-- we talked about that before--
+that it's pretty vertical.
+It's pretty vertical, maybe upward sloping for women,
+pretty vertical for men.
+The savings supply curve-- we don't actually really know
+very well what the shape is.
+Nonetheless, we're going to assume
+substitution effects dominate for the rest the course.
+But you need to understand that's not necessarily true.
+And target savings is not a terrible model.
+It's not terrible model-- a lot of reason people
+save is to hit a goal.
+So it's not a terrible model.
+Think, in that case, if people saved to hit a goal then
+the savings supply curve would be downward sloping
+not upward sloping.
+OK, questions about that?

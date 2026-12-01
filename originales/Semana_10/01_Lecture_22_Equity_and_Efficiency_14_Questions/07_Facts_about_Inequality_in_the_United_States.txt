@@ -1,0 +1,154 @@
+
+So now armed with that sort of basic framework,
+let's think about what we know about inequality in the US.
+
+Inequality in the US.
+OK.
+So let's present some basic facts.
+Let's start with figure-- with this basic table, Figure 22-2,
+which is actually not a figure but a table.
+All this stuff is from my public finance textbook--
+at least the latest, most updated numbers.
+This table-- just ignore the last row for a second.
+The first five rows of this table show
+the share of resources held by each fifth of the population,
+each what we call a quintile.
+In other words, this says that in 1967,
+the poorest 20% of people receive 4% of the income.
+The richest 20% of people receive 43.8% of the income.
+In other words, if society was totally equal,
+these numbers would all be 20, right, in the last row.
+Numbers would all be 20.
+Because if 20% of people controlled 20% of the money.
+There's never been a society in world,
+in history, where that's been true.
+OK?
+The sizes are always unequal.
+The question is just how unequal.
+Well, what we see here in the US is
+we were pretty unequal in 1967.
+We then got a bit more equal over until about 1980.
+And then since 1980, we've become much less equal
+as a society.
+Indeed, if you look at 2013, the poor
+now control 3% of the resources in society
+and the richest 20% patrol 51%.
+That is when in 1967, the highest 20% had about 10 times
+that the poorest 20% had.
+Now it's about 16, 15 times what the poorest 20% had.
+So inequality has grown.
+However you feel about-- I haven't talked yet
+about what the right-- we don't know what the right numbers are
+here.
+That's going to be a function of all this stuff.
+But however you feel about it, it's become more unequal.
+And indeed, this stable sort of understates the inequality.
+If you look at the next figure, this
+shows what happened to the top 1% of the income distribution--
+so the very richest people in society.
+You see that basically what happened
+was the top 1% controlled about 20% of the nation's wealth
+at the turn of the century.
+That then peaks right before the Great Depression,
+and then slowly fell until by the mid-1970s it's about 10%.
+And it's grown rapidly since until now the top 1% actually
+controls more than they controlled before the Great
+Depression.
+The top 1% of society has more than about 20% of the income.
+And it's even more unequal that that.
+The top 0.1% of society has more than 10% of income.
+So basically, we've become highly--
+after sort of becoming a more equal society by the mid '70s,
+we've become much more unequal society.
+This has gotten worse.
+If This has gotten particularly bad recently.
+Indeed, if you look at all the income that's
+increased since the end of the recession-- so
+since the end of the Great Recession,
+there's been a big increase in income.
+We've been growing.
+More than 100% of that has gone to the top 10% of Americans.
+That is, since the Great Recession,
+the bottom 90% of America has seen their income fall.
+The top 10%, their income rise so much
+that the entirety has risen, but it really
+hasn't benefited the bottom 90%.
+So it's become a much more unequal society.
+How does that compare to the rest of the world?
+Well, let's look at figure 22-4.
+The data is a bit out of-- these aren't all for the same year,
+but the facts are pretty clear, which
+is that the United States has the-- this
+is the list for all the countries in the organization
+of economically cooperating developing nations.
+I always forget what ECD stands for.
+But it's basically developed nations--
+the first world if you will-- the first
+and part of the second world.
+What you see is that in the US, the share of the bottom 10%
+is about half of what it is on average
+across these other countries.
+And the share of the top 10% is about 25% more-- about 20% more
+than it is in these other countries.
+Indeed, if you look down this list,
+the US is the most unequal country on this list except
+for Mexico.
+
+And Mexico, indeed, actually gives more to its poorest
+than the US does.
+They just give more to the richest than we do.
+So the bottom line is the US is very unequal.
+Once again, we can't say if we're right or wrong.
+Maybe the rest the world has it wrong.
+They're not unequal enough.
+Now, you might say, what do you mean not unequal enough?
+And that's what we'll get to when we get to the leakage.
+The hint is we're going to say that redistribution
+causes inefficiency.
+Maybe these other countries are redistributing too much
+and their economies could be bigger
+if they redistributed less.
+We can't say.
+All we can say is that we're the most unequal nation
+in the developed world, except for Mexico,
+and that's getting much worse over time.
+Now that's all very sobering.
+I think probably the most sobering way to look at it
+is to think about what happened with the Freddie Gray riots
+in Baltimore.
+You guys may remember the Freddie Gray riots
+about a year ago.
+This guy named Freddie Gray was killed in police custody.
+There were huge riots through Baltimore
+and it really highlighted the inequality
+of the Baltimore area, which is shown in figure 22-5.
+This map shows life expectancies within the city of Baltimore.
+So it highlights two areas-- Sandtown Winchester,
+which is where Freddie Gray was from,
+and Roland Park, a part of Baltimore three miles away.
+That's three miles.
+And what you see is in Roland Park-- you don't see this
+in the graph-- in Roland Park, the average income
+was $107,000.
+It's not shown in the graph.
+In Sandtown it was $24,000.
+So average income is about five times higher.
+What this graph shows the reflection life expectancy.
+Because we always know about income inequality.
+This makes it stark.
+In Roland Park, the average life expectancy
+is 84 years, which is well above the US average.
+Three miles away-- three miles, in Sandtown Winchester,
+the average life expectancy is 67 years,
+which is below North Korea, and where
+the US was on average in 1947.
+That is, in some senses, this area of Baltimore
+has seen no improvement in more than 60 years-- in almost
+70 years, whereas This richest area is
+living above-- three miles away, is living above the US average.
+To me, this is unbelievably striking.
+I knew there's inequality across cities.
+I knew that some parts were richer than other parts.
+To see this difference over three miles to me
+is unbelievably striking, highlighting the inequality
+we see in our country.

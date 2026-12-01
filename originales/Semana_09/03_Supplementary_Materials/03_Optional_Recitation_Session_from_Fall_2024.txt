@@ -1,0 +1,187 @@
+All right. Aisha, take it away. Thank you, Davis. So welcome everyone to our ninth recitation for this course this semester. And today we will be discussing topics relevant to capital markets.
+And so this is the material that is related to week nine's syllabus. So let's begin.
+Our first topic for today is about future value and the future value of any investment or an asset that one is holding and the value that it takes on in the future is its future value.
+So the formula for future value is given as FV equals P, where P is the principal amount of the investment or asset in monetary terms, and 1 plus R, where R is the interest rate, and T, which is the number of time periods.
+The interest rate is raised to the power T, 1 plus the interest rate. So future value is an indication also of the interest that this asset or investment is going to accrue in the future.
+So let's do some applied examples and then see what are the variations to the future value given the time periods that we're dealing with and what kind of interest is accruing over time.
+So first, in our applied example, suppose Max has a choice between two payment streams, and the first one, payment stream one, he receives $200 one year from now and a further $200 two years from now.
+And then the second payment stream that is available to Max is to receive $150 one year from now and a further $300 two years from now.
+Now, we have to compare these two strings with each other. So let's give ourselves an interest rate to work with.
+First, let's consider if our interest rate is equal to 5%.
+So because this is 5%, we when we use it in our calculations, we are going to use it as 0.005, 0.05.
+Okay. And so let's plug this in. Let's look at stream one. So that is going to give us 200 because remember in the first stream, he's going to receive 200 one year from now.
+That is going to be 200. The principal, which is one plus 0.05 raised to the power one, then two years from now, he's going to receive a further 200.
+That is going to be 201 plus 0.05 raised to the power two.
+And so this is going to become 200 plus 1.05 plus 201.05 raised to the power two.
+And if we simplify this, we're going to have 210 and 441 over two, which is 861 over two.
+And because this is a non repeating decimal with finite decimal places. So let's express this in decimal terms that is going to be 430.5.
+So from stream one, we have this value 430.5.
+Let's do it for the second stream.
+And that is going to be in a similar fashion 150 a year from now.
+That is 1.05 plus 302 years from now. That's going to be 1.05 raised to the power two.
+If you simplify this, we get 315 over two plus 1323 over four.
+1953 over four and that in decimal terms because this also has finite decimal places. So this is 488.25.
+Now compared to the first stream, which was 430.5. This one in future value is more lucrative.
+Let's also consider another example where the interest rate is 15%.
+So we're going to incorporate that into our calculations as 0.15. So that becomes, for stream one, we have 200 plus 1.015 plus 200.
+Which is, sorry, 200 plus 0.15 raised to the power 2. This becomes 200 plus 1.15 plus 201.15 raised to the power 2.
+And this gives us 230 plus 529 over 2. 989 over 2. Again, this has finite decimal places. So we get 494.5.
+Okay, then on the other hand for our second screen, we have 150 plus 1.15 plus 301.15 raised to the power 2.
+And that is going to simplify to 345 over two plus 1527 over four.
+Which finally gives us 227 over four. And then the non-repeating decimal of that is 569.25. So again, we see that stream two is still more lucrative.
+Now, let's discuss a variation of future value, which is when we have compounding interest.
+Compounding is different from interest that is accrued only on the principal, as in the example that we just saw. Because in that, you earn interest when it is being compounded.
+So you earn interest on the principal as well as the interest that has been accumulated up to that point. So it is because the amount of the investment is being reinvested.
+So you like interest on interest. So once you have compounding in a situation where your asset is gaining future value, then your formula for calculating future value also varies.
+Let's say that our investment is compounded by M. That means that it is compounded M times over one time period.
+So in one that comprises T in one of those time periods, your interest is going to compound M times.
+So, we have M and then how do we incorporate that into our future formula, which is going to be future value equals the principal plus one, plus interest rate over number of compounding periods M raised to the power M into T.
+So this is how we incorporate M into the compounding.
+And so let's continue with a variation of the same example that we were working with, which were Max's income streams.
+So let's think of the second payment stream that we were working with that he receives $150 at the end of the first period. And he receives $300 at the end of the second period.
+So, let's say that we get the interest rate of $150 at the end of the first period. So let's say that it is M equals four years from now.
+And let's say that interest rate is again, 15%.
+So let's work with this.
+So, we are going to have the future value of the payment stream as being 150 into one plus .1544 raised to the power four into one, which is going to be four since T is one plus 300.
+So, we have 101 plus .15 over four, which is going to be raised to the power four multiplied by two.
+And that is going to be eight.
+So, we are going to have one plus .15 over three raised to the power eight. And then we are going to have 150 over 83 divided by 80 raised to the power four plus 300.
+83 divided by 80 raised to the power eight.
+Simplify this, then your indecimal form, you are going to have this as an approximation. So, this is up to six decimal places rounded off that is going to be 576.538798.
+So, when we do quarterly compounding, it is an example of discrete compounding.
+So, when you have a compounding which manifests as, you know, it could be quarterly, annually, biannually, bi-weekly, because it is a discrete number of times. It is not too large. So, then you're going to use this formula, which is for discrete compounding.
+Now, on the other hand, if you have compounding that occurs a very large number of times, like maybe every minute or every second, then you have a situation where your M is actually approaching infinity, because it is large.
+It is quite large. In those situations, this is discrete. So, in those situations, you will use continuous compounding.
+And for continuous compounding, our formula is going to be the future value is equal to principal into E, which is the base of the natural logarithm. We're going to talk about this more in a bit.
+So, E is the base of the natural logarithm. You don't need to know more about it than that, except that E, the value that it takes on, is approximately
+equal to 2.782818. So, you can use an approximation of E if you're ever in a situation where you have to do
+infinite compounding or continuous compounding, but you can also use your calculator. And so when you're using the onscreen calculator that's provided to you on the course interface, you can
+incorporate E into your expression in the input box by just typing E with your keyboard and then using the terms around it as you have to in your expression.
+And so the calculator already, it would know that this is equal to 2.618 and so on, because it is the base of the natural logarithm. So, this can be helpful to you in your exams as well. If you ever have to do continuous compounding,
+you can use the calculator, which is the same on the final exam as it is on the course interface. So, in this picture, we have an example of how you can do that and let's also do it manually as well.
+So, we have the same situation as before that there is a payment stream where there are two payouts, one by the first year and second by the two years from now. And this is being compounded infinitely.
+That's what we're going to use the formula that we just discussed and it is going to be as follows. So, it's going to be 150 into E raised to the power interest rate into time period. So, for the first term, it's going to be 1 into 0.15.
+And 300 into E raised to the power 0.3. And so this is going to be 579.232779, which is approximately equal to 0.5.
+So, this is approximately equal to this to six decimal places and it is the same as here. So, you can be confident in using the calculator if you want with the E term.
+Okay. And also another thing that I want to point out with the way that the expression has been input over here is that you can see that there are a few extra parentheses over here, which would be equivalent to me putting parentheses over here.
+I just put in because they're called grouping symbols and it's good practice to use grouping symbols, which is just to indicate that this set of operations is different from this set of operations.
+So, it has, it drives home the fact that these are two that have to be done separately from each other. So, I do recommend using grouping symbols if you are to use the calculator with a complex expression and the one that is not so straightforward, it's always good to use grouping symbols for that.
+So, before we move on to our next topic, does anyone have any questions about future value?
+Okay, so I will take that as a no and we will move on to our next topic, which is about intertemporal consumption.
+So, the first thing within intertemporal consumption that we're going to talk about is the budget constraints. So, intertemporal consumption, as we know you have more than one time period, and you have to allocate your consumption over those time periods.
+So, intertemporal consumption is all about what is the most optimal way of doing that and because we, what's different about this compared to what we've been doing so far is that we also allow for savings and then another complication that arises in this, it's in the form of the interest rate, which as we saw, it has implications for
+the present value of payouts that one might receive, it has implications for the present value of the payouts that one could get. So, with all of these things, it becomes a pertinent question of how is the consumer going to optimally allocate their consumptions over two periods because each has a bearing on the other.
+And we're going to work through that a bit. So, generally with a budget constraint in intertemporal consumption,
+we are going to make some simplifying assumptions. So, first we're going to assume that there are only two time periods. So, there is time period one and time period two, what you're able to consume. So,
+let's say that what you're able to consume is the monetary value of what you're able to consume and we're just going to designate it as such. Another way of thinking about this is that the goods that constitute consumption, each of them
+costs $1. So, that's another simple way of thinking about it. So, we're going to say that what we're able to consume in period one is C sub one and what we're able to consume in period two is C sub two.
+And then furthermore, we're also going to consider R to be the interest rate prevailing in this economy. And for this individual, we're going to say that in period one, they're going to receive an income of M sub one.
+And in period two, they're going to receive an income of M sub two. And this is independent of their savings and what not. Just think of this as an influx of money that they're going to receive in each period.
+And that is it. And so with income, now another thing to note is that it is possible that in one period, they get a non-zero income. And in the second period, they don't, or in another period, they get zero income. So that is also possible.
+And we have seen in the examples in your handouts or, you know, different examples in the scores that in the second period an individual earns nothing. So M2 could be zero as well. So that is something to keep in mind.
+So then let's think about how to back out a budget constraint. So logically in period two, what is an individual able to consume? So C2 in terms of all these variables that we just discussed. What is an individual able to consume?
+So they are able to, assuming that M2 is not zero, they will be able to consume M2. Then after that, they are also going to be able to consume anything that is leftover from period one.
+Anything that is left from the income in that period, they're able to consume that. So it's going to be the excess over C1 that the individual consumes. So there is that thing.
+And then another thing that is going to be available to them is that they are going to have the interest that is accrued on their savings. So that is going to be, we're just going to plug in the amount of savings over here.
+So this all is going to be their period two consumption that they're able to consume. Of course, it depends on what values there are, but depending on what the situation is, you can plug in zeros.
+So this is the one thing that they are able to consume. And then there is another thing that they are able to consume. So they are able to consume anything that is left over from the income in that period.
+So C2 would be the interest that they have to pay to the person who loaned them the money. So they could be a borrower as well, but if this term is positive, then they are a lender. So that is also something to keep in mind.
+Now, if we simplify this expression, if we algebraically manipulate it a little bit, then we can see that C2, we can also express it as M2 plus.
+M minus M1 minus C1. So we can factor this out because it occurs twice. So let's factor this out. Once we do that, what does that, because remember there is a one over here that is being multiplied by. So then that leaves us with one plus R.
+Okay, so we have an expression for our budget constraint. This is one of the expressions of the budget constraint and you can also restate it, which we're going to do subsequently.
+So then it gives you even more implications. Now there's a thing that I want to point out here that when you plot your intertemporal consumption in the space where
+you have your consumption in the two time periods and you have to allocate over them. So you will be plotting a budget line and an indifference curve in that space. It is your axes or your variables that you're
+plotting this in a two variable plane. Those variables are C1 and C2. Usually the convention is to plot it C2 on the vertical axis. So
+our slope, then we can see, is going to be minus one plus R. If we look at this equation and the way that it's plotted because our Y variable is over here,
+and what is the coefficient for our X variable? It's minus one plus R. So our slope in absolute terms of the budget line is one plus R in absolute terms, that's one plus R.
+Okay, so that is our budget constraint. And then we are going to restate this a bit. So now
+another thing that we see in this is that if your income that you get in the two time periods, if they change, it causes the budget line to shift because the way that it is our only variable terms are those that are associated with
+C2 and C1. Apart from that, anything else is going to affect the shifts in the budget line. So if M1 changes, M2 changes, that causes the budget line to shift. If income increases, of course, it's going to shift outwards because higher opportunity sets for
+intertemporal consumption will be available to the individuals. If it decreases, then it's going to shift inward. Now with interest rate, it is a bit different. It is not as straightforward. So something that we have to be mindful of, let's say that we begin with a budget line like this, and then our interest rate
+increases. Now also assume that we have non-zero M1 and M2. So it's not zero in either of the periods. This individual is receiving something for both periods and terms of income apart from savings.
+So in that situation, if let's say the interest rate increases, then what's going to happen is that the budget line is going to pivot. So it's going to pivot outwards along the
+Y axis, but it's going to pivot inward along the X axis, if the interest rate increases. And then conversely, if the interest rate decreases, then what's going to happen is that the budget line is going to pivot inwards along the Y axis,
+but pivot inward outward along the X axis. And why is this happening? Well, with the period one consumption, because you have to bring whatever is going to be earned in the future in terms of
+present value. So if the interest rate increases, then it shrinks the present value of something to be earned in the future, hence the pivot inward along the X axis. And if the interest rate decreases,
+then that increases its present value. So then that is why we have the situation where there is a rotation along this point and it varies from whether it's increasing or decreasing. Now another thing that
+we have to keep in mind is if period two income is zero, if period two income is going to be zero, so if M2 is zero, they're not getting anything in period two in terms of income,
+then that means that the pivot is only going to happen along the Y axis, because there is nothing in period one that we have to bring to present value, since there's not going to be
+an extra payout in the second period. So if interest rate increases, for example, then we are going to have a situation where it only pivots along the Y axis. It pivots outward along the Y axis,
+because there are more consumption possibilities in the future by virtue of having a high interest rate, which could be accrued on any savings, but there is nothing to bring to present value. And similarly, if interest rate decreases,
+then the inverse of that is going to happen. So we will have a situation where there is an up pivot inward. Okay. And so we can also,
+after this, as we, as I said before, that we can express our budget line in other ways as well. If we algebraically manipulate it a bit, then we can draw some other implications out of it. So we can express it in another way as well. So we're going to do that now.
+Just rub that. So we have our budget constraint and
+this is our budget constraint that we started with. So that is going to be M sub 2, 1 plus R, M sub 1 minus C sub 1. And so if we manipulate this first,
+let's use a trick that we have used before and John has also used in when doing examples. So this term over here,
+the first term M sub 2, let's multiply and divide it by 1 plus R. So substantively it makes no difference to our expression. It is just equivalent to multiplying it by 1. So it's just a superficial difference. And this is a tool that we use in algebraic manipulation a lot.
+So let's do that. So we have 1 plus R over 1 plus R multiplied by M sub 2 and the rest of the expression is as it is M sub 1 minus C sub 1.
+And then we can take, we can factor out 1 plus R. So let's take that common, then what is left inside. So that is M sub 2 over 1 plus R plus
+M sub 1 minus C sub 1. And let's take this to the left hand side. So that gives us C sub 2 over 1 plus R equals M sub 2, 1 plus R plus M sub 1 minus C sub 1.
+And then if we take all our consumption terms to the left hand side then we have C1 plus C sub 2 over 1 plus R, this is 2 equals
+1 plus 1 plus, I mean M sub 1, M sub 2 over 1 plus R. And so we can describe our consumption in present value.
+So if you just algebraically manipulate it a bit, your budget constraint then you can express it in terms of present value as well.
+And plug in values as, because in questions you will usually get a value for your interest rate and you'll get exact values for M sub 1 and M sub 2, whatever they may be,
+one of them could be zero. So then using this you can back out your budget constraint in exact terms and of course your optimal, those are
+exogenous things. And then what is up to the consumer is to determine what C sub 1 and C sub 2 are going to be so they would be left unknown. So before I move on to our next topic, are there any questions about this?
+Okay, so I'll take that as a no and we'll move on to our next topic, which is about optimal intertemporal consumption.
+So this is, this procedure or the way of thinking about this, it has a lot of parallels with how we would do constraint optimization before for the consumers. But of course this has the added complexity of, you know,
+one period's consumption having a bearing on the other, and also the interest rate. So keeping all of these things in mind, how do we go about calculating our
+optimal intertemporal consumption? Well, one thing to keep in mind is that as we saw that when you have your space for consumption in time period one and consumption time period two. So again, for simplicity's sake, we're going to think of
+two time periods only, only two time periods and then we assume that there are no more time periods, individual dies or, you know, it's not relevant anymore. So we're just going to limit ourselves to two time periods.
+And then we have our budget constraint as we did, and then we are going to look at the tangency condition, which is going to be where
+this should be tangent. Yes. So we're going to see where the indifference curve is tangent to the budget constraint and with the indifference curve. So the indifference curve, what it depicts is that
+a certain level of utility, all the allocations for consumption in periods one and two, all those bundles that yield a certain level of utility, let's call it
+U bar, which is a fixed number. So those bundles are going to be plotted on this indifference curve. And so this utility function is a function of consumptions in periods one and two. So the arguments of that function are going to be
+consumption in periods one and two. And it is going to be expressed in terms of consumption in periods one and two as well. So let's have a look at the utility function.
+So suppose that there are only two time periods and an individual has a utility function of this form. So it is U of C sub one and C sub two equals
+C sub one squared plus two C sub two squared. Interest rate is R.
+And again, we're going to work with our same
+setup that we had before, which is that this individual is going to receive M sub one income in period one and M sub two income in period two.
+So then budget line for this individual, we already know what that is going to be, because this is the same setup. So that is going to be C sub two M sub two plus one plus R
+M sub one minus C sub one. And so now we have this. Now, our other part of this for the tangency is we have to see what the slope is for the indifference curve,
+which is the marginal rate of substitution between the two consumption and the two time periods. So what is our MRS?
+Well, because our consumption in the second period is on the vertical axis. So what we're going to do with this is that we have done the proof of this before.
+And basically what it boils down to is that it's going to be the ratio of the marginal utility for consumption in period one. So marginal utility sub C one
+and the marginal utility for consumption in period two. So it's going to be the ratio in this form. And so let's calculate, let's derive that.
+And that is going to be the partial derivative of U with respect to C one. This is going to be our marginal utility of the first time period. That is going to be two C sub one.
+And then for the second time period consumption is going to be the partial derivative with respect to C sub two. That is going to be marginal utility C sub two.
+And that is going to equal because it is two. So we are going to have four C two. And so our MRS is going to be two C sub one, four C sub two.
+And that is going to be C sub one over two C sub two. Okay so we have our MRS and we also know the slope of the budget line is as well.
+The slope of the budget line depicts how we are able to transform units of consumption from time period one into units of consumption for time period two and vice versa. We have that rate of transformation
+in order to get the tangency between our line and our curve. We have to set the slopes of them equal to each other. So let's do that. Our MRS that we have now and
+let's reset it equal to our MRT. Our MRT is one plus R and our MRS is C sub one divided by two C sub two.
+And so we can go either way. We can you the algebraically manipulate this and get an expression for C sub one in terms of C sub two. So let's do that. Conversely, we could do it for C sub two as well.
+So I'm going to do it for C sub one. So we will have C sub one, one plus R, two, C sub two.
+So we have an expression for C sub one in terms of C sub two. Now we have this. We have two unknowns. Our second equation that we're going to use is the budget constraint. So starting with our budget constraint, which is C sub two equals M
+sub two plus one plus R into M sub one minus C sub one C sub two equals M sub two plus one plus R into.
+Now, in place of this, we are going to plug in the expression that we have for C one. And then we are going to get this exclusively in terms of C two.
+So we'll be able to isolate one of our variables that we're interested in in part of the optimal consumption bundle over two time periods.
+So let's plug that in. So it's going to be M sub one minus one plus R into two C two.
+Okay. So we've plugged that in. Now let's simplify this as much as it can be. And let's back out an expression for C two. Remember that everything else besides C sub one and C sub two are known.
+So once you plug in the values that have already been given to you, then you will have exact values for this. So it's going to be M sub two plus one plus R M sub one minus one plus R squared two two C
+two. Then let's take all our C sub two terms to the left hand side. So we're going to have C sub two plus one plus R squared two C sub two equals M sub two plus one plus R
+M sub one. And then that is going to be, let's take C sub two common. So once we do that and we take the rest of the remaining expression to the other side as the denominator of the expression on the right hand side, then that is going to be M
+sub two plus one plus R M sub one divided by one plus two one plus R squared. Okay. So we know what our C star is, and now you can use this to plug this into any of your two equations.
+And it will be straightforward to use it for in the optimality condition equation. So then you will be able to get C sub one as well. So if we substitute this into C sub one. So let's see what C sub one is, which we have one plus R two C two.
+So we plug this in. So that is going to be C sub one one plus R two M sub two plus one plus R M sub one. That is going to be one plus two into one plus R squared.
+So that is your C sub one star. And again, to reiterate, once you plug in the values for M one, M two and the interest rate, which will be known to you already, then you will have exact numerical values for C sub one and C sub two.
+Okay. So that is all that I have for today. If anyone has any questions, please feel free to ask.
+Ayesha, I have a question. Yes. Sorry, I'm not raised hands. No, no. In the first question, in the first question, FV the very first question for you, turn on page one.
+This one. Yes. In this set of equation. I mean, is that a three year there is a period of three years.
+Yes.
+If there is a period of three years. Or that this is, or is this considered to be three periods? That is a great question. Yes. You could argue that this individual is facing three time periods because there is the current time.
+And then there is one year from now, then it's two years from now. So yes, you could. But the reason why we didn't incorporate the first one into our calculation, it is because they're not receiving any payout in their current time period.
+If they did, we would take that period. Let's say it's X that the value of that. Let's just call it X. And so we're just going to multiply that principle.
+If we were to do that because no time period has passed. So it would be one plus R raised to the power zero. So this would just become one. So you would have this value as is. And then in the rest of the screen you have the other values.
+Alright. I have a further question. I mean, in the equation on the page, I mean, I received $200 at now and a further $200 maybe in one year from now.
+That's the fourth equation on the page. Is that right? If you receive $200 now and $200. Right now. Yes.
+Okay. So if you receive $200 now, then that let me rub this. If you were to receive $200 now, which is different from the situation in the question, then that would be $200. And then you were to receive $200 a year from now. So that would be $200.
+And one plus R and then because it's one year, so T equals one. So this is how you would do it.
+Okay. Now I have no questions.
+Okay.
+Next.
+You are very welcome.
+Does anyone else have any questions?
+Okay. Thank you, Jay. So if no one else has any questions, then I'm going to conclude this recitation because we're nearly at time. So thank you to everyone who was here. If you have any further questions, you can discuss those with us at the forum.
+If you have any questions about anything else, just let us know. And I wish everyone the best of luck.
+Thanks for coming, everyone. And thank you, Aisha.

@@ -1,0 +1,430 @@
+Alright everyone, welcome to our last recitation of this semester.
+This is a re-recording of the lecture that took place on Monday because we had some technical
+issues so we were not able to get a proper recording.
+So in this session we are going to be discussing content that is relevant to week 11's material.
+So let's begin.
+Our first topic is about the present value of finite cash flows.
+So we have dealt with situations where an individual is having a continuous or an infinite
+stream of payoffs and in that case when we have to bring that stream to present value,
+we use the perpetuity formula because that is a perpetuity.
+But when the cash flow is finite, that the stream of payoffs stops after a certain while,
+then we would also like to be able to calculate the present value of that and there's nothing
+wrong with doing it manually that for every payoff that an individual gets at regular
+intervals you bring it to present value and then you add them up and you have the present
+value of the entire finite cash flow.
+But sometimes you might be dealing with numerous periods as is the case with a question in
+your problem set where you're dealing with a lot of time periods.
+I think it's a hundred.
+So in that case, it is helpful to be aware of a formulaic approach of deriving the present
+value of a finite cash flow.
+So first we're going to take a little detour and do some mathematics.
+So first we have a geometric series and a geometric series is such that it takes the
+following general form that I'm going to write now.
+So we have our first term which is AC raised to the power zero.
+So it's just A. Then we have AC1, we have AC2 and so on and so on.
+So we have n number of terms.
+So the last term is going to be AC raised to the power n minus 1.
+So this is our series and in this we have a common number which is A and we are multiplying
+it with C which is the common ratio.
+And as you can see that because the power associated with C increases across the whole
+series as you go on so it is increasing exponentially.
+Now when we have to calculate the sum of all of these n terms, then for that sum we have
+a formula for that as well and we have provided a proof for you in your problem set so you
+can have a look at the proof as well of how this formula is derived.
+So let's do that here.
+We're just going to jump right to the formula which is S sub n.
+So the sum of n terms of this form and that formula is equal to A into 1 minus C raised
+to the power n divided by 1 over C.
+So this is our formula and now if we were to bring this to the format of calculating present
+value then our common ratio that we have C so we have to work with the interest rate
+r and come up with an expression for C in terms of r because that is our common ratio.
+So that would be C equals 1 over 1 plus r.
+So that is our C. Now let's work with a particular example, a numerical example.
+So suppose there is an individual Jack and he is informed by the company that he works
+for that starting this year for 10 years he is going to receive a bonus each year of $100
+in cash.
+And also suppose that the interest rate is 25 percent so it is r is 0.25 and if we think
+about A in this series of payments with n equals 10 then our A is 100 because that is
+the amount of cash that he is receiving.
+So we want all of these 10 payments of 100 to be brought to present value.
+So we have to take the present value of each and sum it up.
+Luckily the formula that we just studied allows us to do that.
+So let's go ahead and do it.
+First we have to see what C is going to be in our case.
+As we discussed it's 1 over 1 plus r.
+So that is going to be 1 over 1 plus 0.25 which is 1 over 1.25 which is equal to 0.8.
+So we have all the information we need.
+Now let's go ahead and plug it into the formula.
+We have present value is equal to 100 into 1 minus 0.8 raised to the power 10 because
+n is 10 and 1 minus C which is 0.8.
+So let's just solve this and this is going to give us 100 into 1 minus 0.8 10 raised
+to the power 10 over 0.2.
+And approximately this is going to equal to 6 rounded off to 6 decimal places.
+This is going to be 446.312909.
+So this is how we can go about getting the sum of a finite cash flow.
+We want to sum over the present value of the entire stream.
+This is how we would go about it in a formulaic way.
+But just to iterate it's okay to just add them up as well.
+That's perfectly fine.
+Now we are done with this.
+So we are going to move on to our next topic which is related to discounting the future.
+So in this we are going to talk about time consistent preferences and time inconsistent
+preferences.
+But before we do that we have to clarify a few things which is the difference between
+discount rate and discount factor.
+So the discount rate is the rate by which an individual discounts the future.
+And so commonly it is given by r and this can be a discount rate as the way we have
+operationally defined it just now.
+But this could also be the interest rate as well.
+So this is something to keep in mind that these are used interchangeably.
+So then what is the discount factor?
+That is the factor that we use to pare down a future value to present value.
+The discount factor is based on the discount rate and it is given by delta.
+So delta is equal to 1 over 1 plus r.
+So from here on out we will be working with delta.
+So another feature that delta has is that it is in the range of 0 to 1.
+And so the higher that delta is, the less an individual discounts future costs and benefits.
+And conversely the lower the delta is, the more the individual discounts future costs
+and benefits.
+So now let's move on to our first subtopic in this main topic which is time consistency.
+So in an intertemporal framework where an individual is making decisions that are going
+to affect their consumption and savings plan across a period of time, in that the individual's
+preferences about the plan that they are going to adhere to are said to be time consistent
+if the commitment that the individual makes to a consumption or saving plan initially
+remains the same as the commitment to stay on the plan across time.
+So the individual plans in their initial period that this is what they're going to do and
+they remain to, they stick to that plan.
+Their incentives regarding that plan or their preference regarding it, it does not change
+irrespective of where they are on the time plane that they have.
+So let's discuss this more.
+A standard discounting model that implies time consistency is the exponential discounting
+model.
+And an individual's objective is to maximize discounted utility.
+So we are going to see what an exponential discounting model looks like.
+So now let's consider a stream of future costs or benefits that are given by x sub t.
+So a future cost or a benefit that is received by an individual in time period t is given
+by x sub t and with time periods we are starting with 0 and the last time period that we have
+or the total number of time periods is uppercase t.
+So this is something to keep in mind that the maximum number of time periods that an
+individual has in this framework that we are going to study right now, uppercase t is the
+maximum number of time periods that are available to them.
+So now the discounted utility from the stream of costs and benefits across time is given
+by u sub 0 because since it is the present value so we are discounting utility to bring
+it to the valuation of it to the present time.
+That's why it's relative to the first time period hence it's u sub 0.
+So that is going to be u of x sub 0 plus delta multiplied by u of x sub 1 plus delta square
+of u into x sub 2 and then it goes on until we have delta raised to the power uppercase
+t into u of x sub uppercase t.
+So we add over it and the thing that's happening with this is that the discount factor is also
+the power that it is raised to is being increased exponentially.
+So now if we were to make this a bit more formal in terms of mathematics we would get
+the following expression which is u sub o equals utility from the cost or benefit in
+period 1 x sub 0 plus.
+Sorry about that.
+Let me backtrack a little bit.
+Yes.
+So we are going to sum across all of these.
+So in order to express that we have this sign which is called the summation sign and with
+the summation sign this is how we read it.
+So we are saying that we have a range t equals 0 this is our lower bound and then the upper
+bound of t is uppercase t.
+So basically what it's saying is that we have to sum over all t's from 0 all the way to
+uppercase t.
+So it is summing over all of them and then we say that it has the term generally has
+delta raised to the power t and then this is going to be multiplied by utility of x sub
+lowercase t.
+So it's summing over all of those terms and it is a neat and compact way of expressing
+that sum.
+So now notice that we have used utility over here but you could also do this with payoffs
+as well like monetary payoffs so it doesn't necessarily have to be utility itself that
+is derived from some kind of utility function.
+It could be monetary values themselves as well if you are valuing payoffs.
+So that depends on what the question you are given is asking you.
+So now let's move on to our next subtopic which is time inconsistency.
+So time inconsistency is tied to the concept of present bias and what this means is that
+an individual is going to place more weight on payoffs in the present time as opposed
+to payoffs that occur later.
+So now an individual with time inconsistent preferences will not adhere to the plan they
+commit to initially and a model that implies present bias is the quasi-hyperbolic discounting
+model also known as the beta delta model and in this model for a stream of payoffs or costs
+the future value is discounted thus.
+So I am going to write the formula for you sub zero so we are going to do the exact same
+thing but we are going to incorporate another term into the setup which is beta and beta
+is all about the weight that is placed on the initial or the present payoff as opposed to
+those that occur later.
+So beta is related to that.
+Beta is also in the range of zero to one.
+So it is also considered to be dichotomous because it distinguishes the present state
+from those that occur later.
+So with u of zero we have that if we were to add up our discount the utility across
+time it would be u of x sub one plus delta into u of x sub two and so what we are going
+to incorporate here is beta so we are going to multiply the second term by beta.
+Notice that there is no beta in the first term because that is the present.
+So we have oh sorry about that so our first term is z is x sub zero and the second term
+is x sub one.
+That is my bad.
+So then we do our next term which is delta squared into u of x sub two and then we have
+beta again there.
+So beta is multiplied by every term except for the one in the present time and so this
+keeps going on until we have delta raised to the power uppercase t multiplied by u of x
+sub uppercase t and this again is going to be multiplied by beta.
+And so if we want to bring it into a more compact form with the summation sign this
+is what we are going to do.
+It's going to be u sub zero which is equal to u of x sub zero plus and then because this
+is different since we have beta with all the other terms so we're going to say summation
+of t equals zero to uppercase t delta raised to the power t multiplied by u x sub t.
+And then this whole thing is going to be multiplied by beta because each of those terms except
+for the one in the present is going to be multiplied by beta.
+So this is our compact form of discounted utility that is utility that is brought to present
+value and this is for a quasi hyperbolic discounting model which exhibits time inconsistent preferences.
+Okay now another thing about beta is that we know it is in the range 0 to 1.
+Now if beta is equal to 1 what that means is that we have classic discounting or it
+is it collapses into the exponential discounting model so it becomes the conventional model
+that we studied in the time consistency section which means that an individual with beta equals
+1 actually has time consistent preferences.
+Okay so now let's move on to some applied examples.
+Now suppose the discount factor delta is defined for the number of days t that is the discounted
+value of a future payoff x sub t in t days is delta raised to the power t into x sub
+t.
+Jin who has standard time preferences is indifferent between receiving 10 dollars today and 11
+dollars a year from now so what is her delta?
+So we have to back out the numerical value of delta that is specific to Jin so it's Jin's
+delta Jin's discount factor and we have to set the discounted value of 11 dollars a year
+from now to 10 dollars today.
+So we know that she is indifferent between 10 dollars today and 11 dollars a year from
+now.
+And so in a year you have 365 days so when we do discount these 11 dollars we have to
+raise delta to 365 so we're raising delta to the power of 365 and then we do some algebraic
+manipulation to back out the numerical value of delta.
+So this is going to be delta raised to the power 365 10 divided by 11 and then this is
+going to be delta equals 10 over 11 raised to the power 1 over 365.
+Another way to express this would be under root 365 and we have 10 over 11 inside.
+So this based on the information that Jin has given us this seems to be her delta or
+her discount rate.
+Now let's do another example now suppose that Jin has time inconsistent preferences so she
+actually has a beta as well which is equal to 0.91 so it's not equal to 1 which means
+that she does not have time consistent preferences she has time inconsistent preferences.
+So if she tells us that she is still indifferent between 10 dollars today and 11 dollars a
+year from now then what is her delta?
+So Jin is telling us she is indifferent between 10 dollars today and 11 dollars a year from
+now and 10 a year from now that is 365 days so we will have delta raised to the power
+365 and then also it is going to be multiplied by beta.
+So now we do have a numerical value for beta in the problem statement so all we have to
+do is plug that in and we do some algebraic manipulation and in the same manner as before
+we will be able to back out a numerical value for Jin's discount factor.
+So let's do that so we have delta raised to the power 365 10 divided by beta multiplied
+by 11 and now let's substitute that in so it's going to be 10 over 0.91 multiplied by 11
+delta raised to the power 365 and then this is going to simplify to 1000 over 1001 delta
+raised to the power 365 this gives us delta is equal to 1000 over 1001 raised to the power
+1001 over 365 which again can be expressed under root as well.
+So given this information this is what we can conclude is Jin's discount factor.
+Okay now let's do another example.
+Now there are three friends Augie, Will and Saul and they are enrolled in a physics course.
+They have an assignment that is due in four days including today so today is one of the
+four days today is t equals one.
+The utility of doing or not doing the assignment is given by the following table and it applies
+to each friend.
+So in this table we can see the first column is telling us which day it is remembered.
+So so far we have been working with t equals zero as being the present time but in this
+case we are considering t equals one to be today so t equals one is the present time.
+This is something to be mindful of as you're solving questions that what is the time present
+time period is it zero is it one that is specific to the question and the problem statement
+given to you.
+So we have our days over here and then we have utility of doing the assignment so this
+is asg sub t equals no so if they don't do the assignment of any of these days they are
+not going to get any utility from that so it is going to be zero for them and then conversely
+if they do it on day one then their utility so this is equals yes if they do it their
+utility from doing it on the first day or today is going to be minus nine and the payoffs
+are negative overhead so this is actually disutility because they have to expend effort to do the
+assignment so it's not exactly something that would give them utility but it is something
+that they have to do so they must do it so it is yielding disutility.
+So what that means is that their objective is going to be to minimize their disutility.
+So with that in mind on the first day if they do the assignment that day they're going to
+get minus nine utility from it if they do it on the second day on the second day their
+utility from it is going to be minus 20 if they do it on the third day then on that day
+the utility they're going to get from that is minus 30 and if they do it on the last
+day the day that it is due then the utility that they're going to get from it is minus
+40 on that day.
+So now that we have clarified that they are going to figure out each of them when on which
+of these four days should they do the assignment.
+Now keep in mind that they are not going to help each other with the assignment so there
+is going to be no effort spillover or anything like that.
+They are going to make the decision to do the assignment independently and they are
+also not going to give each other answers or anything like that so it's completely
+independent of each other.
+So now let's see that the utility function that applies to each friend so each friend
+has the same utility function regarding this assignment but what is different about them?
+Are there time preferences?
+So we're going to see that in a bit but first we have to see the utility function that applies
+to all of these friends.
+So that is that in time period t the utility u sub t is given by utility of doing the assignment
+and so u of a s g sub t plus beta because we are accounting for the possibility that they
+might have time and consistent preferences.
+If they don't then beta would just equal one so we're just putting that in there.
+So we have beta and then summation we have uppercase t which is t plus one makes sense
+that once you do the assignment then any period after that is going to be the future period
+so relative to that point and subsequent periods that beta would kick in.
+So all the way up to four that is going to be our upper limit because four is the number
+of days to do the assignment and then that is going to be multiplied by delta which is
+going to be raised to the power of uppercase t minus t and that is going to be multiplied
+by u of a s g sub t.
+Now this utility function that we have over here is applicable to time periods one, two,
+and three and the utility function that is applicable to time period four because there
+is no other time period left in the future it is the last time period so we can it's
+not really doesn't make sense to have a setup for that that incorporates beta because there
+is nothing in the future for that so it's just going to be sorry u of a s g sub t that's
+it and that is applicable if t is equal to or so this is only applicable on the fourth
+day the day the assignment is due so now let's do our first part let's look at the first
+friend so the first friend is Augie what is Augie going to decide to do so she does not
+discount the future so that means that the present value of the utility from a decision
+in the future is the same to her as its future value mathematically what this means is that
+her delta is equal to one and her beta is also equal to one and so her preferences are also
+time consistent because her beta is one right and so when is she going to decide to do it
+the problem said so what is something that would be helpful to us as we see Augie's decision
+making is to see the present value so the present value would be u of one since day
+one is today so this is when she's making her decision so we're bringing all the utility
+be it today or in the future to the present so we're going to look at it relative to today
+that's why we are going to calculate u sub one for each of the payoffs associated with
+doing it on each of the four days so u sub one for all of the days for Augie and this
+is what we are going to get so here to indicate that this is for Augie it's u sub a one so
+present value for Augie today and so if she does it on the first day then because she's
+not discounting it at the future at all so and her preferences are also time consistent
+so on the first day her utility is going to be minus nine if she does it on the second
+day her utility the present value her utility is going to be minus 20 if she does it on
+the third day the present value of her utility is going to be minus 30 and if she does it
+on the fourth day then the present value of her utility is going to be minus 40 so remember
+that we said the objective of these friends individually is to maximize their discounted
+utility because it is disutility in every sense so they are going to choose Augie is
+going to choose to do it today she's going to do it today because of how her preferences
+are so this is August choice now let's move on to the second friend who is will now will
+does a discount the future so he has a discount factor of 0.5 and his preferences are also
+time consistent like Augie so his beta is equal to one as well now we do the same exercise
+for will that we did for Augie so at time period one we're doing this for will so this
+would be uw1 if he did it the assignment today then his utility from doing that is going
+to be minus one minus nine so we're going to go ahead and put that in the table then his
+present value from doing the assignment on the second day so if you were to do it tomorrow
+is going to be 0 plus 0.5 into minus 20 and this is going to give us a discounted utility
+of minus 10 so let's go ahead and put this in the table as well then on the third day
+will's discounted utility is going to be if he were to do it on the third day so day after
+tomorrow 0 plus 0.5 into 0 plus 0.5 squared into minus 30 and this is going to be minus
+30 multiplied by 0.25 and that is going to give us minus 7.5 so let's put this in the
+table as well and then on the fourth day let's the last day let's do that for will so it's
+going to be 0 plus 0.5 into 0 plus 0.5 squared into 0 plus 0.5 cube into minus 40 and this
+is going to give us one over eight multiplied by minus 40 which is equal to minus five so
+let's put that here so then looking at this we see that will's lowest dis utility comes
+from doing the assignment on the last day so the day that it is due and so he's going to
+make a decision that is different from August's he's going to put off doing the assignment
+till the last day so this is the decision that he's going to make that he's just going
+to do it towards the end so now let's move on to the third friend sol so in sol's case
+we have a situation where sol does he has time inconsistent preferences so he has a
+beta which is not equal to one his beta is equal to 0.25 but he does not discount the
+future because his discount factor is equal to one so when is he going to choose to do
+the assignment now because sol's preferences are time inconsistent trying to deliberate
+his decision it is not as straightforward as that was in the case of his other two friends
+so let's see why that is so if we consider this that sol today is making the decision
+of when he wants to do the assignment so he's going to compare the discounted utility of
+doing the assignment on different days relative to today which is t equals one so today he
+is making those decisions so let's see what his discounted utility is going to be so we're
+going to say us one because it is Sol's discounted utility today or relative to whichever time
+period he chooses to do the assignment in so today or Sol it is going to be -9 then at
+time period 2 tomorrow Sol's utility is going to be 0 plus 0.25 into minus 20 which is equal
+to minus 5 let's go ahead and put this in the table so first it's minus 9 then we have minus
+5 then at time period 3 so day after tomorrow is utility discounted utility is going to
+be 0 plus 0.25 into 0 plus 0.25 into minus 30 so that is going to be minus 7.5 and then
+on the last if he were to do that his discounted utility would be 0 plus 0.25 into 0 plus 0.25
+into 0 plus 0.25 into minus 40 and that is going to equal minus 10 so let's go ahead
+and put that here this is minus 7.5 so his lowest this utility comes from doing it tomorrow
+so looking at this Sol is going to make the decision that he is going to do the assignment
+tomorrow so he puts it off to tomorrow then what happens is that tomorrow arrives and
+because Sol's preferences are time inconsistent tomorrow has become his today and so he is
+going to surprise himself and not do the assignment because today he has a fresh discounting problem
+on his hands as he does not feel the same way that he did yesterday so he is going to
+look at discounted utility again but this time his today is tomorrow so we are in time
+period 2 and so we have as you can see we have another column over here which is us2
+so it is Sol's discounted utility relative to time period 2 that he is now in so anything
+related to t equals 1 that is not relevant anymore so we are just going to go ahead and
+put a dash there now at time period 2 his utility from doing the assignment on his new today
+is going to be minus 20 that we know and so yeah so we can just go ahead and say that
+today Sol's discounted utility we don't really have to discount it because now it says present
+so that is going to be minus 20 then at time period 3 so his new tomorrow is discounted
+utility is going to be 0 plus 0.25 into minus 13 and that is going to be minus 0.75 and
+then if he does it after that on the last day then his utility from doing his discounted
+utility from doing that is going to be 0 plus 0 into 0.25 plus 0.25 into minus 40 which
+is going to be minus 10 so let's go ahead and put these in here so that is going to
+be minus 7.5 minus 10 so now Sol is going to see that his lowest disutility order that
+comes from doing the assignment on the third day so his new tomorrow so he is going to
+decide on his new today when he doesn't do the assignment on the first day then he reaches
+the second day and on the second day he is going to decide that he will do it on the
+third day but then when the third day arrives then he is going to do this discounting again
+and then he is going to put it off the next day so because Sol's preferences are time
+inconsistent even though he sets out to do something he is not able to adhere to that
+plan and he is going to go all the way to the due date and then do the assignment because
+that is how his time preferences are so that was time inconsistency now we move on to our
+last topic for today which are a couple of concepts in health economics so these are
+a couple of terms that come up in health economics quite often so we are just going to elaborate
+on these a little in this section so the first term is adverse selection and adverse selection
+occurs when in a situation there is information asymmetry so what information asymmetry means
+that one party possesses imperfect knowledge or partial knowledge or information about
+the other party and so a consequence of information asymmetry is that the party with imperfect
+information is not able to make optimal deals as it attracts less ideal candidates so we're
+going to demonstrate adverse selection in a highly simplified example of the health insurance
+market.
+So let's see there are two individuals who are candidates for health insurance so our
+first individual that we have her name is Tatiana and then we have another individual Vera so
+Tatiana earns $60,000 and Vera also earns $60,000 now if they were individually if they
+were to fall ill then the medical costs that they would incur from being ill would be $30,000
+each it would be $30,000 so these two individuals seem pretty similar to this point but there's
+something about them that is very different so Tatiana has a one in five chance of getting
+unwell whereas Vera has a one in ten chance of getting unwell so Vera is comparatively
+much lower risk than Tatiana is so the expected medical cost to Tatiana and that is just a
+matter of taking her medical cost and multiplying it with the probability of her getting unwell
+so for her that is $6,000 and for Vera it is much lower so it is $3,000 right so $6,000
+and $3,000 now suppose that they're approached by an insurance provider who says that they
+are going to give them insurance against the adverse event of falling ill if they pay each
+of them pays a premium of $4,500 so if these two individuals opt for the insurance and
+they pay the premium they are going to be giving the insurance provider $9,000 and that
+is also their expected medical cost as well so the expected payout that the insurance
+provider would have to make now thing is that with $9,000 expected payout and the $9,000
+that the insurance provider pays in premium this is a what the implication here is that
+in order to stay on the market to break even an individual needs to an insurance provider
+needs to attract equally high risk and low risk individuals but here's the problem because
+we are assuming in this example that only the individual themselves Tatiana and Vera
+know what their individual risk of falling ill is so the insurance provider does not
+know that individuals are high risk or low risk and that is information asymmetry now
+possible consequence of that is going to be that Vera is going to think that she is paying
+a much higher premium so she is paying $1,500 in excess to her expected cost of being unwell
+so she is paying $1,500 in excess of that and then on the other hand she is going to
+think and if we do think about Tatiana who is much higher risk she is actually being
+covered for more than the premium that she has paid so this sort of system does seem
+to favor high risk individuals and so Vera might think that she should opt out of the
+insurance because it is not really beneficial for her she is paying a much higher premium
+than her expected cost of being unwell and so when that happens then the insurance provider
+would be making a loss because in order to be profitable in order to make that pool from
+which they do the payouts the first place they have to have more low risk individuals
+than high risk individuals so that premium because of information asymmetry is not the
+right amount of premium and so the right premium that has to be charged by the insurance provider
+has to be low enough so that low risk individuals opt into it then it also has to be high enough
+so that payouts can be made to high risk individuals when adverse medical events occur for them
+so the consequence of information asymmetry in the health insurance market is that insurance
+programs if the premium is not right could attract more high risk individuals so individuals
+who are not ideal candidates or less ideal candidates than the ones that are needed to
+make it profitable are self-selecting into that program so that is an example of adverse
+selection and so our second concept is moral hazard and moral hazard occurs when an individual
+opts into something and their behavior changes so let's suppose that low risk individuals
+do opt into health insurance but once they're covered by insurance then their behavior might
+change and they might start engaging in riskier activities so they might start driving recklessly
+or they might not take precautions to protect themselves from infections or they might start
+making poor dietary choices and they might not take care of their diet so they become
+increasingly careless so then again the insurance provider would have to make more payouts than
+they originally even if they had perfect information then they were originally planning to do so
+so moral hazard is something that occurs afterwards that they change their behavior and so that
+kind of defeats the purpose of the whole insurance enterprise so that is on moral hazard and
+that is all that I had for today one thing that I do want to point out is that we will
+be doing a review session soon and in that we are currently collecting topics and questions
+that students want to go over before the exam to help you prepare for the proctored exam
+so if there are any questions from the midterms the comprehensive review the problem sets
+or any concepts that we went over in class that you want us to elaborate on or to work
+through in more detail please let us know on the forum the discussion forum or the dedicated
+post on the student run discord and so I hope that this recitation helps you and all the
+best to you thank you for watching.
+[BLANK_AUDIO]

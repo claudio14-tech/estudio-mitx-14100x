@@ -1,0 +1,173 @@
+
+Let's get started.
+Today, unfortunately, we have to impose some reality.
+If you remember last time, we got to have fun and just
+talk about what we wanted without worrying
+about what we could afford.
+Today, we have to start talking about what we can afford.
+And so today, we're going to talk about budget constraints.
+So let's start with the basics of how we construct a budget
+constraint.
+
+So the first step we're going to make here--
+and this is an assumption we're going
+to make until the fifth-to-last lecture of the class-- is we're
+first going to assume that people's income equals
+their total consumption.
+That is, there's no savings in our model.
+So basically, whenever I give you income, you spend it all.
+There's no savings.
+There's also no borrowing.
+You can't spend above your income.
+Now, of course, in practice, that's not true.
+Although in fact, that's the way, quite frankly, about 90%
+of Americans live.
+Most Americans have very little savings besides their house
+and their pension at work.
+In terms of actual savings in the bank
+or a mutual fund or something like that,
+very, very few Americans have real large savings.
+So actually measuring people as having their total budget
+equal to the total income is not a terrible approximation
+to the way that most Americans live.
+Nonetheless, it is an approximation.
+We'll come back toward the end semester
+and talk about how we model savings decisions.
+But for now and for the time being,
+we're going to assume budget equals income.
+So let's go back to our situation
+we talked about last time.
+You're here at MIT.
+You're deciding between pizza and movies.
+But now you have some budget.
+And that budget is that your parents have given you
+an amount of income Y. Your parents have given you
+Y. That's the amount of money they've given you.
+And you have to decide how to divide
+that between pizza and movies.
+So you have to face the budget constraint that your income can
+be spent on movies-- the number of movies
+times the price per movie plus the number of pizzas
+times the price per pizza.
+And that is your budget constraint.
+You can spend your income on movies,
+which is the number of movie times the price per movie,
+or pizza, which is the number of pizzas
+times the price per pizza or some combination of the two.
+So we can graph that in Figure 5-1.
+Figure 5-1 shows the budget constraint.
+If you choose to spend all your money on movies,
+you can have Y over p_m movies and no pizzas.
+If you spend all your money on pizzas,
+you can have Y over p_p pizzas and no movies
+or some linear combination in between.
+And the key feature of this budget constraint
+is its slope, which is the negative
+of the ratio of the price of movies, the good on the x-axis,
+to the price of pizzas, the good on the y-axis.
+So the slope is the negative of that price ratio.
+And we are going to call this-- so basically,
+what we're saying is we're going to call
+that the rate at which you can essentially trade off pizza
+for movies and vice versa.
+Now, really, of course, as I mentioned last time,
+you're not really trading pizza for movies.
+It's not really trades you're making.
+But the key point is given a fixed budget,
+when you allocate that budget across pizza and movies,
+you're effectively making that trade.
+In other words, this comes to the concept
+that we'll talk about throughout the semester, the concept
+of opportunity cost.
+
+When you consume a pizza, you are foregoing the ability
+to consume some movies given your fixed income Y.
+And that's the opportunity cost of the pizza.
+Technically, opportunity cost is defined
+as the value of the next best foregone alternative.
+So the opportunity cost is the value of the next best
+foregone alternative.
+Here, you only have two alternatives-- movies
+and pizza.
+So the opportunity cost of eating pizza
+is the value of the movies you can't see.
+Likewise, the opportunity cost of seeing movies
+is the value of the pizza that you don't get to consume.
+So let's consider an example.
+Imagine your parents give you $96 in income.
+Let's call this a month.
+Your parents give you $96 in income.
+The price of movies is $8-- a little bit unrealistic,
+but we'll take it.
+The price of pizza is $16.
+You like a nice pizza.
+So basically, what that means is you
+have a choice of buying 12 movies and no pizzas,
+8 pizzas and no movies, or some combination in between.
+Now, of course, we're imposing discreteness here.
+You can't have half a pizza and see half a movie.
+So we're just going to look at discrete combinations.
+Despite the fact that we'll draw this budget
+constraint as linear, obviously, it's not continuous.
+It's discrete in this case.
+But just ignore that for now.
+Typically, we think about continuous cases.
+So you have some combination of these that you can buy.
+And the key point is that for every pizza you buy,
+you can get two fewer movies.
+For every pizza you buy, you get two fewer movies.
+And that leads to the slope of the budget
+constraint of minus 1/2.
+
+For every pizza you buy, you get two fewer movies.
+Or for every movie you buy, you get a half less of a pizza.
+And we are going to call this-- this ratio, which is minus
+the price of movies over the price of pizza,
+we're going to call this the marginal rate
+of transformation.
+You remember last time, we did the marginal rate
+of substitution.
+That was the rate at which you desired to trade off pizza
+for movies staying indifferent.
+The marginal rate of transformation
+is the rate at which the market allows you
+to trade off pizza for movies.
+So marginal rate of substitution is about your tastes.
+It's about the rate at which you desire
+to trade one off for the other.
+The marginal rate of transformation
+is about the market conditions.
+It's the rate at which the market allows you to trade off
+one for the other.
+And once again, we're not literally trading them.
+We're simply-- by buying one, we have the opportunity cost
+of not buying the other.
+Or actually, technically, by buying a pizza,
+we have the opportunity cost of missing two movies.
+And likewise, by seeing a movie, we
+have the opportunity cost of not consuming half a pizza.
+So in some sense, that's the rate at which the market allows
+you to transform.
+It's like alchemy.
+You're transforming pizza to movies,
+but you're doing it through the market,
+through the price you pay, through the fact
+that when you consume one, you don't have enough money
+to consume the other.
+Questions about how that all works?
+Yeah.
+When you were talking about opportunity cost,
+you said the value of the next best forgone alternative?
+That value, is that monetary value or more
+like that utility value?
+That's a great question.
+Ultimately, it's going to be the-- when
+you think about opportunity cost in utility terms,
+it's going to be the utility of the next best alternative.
+That's a great point.
+But in general, it's a concept which
+you can apply in both contexts.
+So technically, we'll think about utility value.
+But here, thinking about opportunity cost
+under budget constraints, it's a dollar value.
+Good question.

@@ -1,0 +1,153 @@
+
+So these are kind of two views mathematically.
+But in fact, when we think about the distribution of income,
+we can go beyond the simple math of social welfare function
+to think more philosophically about how we
+should maximize social welfare.
+Indeed, there's a very famous conservative criticism-- sort
+of a more conservative social welfare function, which
+is due to a philosopher named Robert Nozick, also
+at Harvard, which says that basically,
+all we should care about is equality of opportunity.
+
+All we should care about is equality of opportunity.
+So Nozick says, look, let's say we start with the world
+where we're all equal.
+Everyone has equal resources at birth.
+And let's say in that world, I'm someone who's particularly
+talented at lecturing.
+So you are willing to pay me to lecture.
+Well, at semester, you will have less money,
+and I will have more.
+Is that unfair?
+Did I force you to do this?
+No, you chose to devote your-- we start with equal resources.
+You chose to devote some of your resources to making me richer.
+So why should the government then take
+some of that back from me and give it to you?
+So the conservative position is, look,
+all that matters is equality of opportunity.
+Let's make sure everybody starts equally and let the market run.
+And if some people are rewarded for being 6 foot 10,
+or for being particularly talented speakers,
+or having a great voice, well, so be it-- once again,
+a pretty compelling argument.
+The weakness of it-- just like the Rawlsian argument's
+pretty compelling but has a weakness,
+the weaknesses is that there's no such thing
+as equality of opportunity.
+We're all born in different circumstances.
+We're not all born equal.
+There's enormous differences in what
+it means to have equality of opportunity,
+especially if you look at other countries.
+If you've read anything about, say, the slums of Mumbai
+or other situations, there's just
+no way those people have an equal opportunity
+to sort of a wealthier person born in India.
+Similar in the US-- while we have much more income mobility
+than other countries, there's far from-- it's
+just we're far from equality of opportunity.
+So one problem with this approach, with Nozick,
+is there's no equality of opportunity.
+The other problem with this approach
+that people have criticize this is
+that a lot of the reason people end up richer
+is luck, not skill.
+So basically, let's replace the Nozick example
+and say that the reason I got richer is I won the lottery
+and you lost the lottery.
+Well, then, you'd feel less bad about taxing
+me to give some money to you.
+If I got there by hard work, you'd feel bad about that.
+If I got there by luck, you maybe
+wouldn't feel so bad about that.
+Indeed, here's one of those fascinating facts
+in income distribution.
+If you polled people in different countries
+and asked them, why are people rich?
+Is it mostly luck, or mostly skill?
+In the countries like the US, where
+people think it's mostly skill, there's relatively low taxes.
+In the countries like Scandinavia,
+where people think it's mostly luck,
+there's relatively high taxes.
+So essentially, people's preference for redistribution
+is a function of their preference for what
+they think generates wealth.
+The answer is it's both.
+The answer is, it's a combination of luck and skill.
+Donald Trump was born with a lot of money.
+He then took that and made more money, so some luck
+and some skill.
+It's not one or the other.
+But the bottom line is this conservative criticism,
+which would imply it's all skill, is clearly wrong.
+There's some luck component, and that
+says that that might be too extreme a view.
+Then finally, we have, in some sense,
+a compromise view, which is sort of a mix
+of conservative and liberal, which
+is something with a fancy name of commodity egalitarianism--
+commodity egalitarianism, which basically says, look,
+let's make sure people have enough stuff
+to live a decent life, and then let's
+just let the economy roll.
+Don't worry about how much the rich have relative to the poor.
+That's irrelevant.
+Let's make sure the poor have enough to live.
+And then if the rich make more than that, God bless them.
+In other words, if we all have enough
+to have basic housing, and basic clothing, and health care,
+and other things we need, then why
+should we care if Bill Gates gets super rich
+and I only get medium rich, and you get not rich?
+Why do we care as long as we have some basic level?
+So this sort of motivates this idea
+of why we might, in society, want to not transfer dollars
+from people, but goods to people; why you might not
+want to just have a system which takes dollars from the rich
+and gives the poor, which takes dollars from the rich
+and buys goods to give to the poor, like public housing,
+or public health insurance, or food stamps, or other things.
+So commodity egalitarianism is kind
+of an appealing middle ground view, which says,
+look, unlike Nozick, we're going to care if people end up
+poor maybe because of bad luck or because of bad conditions.
+But unlike Rawls' utilitarianism,
+once we've taken care of the poor
+and brought them to a decent standard of living,
+we're not going to care about how rich the rich get.
+So these are four different ways of thinking
+about equality in society.
+Questions about that?
+
+There's no right one.
+Economists typically find this the most
+appealing because it's the easiest to do mathematically.
+And it's sort of a nice, easy mathematical representation
+that draws on the tools we had before.
+But there is really no right answer here.
+Yeah?
+Why [INAUDIBLE]?
+
+Great question.
+Excellent question.
+Why do we only care about people in America
+and not people around the world?
+Good question one could ask.
+And basically, typically if you'd
+want to make utilitarian function for the US,
+you'd probably have this.
+Probably if you wanted to write social welfare for the US
+is this plus some k, which is, remember, much less than 1,
+times the utility of everyone else.
+That is, we sort of care about people in the world,
+but we care much less than we do about Americans.
+And the question is what's, why is k not 1?
+Why shouldn't we care about people in the rest of the world
+the same we do as Americans?
+And that's a very deep question I don't have a good answer to.
+All right?
+Good question.
+Other questions?

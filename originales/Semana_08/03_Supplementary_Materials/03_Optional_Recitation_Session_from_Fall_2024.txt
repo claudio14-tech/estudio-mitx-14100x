@@ -1,0 +1,290 @@
+Welcome everyone who's here and watching this. This is our eighth recitation for 1400X this semester and today we will be covering content that is relevant to week eight's material.
+So let's begin with our first topic, which is related to international trade. So it is about the determination of world price and the amount of imports. So our setup is that there are two countries.
+Those are called countries A and B. Now country A is of interest to us because we're going to consider it the domestic country.
+And country B is the foreign country. For the sake of simplicity in the applied examples that we're about to do with countries A and B, we're going to assume that these two countries together form the world market.
+And this is just something in the setup of the problem that we're just going to assume. So bear that in mind. Okay, so our setup is that we are given
+For a given good, let's say the cars, whether consumers go for domestic cars or imported cars in country A. So the demand for cars in country A is given by the following equation D sub A
+equals 200
+Excuse me, minus 40 P.
+And the supply that domestic producers are willing to supply of cars is 40 plus 40 P.
+Then for country B, their demand schedule for cars is
+160 minus 40 P.
+And their supply curve is given by 80 plus 40 P.
+Now,
+because we want to find the equilibrium price in the world market, which is the aggregate of countries A and B, we have to find something which is called the horizontal sum, which you have come across before.
+So we're going to bring that up again today. So we're going to take the horizontal sum of their demand and supply and those aggregate curves are going to give us the world price or the equilibrium price. So,
+in order to get the aggregate demand for the world, let's call it D sub W.
+We basically add the demand curve as D sub A plus D sub B.
+And the reason why this is called a horizontal sum is because you are
+aggregating along the horizontal axis. Whenever you're looking at price and quantity demanded supply,
+you plot quantity on the horizontal axis. So here you are mathematically adding those curves along the horizontal axis. That's why it's called a horizontal sum. So let's do that. So that gives us
+200
+minus 40 P
+plus 160 minus 40 P.
+And then
+we get world demand, which is 360 minus 80 P. Similarly, we can do this for world supply, which is going to be
+S sub W,
+S sub A plus S sub B,
+which is going to be 40 plus 40 P plus 80 plus 40 P.
+And that is going to give you S sub W equals 120 plus 80 P. So we have these. Now, in order to get the world price for cars,
+we just have to invoke the equilibrium condition and this time we're going to do it for our aggregate curves. So we just said D sub W equals S sub W, which is going to be 360 minus 80 P equals 120 plus 80 P.
+And that is going to give us
+a world price of three over two if you solve for P.
+Because this whole expression, the only variable here is P. So you can solve for the unknown P and get an exact value of it. So this is the price that is prevailing
+in the world assuming free trade between countries A and B and also assuming that there are no transportation costs or anything. So cars are perfectly movable between both countries.
+There is no hindrance. So assuming that this is going to be the price that is going to prevail in the market.
+Now, if we want to see that what is going on in our country of interest, which is country A, because we are considering it to be the domestic country. So then let's see the implications of opening up trade for country A. So
+what's going to happen is that at the world price of three over two, what is the quantity that is demanded by consumers in country A. So we just plug in this price into the individual demand curve for country A. So in D sub A, we just plug in three over P equals three over two and that is going to give us
+200 K P over P is three over two that is equal to 1.5. Okay, so
+we have 200 minus 40 into 1.5
+and then that simplifies to 200 minus 60 which is going to be 140. So people in country A are demanding 140 cars. Now, let's see how many of those cars, domestic suppliers are willing to supply given
+the world price that they now must obey. And also, as we've learned that once supply
+shifts outward, so if supply increases, which if you're aggregating it to make world supply than that is larger than domestic supply.
+And that would lead to a lower equilibrium price, which means that producers within country A will not be willing to produce as much as at that price as
+consumers are willing to demand. So there will be excess demand and that excess demand will be met by imports. So let's see how that works. So
+how much are domestic producers willing to supply? We have S sub A which is going to be, let's plug in the price, which is 40 plus 40 into 1.5. That is going to be 40 plus 60 equals 100. So out of that one, 140 they're only willing to supply 100, which means that the supply is going to be 100.
+Which means that imports are going to be 40. So this is how we get imports from when
+information on world market conditions are given to you and free trade is allowed.
+So before I move on, does anyone have any questions about this?
+[silence]
+Okay, so I will take that as a no and then we can move on to our next topic, which is continuing in
+the same vein. It's about the welfare implications of import quotas. So we studied about tariffs in
+the lectures about the welfare implications of tariffs and exports and also imports. So now
+we are going to look at another trade policy, which are import quotas when a limit is imposed
+by the government on how much can be imported. So let's say that we have the following situation
+where it is the same setup. We have countries A and B. They have the same individual
+demand and supply curves, but the government restricts quantity that can be imported. So let's
+call imports I and the government has restricted the number of imports. So let's call the restriction
+I bar and the government has basically said that only 32 cars can be imported. So previously 40
+cars were being imported. Now 32 cars are being imported and now we have to see that from this
+quota, what are going to be the welfare implications for all the parties involved?
+So the parties involved in this case are consumers, producers of course, but also people who are
+earning rent from the quota. So quota rents are the difference between the world price
+and the marked up price that importers are able to charge in face of the restricted quantity. So
+let's see mathematically how that might work through an applied example. So picking up from
+where we left off, the government has restricted imports to 32 units of cars. So we have to see
+that at 32 units of imports, how much are consumers in country A willing to pay for importing country
+B cars? So this is something which is not quite so straightforward. For that we have to think
+a bit differently. So first we have to see that what is the demand for imports. Mathematically,
+the demand for imports is given by an import demand function, which is a very simple thing
+that if we're talking about country A, so then the imports, a quantity imported by country A
+is equal to the demand by country A minus the supply in country A. So it is quite literally
+excess demand. So all we have to do is plug in their respective demand and supply equations
+and we'll have an import demand function. So let's do that. So that is going to be
+200 minus 40p minus 40 plus 40p and that is going to be 200 minus 40p minus 40 minus 40p.
+And once we simplify that as much as it can be simplified, it's going to give us the import
+demand function of 160 minus 80p for country A. Now, let's plug in the import quantity restriction.
+So we're going to see that for a certain quantity of imports, what is the price that
+those importing from country B are going to charge. So at 32 units, we plug in 32 instead of i here.
+160 minus 80p and that is going to give us 128 equals 80p. P is equal to 8 over 5. So this is
+going to be the new price that is also going to prevail in the market. The world price aside,
+this is the price that is faced by consumers in country A and this is the price that importers
+are receiving and producers within country A are also receiving. So let's write this here
+and let me explain graphically how this would work. So
+we have our demand and supply curves. We have a plane for our demand and supply curves. This
+is our domestic demand and this is domestic supply. Now the world price, as we, let me just
+label these. So the world price as we discussed is going to be lower than the equilibrium price.
+That is our world price and then with the quota, that is going to increase the world price that is
+faced by country A. So that is going to be over here, let's call it p sub q. So that is following
+the quota. Now we have to see welfare for all parties. So let's divide this into a few sections
+and okay. Now let's do this over here, over here. Okay, I'm just going to explain this in a
+second, let's just label these. So we have A, B, C and D. D is this triangle over here and these
+rectangles, these small rectangles, A, B, C, they are also in the region that we're interested in,
+which is over here. And for good measure, let's also highlight this a little, let's shade this a
+bit. So this shaded region is what we're interested in and this within this shaded region are contained
+information about the changes in welfare. Because remember, as John said, with trade policies,
+we look at the aftermath of trade policy on welfare. So we're going to see what changes
+happen to consumer surplus and what changed with producer surplus and also government revenue or
+quota ends or whatever the third parties pay off or welfare from that policy is going to be as
+relevant. So now we can see that in this case, let's also label our different quantities. So
+at the world price, this is what producers are willing to supply at the world price.
+And this is what people are demanding at the world price. And similarly, this is for the quota,
+this is S A sub Q and this is what is being demanded in light of the quota. So we're going
+to use these as guides to calculate for these areas. Another thing is that you can use integration
+for solving for these. So you have to set up integrals to calculate the difference between
+surplus before and after the policy. I am not going to do that because I'm going to just use
+simple geometric formula, because I think that that is quicker in this case. But if you feel
+more comfortable doing integrals, then you can do that and you can refer to recitation six,
+if you need a refresher on doing it and you want to build some intuition.
+So now our consumer surplus has reduced. It is intuitively clear because the new price that
+consumers and country are facing is higher and then the world is higher than the world price.
+And then also they are literally restricted from buying as much as they want. So clearly their
+welfare is reducing and their welfare is actually the reduction in their welfare is this whole
+purple shaded area that is going to be the reduction in their welfare in consumer surplus.
+So consumer surplus, the change in consumer surplus is actually going to be minus A plus B plus C
+plus D. Okay. So that's one thing that is our change in consumer surplus. Now
+the change in producer surplus is that they are now receiving a higher price and they're also
+producing more. They're able to push more of their cars out into the market and at a higher price.
+So of course their surplus is going to increase and the increase in their surplus is given by,
+so the change in producer surplus or producer profits are plus D. So it's going to be the area D
+which is contained between the quota price differential and the world, the differential
+between the quota price and the world price given by the additional amount that the producers are
+pushing into the market. Okay. And then finally, as we discussed, quota rents. So quota rents are
+given by this area over here. So they're given by C because it is the markup that importers are
+earning on imports. So given the number of imports multiplied by the price differential between the
+world price and the quota price, that is going to be quota rents. So quota rents are given by the
+area C. Okay. So let's quickly calculate this. Okay. Now, as we said, consumer surplus is
+A plus B plus C plus D. So geometrically, what would be easier to do first is, or you could
+even look at the trapezoid, but I'm going to do the area of the rectangle first, A plus B plus C.
+So A plus B plus C is going to be, it's going to be given by the
+total quantity that consumers are demanding at this price. So that's going to be the
+base of the rectangle. And then the price differential between the quota price and
+the world price is going to be the height of this rectangle. So then we are going to have
+200 minus 40, where eight divided by five equals 200 minus 64, which is going to be
+136. So this is the quantity demanded at the new price. Okay. So that's our base.
+And then the differential between the two new prices, first, it was three over two, now it's
+eight over five. So the difference between the prices, which is going to be the height is one
+over 10. So if we multiply these, one over 10 multiplied by 136, then we are going to get 68
+over five. So that's A plus B plus C. And then for D, we are going to first take the
+difference in the quantity that is imported. So that is going to be four. And then that is the
+base of this, the triangle D. Right? So that's the base of the triangle D. So we're just going to
+do half into base and then the height, which is again the price differential. So that is going to
+give us one over five. So our consumer surplus is minus 69 over five. That is the change in
+consumer surplus following the quota imposition. And then if you calculate the area of the trapezoid
+D, that is going to be your producer surplus increase. And then let's have a look at our
+quota rents. So quota rents are going to be the price differential, which is one over 10 multiplied
+by the number of imports, which is 50. So the number of imports, which is 32. Sorry about that.
+So that is going to be 3.2. That is going to be the number of quota rents. And so we have looked at
+the welfare implications for all three parties following this trade policy. So does anyone have
+any questions about this? Okay then I'll move on. So our next topic is about comparative advantage.
+Now, absolute advantage occurs when we talk about absolute advantage, we say,
+what we mean is that countries, a country is said to have an absolute advantage in producing
+a good when it is able to produce more of it than any other country given the same
+amount of resources. So that is an absolute advantage in absolute terms.
+But with comparative advantage, we look at opportunity cost. So basically, whomever has
+the lowest opportunity cost in producing a certain good gets to produce that good,
+assuming that there is trade going on. So let's do an applied example. We have two countries in this
+table, which shows us the production possibilities for cars and smartphones by country A and country
+B. And this is the maximum number of cars or smartphones that each can produce. So one thing,
+if they were only producing cars, they would produce this much. If they were only producing
+smartphones, they would produce this much. So their production possibilities. Now if we want to see
+what their opportunity cost is in order to find each country's comparative advantage, we have to
+see its opportunity cost for producing each good. So let's do that first for country A, where
+the opportunity cost to country A of producing cars is the amount of smartphones that it would have to
+produce, that it would have to forgo to produce one car. So the opportunity cost of a car is that if
+they were to produce one car, then how many smartphones production would they have to forgo?
+Okay. So let's do that. For country A, we just have to divide the number, maximum number of
+smartphones by the maximum number of cars, which gives us five over four. So this is country is
+opportunity cost for cars. Then for a country is opportunity cost for smartphones
+is going to be four over five, because then we would be doing the reciprocal by dividing the
+number of maximum number of cars by the maximum number of smartphones. Okay. So we have this for
+country A. Now let's do the similar thing for country B, which is going to be for country B,
+cars, maximum number of cars is fourteen, fourteen hundred over thousand, which is going to be,
+oh sorry, it would be the reciprocal. So it would be
+thousand over fourteen hundred, which is going to be five over seven. And then seven over five is
+going to be it's opportunity cost of producing smartphones. Now,
+let's compare each country's opportunity cost for producing cars. So country B has a lower opportunity
+cost in producing cars. So it's going to take over car production. And then let's see country B has
+a higher opportunity costs of producing smartphones. So country A has a lower opportunity cost of
+producing smartphones. Therefore, country A is going to take over production of smartphones. And
+country B is going to take over production of cars. So that is one way in which we can look at
+comparative advantage, which is in terms of production possibilities. There's another way
+to look at comparative advantage as well, or to examine comparative advantage, with is in terms of
+how much resources are being used to produce one unit of each good. So over here, we have a table
+that shows us the number of hours of labor required to produce one unit of each good. So, for example,
+country A requires five hours to produce one car and six hours to produce one smartphone. So how to
+examine comparative advantage in this case. Now, again, we have to look at opportunity cost in this
+as well. So how do we back out opportunity cost? For that, what we have to do is that we know,
+let's look at country A for our so for country A, we know that it can either spend five hours producing
+one car, or it can spend five hours making five sixths of a smartphone. Okay, so that is its
+opportunity cost of five hours. And then on the other hand, country A can either spend six hours
+producing a smartphone, or it could spend six hours producing sixth fifth of a car. Okay, now on the
+other hand, country B can spend either nine over two hours to produce one car, or it can spend
+nine over two hours to make nine eighths of a smartphone. And it can either spend four hours
+making one smartphone, or it could spend four hours making eight ninths of a car. So the opportunity
+cost to country A country A has a lower opportunity cost of producing smartphones than
+country B does. Right. So it is going to take over production of smartphones. And then country B has
+a lower opportunity cost of producing cars. So it's going to take over the production of cars.
+So we have the same implications as before, but it is a different way of looking at comparative
+advantage. Does anyone have questions about this? Okay, then let's move on to our last topic, which
+is about risk preferences. So basically, in economics, there are three attitudes towards risk
+that we study. And generally, for a given gamble, so think of any gamble, right? When we are talking
+about an individual's risk attitude towards that gamble, we have to look at two things, which are
+related to the utility function of that individual. And the utility function is the differentiating
+factor between the risk preferences of different individuals. So we look at two things. Okay. So
+first we see the expected value of the gamble. Let's call it EV. So we have done weighted averages
+before. This is the same thing we weigh possible outcomes from a given gamble by their respective
+probabilities. So expected value, the utility from that expected value. That's one thing that we look
+at. And then the other thing that we look at is the expected utility from a gamble. Okay. So now,
+these let's look at it generally. There are three risk attitudes, as I said. So the first
+attitude towards risk, the one that makes the most sense given the theoretical underpinnings that
+we've studied so far about a rational individual is risk aversion. And risk aversion basically
+means that the utility from receiving the expected value of a gamble for sure is greater than the
+expected utility of playing that gamble. Okay. And this is tied to the idea of the diminishing
+marginal utility of wealth or money. That losing an amount of money hurts more than the satisfaction
+from gaining that because an individual is that averse to risk and that manifests in this
+relationship. Then second attitude towards risk is risk neutrality where an individual is indifferent
+between taking a certain gamble or not. So that indifference makes an individual risk neutral.
+And that stems from the fact that the individual's utility function is such that their
+marginal utility from wealth exhibits constant returns. The utility functions that are tied to
+risk neutrality are linear. And so from that it follows that the utility from receiving the
+expected value for sure is equal to the expected utility of playing the gamble for this individual.
+Now the third, which is contradictory to what we have studied so far is risk loving.
+And in risk loving an individual is their marginal utility over wealth is actually
+increasing. And so that results in a situation where the utility of receiving the expected value
+for sure from a gamble is less than the expected value of playing the gamble and taking that risk.
+And so these are three attitudes and now we're going to go over a few applied examples.
+To build intuition for these and also look at a few characteristics of these states. So
+first, let's say that there are three individuals. Individuals A, B and C. And these three individuals
+are all offered the same gamble. So they can either win $16 with a probability
+of 1 over 2 or half, and they can lose. Well, if they lose the gamble, then they get nothing.
+So that is also going to occur with a probability of 0.5.
+So now given this, we are going to look at the utility function of these three individuals and
+draw conclusions from what their risk preferences are. So let's start with individual A. Individual
+A's utility function is given by u equals square root of w and w is wealth. So in this case,
+we are going to just think of their potential winnings or payout from playing this gamble
+as wealth, whatever they win that we're going to consider that to be wealth. So that this is their
+utility function. Now, the expected value of the gamble is 16 half multiplied by 16 plus half
+multiplied by zero, which is going to be eight. And then the utility of obtaining the expected value
+for sure for individual A is so their utility from getting this expected value for sure
+is going to be, oh, let me just clarify. Sorry that the utility function for individual A is
+the cube root, cube root not square root of w. So that is going to be equal to two.
+And then their expected utility for playing the gamble is going to be, so expected utility for
+individual A for playing the gamble is going to be half into cube root of 16 multiplied by half into
+zero. Because we are taking the weighted average of their utilities from either scenario. So
+that is going to give us, once you simplify this, that becomes cube root of two. Okay, now
+let's compare these and as you can see the utility of receiving it for sure
+exceeds their expected utility of playing the gamble. So that means that this individual is
+risk averse. Now individual A is risk averse. We've established that. Now there's another thing that
+we can look at which gives us more detailed perspective on their risk aversion, which is
+the risk premium that how much are is individual A willing to pay in order to not have to take
+this gamble at all. So how much would they be willing to pay for that? That would be their risk
+premium. So in order to do this, we have to find the point of indifference between
+receiving the expected value for sure and playing the gamble. So what is that value that
+an individual is indifferent between receiving for sure or playing a gamble to get it? So in this
+case that is going to be let's we have our utility function and we set it equal to the expected
+utility of playing the gamble. So this will help us find the level of W which is the point of
+indifference and that is going to give us W equals two. So the expected value of the gamble itself
+is eight and the point of indifference occurs at two. So if we subtract from the expected value,
+the difference then that gives us their willingness to pay. So this is a positive risk premium
+that individual A is willing to pay in order to not have to play this gamble.
+So bear in mind that this is positive. Now for individual B,
+let's suppose that individual B's utility function is given by U equals W. So this is linear
+and already we can guess that they are going to be risk neutral. So let's do that expected utility of
+the gamble is
+plus half into zero and that is going to give us eight and then the utility from getting the
+expected value for sure for individual B is because it's W that is also going to equal eight since the
+expected value is also eight. There is no difference between these two so this individual is definitely
+risk neutral. Now let's have a look at this individual's risk premium how much are they
+willing to pay to not take this gamble. So for that we have to set the utility function equal to the
+expected value, utility of playing the gamble which is eight. Expected value also eight and
+the indifference point also eight. We subtract them from each other it's equal to zero. So what this
+tells us is that a risk neutral individual is not going to be willing to pay any premium to not
+play the game because they're indifferent between playing it and not playing it. So their risk premium
+is going to be zero. Now finally let's look at our third case which is individual C and their
+utility function is given by U equals W squared. So their expected value from playing the gamble is
+expected utility half into 16 squared plus half into zero which is going to be 256 over two plus
+zero equals 128 and then individual C's utility from getting the expected value for sure is going
+to be the expected value raised to the power two because it's a square function so that is going
+to be 64. So because the expected utility of playing the gamble exceeds the utility from receiving
+the expected value for sure this individual is risk-loving and now what about the risk premium
+that risk-loving individuals are willing to pay. So for that we are going to take the utility
+function W squared and set it equal to the expected utility of playing the gamble for this individual
+which is 128 and then we take the square root to that side so that simplifies to eight
+square root of two and so the risk premium for this individual is eight the expected value
+minus the point of indifference which is approximately equal to minus 3.313708 so it's
+negative what this tells us is that for a risk-loving individual the premium the risk premium is going to
+be negative. Alright so this is all that I had for today and if anyone has any questions
+please feel free to ask.
+Okay no from Jay all right then. So thank you for attending Jay and you know anyone who is watching
+and if you have any questions as always please let us know.

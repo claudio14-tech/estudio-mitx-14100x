@@ -1,0 +1,155 @@
+
+Now the last topic I want to talk about
+is about increasing savings in the US.
+
+Why do we care about increasing savings in the US?
+Well, if you think about it, we've covered a set of things
+where put together talk about how crucial savings is
+for the US economy.
+Think about the chain of logic we sort of implicitly
+developed.
+We've said that if there's more savings, if savings goes up,
+that shifts out the capital supply curve.
+
+That shifts that capital supply.
+Well, if capital supply shifts out,
+well, shifts down, think of it shifting down,
+that lowers the interest rate.
+
+Remember, think of there's this pool of money firms
+are trying to draw from.
+The bigger the pool, the less they
+have to pay to draw money from it.
+So basically, if it's a small pool
+and a lot of firms competing over it,
+they're going to bid up the price.
+But if everyone's savings is a big pool,
+I don't have to pay much to pull money out of it.
+So more savings lowers the interest rate.
+But we've just said a lower interest rate means a higher
+NPV for firm investment, which means more investment, which
+means more K, which means more goods, more economy, more
+pie, bigger pie.
+So the bottom line is, we've just
+described how your decision to save
+affects firm's decision to invest,
+which in turn determines the size of the economy.
+
+So the bottom line is savings is actually
+one of the most fundamental engines of economic growth.
+Because when you save, you increase the capital supply
+that lowers the interest rate.
+A lower interest rate lowers the opportunity cost
+of firm investment.
+
+This is why if I can go off topic for a minute.
+You may have heard of an absolutely horrifying letter
+that Ralph Nader wrote to Janet Yellen,
+the chair of the Federal Reserve,
+who is a very prominent.
+I guess probably at this point, the nation's most prominent
+female economist running the Federal Reserve, First Chairman
+of the Federal Reserve.
+Wrote her a letter saying that was terrible
+she was keeping interest rates down
+because people weren't getting high returns on their savings.
+Then in the letter, going further to say,
+suggesting maybe she should sit down
+with her husband, who's also an economist,
+and have him explain it to her, which is brutal.
+And I just can't believe the guy wrote it.
+She very kindly wrote him a letter back telling this--
+But this is why he's wrong.
+He's wrong because the lower interest rate is exactly what
+you want to grow the economy.
+You want a lower interest rate to get firms to invest
+and that investment is what grows the economy.
+And that's why the Fed has been keeping interest rates very low
+recently is exactly for this reason.
+
+So what that says is we want more savings.
+Well, how do we promote savings?
+How do we get folks to save more?
+And in the US, the traditional answer to that
+has been tax subsidies to retirement savings.
+
+Tax subsidies to retirement savings.
+We've used the tax code to try to get you to save more.
+So right now, absent this provision,
+if you want to save money, so you put the money in the bank.
+What happens is you put money in the bank
+and that money earns interest.
+You're then taxed on that interest
+because that's earned income.
+So just like you pay taxes when you earn wages,
+you pay taxes when you earn interest.
+Therefore, if substitution effects dominate,
+that's going to make you want to save less.
+If I'm taxed on my return to savings
+that means the after-tax rate of return is lower.
+If substitution effects dominate,
+a lower interest rate causes me to save less.
+As we said, we tend to [? default ?] things
+if substitution effects [? dominate. ?]
+So the taxation of your interest makes you want to save less.
+So what the government has done is introduced a number of tools
+where they say if you save for retirement,
+we won't tax you yet.
+They're not tax free, they're tax deferred.
+
+Tax deferred.
+So for example, we have employer-provided pensions.
+These are accounts where employers
+can take some of your wages and set it aside
+in a separate account with your name on it
+that you get when you retire.
+We have 401(k)'s, which are like pensions,
+except instead of the employer controlling, you control them.
+We have individual retirement accounts,
+the unfortunately named IRA.
+Individual retirement accounts, which
+are money that you can set aside in a bank
+that's labeled for retirement.
+The basic structure of all of these
+is the following-- you put money in them.
+That money is not taxed when you put it in.
+So the money you put in is not taxed.
+It then goes into the account and earns interest every year,
+which is also not taxed.
+But then when you take the whole chunk out at the end,
+it is taxed.
+
+But a lot of people say these are not tax-free accounts,
+these are tax-deferred accounts.
+You put the money in and you aren't
+taxed on the money you put in.
+The interest you earn isn't taxed,
+but at the end of that, the entire chunk
+you've earned, that whole thing is taxed.
+So why is it a good deal?
+If you're taxed at the end anyway,
+why is it a good deal to have deferral?
+
+Why is that an attractive thing?
+We understand why not being taxed is attractive.
+Why is tax-- Yeah.
+If you were being taxed all the time
+you would be having less money, and you
+wouldn't be making interest on that money that's
+going to taxes.
+Basically think about who's holding your tax dollars.
+If you're taxed in every period, the government's
+holding your tax dollars.
+If you wait till the end, you're holding
+your tax dollars, which means you
+get to earn interest on them.
+So you get to earn extra interest along the way
+because essentially-- because the bottom line is just
+like we'd rather have money sooner,
+we'd rather pay taxes later.
+The same principle which says $1 earned today
+is worth more than a dollar earned tomorrow,
+says $1 paid today is worse than $1 paid tomorrow.
+It's the same principle.
+Just the opposite side.
+So by that notion, by deferring taxes we're better off.

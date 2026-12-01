@@ -1,0 +1,90 @@
+
+So now let's talk about how the budget constraint works,
+and the best way to understand how it works
+is to think about shocking the budget constraint.
+So let's turn to what happens when
+the budget constraint changes.
+So first, let's start what happens
+when there's a price change.
+So that's figure 5.2.
+Imagine the price of pizzas rises to $24.
+So in figure 5.2, the price of pizza has risen to $24.
+That means the new equation the budget constraint, BC_2,
+is 24P.
+The old equation was 16P plus 8M equals 96.
+That's this.
+But now the price of pizzas has risen to 24.
+So the new constraint is the 24P plus 8M equals 96.
+And what you can see now is that the budget constraint
+has flattened.
+The slope has fallen.
+The slope has fallen, because now, your $96
+buys you same amount of movies, but fewer pizzas.
+Or in other words, way to think about that
+is the opportunity cost of consuming a movie has fallen.
+The opportunity cost of consuming a pizza has risen.
+Why has the opportunity cost of consuming a movie fallen?
+Because it cost less pizza.
+To be able to trade a movie in for half a pizza
+and I can only trade a movie in for a third of a pizza
+so the opportunity cost of consuming movies has fallen.
+The slope has flattened from minus 1/2 to minus 1/3.
+Now, we also show in this figure this colored areas are what
+we call the opportunity set.
+
+The opportunity set is the entire set
+of choices that are available to you, given your budget.
+So with the old budget constraint,
+it's both the dark and light dotted areas.
+The entire area under the top line
+is your original opportunity set.
+Now, with a higher price for pizza,
+your opportunity set has shrunk to
+only the darker colored area.
+You have fewer opportunities, because pizza costs more.
+And here's the key thing that's going
+to matter a lot for the next couple lectures.
+Your income hasn't changed.
+You're not any poorer.
+Your parents are still sending you $96,
+but you're effectively poorer, because that $96 buys less.
+As long as you want some pizza, you're
+not a total movies person.
+So if you want some pizza, you're effectively poorer.
+The opportunity set measures your effective wealth.
+And so even though you've still got the same check
+from your parents, you're effectively
+poorer because that check from your parents buys less.
+
+Now let's think about a different shift.
+Imagine you got a B in 14.01.
+Your parents are pissed.
+So they say we're cutting you off.
+We're only going to send you $80 this month.
+
+We're sending you $80 this month.
+So now we see in figure 5.3 how that changes.
+Now, none of the prices have changed,
+so the opportunity cost of pizza and movies
+remains relatively the same.
+It still costs you half a movie to get a pizza.
+The slope hasn't changed, but your budget constraint
+has shifted in from a line of from being
+able to buy 6 pizzas or 12 movies
+to be able to buy only 5 pizzas or 10 movies.
+So the budget constraint has shifted inwards.
+And once again, your opportunity set
+has contracted from the full shaded area
+to only the dark shaded area.
+So your opportunity set can contract
+for one of two reasons.
+Either because a good gets more expensive,
+or because your income falls.
+When a good gets more expensive, that's
+going to shift the slope of the budget constraint.
+When you income falls, that's going
+to shift the intercepts of the budget constraint.
+Questions about that?
+So that's budget constraints.
+That's all you need to know.
+Pretty straightforward.

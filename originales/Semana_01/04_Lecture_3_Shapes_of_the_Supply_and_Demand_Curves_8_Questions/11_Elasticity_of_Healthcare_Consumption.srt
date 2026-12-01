@@ -1,0 +1,907 @@
+1
+00:00:00,500 --> 00:00:02,800
+So we need two things to estimate an elasticity.
+
+2
+00:00:02,800 --> 00:00:04,890
+We need a supply curve shifter, and we
+
+3
+00:00:04,890 --> 00:00:07,200
+need to isolate a supply curve shifter that
+
+4
+00:00:07,200 --> 00:00:11,050
+only operates on that market.
+
+5
+00:00:11,050 --> 00:00:11,900
+OK?
+
+6
+00:00:11,900 --> 00:00:14,020
+We need a supply curve shifter that
+
+7
+00:00:14,020 --> 00:00:15,470
+only operates in that market.
+
+8
+00:00:15,470 --> 00:00:17,420
+Likewise, flipping it around, if wanted
+
+9
+00:00:17,420 --> 00:00:20,090
+to think about estimating the elasticity of supply,
+
+10
+00:00:20,090 --> 00:00:22,580
+we need a demand curve shifter that only
+
+11
+00:00:22,580 --> 00:00:26,670
+operated on that market, OK?
+
+12
+00:00:26,670 --> 00:00:32,360
+Well, in fact, we actually have an excellent example
+
+13
+00:00:32,360 --> 00:00:36,550
+of that in reality, which is taxes.
+
+14
+00:00:36,550 --> 00:00:39,660
+A market-specific tax is exactly what
+
+15
+00:00:39,660 --> 00:00:42,909
+you'd like to estimate an elasticity of demand.
+
+16
+00:00:42,909 --> 00:00:43,950
+Let's look at figure 3-9.
+
+17
+00:00:46,490 --> 00:00:48,600
+Now, we're going to do it with real numbers.
+
+18
+00:00:48,600 --> 00:00:53,180
+Imagine an initial equilibrium in the pork market with 220
+
+19
+00:00:53,180 --> 00:00:59,080
+million kilograms of pork being sold at a price of $3.30, OK?
+
+20
+00:00:59,080 --> 00:01:04,260
+Now imagine I levy a pork-specific tax of $1.05.
+
+21
+00:01:04,260 --> 00:01:07,050
+What public policy concern I can possibly be serving,
+
+22
+00:01:07,050 --> 00:01:07,880
+I don't know.
+
+23
+00:01:07,880 --> 00:01:10,410
+But let's imagine I did, OK?
+
+24
+00:01:10,410 --> 00:01:12,927
+A pork-specific tax of $1.05.
+
+25
+00:01:12,927 --> 00:01:14,260
+What does that do to the market?
+
+26
+00:01:14,260 --> 00:01:17,550
+Well, that shifts up the supply curve, because firms now
+
+27
+00:01:17,550 --> 00:01:19,790
+need $1.05 higher price for every quantity they're
+
+28
+00:01:19,790 --> 00:01:20,779
+going to sell.
+
+29
+00:01:20,779 --> 00:01:22,570
+And it has no other effect, because there's
+
+30
+00:01:22,570 --> 00:01:24,780
+no effect in the market for beef and stuff like that.
+
+31
+00:01:24,780 --> 00:01:25,280
+OK?
+
+32
+00:01:25,280 --> 00:01:28,540
+There's no effect through the market for beef.
+
+33
+00:01:28,540 --> 00:01:29,040
+OK?
+
+34
+00:01:29,040 --> 00:01:31,130
+There's no effect through the market for beef.
+
+35
+00:01:31,130 --> 00:01:33,384
+So this will simply mean the supply curve shifts.
+
+36
+00:01:33,384 --> 00:01:35,800
+And let's say in this case that leads to a new equilibrium
+
+37
+00:01:35,800 --> 00:01:38,240
+price of $4.
+
+38
+00:01:38,240 --> 00:01:40,470
+Well, now we can estimate the elasticity of demand.
+
+39
+00:01:40,470 --> 00:01:41,620
+And what is it?
+
+40
+00:01:41,620 --> 00:01:45,380
+Well, the percentage change in quantity is minus 6.4%.
+
+41
+00:01:48,420 --> 00:01:53,660
+The percentage change in price is 21%.
+
+42
+00:01:53,660 --> 00:01:57,170
+So the elasticity is minus 0.3.
+
+43
+00:01:57,170 --> 00:02:02,520
+So this curve has a slope-- in other words,
+
+44
+00:02:02,520 --> 00:02:04,760
+this curve has a slope of minus 0.3.
+
+45
+00:02:04,760 --> 00:02:06,676
+Now, you should immediately say to yourselves,
+
+46
+00:02:06,676 --> 00:02:09,060
+something's worrying here, which is
+
+47
+00:02:09,060 --> 00:02:11,120
+arc elasticities versus point elasticities,
+
+48
+00:02:11,120 --> 00:02:13,920
+and a constant elasticity curve versus a non-constant
+
+49
+00:02:13,920 --> 00:02:15,500
+elasticity curve.
+
+50
+00:02:15,500 --> 00:02:17,080
+And this is a problem we're going
+
+51
+00:02:17,080 --> 00:02:20,010
+to have moving the math to the graphics in this course.
+
+52
+00:02:20,010 --> 00:02:22,460
+We'll talk about this in section on Friday.
+
+53
+00:02:22,460 --> 00:02:23,530
+OK?
+
+54
+00:02:23,530 --> 00:02:28,060
+I've drawn what looks like a linear demand curve, OK?
+
+55
+00:02:28,060 --> 00:02:31,962
+But if the elasticity's everywhere minus 0.3,
+
+56
+00:02:31,962 --> 00:02:32,920
+then that's not linear.
+
+57
+00:02:32,920 --> 00:02:34,410
+That's a constant elasticity.
+
+58
+00:02:34,410 --> 00:02:35,550
+That's linear log space.
+
+59
+00:02:35,550 --> 00:02:38,380
+That's a constant elasticity curve.
+
+60
+00:02:38,380 --> 00:02:43,110
+So basically the minus 0.3 is just a local estimate.
+
+61
+00:02:43,110 --> 00:02:48,240
+That says that if I raise the price from $4 to $4.70,
+
+62
+00:02:48,240 --> 00:02:50,244
+I'd get a different answer on this curve,
+
+63
+00:02:50,244 --> 00:02:51,410
+because it's a linear curve.
+
+64
+00:02:51,410 --> 00:02:52,550
+So we'll talk about that in section
+
+65
+00:02:52,550 --> 00:02:54,290
+on Friday, the difference between linear curves
+
+66
+00:02:54,290 --> 00:02:56,310
+and log linear curves and local elasticities
+
+67
+00:02:56,310 --> 00:02:57,944
+versus global elasticities.
+
+68
+00:02:57,944 --> 00:03:00,610
+But right now I just want you to understand the general concept,
+
+69
+00:03:00,610 --> 00:03:03,290
+which is this tax shift can be used to estimate
+
+70
+00:03:03,290 --> 00:03:05,450
+at least this local elasticity.
+
+71
+00:03:05,450 --> 00:03:06,590
+At least this elasticity.
+
+72
+00:03:06,590 --> 00:03:11,260
+At least we can say the tax of $1.05, but in that range,
+
+73
+00:03:11,260 --> 00:03:13,260
+will have that elasticity.
+
+74
+00:03:13,260 --> 00:03:16,330
+And that's what I do.
+
+75
+00:03:16,330 --> 00:03:19,310
+That's what empirical economics is all about.
+
+76
+00:03:19,310 --> 00:03:22,560
+It's about finding ways to isolate shocks
+
+77
+00:03:22,560 --> 00:03:24,730
+to certain markets so you can estimate
+
+78
+00:03:24,730 --> 00:03:27,390
+how those markets will respond.
+
+79
+00:03:27,390 --> 00:03:29,200
+OK?
+
+80
+00:03:29,200 --> 00:03:32,024
+So let me give one example before we stop, which
+
+81
+00:03:32,024 --> 00:03:33,690
+is to come back to my area of specialty,
+
+82
+00:03:33,690 --> 00:03:36,080
+which is health care economics.
+
+83
+00:03:36,080 --> 00:03:41,340
+Let's say you wanted to ask what is the elasticity of demand
+
+84
+00:03:41,340 --> 00:03:43,159
+for doctors' visits?
+
+85
+00:03:43,159 --> 00:03:45,450
+That is, you want to ask, if I charge people more money
+
+86
+00:03:45,450 --> 00:03:49,451
+to go to the doctor, how much less will they go?
+
+87
+00:03:49,451 --> 00:03:50,950
+Now, you might think it's inelastic.
+
+88
+00:03:50,950 --> 00:03:52,570
+In fact, back in the '60s we thought,
+
+89
+00:03:52,570 --> 00:03:54,320
+people go to the doctor when they're sick.
+
+90
+00:03:54,320 --> 00:03:56,690
+Who cares about price, OK?
+
+91
+00:03:56,690 --> 00:03:58,950
+But in reality, price might matter.
+
+92
+00:03:58,950 --> 00:04:00,140
+So how do we get at that?
+
+93
+00:04:00,140 --> 00:04:01,520
+Well, for many years people said,
+
+94
+00:04:01,520 --> 00:04:03,640
+gee, there's a great way to get at that, which
+
+95
+00:04:03,640 --> 00:04:06,700
+is insurance coverage varies.
+
+96
+00:04:06,700 --> 00:04:09,630
+So let's say at MIT Donghee has an insurance coverage
+
+97
+00:04:09,630 --> 00:04:12,374
+which only costs him $10 for every doctor's visit.
+
+98
+00:04:12,374 --> 00:04:14,040
+I have insurance coverage which costs me
+
+99
+00:04:14,040 --> 00:04:16,240
+$20 for every doctor's visit.
+
+100
+00:04:16,240 --> 00:04:19,180
+Well, there's a perfect price differential, right?
+
+101
+00:04:19,180 --> 00:04:21,899
+Suddenly we just shifted just the price of a doctor's visit
+
+102
+00:04:21,899 --> 00:04:23,360
+from $10 to $20.
+
+103
+00:04:23,360 --> 00:04:25,610
+So we can look at how much less I go to the doctor
+
+104
+00:04:25,610 --> 00:04:28,560
+than Donghee does, OK?
+
+105
+00:04:28,560 --> 00:04:30,880
+Can anyone think of what's wrong with that?
+
+106
+00:04:30,880 --> 00:04:35,620
+In reality, what would be wrong with trying to use that method?
+
+107
+00:04:35,620 --> 00:04:36,370
+Well, it's subtle.
+
+108
+00:04:36,370 --> 00:04:37,708
+Yeah?
+
+109
+00:04:37,708 --> 00:04:39,400
+Different incomes?
+
+110
+00:04:39,400 --> 00:04:40,150
+Different incomes.
+
+111
+00:04:40,150 --> 00:04:44,170
+More generally, why do we have different insurance policies?
+
+112
+00:04:44,170 --> 00:04:46,760
+Because we might have different tastes or different incomes.
+
+113
+00:04:46,760 --> 00:04:50,180
+Maybe I'm a healthy guy and Donghee's a sickly guy.
+
+114
+00:04:50,180 --> 00:04:51,320
+No offense.
+
+115
+00:04:51,320 --> 00:04:54,270
+And basically I don't want to-- I don't go to the doctor much,
+
+116
+00:04:54,270 --> 00:04:56,530
+so I don't mind having an insurance plan that
+
+117
+00:04:56,530 --> 00:04:58,140
+charges me $20 to go to the doctor
+
+118
+00:04:58,140 --> 00:04:59,522
+because the premium's lower.
+
+119
+00:04:59,522 --> 00:05:01,980
+The more the insurance plan charges me to go to the doctor,
+
+120
+00:05:01,980 --> 00:05:03,979
+the cheaper the insurance plan's going to be.
+
+121
+00:05:03,979 --> 00:05:06,020
+So I may be someone who wants the cheap insurance
+
+122
+00:05:06,020 --> 00:05:08,110
+plan that makes you pay a lot at the doctor.
+
+123
+00:05:08,110 --> 00:05:09,940
+Donghee may be someone who wants an expensive insurance
+
+124
+00:05:09,940 --> 00:05:11,981
+plan that doesn't make him pay much at the doctor
+
+125
+00:05:11,981 --> 00:05:12,900
+because he goes a lot.
+
+126
+00:05:12,900 --> 00:05:15,450
+So we're going to get an answer that the people who
+
+127
+00:05:15,450 --> 00:05:17,070
+pay the most go the least.
+
+128
+00:05:17,070 --> 00:05:18,987
+But it's not necessarily because of the price.
+
+129
+00:05:18,987 --> 00:05:20,778
+It's because the people who are the sickest
+
+130
+00:05:20,778 --> 00:05:21,890
+choose to pay the most.
+
+131
+00:05:21,890 --> 00:05:23,030
+It was their choice.
+
+132
+00:05:23,030 --> 00:05:24,150
+This is a key thing.
+
+133
+00:05:24,150 --> 00:05:27,380
+It's not like apples in the supermarket, OK?
+
+134
+00:05:27,380 --> 00:05:29,680
+With insurance, you get to choose the price you pay,
+
+135
+00:05:29,680 --> 00:05:31,388
+because you choose from a menu of things,
+
+136
+00:05:31,388 --> 00:05:33,570
+especially now in our new Obamacare exchanges.
+
+137
+00:05:33,570 --> 00:05:35,410
+You choose from a menu of options
+
+138
+00:05:35,410 --> 00:05:38,350
+with this varying price for different generosity.
+
+139
+00:05:38,350 --> 00:05:40,820
+So another difficulty we face in empirical economics
+
+140
+00:05:40,820 --> 00:05:43,410
+is we say prices are what we call endogenous.
+
+141
+00:05:43,410 --> 00:05:45,365
+Prices are our choice variable.
+
+142
+00:05:45,365 --> 00:05:47,240
+Well, geeze, when price is a choice variable,
+
+143
+00:05:47,240 --> 00:05:48,366
+what do we do then?
+
+144
+00:05:48,366 --> 00:05:50,380
+That really makes it difficult.
+
+145
+00:05:50,380 --> 00:05:52,260
+And the answer is we need to find
+
+146
+00:05:52,260 --> 00:05:57,100
+things which move people's price independent of their tastes.
+
+147
+00:05:57,100 --> 00:05:59,400
+So we need something-- what we'd like to do
+
+148
+00:05:59,400 --> 00:06:02,690
+is we'd like to run a random-- what do doctors do?
+
+149
+00:06:02,690 --> 00:06:04,920
+They run a randomized trial.
+
+150
+00:06:04,920 --> 00:06:08,140
+What we'd like to do is we'd like to take Donghee and say,
+
+151
+00:06:08,140 --> 00:06:09,660
+we are going to take your $10 price
+
+152
+00:06:09,660 --> 00:06:11,840
+and we're going to randomly raise it to $20.
+
+153
+00:06:11,840 --> 00:06:19,250
+But for Roman, who's in the same insurance plan,
+
+154
+00:06:19,250 --> 00:06:21,864
+we're going to leave yours at $10.
+
+155
+00:06:21,864 --> 00:06:23,280
+And then we could say, well, look,
+
+156
+00:06:23,280 --> 00:06:26,729
+since we've randomly moved Donghee's price to $20,
+
+157
+00:06:26,729 --> 00:06:28,270
+then we can study what effect it has.
+
+158
+00:06:28,270 --> 00:06:29,853
+Because it's independent of his taste.
+
+159
+00:06:29,853 --> 00:06:32,280
+We've just imposed it on him.
+
+160
+00:06:32,280 --> 00:06:32,810
+OK?
+
+161
+00:06:32,810 --> 00:06:36,350
+Well, in fact we did this exact thing in the 1970s.
+
+162
+00:06:36,350 --> 00:06:39,040
+It was a very famous social experiment called the RAND--
+
+163
+00:06:39,040 --> 00:06:39,915
+the RAND Corporation.
+
+164
+00:06:39,915 --> 00:06:41,040
+You might have heard of it.
+
+165
+00:06:41,040 --> 00:06:43,570
+It does a lot of defense work-- the RAND Health Insurance
+
+166
+00:06:43,570 --> 00:06:44,510
+Experiment.
+
+167
+00:06:44,510 --> 00:06:45,740
+Run in the '70s.
+
+168
+00:06:45,740 --> 00:06:48,950
+And what the RAND Health Insurance Experiment did
+
+169
+00:06:48,950 --> 00:06:52,790
+was randomize people across insurance coverage.
+
+170
+00:06:52,790 --> 00:06:55,320
+They signed people up and then randomly gave
+
+171
+00:06:55,320 --> 00:06:57,750
+them different generosity of insurance coverage.
+
+172
+00:06:57,750 --> 00:07:00,510
+That gives you exactly the shifter you want,
+
+173
+00:07:00,510 --> 00:07:03,740
+because for reasons independent of me,
+
+174
+00:07:03,740 --> 00:07:06,845
+I'm paying different prices for doctors' visits.
+
+175
+00:07:06,845 --> 00:07:07,720
+That's what you need.
+
+176
+00:07:07,720 --> 00:07:11,696
+You need a shift in the price it's independent of my tastes.
+
+177
+00:07:11,696 --> 00:07:13,570
+And that's what a randomized trial does, just
+
+178
+00:07:13,570 --> 00:07:15,127
+like a randomized trial of drugs.
+
+179
+00:07:15,127 --> 00:07:17,210
+Why wouldn't we turn around and try drugs and just
+
+180
+00:07:17,210 --> 00:07:19,710
+say, OK, some people take the drug, some people don't, let's
+
+181
+00:07:19,710 --> 00:07:20,500
+see what happens?
+
+182
+00:07:20,500 --> 00:07:22,275
+Because people who choose to take it may be different than
+
+183
+00:07:22,275 --> 00:07:23,240
+the ones who don't.
+
+184
+00:07:23,240 --> 00:07:24,700
+What we do is we run a trial.
+
+185
+00:07:24,700 --> 00:07:27,380
+We randomize and randomly say, you get to take it, you don't.
+
+186
+00:07:27,380 --> 00:07:29,230
+And then we study what happens.
+
+187
+00:07:29,230 --> 00:07:30,845
+Well, what did RAND find?
+
+188
+00:07:30,845 --> 00:07:32,820
+A couple interesting things.
+
+189
+00:07:32,820 --> 00:07:35,910
+First of all, it found that demand for medical care
+
+190
+00:07:35,910 --> 00:07:39,060
+is actually somewhat elastic.
+
+191
+00:07:39,060 --> 00:07:41,200
+But it's still primarily inelastic.
+
+192
+00:07:41,200 --> 00:07:43,990
+The elasticity's about minus 0.2.
+
+193
+00:07:43,990 --> 00:07:46,590
+So every 10% more you pay to go to the doctor,
+
+194
+00:07:46,590 --> 00:07:49,760
+you'll consume about 2% less doctors' visits.
+
+195
+00:07:49,760 --> 00:07:50,260
+OK?
+
+196
+00:07:50,260 --> 00:07:52,218
+So it's not zero, as some people might imagine,
+
+197
+00:07:52,218 --> 00:07:53,035
+but it's not huge.
+
+198
+00:07:53,035 --> 00:07:54,580
+OK, it's fairly inelastic?
+
+199
+00:07:54,580 --> 00:07:57,540
+Did they measure that based on price or visits?
+
+200
+00:07:57,540 --> 00:07:59,589
+They measured on total expenditures
+
+201
+00:07:59,589 --> 00:08:00,630
+is where you get the 0.2.
+
+202
+00:08:00,630 --> 00:08:03,670
+But you get the similar thing other ways of measuring it.
+
+203
+00:08:03,670 --> 00:08:05,850
+They also found, not surprisingly,
+
+204
+00:08:05,850 --> 00:08:07,740
+which things do you think were most elastic?
+
+205
+00:08:07,740 --> 00:08:09,829
+What types of medical care?
+
+206
+00:08:09,829 --> 00:08:11,870
+We're out of time, so I'm just going to tell you.
+
+207
+00:08:11,870 --> 00:08:13,703
+What types of medical care were most classic
+
+208
+00:08:13,703 --> 00:08:16,300
+were most discretionary-- prescription drugs,
+
+209
+00:08:16,300 --> 00:08:17,940
+mental health care.
+
+210
+00:08:17,940 --> 00:08:20,370
+Whereas things like inpatient hospitalization
+
+211
+00:08:20,370 --> 00:08:21,980
+were much less elastic.
+
+212
+00:08:21,980 --> 00:08:22,480
+OK?
+
+213
+00:08:22,480 --> 00:08:24,110
+Things that are most discretionary.
+
+214
+00:08:24,110 --> 00:08:25,456
+Finally, here's what's most interesting-- if you want
+
+215
+00:08:25,456 --> 00:08:27,760
+to learn more about this, you can take my other class--
+
+216
+00:08:27,760 --> 00:08:30,346
+they found that the people who were in the expensive health
+
+217
+00:08:30,346 --> 00:08:32,429
+insurance plans that didn't see the doctor as much
+
+218
+00:08:32,429 --> 00:08:34,460
+were no less healthy.
+
+219
+00:08:34,460 --> 00:08:36,760
+They got much less health care, and their health
+
+220
+00:08:36,760 --> 00:08:39,630
+was the same, which led to an enormous revolution in health
+
+221
+00:08:39,630 --> 00:08:40,130
+care.
+
+222
+00:08:40,130 --> 00:08:42,590
+It makes us understand how much we waste in our health care
+
+223
+00:08:42,590 --> 00:08:44,660
+system in unnecessary health care.
+
+224
+00:08:44,660 --> 00:08:46,230
+So you can chew on that.
+
+225
+00:08:46,230 --> 00:08:47,050
+If you want to talk more about that,
+
+226
+00:08:47,050 --> 00:08:48,133
+we can talk more about it.
+
+227
+00:08:48,133 --> 00:08:50,633
+Or you can take my other class.

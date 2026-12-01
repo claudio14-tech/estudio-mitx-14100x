@@ -1,0 +1,196 @@
+
+Let's move on and talk about utility functions.
+
+Which is, let's move from these preference assumptions
+to what we really need to do is mathematically represent
+those preferences.
+And then we're going to mathematically represent
+those preferences.
+Those preferences come from something.
+I just heuristically described this grad student,
+but what was the underlying mathematical function
+that generated his indifference between Princeton and Santa
+Cruz?
+Well that was his utility function.
+That was the underlying measure of his well-being
+that generated those indifference curves.
+And we'll talk now about how that works.
+So to make life easy, let's go back
+to our example of pizza and movies.
+And imagine my utility function is of the form, my utility
+is equal to the square root of the number of pizza times
+the number of movies.
+Forget where this came from for the moment.
+Just say this is my preference, this
+is my representation, my preferences.
+Representing my underlying utility.
+So what this means is-- what this mathematical function
+generates is a number of results.
+So for example, what this says is
+I am indifferent between one pizza and four movies
+or two pizzas and two movies.
+Right?
+Because both generate square root of four utility.
+Likewise I prefer two pizzas and two movies
+to one pizza and two movies.
+Because square root of two is greater than square root--
+square root of four is greater than square root of two, etc.
+So we could see how utility function generates
+the kind of preferences we just talked about.
+Now, when you see this the first question
+you ask is, Well, what is U?
+What are utils?
+And the answer is they are nothing.
+The answer is this is not a cardinal concept.
+This is an ordinal concept.
+What I mean by that is the number that is utility
+is meaningless.
+All utility functions do is allow us
+to relatively rank different choices.
+They don't allow us to say, I am made x much more happy
+by two pizzas and two movies than one pizza and two movies.
+That's a meaningless concept.
+This let us rank which makes me happier
+and among which I'm happier, among which I'm indifferent.
+That's what utility does.
+So you can not say, Oh utility four is twice
+as good as utility of two.
+You can say utility four his better than utility of two.
+It's an ordinal concept not a cardinal concept.
+As a result, this allows us, for example,
+say that any normal transformation of utility
+function gives the same answer.
+So if I take any-- if I take utility function
+and I square the whole thing or take it over two or something
+like that, I will always get the same answer.
+The Us will differ, but the rankings of choices never will.
+So basically that's what utility functions do.
+So this is really kind of abstract
+that we've just written down this mathematical function.
+But with this simple assumption and these three--
+with this representation, these three assumptions,
+we will be able to describe consumer choice
+in a wide variety of contexts pretty powerfully.
+
+So let's get there.
+Let's now take this first step.
+Obviously we can't finish it up until we
+impose budget constraints.
+We can't tell you why you choose what you do until you
+impose budget constraints.
+What I want to do today is help you understand
+how the features of these utility functions
+lead us towards the choices we make.
+And the first thing we're going to talk about,
+is we're going to talk about the concept of marginal utility.
+
+Marginal utility is simply the derivative
+of the utility function with respect
+to quantity of the good.
+So the marginal utility of pizza is
+the derivative of this utility function with respect to pizza.
+The marginal utility of movies is
+the derivative of this utility function
+with respect to movies.
+And the key thing that we learn, the key feature
+of the kind of utility functions we'll use in this course,
+by and large, if they all feature
+diminishing marginal utility.
+Diminishing marginal utility will
+be a key feature of the kind of utility functions
+we'll almost always use in this course.
+So we can see this in figure 4.4.
+Figure 4.4 actually literally graphs-- even though utils
+don't mean anything.
+We're graphing the utils.
+
+We're graphing the utils from different quantities of movies,
+holding the number of pizzas constant.
+So let's say you have two pizzas.
+That's never changing.
+But you have a choice of how many movies
+you're going to see.
+One, two, three, or four.
+Well if you see one-- if you see one movie.
+So in parentheses the numbers here,
+the first number is the number of movies you see.
+The second number is the utility it delivers.
+The utils it delivers.
+So you see one movie, utility is the square root
+of two, which is 1.4.
+Two movies, utilities two, which is square root of four,
+et cetera.
+So with each movie you see utility goes up.
+It has to go up because more is better.
+Doesn't matter what the movie is.
+More is better.
+But it goes up in a diminishing way.
+It goes up by less and less as we can see mathematically
+in the next panel, figure 4.5.
+Flip the page.
+This is just-- I just graphed the delta in utility.
+As the number of movies increases.
+You see the first movie, going from no movies to one movie,
+raised utility by 1.4.
+Going from one movie to two movies raised it by 0.59.
+Going from two movies to three movies
+raised it by 0.45 and three movies to four movies raised it
+by 0.38.
+This is diminishing marginal utility.
+Why does this make sense?
+Well think about movies for a second.
+You've got your two pizzas.
+You're nice and full.
+Now it's time to-- you got to-- the semester's over,
+you're vegging out.
+You've got plenty of free time.
+And your friends say, Let's see some movies.
+And you have to ask yourself, Well look I definitely,
+definitely want to see Black Mass.
+Definitely want to see that.
+Very excited to see that.
+I'm pretty excited to see Everest.
+That'd be pretty cool.
+Looks like cool special effects and crap.
+
+After that I guess I'm kind of excited to see
+whatever the hell else is out.
+I don't know.
+I've used up my knowledge of current movies.
+Whatever-- shows my preferences.
+Whatever else is out.
+And I'm kind of the fourth movie,
+like I'm just not that interested in seeing movies
+anymore.
+I mean I'll see it.
+Because you know more is better.
+But you know it's not going to make me that much happier.
+Or likewise let's flip it around.
+Imagine you're seeing two movies and your friends
+say, How much pizza you want?
+Well the first pizza is like, Yeah I want pizza.
+I'm hungry.
+That's a big margin of utility.
+Second pizza is like, Yeah I still want pizza.
+I'm still pretty hungry.
+I'm kind of full but, you know, another pizza wouldn't hurt.
+Third pizza, like oh I'm getting kind of full but more
+is better so I guess I'll have some more.
+By the fourth piece, you're like, Oh, geez.
+I know more is better just this is getting ridiculous.
+So basically diminishing margin of utility,
+each pizza-- you want each pizza, or each movie
+is worth less and less and less.
+And if you understand this concept,
+you will be able to do everything
+you need to in consumer theory.
+This is the key concept.
+Because this concept generates the key negative correlation
+that we'll talk about between quantity
+and incremental happiness.
+The more of something you get, the less incrementally happy
+it makes you.
+And that's going to drive most of what
+we'll do in this section.
+So diminishing marginal utility is the key feature here.
+Questions about that?

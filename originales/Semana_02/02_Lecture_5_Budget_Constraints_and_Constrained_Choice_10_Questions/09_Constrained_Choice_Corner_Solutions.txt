@@ -1,0 +1,58 @@
+
+Now there's one trick here that we
+have to talk about, which is this entire case we've done is
+a case of interior solutions.
+That is, when people end up wanting some of both.
+But sometimes, you can get a solution
+where people are going to end up in a corner solution
+where they're going to want just one good.
+So, an example, we can see that in figure 5-5.
+So here's an individual who has a very flat indifference curve.
+What does that mean?
+Can someone tell me, intuitively,
+how we think about this individual
+relative to the previous individual we were looking at?
+Yeah.
+They don't really want the other thing very much.
+Well, look at the graph.
+They don't want-- basically, they're
+not willing to give up many pizzas to get a movie, OK?
+They're not going to give up many pizzas to get a movie.
+So once again, once they've seen one movie,
+they're really not willing to give up much pizza
+to see a second movie, OK?
+So it's much flatter in different curves.
+People see that?
+OK.
+Now, what you see there is the tangency,
+in that case between this indifference curve
+and the budget line, happens in a situation
+where they spend all their budget on pizzas.
+So that's a corner solution.
+It's not an interior solution.
+An interior solution would be some of both.
+A corner solution is just one.
+So here you end up with individuals spending all
+their money just on pizzas, OK?
+And they end up with six pizzas and no movie.
+So that can happen.
+And that's something you have to consider.
+Now, in fact, if you solve this mathematically
+with this utility function, what you could end up getting
+is that people want eight pizzas and negative four movies,
+right?
+Because they like pizza so much, what they really like to do
+is they'd like to borrow movies.
+They'd like to like borrow money, in terms of movies,
+to buy pizzas.
+But we can't do that.
+So that's where you get, mathematically,
+corner solutions can give funky answers
+when you want negative quantities.
+So mathematically, if you're in a situation where we actually
+want more than you can afford, then
+really we're just saying you're at the corner.
+You're going to take as much as you possibly can afford,
+given your budget.
+OK?
+Questions about that?

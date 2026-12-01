@@ -1,0 +1,143 @@
+
+All right, let's get started.
+Today we are going to talk about a different market structure
+than what we've been focusing on.
+To step back, remember what makes producer theory harder
+than consumer theory is with consumer
+theory your parents give you an income, with producer theory
+you, the firm, have to decide how much you want to produce.
+So there's this extra step.
+We showed how that extra step is pinned down by the market.
+Perfect competition made the extra step
+by showing you that the price was given to you.
+You simply set your marginal cost equal to that price,
+and that told you what quantity produced.
+And then you could solve for your profit maximizing
+input mix.
+However, perfect competition is just one form
+of market structure.
+And as we've talked about, it's not a very realistic form
+of market structure.
+It's a nice extreme to think about,
+but it's not very realistic.
+Most goods we buy-- almost every good we buy
+is not produced in a perfectly competitive market.
+Most goods we buy are produced in markets
+with several firms that compete, but not perfectly.
+Now, what we do in this course, and the way
+we teach in economics, which is useful,
+is we focus on extremes.
+So we've focused on one extreme so far,
+which is perfect competition.
+Now we're going to focus on the entirely opposite extreme,
+which is monopoly.
+
+Which is to say, instead of a market with many firms
+competing who are price takers, a monopoly market
+is a market with only one firm that is a price maker.
+So you're going to the other extreme.
+Then we'll come back to the middle.
+The middle turns out to be complicated.
+So having these extremes is very useful.
+So perfect competition was an infinite number
+of firms, or many, many firms, who were price takers.
+A monopoly market is one firm that's now a price maker.
+The monopolist no longer takes the price that's given,
+because the monopolist is the only party in the market,
+so they set the price.
+Now this is going to change things a lot,
+and we're going to see that-- we'll see that now.
+So we're going to start with-- we're going to start--
+and it's very important to remember this
+because you're-- keep this in mind.
+We're going to start with an example of a monopoly,
+which is a price maker, but which
+has to have uniform pricing.
+We're going to assume the monopolist can set its price
+but it must charge the same price to everyone.
+That is we're going to-- for now,
+we're going to start by assuming no price discrimination, which
+I'll come back to in a little bit.
+No price descriminition, that is,
+I can't charge different prices to different people.
+I have to charge everyone the same price.
+I get to set that price as a monopolist,
+but I'm going to sell my good-- and I'm
+going to say my good is $10, and anybody can have it for $10.
+So that's the way-- that's the example
+we're going to start with.
+Now, the monopolists rule for profit maximization of course
+is going to be the same role we've always
+used for profit maximization, which is that, remember,
+Profits-- profit, which is p times-- which is-- profit
+is just revenues minus cost-- revenues minus costs, sorry.
+Profits revenue minus cost.
+Differentiating that we get that the profit maximization
+rule is marginal revenue equal marginal cost.
+That's where we started with competitive firms, as well.
+They said marginal revenue goes for marginal cost.
+The trick is-- so the idea is once again
+you're climbing this profit hill.
+And every unit you ask, is the revenue
+I get from this unit greater than the cost of producing
+that unit?
+If so I produce it.
+If not I don't.
+So it's the same profit hill we've all been climbing
+with competitive firms.
+The difference is that competitive firm's
+marginal revenue was just price.
+If you sold the next unit you got the market price for it.
+So we could see that diagrammatically in figure 14.1
+So this is the figure for a competitive firm.
+A competitive firm faces a perfectly elastic demand curve,
+right?
+Now the market-- demand for the market good
+is not perfectly elastic, but a firm
+that's in a competitive market-- the firm specific demand curve
+is perfectly elastic.
+So what does that mean?
+That means that if it sells q units
+its revenues are A. If it sells q plus 1 units
+its revenues are A plus B. So its marginal revenues are
+the rectangle B, which is just 1 times the price, so its price.
+So this is just diagramming why margin revenues
+are priced for a perfectly competitive firm.
+Now lets look at a monopoly firm.
+A monopoly firm no longer faces a perfectly elastic demand,
+unless the demand for the entire good-- the entire market
+is perfectly elastic demand.
+The monopolist faces the market demand, which
+is typically downward sloping
+So the big difference now is-- look,
+look what I did right there.
+Look back at figure 14.1.
+That's a little q on the denominator.
+Now we're on a big Q on the x-axis.
+Now it's a big Q on the x-axis.
+Because now the monopolist is the entire market.
+So while when it's just a firm they
+might face a perfectly elastic demand,
+the monopolist faces the entire market demand, which
+is typically downward sloping.
+So now in monopoly little q equals big Q.
+The firm demand-- the firm production
+is the market production.
+So the market demand is downward sloping.
+Now let's take a monopolist producing big Q units,
+their revenue is A plus C. Let's say they
+want to produce Q plus 1 units.
+To sell that extra unit, what are they going to have to do?
+Go ahead.
+Drop their price.
+They're going to have to drop their price,
+because demand's downward sloping.
+If they-- they were selling Q At a price of P1.
+If they want to sell Q plus 1 they
+have to lower their price to P2.
+That has two effects.
+On the one hand, they sell another unit at a price, P2.
+So they get the rectangle B. But they
+lose the amount P1 minus P2 on the previous Q units.
+So the marginal revenue of-- their marginal revenue
+is the area B minus the area C. That's their marginal revenue.

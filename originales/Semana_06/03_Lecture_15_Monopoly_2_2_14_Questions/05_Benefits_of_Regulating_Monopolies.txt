@@ -1,0 +1,173 @@
+
+Now having said that, we now have a situation
+where-- except for figure 15-2a-- monopolies
+are kind of bad things.
+Relative to a competitive market,
+they're creating dead weight loss.
+And society is losing.
+So that raises the interesting question
+for governments, which is how should we regulate monopolies?
+Regulating monopolies.
+Is there some constructive role for the government?
+The government's been sort of a force
+for bad in this course so far.
+Here's our first case where government might actually
+do some good, which is can the government actually
+improve life, improve social welfare by appropriately
+regulating monopoly?
+So to see this, let's go to figure 15-3,
+which is a complicated figure.
+So we'll work through it.
+But 15-3 is an example of optimal government monopoly
+price regulation, which is what if the government-- now we're
+back to the example we had last time where our demand curve is
+p equals 24 minus Q. Our cost curve is 12 plus q squared.
+OK?
+Remember that same example from last time.
+And as we said last time, the perfectly competitive outcome
+was a price of 8-- I'm sorry, a quantity of 8
+and a price of 16.
+The monopoly outcome was a quantity of 6 at a price of 18.
+OK?
+Same as last time.
+Now let's say the government-- Yeah.
+I'm sorry?
+Would you mind writing those different equations?
+Sure, not at all.
+Thank you for asking.
+So this was price equals 24 minus quantity,
+was the demand curve.
+And cost equals 12 plus q squared.
+OK?
+And that's what-- and so the marginal cost,
+most importantly, the marginal cost here is 2q.
+Or 2 big Q. It's a monopoly market.
+Little q is big Q here.
+OK?
+So that's where these curves are coming from.
+So the marginal cost is 2Q.
+And the demand curve is price is 24 minus quantity or quantity
+is 24 minus price.
+You can write it either way.
+OK?
+So that's the example from last time.
+Thanks for clarifying that.
+Now what we have here is we have the outcome from last time.
+Now let's say the government came in and said,
+you know what?
+We know what the competitive outcome is here.
+We know the competitive outcome is a price of 16
+and a quantity of 8.
+So we're going to set a price ceiling at 16.
+Now you should jump up and scream no.
+We learned in lecture 2 price ceilings are terrible.
+You're going to end the world, cats and dogs living together.
+It will be terrible.
+OK?
+So basically that's what you should say.
+But in the case of monopoly, you wouldn't be right.
+Because in the case of monopoly, that price ceiling
+can actually make things better.
+Because now let's look at the monopolist's decision.
+OK?
+His marginal revenue curve has now changed.
+For quantities above eight, the marginal revenue curve
+is the old marginal revenue curve.
+So it's a lower portion of the old marginal revenue
+curve below where that dash line hits it.
+But for quantities below 8, the marginal revenue curve
+jumps up and becomes a flat line at 16.
+That is, for quantities below 8, the marginal revenue
+is the price.
+And why is that?
+What happened to the monopoly poisoning effect?
+What happened the portion of the marginal revenue curve
+below eight?
+Why is it now just a flat line?
+Where did the monopoly poisoning effect go?
+
+Where did it go?
+Where did the monopoly poisoning effect go?
+Why is there no, how come the monopolist where it used to--
+so I'm now saying the monopolist chooses.
+If the government sets a price cap of 16,
+I'm now saying the monopolist chooses to produce 8.
+Why does a monopolist-- so I'm not saying the government
+forced it to produce 8.
+It's choosing to produce 8 given that price cap.
+Why is that?
+Given that price gap of 16, why is it
+choosing to produce eight?
+
+Someone want to raise their hand and tell me?
+Think about why it chose to produce 6 before.
+Why did it choose to produce 6?
+And why is it now choosing to produce 8?
+Yeah?
+So that the new marginal revenue equals marginal cost.
+Yeah.
+The marginal revenue now is 16.
+OK?
+There's no poisoning effect anymore
+because they can't charge any more than 16.
+So marginal revenue is now 16.
+So the poisoning effect is gone.
+Marginal revenue is now price.
+So the monopolist says well, if I can't charge more than 16,
+I might as well sell 8.
+OK.
+Question?
+Yeah.
+Why do we switch from the old marginal revenue
+curve to this new flat line at a quantity of 8
+rather than where the old marginal revenue equals 16?
+Where the old marginal revenue equaled 16?
+Why--
+Right.
+--does it go like this instead of--
+Right.
+Why is it a kink?
+Well, I think the best way to explain
+it is to think of it intuitively about the monopolist's
+decision, which is essentially for quantities below 8,
+the old marginal revenue curve is now irrelevant.
+Because what's the marginal revenue selling unit?
+It used to be, if I sold that eighth unit,
+my marginal revenue was I got 16 on the eighth unit.
+But I lost the fact that I used to be able to charge 18
+on the previous units.
+Now I'm not losing that because I could never charge 18
+in the previous units.
+I can only charge 16 in the previous units.
+So as a result, that segment is irrelevant.
+I could only charge 16.
+So it didn't matter.
+My marginal revenue cost is irrelevant below 8
+because there's no poisoning effect.
+There's no sense in which selling that next unit hurt me
+with other units.
+Now selling this unit always gets me 16.
+No matter what.
+So it's a flat line up to the quantity of 8.
+OK?
+Because there's basically-- no matter what I do--
+I'm getting 16.
+OK.
+Other questions about that?
+So essentially by the government rolling in
+and setting a price ceiling, we've made things better.
+Because look.
+The monopoly, what have we now done?
+We've now reset the competitive equilibrium.
+We've now reset producer surplus to what
+it was in the competitive equilibrium and consumer
+surplus to what it was.
+And we've got rid of dead weight loss.
+So yay, government.
+Government's done a good thing finally
+in this class, which is-- by coming in and setting
+the competitive price-- it has ended the monopoly dead weight
+loss.
+So optimal monopoly price regulation
+can make things better.
+OK?

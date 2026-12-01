@@ -1,0 +1,178 @@
+
+So now I gave you a rudimentary discussion
+of why economists like international trade.
+But actually the welfare economics
+of international trade is actually
+a little bit more subtle.
+And so now I want to turn to talk
+about the welfare implications of international trade.
+And here we'll use those great tools
+that we developed a number of lectures ago about thinking
+about welfare implications of economic policies.
+And what we're going to do here is
+develop the case for why international trade raises
+welfare.
+But then talk about a couple caveats.
+
+So let's consider the market for roses.
+Let's go to Figure 18-4.
+Now I'm going to need you to bear with me here
+and I'm going to need you to particular
+to remember when I talk about international implications
+versus domestic implications.
+And we're going to talk about those differently.
+Domestic means just the US, internationally
+means all countries.
+Domestic means just the country you're talking
+about in this case the US.
+So let's think about the market for roses in autarky.
+Imagine before we have trade in roses,
+you know when I was a kid, before we imported roses.
+What you had was some domestic demand for roses,
+some domestic supply of roses, and some market equilibrium.
+Let's say it was a well-functioning competitive
+market.
+It's pretty competitive-- wouldn't think there's
+a monopoly in growing roses.
+Pretty competitive and pretty easy to enter.
+A pretty competitive market.
+So let's say we had a perfectly competitive market
+and that yielded the best possible outcome
+under autarky, which was a consumer-producer surplus
+illustrated in Figure 18-4.
+Stuff you've seen before.
+Now let's go to much more complicated 18-5.
+And let me try to walk you through this
+because it's pretty complicated.
+We started point QA in 18-5 is exactly
+the same as point QA in 18-4.
+I've just put that in a larger diagram.
+So we started with QA roses being sold at a PA.
+That's when the domestic supply equals the domestic demand.
+Now let's say we open up to trade.
+Now we don't care anymore about the domestic supply,
+we care about the world supply-- free trade.
+Now as a consumer, I don't face just the US domestic supply
+anymore, I face the world supply.
+That world supply is much richer than the US supply.
+It's shifted out further because there's much more production
+opportunity.
+We like to talk about like the market for cotton.
+So now instead of just the US, we're
+getting it from other countries, in particular, Colombia.
+So the world supply is this further out curve.
+Now what that means is I'm going to choose a much
+higher quantity of roses.
+Indeed, I'm going to choose-- the US consumer is going
+to choose the point where the world's supply equals
+the domestic demand, which is at the point
+C sub T. That's the point.
+That's the amount of roses I'm going to consume.
+Should be Q-- yeah, I guess C sub T.
+That's the amount of roses I'm going to consume in the US
+given the international-- given the world supply
+curve and the domestic demand.
+Now how many roses will be produced in the US?
+Well, now you have to ask-- well,
+we've already set the price.
+The price is now set on the international market.
+The price is set P sub W. That's the price where roses are sold.
+That's where world supply equals domestic demand.
+So now domestic producers have to respect that price.
+They can't affect that price anymore.
+They have to respect that price because really it's the world
+supply that matters now.
+That's the -- I'm going too fast here.
+The price is set by where world supply equals domestic demand.
+And that's at PW.
+Domestic producers have to respect that price.
+So they are only can produce Q sub
+T. They're going to say, look, at that low price,
+I don't want to make roses.
+I'm going to make computers instead.
+So they'll only produce Q sub T.
+Consumers consume C sub T. The difference is imports.
+So the difference between C sub T and Q sub
+T the difference between the roses consumed
+in the US and the roses produced in the US
+are the roses imported from other countries.
+And that's how we analyze international trade.
+Once again, you move from domestic supply
+to world supply.
+You use that world supply to find where it intersects
+with domestic demand.
+That intersection gives you the domestic consumption
+and the new domestic price.
+That domestic price in turn tells
+you how many are going to be produced domestically.
+You've got to follow this along because it's
+all simultaneous in the graph, but the order matters.
+That new price tells you what's going
+to be produced domestically, which is Q sub T.
+And that, in turn, tells you imports, which
+is the difference between what people want to consume at C sub
+T. And what domestic producers are
+willing to produce at Q sub T.
+So the steps are world supply intersects
+with domestic demand.
+That gives you C sub T and P sub W. At that P sub W,
+domestic suppliers want to only produce Q sub T.
+So that leaves the gap between C sub T and Q sub
+T, which is imports.
+Questions about that?
+Now let's do the welfare implications.
+The impact of imports on consumer-producer surplus.
+And here I want to talk about just the US.
+I'm talking about domestic welfare here.
+Ignore Colombians for a second.
+Let's focus on domestic welfare.
+That's in figure 18-6.
+Before, we were at point, in the US, Q sub A.
+What was happening in Q sub A?
+Well, there was a producer surplus of X --
+There was a consumer surplus of W
+and a producer surplus of X, which
+includes both the shaded X and the little triangle below X.
+So the previous consumer surplus includes both the shaded X
+and the little triangle below X, the little less shaded triangle
+below X. That's the original producer surplus.
+That's all X.
+Now at the new equilibrium, the producer surplus
+is now only-- they lose the shaded X
+and at that new PW they only keep-- we've got
+to label this in the future.
+Donghee, we should label this in the future.
+They only keep the little white triangle
+below X, that's the new producer surplus.
+There's still some surplus because at P sub W and quantity
+Q sub T there's still a little triangle of producer surplus,
+but it's that little white triangle below X.
+So they've lost the dark area labeled
+X. What have consumers gained?
+Consumers have gained the dark area
+labeled X plus the entire triangle Z.
+That entire triangle Z which is both sides of that dotted line.
+That entire shaded triangle Z. That big triangle Z
+they've gained.
+So the total surplus gained is Z. Consumers
+are so much better off.
+Consumers are better off by X plus Z.
+And Z covers both sides of that dotted line.
+It's that entire shaded triangle.
+Producers are worse off only by X. So total surplus in the US
+has gone up by Z. The US is better off overall.
+Producers have lost by less than consumers have gained.
+We are better off as a society.
+And that is the formal demonstration
+of why economists like international trade,
+because it makes consumers better off than it
+makes producers worse off.
+
+Think of it as essentially reducing the monopoly power--
+you can think of autarky as a barrier
+to entry that created a monopoly, roughly speaking.
+And the monopoly was US rose producers.
+We're now reducing that barrier to entry,
+thereby increasing welfare.
+And that's what international trade does.
+Questions about that?

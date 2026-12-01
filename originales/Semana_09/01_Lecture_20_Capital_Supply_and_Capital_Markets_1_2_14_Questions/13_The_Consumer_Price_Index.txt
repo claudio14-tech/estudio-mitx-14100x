@@ -1,0 +1,138 @@
+
+Now what's hard about that, of course, is then
+we have to measure inflation.
+And it turns out measuring inflation is hard.
+So I'm going to spend the last five minutes on how
+do we actually create the CPI.
+How do we actually measure inflation.
+Well, it turns out this is pretty hard for three reasons.
+The first reason is that the bundle is changing.
+
+So I talked about measuring CPI by taking a bundle of goods
+and pricing them, but the bundle's changing.
+Basically, the CPI at the beginning of the 20th century
+was almost entirely clothing, housing, and utilities.
+There was almost nothing else on the CPI.
+Literally, people spent almost all their money on clothing,
+housing, utilities.
+There was no health care.
+People didn't buy homes.
+There was no electronics.
+There was no entertainment.
+They just played with rocks.
+There was basically nothing to spend your money
+on but housing, clothing, and utilities.
+Now we have an incredibly different economy.
+So if we try to use the same bundle from 1900 now,
+we'd have a totally misleading estimate
+of what the price level is.
+So to fix that what they do is they
+use what's called a "chain weighted index," which
+is it's basically an index that slowly evolves over time.
+They basically let the bundle change but slowly.
+So you can still get a sense of what's happening to prices,
+but we allow the bundle to evolve over time.
+It's a theory of optimal indexing
+which is very complicated.
+But the bottom line is they basically
+try to measure what's the true standard of living.
+What does the bundle that we all consume today cost.
+So they allow the bundle to evolve over time.
+That's sort of readily solved and they've largely done that.
+But there's two other problems they haven't really
+solved with the CPI.
+The second is what we call "substitution bias."
+Which is, suppose you consume pizza and movies only.
+You only consume pizza and movies.
+Today both cost $10, so price of pizza is $10.
+Price of movies is $10, and let's say your income is $600.
+And let's say you choose to split your income equally.
+So you buy 30 pizzas and 30 movies.
+
+Now let's say that next year, the price of movies
+goes up to $15.
+Let's say the price of movies go up to $15.
+
+Now if we calculate the CPI on the fixed bundle, we would say,
+what happened to prices?
+Well, prices went up.
+The price of pizza-- that's half your bundle-- went up zero.
+The price of movies-- that half your bundle-- 50%
+So overall prices went up.
+Overall, we're going to say prices went up by 25%.
+Because half your bundle went up by 50%.
+So we're going to say price went up by 25%.
+But is the money you spend 25% more?
+No.
+It's at most 25% more and probably less and why is that?
+What does this calculation miss?
+Yeah?
+You could substitute more towards the pizzas.
+You will substitute more towards the pizzas, almost certainly.
+Unless you have very particular indifference curves,
+you'll actually substitute more towards pizzas.
+So let's say for example you change
+and now you do 20 movies and 30 pizzas.
+You basically keep your pizzas constant.
+Remember, there is no cross-price elasticity.
+Remember, we talked about this utility function early on.
+If you have a square root of C utility function,
+there'll be no cross-price elasticity.
+So the price of movies goes up to $15,
+you'll simply reduce your movies.
+Well in that case, what that means is that basically now
+with this new bundle, the average price you pay is not
+$12.50, it's $12.
+So if you kept your bundle the same when this price went up,
+the average price will go up to $12.50, 25% inflation.
+With this new bundle, if you do the math,
+inflation is only 20%.
+You're only paying 20% more because you
+shifted your bundle.
+So we've overstated inflation by assuming it's
+25% through substitution bias.
+So the problem with any inflation measure
+is that it is going to miss the fact that when prices go up,
+you're going to substitute from more to less expensive goods.
+And then finally, there's a third problem.
+And once again, this one economists
+are sort of on top of and we have actually
+lobbied and gotten the CPI to be fixed
+to some extent for this problem.
+So that's good.
+The third problem is sort of the hardest one to solve,
+which is technological improvement.
+
+Let's say the reason movies went to $15 is because they're just
+better now.
+Let's do a simple example of 3D or just better sound or things
+like that.
+Well, in a traditional index calculation, when movies go up,
+I'm sadder.
+But in fact, you might be happier.
+You might be happier paying $15 for a movie today
+than you were paying $10 for a crappy movie 10 years ago.
+There's stadium seating now.
+Right?
+That's awesome.
+Movies are much better today.
+That's missed here.
+So in this example, I'm worse off-- 20% worse off.
+In practice, I may be better off.
+That's totally missed because it misses
+the technological improvements that underlie price increases.
+What that says is, by definition, when
+you see a measured inflation rate, it is too high.
+It is too high because that measured inflation
+is missing the fact that some of those higher prices
+are buying us cooler stuff.
+How much too high?
+That's super hard.
+But we do know there's an upward bias in these measures.
+Anyway, let me stop there.
+I've gone on too long.
+We'll come back next time and talk again on Wednesday.
+We do have class.
+It's a good one.
+We're going to talk more about capital markets
+and then I'll let you go for Thanksgiving.

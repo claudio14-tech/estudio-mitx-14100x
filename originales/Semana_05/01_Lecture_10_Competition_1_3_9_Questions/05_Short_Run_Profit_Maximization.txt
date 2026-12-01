@@ -1,0 +1,180 @@
+
+So now armed with this concept, let's talk
+about how does a firm maximize its profits
+in the short run in a competitive market?
+Short run, profit, max.
+This is topic 2.
+How do firms maximize profits?
+And this is how we're going to figure out
+how firms choose their q.
+OK.
+So now we're going to say, OK, how
+do firms maximize their profits, and how does that
+help us pin down the little q we're after?
+OK.
+We're going to focus on the short run.
+And the key thing about the short run--
+we'll come back to this next time--
+but the key thing about the short run
+is going to be no entry and exit.
+
+So we're going to assume that the number of firms
+in the market-- once the machine starts running,
+the number of firms is fixed.
+In the long run, firms come in and out.
+But in the short run there's no entry or exit.
+OK?
+The number of firms in there are the number
+of firms that are going to stay.
+OK.
+So now we want to talk about how firms maximize profit.
+But the first question we have to ask is, what is profit?
+Well profit technically, of course,
+is revenues minus costs.
+OK, that's easy.
+We've written that down before.
+OK.
+But when we measure profit we have
+to recognize that accountants and economists think
+about this in different ways.
+OK.
+And the economists are right.
+OK.
+Accounting profits are what they sound like.
+You measure the inflow of cash that the firm
+makes in revenues, and the outflow of costs
+that the firm spends on their inputs and such.
+Economic profits measure the opportunity costs that are also
+paid when a firm operates.
+It's not just the financial costs,
+but also the opportunity costs.
+OK.
+So let's think of a simple example here.
+Imagine you're going to graduate and start a web design firm.
+OK.
+People want to still do that.
+OK.
+Let's say the way this works, is you're
+going to work on this full time and you're
+going to hire some slave programmer for $40,000 a year
+who's going to work 24 hours a day programming for you.
+OK.
+So you've got-- it's you and some slave
+you're paying $40,000 to-- and you're going to need-- you're
+going to need-- that slave's going to need a computer.
+But it turns out you have a computer that's
+less than a year old.
+You're just going to give it to him.
+You're just going to say look, I got this computer
+that's less than a year old.
+You can use that.
+I'm going to pay $40,000.
+I'm going to work on it-- I'm going to work, too.
+And we're going to work together and set up this website.
+And let's say at the end of the year you
+make $60,000 on this website.
+You've sold-- set up this website, sold some-- got
+some ad revenue.
+Whatever.
+You made $60,000 and you were very excited.
+You go tell your parents you're making it in the world.
+You made a $20,000 profit.
+Isn't this exciting?
+OK.
+Why are you wrong?
+Why have you not in fact made a $20,000 profit.
+Yeah?
+You could have made $80,000 doing something else.
+You're a god damn MIT graduate.
+OK. $20,000 is a terrible wage for an MIT graduate.
+OK?
+OK so basically the point is-- the opportunity cost
+is you could have sold your labor for some amount of money
+in the market.
+So accountants would say you made a $20,000 profit.
+What accountants miss is the opportunity cost of your labor
+that you could have made money on your own.
+So really you didn't make $20,000.
+You made $20,000 minus what you could
+have earned somewhere else.
+If some other firm would have paid you $80,000,
+you actually lost $60,000.
+But that's not all you lost.
+What else?
+What else?
+What other opportunity cost have I snuck in this example?
+Yeah?
+Use of the computer.
+You could have sold that computer.
+Now maybe it wouldn't have been much.
+Maybe it would've been $1,000 or something.
+But nonetheless, you could have sold that computer.
+So if you'd gone to work and sold your computer
+you would've had $81,000.
+Instead you have $60,000 minus the $40,000 you had to pay.
+So you're actually our $61,000.
+You're actually way worse off starting this firm.
+So your parents should laugh at you
+and tell you to go get a job.
+OK.
+So basically the point is, when we think about profits
+we don't just think about accounting profits.
+We think about economic profits.
+And the big difference is we also
+consider opportunity costs.
+OK?
+Questions about that?
+OK.
+So now let's talk about maximizing profits.
+Now that you know what profits are,
+let's talk about maximizing profits.
+How do we do that?
+OK.
+Well we have some function-- the profit function.
+We know that whatever amount we're going to produce,
+we're going to produce in the most efficient way possible.
+That's what we derived last time,
+was the longward expansion path, the most efficient way
+to produce any quantity.
+We want to know what quantity to produce.
+So we're going to say profit is a function of quantity, is
+equal to revenue which is a function of quantity,
+minus cost which is a function of quantity.
+OK.
+And we're just going to maximize this.
+And whatever quantity it gives us, that tells us what to do.
+This is the final condition we need to pin down the answer.
+OK?
+Instead of being given the money by our parents,
+we solve for the quantity we're going to produce
+based on this equation.
+OK?
+So what that says is the profit maximizing
+firm will always set marginal revenue equal to marginal cost.
+The profit maximizing firm is always
+going to set marginal revenue equal to marginal cost.
+OK.
+dr dq is going to get set equal to dc dq at the optimum.
+OK.
+Well in a competitive market, what is the marginal revenue?
+What is the revenue I earn on the next unit I sell?
+
+The market price.
+So what this says of the competitive market,
+that the profit maximizing condition
+is quite simply that I want to set the marginal cost
+equal to price.
+And I'm done.
+That's going to be your key rule for competitive market.
+Now the hint is, in non-competitive markets
+marginal revenue is not just going to be price,
+so it'll get more interesting.
+But for now marginal revenue's just price,
+because remember it's if the firm's a price taker, that's
+our assumption.
+So marginal revenue is given-- it's a given.
+It's not something you have to solve for.
+So you simply say, look, give me the price,
+I'll tell you how I'm going to produce.
+I'm going to produce till marginal cost equals
+that price.

@@ -1,0 +1,133 @@
+
+To illustrate this, let's do another sort of more real world
+economics example.
+Let's think about advertising.
+OK?
+And let's think about Coke and Pepsi.
+Now, we all know Coke's better and Pepsi should be outlawed,
+but let's imagine that's not true.
+OK?
+And let's imagine people were actually
+indifferent between Coke and Pepsi.
+OK, let's imagine people are actually
+indifferent between Coke and Pepsi.
+And Coke and Pepsi are thinking about-- people are different,
+but people are influenced by advertising--
+and Coke and Pepsi are thinking about whether to advertise.
+And the payoff-- and they know that if they
+don't advertise, if neither advertise,
+the market is split 50/50.
+They know that.
+They also know that if they both advertise,
+the market will also be split 50/50,
+but they'll just spend a bunch of money
+on advertising to get there.
+But if one of them advertises and the other doesn't, then
+the one that advertises is going to kill the other one.
+So let's imagine the payoff matrix looks like this.
+Here's Pepsi, here's Coke.
+Let's say Coke has a choice of not advertising or advertising.
+Pepsi has a choice of not advertising or advertising.
+And we're just going to make this up.
+But imagine the payoff matrix looks like this.
+If neither advertises, then their profits are Coke gets 8
+and Pepsi gets 8.
+What, it doesn't matter, I'm just making up numbers here.
+OK?
+If they both advertise, Coke gets 3 and Pepsi gets 3.
+They make money, but a lot less money,
+because they have to spend all this money on these stupid ads.
+OK?
+However, if Coke advertises and Pepsi doesn't, then Coke
+gets profits of 13 and Pepsi gets minus 2.
+Pepsi gets destroyed because Coke
+is doing all the advertising and no one knows what Pepsi is.
+They lose money.
+Likewise, if Pepsi advertises and Coke doesn't, then Coke
+gets minus 2, Pepsi gets 13.
+OK?
+Now what we can see here is that the dominant cooperative
+strategy will be for them both not to advertise.
+Then they both make 8.
+But you can also solve and see the dominant non-cooperative
+strategy is to both advertise.
+Once again, think about it, what's Coke's strategy?
+Coke wants to know what's my dominant strategy.
+My dominant strategy is the best thing
+to do no matter what Pepsi does.
+Well if Pepsi doesn't advertise, the best thing to do
+is to advertise.
+If Pepsi does advertise, the best thing to do
+is to advertise.
+So no matter what Pepsi chooses to do,
+my dominant strategy is to advertise.
+So I do.
+Pepsi does the same thing, and we end up
+in an advertising war.
+OK?
+And we end up in this non-cooperative equilibrium
+where we're both worse off than if we cooperated.
+Or what we might call a race to the bottom.
+OK, this sort of a race to the bottom
+because we can't cooperate.
+OK?
+And basically we're going to show this in general,
+with many decisions in life, you'll
+find that the non-cooperative equilibria
+is going to turn out to be worse than the cooperative equilibria
+but still be the stable Nash equilibrium.
+
+OK?
+Now this isn't just about prisoners and Pepsi,
+this matters for personal decisions, too.
+Let's imagine, for example, let's
+imagine that Donghee and his girlfriend
+had a fight last night.
+Let's imagine Donghee's got a girlfriend--
+[LAUGHTER]
+
+I actually don't know if Donghee's got a girlfriend--
+but let's imagine Donghee's got a girlfriend
+and it's a relatively new relationship.
+They've been going out for a couple months,
+they like each other, it's going OK.
+But they had a fight last night.
+Big fight.
+And they're trying to decide whether to break up
+or to patch it up.
+Now they'll both be happier if they patch it up.
+But what Donghee really doesn't want is to be dumped.
+That's be very, very sad.
+And his girlfriend really doesn't want to be dumped.
+That'd be very sad.
+So they'd both be happy if they just got together and said,
+no, it's my fault. I'm sorry.
+That's terrible.
+But what would be terrible would be
+Donghee to walk up to his girlfriend and say, you know,
+it's my fault. She's like, you're right, it was.
+I'm dumping you.
+That would be awful.
+OK, and likewise for the girlfriend,
+that would be awful.
+So they get together and they preemptively
+break up with each other because they
+don't want to be the one being broken up with.
+Even though they're both sad and would be both better off
+if they just owned their guilt and just said,
+look, it's sort of my fault, we should just
+make up and stay together.
+OK?
+So the dominant cooperative strategy would be to make up.
+The dominant non-cooperative strategy
+is to break up because you don't want
+to be the one broken up with.
+OK?
+And so basically, this is the problem
+with the prisoner's dilemma.
+And was illustrated in the Beautiful Mind bar scene, which
+is that you end up worse off because
+these dominant strategies, non-cooperative equilibria,
+lead you to take the inefficient outcome.
+OK?
+Questions about that.

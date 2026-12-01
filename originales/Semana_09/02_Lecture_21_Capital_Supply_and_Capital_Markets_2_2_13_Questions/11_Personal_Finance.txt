@@ -1,0 +1,286 @@
+
+Let's see that in a simple example.
+OK, go to the table.
+Table 21-2.
+
+Here's a super simple example.
+A one period example, of someone who's trying to think, oh, they
+should save in a regular account or an individual retirement
+account that's tax deferred.
+The way this works is, they're going to have $100.
+They're going to put it in for one year and then take it out.
+Simple example.
+One year saving.
+And the interest rate is 10%.
+So what are the choices?
+The first choice is they could not use an IRA.
+How does that work?
+They earn the $100.
+Let's say the tax rate in the US is 25% on earnings.
+That means they take home $75.
+They put it all in the bank.
+They put that $75 in the bank, and that earns 10% interest
+of $7.50.
+When they take the money out after a year,
+that $7.50 of interest is taxed at $1.88.
+So at the end of the year, what do they have?
+They have the $75 they put in, plus the $7.50 of interest,
+minus the $1.88 of taxation of interest, or $80.62.
+Questions about the first lines?
+Very important you understand the first line
+before we go to the second line.
+Question about how this works?
+Now let's say you have an IRA instead.
+The way the IRA works is, you don't pay taxes
+on the initial earnings.
+You just get to put the whole $100 in the bank.
+You then earn $10 of interest on the $100,
+and then you pay taxes on the whole $110.
+So you pay a lot more taxes when you withdraw.
+But the key thing at the end is you're left with more money.
+You're left with more money, why?
+Because you earn the interest on the two $25 in taxes.
+Rather the government-- by holding that $25 an extra year,
+you got to earn the interest on it.
+Yes?
+Why would they ever have a [? choice ?] [INAUDIBLE]
+OK, great question.
+First of all, let me make the case even stronger
+before I answer that.
+Which is this is a silly one period example.
+Indeed, if you took this and make this 30 year example,
+you want to put two times as much money in the IRAs
+than non-IRA.
+So the question is, why doesn't every American do this?
+Now these are limited.
+You can only put in $5,500 a year.
+Why doesn't every American put in $5,500 a year?
+And the answer is because this is
+not-- there's one trick in this example, which I skipped--
+which is you're not allowed to take out the money until you
+retire.
+It's an individual retirement account.
+It's restricted.
+You cannot take the money out until you retire,
+or there's a 10% penalty.
+Now what we should see, is even with a 10% penalty,
+it's still a good deal.
+So I really should still do it.
+If you get in there long enough, even with a 10% penalty,
+you're still better off doing it.
+Nonetheless, they're labeled retirement accounts,
+and some people feel like, look I want savings
+that isn't for retirement.
+So I'm not going to put that much money in there.
+And that's why.
+So people under-use them.
+There's a legitimate reason not to use them,
+but it's sufficiently small that most people should be using it.
+And that's why I told you guys to take your freaking 401K.
+I already told you last time why to take your 401K.
+With saving $3,000 15 years was better than saving 3,000
+for 33 years later.
+That even ignored the tax advantages.
+That makes it even stronger.
+And that ignores the fact that employers will typically
+match your 401K contribution, to get you to participate.
+So you absolutely have to max out
+your 401K when you get a job.
+There is literally almost no scenario--
+unless you are just literally cannot afford the rent--
+there's almost no scenario which you wouldn't want to max out
+your 401K.
+It's a great deal.
+Save your money early so you get compounding,
+you get a tax break, and you get matching.
+Now let's say you say, OK John, you've sold me.
+I'm going to do that.
+I'm going to like it so much I'm even going to give you money
+later.
+No, forget it.
+[CLASS LAUGHS]
+So you do that.
+You save your money in your 401K.
+You're like, OK, but my 401K is kind of complicated.
+I mean, I get there and I'm like,
+oh, Gruber told me to do a 401K.
+I opened it up, it's like whoa, I have all these investment
+options.
+In my 401K I have on the order of 600 investment options.
+What do I do now?
+They won't just let me say, put the money in the 401K.
+I have to put it somewhere.
+What I do now?
+So let's talk about a few minutes
+about how to invest your money.
+Basically, let's think about investing.
+Now we actually bring the lecture
+from two lectures ago, which is uncertainty,
+into this lecture which is savings.
+And uncertainty and savings work together.
+And the reason is because different investments
+are differentially uncertain.
+So let's consider three ways you can invest your money.
+You can put it in what's called the money market account.
+A money market account is basically government bonds.
+Essentially, what a money market, the Vanguard money
+market account, or a Fidelity money market account.
+What it is, is they buy-- government bonds are sold,
+they're really big denominations of the kind
+that you couldn't really afford--
+so they buy a bunch of big government bonds
+and then sell little chunks of the portfolio to people.
+So essentially, you are holding little chunks
+of government bonds.
+What that means is, you are holding something
+that is almost certainly, as long as somebody
+crazy doesn't get elected president,
+almost certainly going to pay off.
+The government's not going to default.
+The US government's not going to default. What that means is
+that's a certain investment.
+
+And as a result of being certain,
+it pays a very low rate of return.
+So my money market fund pays about 1%
+right now, between a 1% and 2%.
+Alternatively, you could invest in corporate bonds.
+
+You could literally buy a bond, an Apple or GM bond.
+I don't know if Apple's issuing bonds.
+We could buy GM bond.
+Or, once again, you can invest in a fund that
+holds a lot of corporate bonds and you buy a piece of it.
+These are more risky because companies do go bankrupt.
+These are more risky, but they pay a higher interest rate.
+So a typical bond fund right now pays on the order of 5%.
+Why does it pay more?
+Because it involves risk.
+There is a risk, return trade off.
+Finally, you can invest in company stock.
+[INAUDIBLE] you could buy the stock of one company.
+Do you think it's going to do well?
+Or you could buy what's called an index fund.
+An index fund is a fund that holds a lot of companies,
+and you buy one share of it.
+So you essentially hold a little piece of many companies.
+That is the riskiest.
+After all we've seen in your lifetime.
+You think about the gyrations you see in the stock
+market in your lifetime.
+Not to mention historical gyrations in the stock market.
+But it's also the highest return, the highest interest
+rate.
+Historically, if you look historically
+over the last 75 years, these numbers are something like 3%.
+
+Yeah maybe like 3%, 4%, 9%.
+Something like that.
+There's a very big what we call equity, risk premium,
+which is people are willing to pay a lot more to hold stocks.
+Stocks yield the highest rate of return but have the most risk.
+Essentially, the question now is, what should you do?
+Well what you should do is follow
+the principle, the economic principle of diversification.
+
+Meaning that you want risk, but you want that risk to not be
+all loaded in one [? area ?].
+Where if one roll of the dice goes bad, you're screwed.
+For example, you almost never would want to buy,
+unless you're pretty rich, one company's stock.
+Because that is the riskiest thing you could do.
+You would be much better off buying an index fund,
+[? we ?] invest generally in the stock market,
+not in any one company.
+Now later on, when you have extra money to play with,
+you can do that for fun.
+It's the entertainment value, like with the lottery.
+But certainly when you're starting off,
+you'd never want to do that.
+You want to buy an index fund to get the diversification.
+Essentially, how do we think about this economically?
+Well you think about maximizing utility.
+And think about, we talked about utility functions
+that incorporate uncertainty, with expected utility.
+We talked about utility functions
+in a corporate interest inter-temporal choice,
+which isn't cross two periods.
+You put both together.
+You solve a problem.
+We evaluate your choice across periods in expected utility
+terms.
+And that would, for you, allow you
+to evaluate your own personal risk, return trade-off.
+
+Whether or not you're willing to take more risk
+for return depends on your level of risk aversion
+and what the return is.
+And you can see I can solve that with the utility
+function, where you both account for uncertainty,
+through the expected utility calculations,
+and inter-temporal trade-offs.
+Through the training off C1 vs. C2.
+
+I can't tell you which of these to invest in.
+I can only tell you two things.
+First, stock market is much riskier
+over short periods of time but is almost always a better deal
+over long periods of time.
+Over every 30 year period in American history,
+you would have been much better off investing
+in stocks than anything else.
+There are plenty of 10 or even 15 year periods where
+we've been worse off in stocks.
+But there's no 30 year period of which
+you would have been better off.
+That means that, basically, when you're
+setting up your 401K for retirement,
+you should be in stocks.
+Because you're going to retire way in the future.
+And indeed, what you can buy now is actually
+age-allocated funds, where the younger you are,
+the more they put you in stocks.
+As you get older, they put you in the safer things.
+So that's lesson one.
+Lesson two, is you never, ever, ever
+want to invest in the company you work for.
+That's the stupidest possible thing.
+Why?
+Why is that the minimum diversification,
+to invest in the company you work for?
+Yeah?
+Is it maybe [? correlating ?] [? if ?] [? you ?] lose
+your job? [INAUDIBLE]
+Yeah.
+This is what happened with Enron.
+Enron was a big pseudo-energy company,
+as I talked about last time, was basically cheating
+a company built on cheating.
+And they encouraged all the retirees
+to invest their money in Enron stock.
+That's part of how they propped up the stock price.
+It was part of how they scammed people.
+Indeed, what they had was they set up
+a 401K where the matching rate was higher
+if you bought Enron stock.
+So they actually encourage you to do the stupidest
+possible thing.
+Which is invest in your own company.
+And when they went bankrupt, not only did everybody
+lose their jobs, they lost all their savings.
+That's minimum diversification.
+You'd never want to correlate your labor, income risk
+with your capital, income risk.
+So the bottom line is really, if you're working for a company,
+you almost like to try to find investments
+that work in the opposite way.
+So if you're in aerospace, you'd like
+to find investments that do well when aerospace does poorly.
+Because that way, at least, if you lose your job,
+your money is doing OK and vice versa.
+That's a principle of diversification.
+Let me stop there.
+Thanks for coming.
+Have a great Thanksgiving.
+And I'll see you all-- no section Friday,
+obviously-- we'll see you Monday.

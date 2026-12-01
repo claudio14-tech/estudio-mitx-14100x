@@ -1,0 +1,207 @@
+
+So now let's use this to talk about a great example,
+my favorite examples, of welfare analysis in the real world,
+which is taxi cabs and taxi cab medallions.
+How many people here have taken a taxi?
+It's actually the single word that's
+the same in the most languages around the world, is taxi.
+It's a very common concept.
+We all know about taking taxis, but what we don't often
+know a lot about is the key restriction
+in taxicab markets, which are called taxicab medallions.
+A taxicab medallion is essentially--
+it used to be literally a medallion.
+It's now a piece of paper that you
+have to have to legally operate a taxi.
+You have to have a taxicab medallion.
+Now what that does is it limits the amount of taxis
+on the road, and what we want to ask
+is what are the welfare implications
+of those limitations.
+
+So let's start with a positive question.
+What happens when you limit the number of taxis?
+
+Hopefully it'll just be a review of things
+you already know how to do.
+Then we'll go to the normative question, which
+is how do we feel about it.
+So let's go to figure 13E.
+
+This is complicated.
+This one of these figures you have to go back and forth.
+So let's go slowly through this, and please, please stop me
+if you have questions.
+On the left we have a typical cab firm.
+We're gonna assume all taxicab companies are identical,
+which is actually not terrible at all in the taxicab market.
+So assume that basically all cabs are identical,
+and the question is just how many taxis
+will be in the market.
+So every taxi, say, works an eight-hour shift.
+They charge the same price, they get the same gas mileage,
+they're same thing.
+The question is how many of those
+eight-hour shifts are gonna be in the market.
+That's the only question we have to ask.
+OK.
+So let's say that in a perfect competition on the right
+we have the market for taxi rides.
+The demand curve for taxis is D. The supply curve is--
+let's just say it's horizontal.
+Let's make life easy.
+Well, actually, no, let's not say it.
+Let's follow the tenets of perfect competition
+and say that in the long run supply
+will be horizontal at the minimum average cost.
+Minimum average cost, you see, is price P1.
+So from the left-hand side we can
+see that the long-run competitive price must be P1
+because that's the minimum of the average cost of taxicabs.
+Now once again, if taxicabs companies are heterogeneous,
+we'd have something like the cotton market
+and it'd look different.
+But for now we have a flat, perfectly competitive,
+identical firms, no barriers to entry--
+when there's no medallions, so anybody can just say I'm a taxi
+and drive around.
+No barriers to entry.
+Anybody can say that.
+Then that will leave a flat supply curve,
+and you'll have equilibrium with big Q1 rides being
+demanded at a price P1.
+Now since firms are identical, each firm
+must provide the same amount.
+We know at a price P1 how much a firm will produce.
+They'll produce where their marginal cost equals
+that price, which is little q1.
+So what you have is a set of firms producing little q1.
+You want to get to a total of big Q1,
+so that means you're gonna need n1 firms.
+So the initial equilibrium was n1 firms.
+Let me once again go through the logic.
+This is something which is reviewing what you learned.
+The left-hand side gives us the price
+because the price-- so we're gonna go left to right to left,
+OK?
+Actually, no.
+Left to-- I don't know.
+We'll do it.
+We'll see what happens.
+We start in the left.
+We know in the long run firms produce
+the minimum average cost, so we know they produce at P1.
+We bring that over to the right.
+We know at a price of P1 that big Q1 will be demanded, OK?
+Now going back to the left, we know
+that for every firm at that price
+P1 is producing q1, little q1.
+Going back to the right, if every firm's producing
+little q1, there must be n1 firms to get the big Q1.
+OK.
+That's our market analysis.
+That's the positive analysis.
+Now let's do the positive analysis
+of what happens when we introduce a supply restriction.
+In particular, we say that there can only
+be Q2-- I'm sorry, n2-- taxicabs in the market.
+We restrict the quantity to n2.
+We set up a barrier to entry.
+Only n2 taxicabs can be in the market.
+Well, now we say, OK.
+Let's go to the right-hand side diagram.
+Look what happens.
+Well, with n2 taxicabs, if they all
+produce the same number of rides as before, which is little q1,
+we would have a huge excess demand.
+There'd be n2 q1 being produced, but at that price
+P1 people would want way more rides than that.
+So you'll say no, we want more taxicabs.
+We want more rides.
+What that means, however, is you can't meet that
+by more taxicabs entering.
+So how do you have to meet it?
+By each taxicab working harder.
+OK.
+Well, if they're gonna work harder,
+what are they going to do?
+Charge a higher price.
+Indeed, the new supply curve is S2.
+It's flat up to that point n2 q1,
+then it slopes upwards because since you can't meet demand
+with more firms entering, you have to meet demand
+with more hours being worked, and that lowers efficiency
+because the efficient number of hours was little q1.
+That was the efficient number of hours to drive.
+If each taxicab driver is gonna have to drive more,
+they're gonna be tired.
+They're gonna drive less efficiently.
+And therefore you're going to move up the marginal cost
+curve on the left-hand side to produce
+at a less efficient level, and therefore you're
+gonna have to charge a higher price.
+And the new equilibrium will be P2
+with little n2 drivers producing little q2 rides each
+because that is the point they're still
+at the minimum average cost, but for this new cost function.
+This is the new equilibrium, which with only n2 drivers
+it's less efficient to produce, so they produce little q2
+at a price P2.
+
+Now that's the positive analysis.
+Questions about that?
+That's pretty hard.
+Questions about that?
+Yeah.
+I'm so sorry.
+Could you please explain again?
+So they have to work harder?
+Little q is how hard they work, each firm works.
+
+Since there's only n2 firms in the market,
+each firm is gonna have to work harder,
+because if n2 firms produce little q1
+there's excess demand for rides.
+So people are gonna be willing to pay more.
+They'll say hey, taxicab, I'll pay
+you extra to give me a ride.
+So therefore taxicabs will say fine.
+I'll work harder, but if I'm going to work harder,
+I'll charge a higher price because now I'm no longer
+at my old average cost.
+I'm not at that efficient point, and now I'm
+gonna get tired and stuff like that.
+So I'm gonna charge a price.
+That means the supply curve is suddenly
+gonna pivot and slope upwards.
+That's S2.
+I'm gonna work my way up that upward-sloping supply curve
+till it equals demand, and that will happen at price P2,
+and that will be the new equilibrium price.
+And now every taxicab driver will work harder.
+They'll produce little q2 hours of driving.
+
+Why is that a new average cost curve rather than moving up
+the old average cost curve?
+
+I go back and forth whether to show this.
+Technically what it is is it's saying the old average cost
+curve was the average cost when the market had more
+participants, but as the market participants fall,
+the average cost of the market falls.
+Think about our cotton diagram.
+OK.
+The average cost is the average of all those countries.
+Suddenly if Pakistan drops out, the average cost
+is gonna be higher.
+OK.
+OK.
+If you're restricting on the people in the market,
+everyone's producing at a less efficient scale.
+I think the average cost too-- it doesn't help intuition,
+but it's technically right.
+Really, the key point is to follow
+the intuition of what I said.
+OK.
+Good question.
+Other questions about that?

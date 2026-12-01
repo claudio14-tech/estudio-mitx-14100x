@@ -1,0 +1,272 @@
+
+We're going to begin today's lecture
+by talking about preferences, talking
+about how we model preferences.
+Now to model preferences, we're going
+to need to make some assumptions.
+Remember, we talked about this in the first lecture.
+Assumptions help us simplify the problem,
+give us the power of our analysis.
+And we hope they don't do too much violence to the real world
+in getting there.
+So what are going to be-- we're going
+to make three key preference assumptions that are
+going to underlie our model.
+And these, I think, are all you're going
+to find pretty reasonable.
+The first assumption we'll make is completeness.
+
+The first assumption is completeness.
+That is, if you're comparing two bundles of goods--
+we'll talk later about different amounts of pizza and movies--
+if you're going to make two different bundles of pizza
+and movies, you prefer one or you prefer the other
+or you're indifferent.
+But you can't say, I don't know how I feel.
+You have some feelings about it.
+You prefer one, you prefer the other, you're indifferent,
+but you can't just, I don't know, I don't care.
+You can say I'm indifferent, you don't care between the choices.
+But you can't say I just choose not to form preferences
+over these things.
+That's not a choice.
+You have to have preferences.
+I'm not sure is not an option.
+Second is our old favorite from kindergarten, transitivity.
+We've been working with this one for as long as we can remember.
+If a is preferred to b and b is preferred to c,
+a is preferred to c.
+I can't imagine this is a brand new concept
+to anyone who's a freshman at MIT or beyond MIT.
+It's transitivity.
+And the third-- and this is the most unique
+to this problem compared to other mathematical settings.
+You've seen completeness and transitivity
+whenever you've done proofs.
+The third is sort of a new one, which is non-satiation.
+
+This is the more-is-better assumption.
+We assume you always want more of something.
+You always want more something.
+In given the choice between more and less,
+you'll always prefer more.
+Now, as we'll talk about in a little bit,
+you might prefer it only incrementally, barely.
+But you'll never say, I would rather I have less of something
+than more of something.
+That would never happen.
+And that's our third assumption.
+And that's the assumption which gives us
+a lot of power and also which is sort of the most unique to
+economics and maybe raises the most questions.
+But bare with me for now, that's, in most contexts, I
+think we think that's a pretty reasonable assumption.
+The idea being underlying it is there's always free disposal.
+You could always take more of something
+than just not use it if you want.
+But you always can prefer more of something to less of it.
+Now, armed with these assumptions,
+we're going to develop the key graphical tool that
+helps us think about consumer decision-making, which
+is indifference curves.
+
+Indifference curves are going to be mappings of preferences.
+Indifference curves are basically
+preference maps, which are going to allow us to understand
+how individuals make choices.
+So to think about how we do these preference maps
+or indifference curves, let's imagine a simplified world
+where your parents give you some money at the beginning
+of this semester.
+You've no money of your own.
+Your parents give you some at the beginning of this semester,
+and the only two things you have to spend it on
+are pizza and movies.
+That's it.
+That's your two potential things you can spend it on.
+Your parents are paying for your textbooks.
+They provide your clothes, et cetera.
+All you have left is pizza and movies.
+Your parents give you a certain amount,
+and you have to decide between them.
+Now to make life even simpler, imagine
+you're considering three possible bundles of pizza
+and movies.
+Bundle A is two pizzas, one movie.
+Bundle B is one pizza, two movies.
+And bundle C is two pizzas and two movies.
+So those are the three bundles you're considering.
+
+And let's further-- and we can see those three bundles mapped
+in figure 4-1a.
+This highly technical figure 4-1a
+is mapping these three bundles.
+You have movies on the x-axis, pizzas on the y-axis.
+And there's the three bundles.
+Now, I want to make the assumption.
+I'm going to assume that your preferences are such that you
+are indifferent between A and B, and you
+prefer C. I'm going to assume that's your preferences.
+So I am going to graph that in figure 4-1b.
+I'm going to graph your indifference curves.
+Indifference curves are representations
+where every point on a given indifference curve
+is of equal value to you.
+You are indifferent between every point on any given
+indifference curve.
+So you're indifferent between A and B.
+We'll talk about how that works, and it'll have that effect.
+So basically, an indifference curve
+is defined as the curve that shows all the consumption
+bundles among which the consumer is indifferent.
+So it shows all the consumption bundles among which
+the consumer is indifferent.
+Now, indifference curves are going
+to have four properties that we're
+going to explore and sort of heuristically prove.
+The first property of indifference curves--
+so the properties of indifference
+curves-- the first property is higher is better.
+
+Indifference curves that are further from the origin
+make you happier.
+You're at higher utility the further
+you are from the origin.
+The second assumption is indifference curves
+are downward sloping.
+
+The third assumption is that indifference curves never
+cross.
+
+These aren't assumptions.
+These are properties.
+I'm sorry, I said assumptions.
+I misspoke-- properties.
+The third property is indifference curves never
+cross.
+These are the only assumptions we're making.
+These are all features of indifference curves.
+These are properties.
+And the fourth property is that there's only one indifference
+curve through any given bundle.
+
+There's only one indifference curve through any given bundle.
+
+Now, we can quickly go through these
+and see how these properties follow directly
+from the assumptions we made.
+Higher is better.
+Indifference curves that are further out
+are more valuable to you simply falls from non-satiation.
+Indifference curves that are further out
+feature more of everything.
+So you're better off on those indifference curves.
+So an indifference curve that's further out
+makes you better off.
+That's just follows from non-satiation.
+Similarly, the fact that indifference curves
+are downward sloping also follows from non-satiation,
+as we can prove graphically in figure 4-2.
+
+Here's an upward sloping indifference curve.
+An upward sloping indifference curve
+would say that you're indifferent between one
+pizza and one movie and two pizzas and two movies.
+And you can't be by non-satiation,
+because you have more of both.
+More of both must make you happier.
+Therefore, indifference curves must slope down.
+Indifference curves can't slope up, because more of both
+must make you happier.
+So an upward sloping indifference curve
+would violate the more is better.
+That's the second property.
+The third property, indifference curves
+never cross, well, we can prove that graphically, once again,
+in figure 4-3.
+
+Here, we have an example, which can't exist of an indifference
+curve crossing.
+How can we prove that this doesn't work?
+Well, we can prove it doesn't work,
+because we know that this says-- if you look at this graph, what
+it's saying is that point bundle people are
+indifferent to bundle A and bundle B.
+And people are indifferent between bundle A and bundle C.
+But they prefer bundle B to bundle C.
+And that violates transitivity.
+You can't be indifferent between A and B
+and indifferent between A and C and prefer B to C.
+That doesn't work that.
+That violates transitivity.
+So indifference curves can't cross
+by their transitivity property.
+They can never cross.
+OK
+And then finally, the last assumption
+is simply a restatement of the completeness assumption.
+The completeness assumption simply
+says that you can't have multiple indifference
+curves going through one point, or you wouldn't be sure
+how you felt about the good.
+If two different indifference curves went through one point,
+then it wouldn't be complete.
+You could say, I'm not sure of how I feel about the good,
+because two different indifference curves passed
+through that point.
+So fourth's property is a restatement
+of the completeness assumption.
+So with these properties, we are now going to, for the rest
+of the course, use these indifference curves' incredibly
+powerful tools to graphically represent your preferences.
+I found this, as a student here back in the Pleistocene age,
+or wherever it was, I found this kind of hard to understand,
+until I had a year off working with a graduate student, who
+showed me how he was applying these in real life.
+This graduate student was deciding on where
+to go for his first job.
+And he needed a number of options.
+And he said, well, look, all I really
+care about is I care about job quality-- that
+is, how sort of high ranked is the department, what's
+the prestige, what's the quality of my colleagues--
+and location, which is how nice a place is it in.
+So he had three offers.
+One was Princeton-- high in quality, low on location.
+I don't know how many folks we know at Princeton,
+New Jersey-- fine if you're like 40, not so good if you're 25.
+The second was Santa Cruz-- low on quality, high on location,
+beautiful.
+If you've never been there, it's unbelievably beautiful.
+Fine school, but it's no Princeton.
+And he said, basically, he was indifferent between these.
+His view was, look, Princeton is so much better on quality
+but so much worse on location than Santa Cruz,
+that basically, I'm indifferent between the two.
+I could be equally happy at both.
+But I have a third option, which is
+I can work at the International Monetary Fund, which
+is in Washington, DC.
+And the IMF in Washington, DC, is not as good--
+the quality of my colleagues won't be as good as Princeton,
+but it'd be better than Santa Cruz.
+But DC is a lot nicer than Princeton, New Jersey,
+and not that much worse than Santa Cruz.
+So he chose the IMF.
+So that's how he used indifference curves
+in decision-making analysis.
+And that was, to me, sort of the first example
+I saw of a real world application of these things,
+which was not implausible.
+So that's how these indifference maps work.
+Now, obviously, in reality, we're
+often choosing over more than two dimensions
+or between more than two goods.
+But for the purposes-- and there's no reason
+you can't use indifference curves in that situation--
+that you can use them for multi-dimensional choice.
+But for the purpose of this course,
+we're going to usually be using a two-dimensional choice
+to help us understand them in an easily graph space.
+Let me stop and see if there's questions
+about indifference curves or how we model preferences.

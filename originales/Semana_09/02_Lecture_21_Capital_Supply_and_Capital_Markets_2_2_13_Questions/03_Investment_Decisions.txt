@@ -1,0 +1,156 @@
+
+Now this actually comes up much less for individuals.
+Most of us, when we think about income,
+are getting income this year.
+Most of our sources of income will be annual flows.
+So we think about discounts, it matters
+less in our earning lives, but it matters a lot for companies.
+And for companies making investment decisions,
+they have to also consider this, but it's
+one step more complicated.
+Because companies making investment decisions--
+it's not just a question of when I get paid over time.
+It's a question of should I pay money upfront in order
+to earn money later.
+So companies have to consider what
+we call "net present value."
+Net present value is the present value
+of the revenues minus the cost.
+So if a company is making a decision about
+whether they should invest to yield revenues,
+then they say, well, in each period, say in period 0,
+I'm going to earn some revenue, 0 minus some cost, 0.
+In period 1, I'm going earn some revenues,
+1 minus costs in period 1.
+In period 2, I'm going to earn some revenues in period 2
+minus costs in period 2, and so on.
+Well, we know these can't all just be added up, these nets.
+These future ones have to be discounted.
+This has to be discounted by over 1 plus I
+and this has to be discounted over 1 plus I squared.
+So the net present value of an investment decision
+is adding all these up and asking
+is this greater than zero.
+If it's greater than zero, you're
+making money on this investment.
+If it's less than zero, you're losing money on the investment.
+So for example, let's imagine that you
+have an investment that has an upfront cost in year 0 of $100.
+So C 0 equals 100 and let's say it earns
+no money in the first year.
+So you're going to invest in a machine it's
+going to cost you $100.
+It's going to take a year to kind of get the machine
+to get up and running.
+
+In year 1 you have costs of $50, which
+is maintaining the machine.
+But now you make some money-- you make $200.
+And you have to ask yourself, should I make this investment?
+Now, this is hard.
+Revenue is a 0, I'm sorry, in the first year.
+Revenue is a 0 in the first year.
+So basically, you're losing money in the first year
+to make money in the second year.
+You have to ask yourself, should I do this or not?
+Well, it's simple math.
+You just write down the net present value.
+The net present value is negative $100
+because in the first year revenues are zero
+and costs are $100 plus $150, which
+is revenues minus costs in the second year over 1
+plus the interest rate.
+
+So for example, in this case, the interest rate was 10%.
+If the interest rate was 10% then the NPV is positive,
+it's $36.36.
+So you should do the project.
+At a 10% interest rate, you should do the project
+because the net present value is positive.
+
+So in other words, given a choice--
+here's the way to think about it because the intuition is
+actually a bit hard.
+It's easy to write down the math and some of the math
+is a lot easier than the intuition.
+[INAUDIBLE] intuition.
+Think about the firm's choice.
+What's their choice in period 0?
+What are they choosing between?
+Somebody tell me.
+What are they choosing in between.
+Buying a machine or investing the $100.
+Or investing it somewhere else that yields I. That's the key.
+That's their choice.
+It's all about opportunity cost.
+In fact, indeed, if you look at common principles of economics
+textbooks today, like Mankiw or Krugman,
+the first concept they teach is opportunity cost.
+That's really, many people feel, the central concept
+in economics.
+So economics is all about trade-off.
+Well, here the opportunity cost investing in that machine
+is you could have put the money in some other asset
+that yields I. That's the opportunity cost.
+Therefore, you want to make that trade-off.
+The way you make the trade-off is through this discounting
+function.
+This discounting function represents the trade-off
+between the ability to invest it in the bank or some other asset
+today and yield I versus what this investment would yield.
+
+So with that in mind, what is I?
+How do we figure out I?
+Because you're a company, you know this formula.
+But there's no-- I can tell you the formula.
+I can't tell you what I is.
+How should a company [INAUDIBLE]--
+so you've got a company, you're deciding whether to invest
+in a machine that has that feature.
+You can write down this equation and your CEO
+says that's great, you know, I'm really impressed with your math
+skills, but what's I?
+How do you figure that out?
+What is I?
+
+How would you just take a guess.
+How would you figure--
+[INAUDIBLE] like a bond?
+Well, a bond is one option.
+In fact, there's many options.
+How would you decide which option to choose?
+
+Well, basically you'd want to say what's
+the next best use of my money?
+So I'd go to the CEO and the CEO would say fine.
+Then the I you should use-- you should tell me
+what is the next best thing we could do with this money.
+So if you're telling me I've got a machine that has this feature
+or I've got an alternative investment
+that I'm sure yields 20%, then discount it by 20%.
+If the alternative is the only other thing
+we can do with the money is put it in the bank at 2%,
+then use 2%.
+So I is about the opportunity cost.
+Opportunity cost about the next best option.
+So if your firm decided whether to make an investment,
+the discount rate you want to use
+is the return on the next best thing
+you could do with the money.
+
+Now so what that means is for example,
+if a firm is taking money that they could invest elsewhere.
+It's that.
+If the firm has to borrow the money, if they're saying,
+look, we need the money, then it would
+be the rate at which they have to borrow the money,
+because that's the opportunity cost.
+The next best thing in that case is not borrowing the money.
+So if you borrow the money, you'd
+have to use the rate at which you borrow the money.
+If it's investing here instead of investing somewhere else,
+it would be the rate at which you could
+earn the money somewhere else.
+So it's all about the next best thing
+you can do with the money.
+Questions about that?

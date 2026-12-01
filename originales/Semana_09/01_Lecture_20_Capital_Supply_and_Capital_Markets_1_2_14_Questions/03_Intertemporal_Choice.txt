@@ -1,0 +1,191 @@
+
+Supply is upward sloping and we're
+going to see where that comes from by talking
+about the individual intertemporal choice decision.
+Where does supply of labor-- supply of-- I'm sorry,
+supply of capital come from?
+And it comes from individuals choosing
+how much to save, much like it comes
+from-- the supply of labor comes from individuals
+choosing how hard to work.
+Now we did labor-- we talked about individuals trading off
+their leisure against their consumption.
+Now we do something a little bit different.
+We're not going to be talking about trading off
+two things in the same period of time.
+Now we're talking about trading off consumption today
+versus consumption next period.
+Now let me just make a slight note here.
+Next period, I will refer to as tomorrow or next year,
+whatever.
+Don't worry about the words I'm using.
+Just think about there's a current period a future period.
+We'll always be clear what that means,
+if we're talking about a day or a week or a year.
+It doesn't matter for the theory.
+OK?
+Just think about this period and next period.
+Sometimes I might say today versus tomorrow.
+Sometimes I might say this year versus next year.
+That's just shorthand for this period versus next period.
+So the intertemporal choice is about your choice
+of how much you want to consume this period versus how much you
+want to consume next period.
+OK?
+So let's-- let's do a simple example just to illustrate
+this.
+Suppose that I intend to work this year and not work
+next year, OK?
+Actually, that's true.
+I'm not teaching next year.
+Fortunately, I'm in academics, I get paid anyway. [LAUGHS]
+But imagine I didn't, OK?
+Imagine I didn't.
+Imagine I'm going to work this year
+and not work next year, OK?
+And for ease, let's assume there's no inflation.
+We'll come back to inflation at the end of the lecture.
+No inflation, everything costs the same
+this year and next year.
+All price are the same.
+And let's say this year I'll earn $80,000-- this year,
+I'll earn 80K.
+And I've got to decide-- but next year, I'll earn zero.
+OK?
+So I now have to decide-- that earnings path is set.
+I now have to decide how much do I want to consume
+this year versus next year?
+Well, basically, I have-- I could have two extreme choices.
+One is I could consume $80,000 this year
+and nothing next year.
+That clearly is not a very happy outcome for me or my family.
+The other is I consume nothing this year.
+That's not a very happy outcome for my family.
+So how do I make that trade-off?
+Well I do so by considering the intertemporal choice,
+as illustrated figure 20-2.
+
+OK?
+
+My choice is I could consume this year
+or I can loan that money to a firm this year-- some money
+to a firm and get back one plus I dollars for every dollar
+that I loan.
+That's my choice.
+Now, you might say, what you mean loan to a firm?
+You don't-- you know, what do you mean, loan to a firm?
+Well, actually whenever you save, you're loaning to a firm.
+It's just we do it in different ways.
+So how do we save?
+For example, we could put the money in the bank.
+That's the simplest way to save.
+You could put-- you could go to Bank of America,
+put your money in.
+OK?
+Well, what does Bank of America do with that money?
+They loan it to firms.
+So you're loaning to firms not directly,
+but through the intermediary of the bank.
+That's one way you could loan to firms,
+and the bank pays you some interest for the right
+to do so.
+It's an incredibly low rate right now,
+but pays you some interest.
+The other is you could buy a firm's bonds.
+What are bonds?
+That means the firm directly borrows from you.
+So if you buy the bonds of a firm,
+you are-- the firm is directly borrowing from you.
+They're cutting out the middleman of the bank
+and is directly borrowing from you.
+So instead of getting 1% or 2% of the bank, you get 5% or 6%
+from the firm exact, paying you directly.
+You cut out the middleman.
+Or you could buy what we call equity-- or more commonly
+stock-- which you could literally
+buy a share of the firm.
+So it's not a loan to them, you're literally
+taking an ownership stake, but it's the same idea.
+You're giving the firm some money
+in the hope that they'll give you
+a return on that money in the future.
+So the point is, whatever you do to set aside your money,
+you're in some way directly or indirectly loaning it to firms,
+OK?
+Either indirectly through bank deposit,
+directly through a bond or through having some ownership
+stake in the firm.
+And whatever you do, this money will be taken by the firm
+and used to buy some capital.
+Taken by firms, used to buy some capital.
+You're depositing money into that giant capital pool,
+and the firm is drawing money out.
+In return, the firm is paying you some rate of interest,
+I. Now the rate will differ across these methods,
+and that's details we aren't going to get into,
+but for now, just assume there's some interest rate, I,
+that gets paid back when I loan money to the firm.
+So what that means is for every dollar of consumption
+I defer today, I turn it into one plus I dollars tomorrow.
+So every dollar of consumption I defer today,
+I'm turning into one plus I dollars-- this period,
+I'm turning into one plus I dollars next period.
+So, for example, imagine the interest rate was 10%.
+
+That means that my choices-- if I consume everything this year,
+I get $80,000 this year and zero next year.
+What if I consume zero this year, what do I get next year?
+$88,000 because I took my $80,000,
+I saved at a 10% rate of interest.
+So my choice is 80 this year, zero next year versus zero
+this year, 88 next year.
+And that's illustrated in figure 20-2.
+There's my budget constraint.
+I can consume $80,000 this year.
+And nothing-- that's C1-- and nothing in period two, C2.
+Or I consume $88,000 next year-- and how do I do that?
+OK, I do it by-- through the mechanism of savings.
+I take my $80,000, I give it to the firm in some form,
+and next year, they give me back $88,000
+for the privilege of having used my money.
+OK?
+OK.
+And basically-- so that is ultimately my trade-off.
+And what that says is that the price of consumption today
+is the interest rate.
+OK?
+The price of consumption today versus consumption tomorrow--
+price of consumption obviously is the price of the good.
+But the price of C1 versus C2 is the interest rate.
+The price of consuming today versus consuming tomorrow
+is the interest rate.
+Now what does that mean-- the price?
+We'll come back to the labor example.
+What was the price of leisure?
+
+The wage.
+Because that's what I could have done with my time instead.
+If I wasn't watching Oprah-- she's not on anymore--
+or I wasn't watching whatever-- Dr. Oz.
+I could have earned money.
+And so the price of watching Dr. Oz
+was the money I could have earned.
+Well, it's the same idea here.
+If I don't-- if I consume today, that means I forego the ability
+to put the money in the bank and have one plus I dollars
+tomorrow.
+So the price of consumption today
+is the 1 plus-- of $1 consumption-- is the 1 plus I
+dollars I don't get tomorrow.
+Therefore, I is the price of consumption today,
+in terms of-- the trade-off is the price of consumption--
+in terms of what I'm losing in terms of consumption tomorrow.
+OK?
+So just as the wage rate is the price of leisure,
+the interest rate is the price of consumption today.
+It's an opportunity cost.
+The opportunity cost of consuming
+today is I don't get to save that money, which
+would have yielded me interest, if I'd saved it till tomorrow.
+OK?
+Questions about that.

@@ -1,0 +1,119 @@
+
+So armed with that, I do want to cover one
+last thing, which is we can come now and solve for the short run
+supply curve.
+
+We can now solve for the short run supply curve.
+And that-- now we go to figure 10-5.
+Whoops.
+Figure 10-5 shows us the firm's supply decision.
+At each price, the firm is choosing
+to set the marginal cost equal to that price.
+At each price, the firm is choosing
+to set the marginal cost equal to that price.
+So if the price is six, then the firms could produce four.
+If the price is seven and a half,
+the firm's going to produce five.
+Nine, it's going to produce six, et cetera.
+That's what's the firm's doing, and that's just a profit
+maximizing decision.
+Guess what?
+What does this look like?
+What does this line, this mc line, look like to you?
+It looks like a supply curve to me, doesn't it?
+You've got price on the y-axis, quantity on the x-axis.
+You've got this upward sloping line.
+Guess what?
+We've just derived the supply curve.
+The supply curve is the firm's marginal cost curve.
+So the supply curve is the firm's marginal cost curve.
+And that's the key lesson that we draw from this exercise,
+is that profit maximization chooses the firm
+to set the marginal cost equal to price.
+So the firm's marginal cost curve
+is the firm's supply curve.
+Questions about that?
+Indeed, we can go further, and we
+can say well now we can actually derive the market supply curve.
+Because before we didn't talk about firm supply curves.
+We talked about market supply curves.
+We can actually derive the market supply curve.
+And that is done in figure 10-6.
+
+Figure 10-6 derives the market supply curve.
+The market supply curve says that if you have one firm
+and the price is, say, three, if you have one firm
+and the price is three, they will produce a certain amount.
+But a second firm that's identical to the first
+will also produce that amount.
+And a third firm that's identical to the first
+will also produce that amount.
+So basically as you have more firms,
+the market supply curve becomes flatter
+and flatter and flatter.
+As you have more firms, the market supply curve
+becomes flatter.
+By definition, the market supply curve
+is more elastic the more firms there are.
+Because the more firms there are,
+the more a given price calls forth a given identical
+quantity.
+Yeah.
+Is this assuming that the firm's supply curve
+is the same for every firm?
+This is basically assuming we have
+identical firms, which is sort of what
+I've been assuming all along.
+And is that a pretty unrealistic assumption?
+Well, yeah.
+I mean, definitely it's unrealistic.
+But then the other way to think about it is, well,
+how different would they have to be for this not to be true?
+So the bottom line is if they're identical,
+you can draw this graph.
+They're not identical, then maybe it wouldn't flatten out
+exactly the same rate.
+But as long as each additional firm is adding supply
+to the market, we're back to that residual elasticity
+calculation.
+As long as each additional firm is adding supply to the market,
+it's going to become flatter.
+Yeah.
+So the market supply curve is just the sum
+of the total individual--
+The bottom line is, the market supply curve
+is going to be the horizontal sum of all
+the individual supplies of each firm in the market.
+Now, those don't have to be the same
+if the firms aren't identical.
+This is one case where it's identical.
+But the key rule in general is that the market supply curve--
+so market supply is going to be the horizontal sum,
+the horizontal sum of the firms' supply.
+Now, if firms are identical, that's
+just n times the firm's supply.
+If firms aren't identical, you have to literally sum it up.
+Firms identical, it's just going to be n times that market firm
+supply.
+If firms aren't identical, you have to sum it up.
+But either way, it's the same answer,
+which is the market supply is the horizontal summation
+of each firm's supply.
+And now we have what we started with,
+which is the market supply curve.
+We can put that together with the demand curve
+we derived for consumers, and now we're
+back to lecture one ironically.
+Which is that basically we've now told you--
+we told you before with demand curves, now
+told you where market supply curves comes from.
+Where it comes from is each firm's profit maximization
+decision yields a marginal cost curve.
+That marginal cost curve, where this intersects with price
+tells you the quantity.
+So that tells you the quantity price relationship
+that dictates the supply curve.
+So what we'll do next time is we'll-- actually,
+what we'll do in section on Friday is we'll talk a little
+bit-- we'll do math of this to review.
+And then we'll go on next time and talk about the long run.

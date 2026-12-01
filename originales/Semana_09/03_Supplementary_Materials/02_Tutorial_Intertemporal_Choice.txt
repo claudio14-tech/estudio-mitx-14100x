@@ -1,0 +1,188 @@
+
+Welcome.
+Today we're going to be discussing the problem
+of intertemporal choice.
+So the idea is we're going to be discussing
+the problem for a consumer that has to choose how
+much to consume versus save.
+So he has utility of consumption over two periods-- today
+C1 and tomorrow C2.
+His utility is going to be given by C1 plus beta
+times square root of C2.
+We call the beta the discount factor.
+It's how much do you discount consumption in the future
+because it is in the future and you would
+prefer to consume it today.
+In this setting, we're going to assume
+that you can save at some rate R which is the deposit rate,
+kind of like in the economy.
+How much, if you set the money aside, you can buy--
+the future, you're going to be rewarded by the rate R.
+We're going to assume that at Period 1,
+you have an income of W and at Period 2, you have no income.
+So you must save an income in Period 1
+such that you can consume in Period 2.
+So we're going to start first to discussing
+what is your budget constraint.
+And we're going to start discussing,
+what is the budget constraint at each point in time.
+So what is the budget constrain in the intertemporal choice
+problem in T equals to 1.
+So in T equals to 1, you can either consumes c1
+or save in an amount that is equal to your income.
+So all [INAUDIBLE] for income in Period 1
+is either going to be consumption or savings.
+In Period 2, we're going to have that your consumption is going
+to be 1 plus R times your savings, meaning if you save S,
+there's going to be rewarded at 1 plus R.
+So your consumption in Period 2 is
+going to be 1 plus R times S.
+So note that we can replace S as C2 over 1 plus R.
+And then we can have that the budget constraint
+of this consumer is going to be equal to C1 plus 1 over 1
+plus R C2 equals to W. So what is this on the left hand
+side of the equation?
+This is the net present value of consumption.
+So we're summing up consumption in the first period
+with the present value of consumption
+in the second period, which is the net present value
+of consumption.
+The net present value of consumption
+must be equal to the net present value for income.
+In this case, as you only have income in Period 1,
+the net present value for income is just your Period 1 income.
+Now the second item we're going to try
+to focus is given that we know what the budget constraint is,
+the second question we're going to try to answer
+is what is the optimal C1 and S. So what
+is the optimal level of consumption in Period 1?
+And what is the optimal levels of savings?
+So how are we going to do this?
+The way we're going to do this, we're
+going to use our consumer choice $2.
+So we're going to rewrite the budget constraint here
+such that it looks like this.
+I'm just rewriting it.
+But now we're going to approach these terms as if, instead
+of being consumption in two different periods of time,
+they're just consumption of two goods.
+So in here is as if the price of this good
+is equal to 1 in the budget constraint.
+And in here, it's as if the price of the future
+is equal to 1 over 1 plus R. If you define things like this,
+you have your traditional budget constraint, which is price
+times the amount you consume.
+Price times the amount you consume of the other good
+is equal to your income.
+So the consumer choice problem we
+studied that applies to two different goods
+at the same moment in time can be
+applied to the same good in different moments in time
+if you assume that the same good in different moments in time
+is simply different goods.
+The relative price between these goods
+is going to be given by the interest rate.
+So that's why, generally, people say that the interest rate is
+the price of the future.
+So the way we're going to solve this
+is the way that we've done before, the marginal rate
+of substitution, which is minus the marginal utility
+with respect to a Good 1 over marginal utility with respect
+to Good 2 has to be equal to the ratio of prices.
+So let's compute this.
+We take the derivative with respect to C1,
+it's going to be 1/2 1 over square root of C1.
+The bottom is going to be 1/2 times beta times 1
+over square root of C2.
+Our condition is that the MRS is equal to the ratio of prices.
+So MRS is equal to 1, the price of the present, over 1 over 1
+plus R, the price of the future.
+So if you put these two things together,
+what we're going to have is that 1 plus R, which is just
+inverting this fraction.
+The 1/2 cancels off with the 1/2.
+You can invert the C2 and the C1.
+And what you're going to have is this
+is going to be square root of C2 over the square root of C1.
+And we can put the beta [? through to ?] this side.
+So this is our tangency condition.
+This is the MRS is equal to the ratio of prices is going
+to give us this condition.
+We can re-write this condition as C2
+is equal to C1 times beta 1 plus R squared.
+Remember, in a consumer choice problem,
+the way we solve this now is we plug this back in to the budget
+constraint to recover to level of C1.
+
+What we're going to have is that C1 plus 1 over 1
+plus R times C2, which is C1 times beta 1 plus R squared
+is going to be equal to W, which means that C1 times 1 plus beta
+squared times 1 plus R is equal to W, which
+will imply that C1 is equal to W over 1
+plus beta square 1 plus R.
+So we have just drawn a parallel with the consumer choice
+problem.
+And once we do that tangency condition,
+we get this equation that relates C2 with C1.
+Replace back in the budget constraint,
+we solve for the C1.
+
+How are we going to compute savings?
+Now remember that savings are equal to W minus C1.
+So we can compute savings just by replacing back the C1
+that we find in here.
+And if we do this, what we're going to find
+is that savings are given by this.
+
+So this is it.
+Now the final question we're going to have in this problem
+is what happens to savings if we change beta
+or if we change R. So the idea is
+what happens to savings if you increase your discount factor.
+So if you increase your discount factor, so if beta goes up,
+this means that you value the future more.
+You value more the future relative to the present.
+Know that if beta goes up as is in the denominator in here,
+it's going to increase the bottom of the fraction.
+So it's going to decrease C1.
+And it's going to increase savings.
+So if you like the future more, you're
+going to save more so that you can consume more in the future.
+What about interest rates?
+If interest rates go up, we can do the same logic.
+If interest rates go up, as it is
+in the bottom of the fraction here, it's going to go up.
+So C1 is going to come down.
+And savings are going to go up.
+Is this always true?
+No.
+Why?
+Because remember, in our consumer choice framework,
+the interest rates are coming in as a price.
+So because interest rates are a price, what we have is
+we're going to have the income effect and the substitution
+effect.
+The income effect, in this case, is
+going to tell you to consume more of both goods.
+Because if the interest rate is going up,
+it's as if the price of the future is coming down.
+The substitution effect is going to tell
+you to consume more of the future and less of the present.
+In our framework, you're consuming
+less of the present, which means that the substitution
+effect dominates.
+
+So the substitution effect is going
+to dominate, meaning that because of the price
+of the future is smaller with increases in interest rate,
+you're going to consume less in the present.
+So in both cases, savings are going up.
+But they're for different reasons.
+And in the case of interest rates,
+we can decompose them in income and substitution effects
+because they are essentially the price of the future.
+So we're applying our consumer choice framework
+to this case, which is an intertemporal choice
+problem in terms of consumption and savings,
+which is the basis of most of what is
+done in macroeconomics today.

@@ -1,0 +1,782 @@
+Okay, sure, Davis, thank you.
+So welcome everyone to our fourth recitation
+in which we're going to cover material
+that is relevant to the content of week four.
+So let's start.
+Our first topic is about returns to scale.
+And this most basically looks at
+if we were to increase the scale of our production
+by a certain factor,
+then how is productivity going to respond to that increase?
+So basically increasing the scale of production
+would manifest in the form of doubling or tripling,
+or maybe even quadrupling our inputs at the same level.
+So the factor with which you increase your inputs,
+how does the factor with which productivity increases
+compares to that?
+So let's begin with a general production function,
+q of k L.
+And so with this,
+that would be,
+or we could say that it's f of k L equals q.
+So now let's say we were to double our inputs.
+So we would have f of two k and two L.
+This is our capital and labor, so we've doubled that.
+Now, if this, the amount of production that this yields,
+let's compare it to two q.
+So what this would suggest is that our output
+has doubled the suggested doubling of output.
+Now let's compare that to our doubled inputs
+and what's that going to yield.
+So when these are equal to each other,
+we conclude that we have constant returns to scale or CRS.
+And if this is less than a double
+in response to doubling inputs,
+then we conclude that we have decreasing returns to scale.
+And if it is greater than,
+if output more than doubles in response
+to doubling of inputs,
+then we have increasing returns to scale.
+So let's do a few applied examples
+to build an intuition of how we can examine
+whether a function, what kind of returns to scale
+a production function is exhibiting.
+So let's begin with our first example.
+And that is a function number one,
+that is going to be q of KL equals KL.
+Pretty simple.
+So let's double our inputs.
+That is going to be two K and two L.
+And that is going to give us four into KL.
+Now let's compare this to double the production.
+So if we were to increase this by two,
+that would be two KL.
+So since in response to doubling our inputs,
+our production has more than doubled,
+so we're going to conclude that this function
+exhibits increasing returns to scale.
+Okay, now for, let's do another one.
+So we have q of KL, which is equal to cube root of two KL.
+Let's double our inputs.
+So that is going to give us cube root of two to two K
+into two L.
+And that is, let's restate this so we will have
+two to two K, two L, raised to the power.
+Let's make the square raised to the power one over three.
+And simplifying this further, we have two into four KL
+raised to the power one third.
+So this gives us four raised to the power one third
+and our original function inside that we started with.
+So since this is less than two, we can conclude that,
+so what this is showing us is that in response
+to doubling of inputs, our output has increased
+by less than a factor of two.
+So we are going to conclude that this function exhibits
+decreasing returns to scale.
+Okay, let's do another one.
+So our third example is that we have,
+so this is going to be a bit abstract.
+So we have A into K raised to the power alpha
+and L raised to the power beta.
+And this functional form is something that appears a lot
+in microeconomics, it's called a Cobb-Douglas
+production function and it has some
+particular characteristics.
+So let's look at it from the standpoint of returns to scale
+and what implications we can draw from this.
+So let's double our inputs.
+So we're going to have A into two K raised to the power alpha
+and two L raised to the power beta.
+Oh, and also in Cobb-Douglas production functions,
+this A is your total factor productivity.
+So let's just treat that as a constant for now,
+you don't have to go into it.
+So just treat the A as a constant and alpha and beta
+are the respective output elasticities of the two inputs
+that they're associated with.
+So and each of these is in the range of zero to one
+and they are non-negative.
+So that is something to remember.
+Okay, now we are doubling our inputs.
+So let's see what happens.
+We have A into two alpha K alpha two raised to the power beta
+L raised to the power beta.
+So let's rearrange this a bit,
+we have two raised to the power alpha,
+two raised to the power beta,
+and then we have A into K alpha L beta.
+So this is our original function on the side.
+And we see that our production is getting affected
+by a factor of two raised to the power alpha
+into two raised to the power beta,
+which as per the law of indices,
+we can say that this is going to be two raised
+to the power alpha plus beta
+and our original production function.
+Now with this, let's look at our exponent
+that two is raised to, which is alpha plus beta.
+If alpha plus beta is equal to one,
+then this term would equal two.
+So then we would conclude that this function
+is exhibiting constant returns to scale.
+If alpha plus beta is less than one,
+then this two would be reduced to less than two.
+So we would conclude that our function is exhibiting
+decreasing returns to scale.
+And if this exponent, the whole value of it was greater
+than one, then we would conclude that it is exhibiting
+increasing returns to scale.
+Okay, so any questions about that
+before we move on to our next topic?
+Okay.
+No, all right.
+Then let's move on to our next sub topic,
+which is that how do we examine our,
+oh, sorry, Jay, do you have a question
+or are you just giving a thumbs up?
+Okay, good, thank you for clarifying.
+Okay, so let's do our next sub topic,
+which is about perfect complements
+and examining returns to scale
+when we have a case of perfect complements.
+And we're going to look at a few examples
+to build intuition about how to deal with such cases.
+So our first example is the simplest one
+that we're used to, so that would be Q of KL equals
+the minimum, so we know that when we're dealing
+with perfect complements in utility functions
+and also production functions,
+it's going to be a minimum function
+with the minimum operator.
+So we have KL, minimum of KL, pretty straightforward
+and let's try doubling our inputs, okay?
+So that will give us minimum of 2K and 2L, okay?
+And so, because what we got here is equal to two
+into minimum of KL, this is equivalent to what we got
+over here by doubling our inputs.
+So we're going to conclude that this function
+is exhibiting constant returns to scale, okay?
+Now let's do another example of perfect complements
+in which our ratios are different.
+So we're going to have Q of KL is equal
+to minimum of 2K and 3L.
+So let's double these.
+This is going to become 4K and 6L.
+So what we can see here is that the value
+that we get from here is equal to,
+this is equivalent to multiplying the function,
+the output that it yields, the original function by two.
+These are equivalent.
+So this is also exhibiting constant returns to scale.
+So you would have started noticing that there's a pattern
+here and yes, usually perfect complements.
+When we have a kinked isoquant,
+we do have constant returns to scale mostly
+but there are exceptions, which is why it is,
+I would emphasize that it's not enough to just look
+at a function and see that, you know,
+all this looks like complements
+or this looks like something else.
+So I'll conclude that these are the,
+it has constant returns to scale.
+It's not enough, it's always worth it.
+I would suggest of going through this whole exercise
+of changing the scale of production
+and seeing what impact that has.
+So let's do a case of that where it doesn't follow
+what we would expect.
+So we have this production function, Q of KL,
+which is equal to minimum of k squared and L squared.
+And so let's double these inputs and that is going
+to be the minimum of two k raised to the power two
+and two L raised to the power two.
+And that is going to give us minimum of four k
+raised to the power two and four L raised to the power two.
+And so this is actually equivalent to multiplying our,
+excuse me, original production function
+by a factor of four, right?
+And so this is clearly more than double.
+So we are going to conclude that this production function
+in particular, the skin ISOCON production function
+is yielding or it's exhibiting increasing returns to scale.
+So here we have increasing returns to scale.
+And now let's move on to our next subtopic
+in this main topic of returns to scale,
+which is perfect substitutes.
+So let's do a variety of examples to build our intuition.
+Let's start with our first example,
+which is Q of KL equals k plus L.
+Let's double these.
+So we have two k plus two L,
+this is equal to two into k plus L.
+Our original function is increasing by the factor
+with which we increase our inputs.
+So we're going to include that this function exhibits
+constant returns to scale.
+Now let's do another one where we have Q of KL
+equals k plus L whole squared.
+The whole term is raised to the power two.
+So let's double our inputs.
+We're going to have two k plus two L
+raised to the power two.
+Let's restate this a bit.
+Let's do some algebraic manipulation.
+So we're going to take two common over here, k plus L.
+This is the inner function
+and let's raise the whole thing by two.
+So this is equivalent to two squared
+into k plus L whole squared.
+This is our original function over here.
+And we can see that in response to doubling,
+it has increased by a factor of more than one.
+More than double.
+So we're going to conclude that this function
+is exhibiting increasing returns to scale.
+Okay, now let's do one more for substitutes.
+And that is going to be when we have a different ratio.
+Also another thing that I want to point out over here
+which is important to be mindful of.
+So this function of ours is going to be three k plus four L.
+So here the ratio between them, the MRTS is not one to one.
+It's clearly different.
+And the thing to be mindful of
+that I wanted to point out over here
+is that there is a slight difference
+between how we define perfect substitutes and substitutes
+on the consumer side as opposed to the producer side.
+So with consumers, as we saw last week
+that if you have a utility function with substitutes,
+it's only going to be perfect substitutes
+if the MRS is equal to one.
+If the MRS is constant, then they are perfect.
+So then they are just substitutes.
+And if the MRS is constant and equal to one
+then they are perfect substitutes.
+But over here on the producer side
+when you have a production function
+then that definition of perfect substitutes is relaxed bit.
+So the condition on that is the MRS has to be MRTS,
+the marginal rate of transformation that has to be constant.
+It doesn't necessarily have to be equal to one.
+So over here, we still have even with three K plus four L
+we have perfect substitutes.
+So just remember that.
+And let's now examine this for its returns to scale.
+So we're going to increase, we're going to double our inputs
+and that is going to give us three into two K plus four L.
+So three into two L, and that is going to be six K plus eight L
+and we can just factor out the two
+to get our original function back
+against which we can compare.
+This is also a good practice that when you're,
+you might not always be able to do it
+because of how the function is,
+but sometimes you might be able to,
+once you double your inputs
+or whatever factor you're increasing them by,
+you can try factoring out that to see the factor
+with which your productivity has increased
+as you are retaining your original function
+as we've done over here.
+So we can see that our original function
+is increasing by a factor of two.
+So that's always good practice to do
+if you're able to do it, it makes things really clear.
+So over here in response to doubling of inputs,
+our output has also doubled.
+So it's the same factor.
+So we're going to conclude
+that this exhibits constant returns to scale.
+Okay.
+Now, before we move on to our next topic,
+does anyone have any questions?
+Okay, okay, no, that's fine.
+Then let's move on to our next sub-topic
+which is about the relationship between marginal returns
+and returns to scale.
+Now, it is logical to think that if given
+a production function, if it has inputs,
+each input has a marginal product,
+which holding the other input constant
+is exhibiting diminishing returns.
+If each of your inputs has that characteristics,
+then it might seem logical that the function as a whole
+is going to exhibit decreasing returns to scale.
+And it might, that is a perfectly logical assumption
+that definitely can manifest,
+but there are exceptions to that as well.
+So we're going to see one of those exceptions.
+Okay.
+So we have this production function,
+which is Q equals two square root of K into L.
+And our marginal product of labor
+is let's do, so we treat the two as a constant,
+so that's going to be two into,
+now we use the chain rule.
+So derivative of the outer function,
+K into L raised to the power minus half,
+and then the derivative of the inner function
+with respect to labor, that is going to be K.
+So this is going to, these two are going to cancel out,
+and that's going to leave us with K over square root of KL.
+And then similarly for MPK,
+the marginal product of capital,
+we will have L over square root of KL.
+Now, here's the thing to notice about these two,
+that let's look at MPL for a second.
+We keep K constant, okay, if we keep K constant,
+and we only vary the value of L.
+So as L increases, you can see that it brings
+the whole MPL down, right?
+So it is actually diminishing in L.
+The marginal product is diminishing in L, right?
+So this is exhibiting diminishing returns, okay?
+Labor is exhibiting diminishing returns,
+and by that logic, if we look at MPK,
+then let's keep L constant,
+and if we were to vary only K,
+so if we increase K,
+then that brings the whole marginal product down, right?
+So it is decreasing in K, right?
+So both of these are exhibiting diminishing marginal returns.
+So now let's see, now we might think that the function
+as a whole would exhibit decreasing returns to scale,
+but that might not be the case,
+and it's always worth checking.
+So let's see that.
+Let's double our inputs in our production function.
+So we're going to have 2K into 2L,
+and that is going to be 2, 4KL,
+and that is, let's do some manipulation.
+So it would be 2 into 2 into KL.
+This is our original production function over here.
+So we have 2 into 2 under root KL.
+So this function is exhibiting constant returns to scale,
+even though its respective inputs on their own
+are exhibiting diminishing marginal returns.
+So what is our takeaway from this?
+Is that, yes, absolutely.
+If your inputs are exhibiting diminishing marginal returns,
+then you might have a function as a whole
+that is going to exhibit decreasing returns to scale,
+but there are exceptions to that as well.
+So sometimes that might be true, okay?
+It's always good to, when you're confronted with a statement,
+especially in economics,
+to find cases that could be exceptional to that,
+and then that shows you that there is room for ambiguity,
+and this statement might sometimes be true,
+might not always be true, okay?
+So does anyone have any questions up to this point?
+Okay, then I'm going to take that as a no and continue.
+So our next topic, which is very, very important,
+is about identifying curves from equations.
+So there are a few common types of functional forms
+that appear, and in microeconomics, we use the term,
+and in microeconomics, we do deal with a lot
+of curve equations, so it's worth it to know
+what the different, most commonly occurring functional forms
+are and the particular characteristics that they have.
+Once you're used to those characteristics,
+then it really makes it easier for you to navigate
+through your equations as you're solving them
+for different things.
+So what we're about to learn here,
+it's very, very useful to keep these things in mind.
+Okay, so the first type of curve
+that we're going to talk about is our linear curve,
+and in linear curves, they are basically of the form,
+we have talked about this before,
+that generally it is y equals ax plus b,
+and a, which could have either sign, it could be negative,
+it could be positive, is the slope of this line,
+and b is your y-intercept, so where it cuts the y-axis,
+and with these, your intercept could be equal to zero,
+you might not have an intercept, that's perfectly fine,
+but with a linear curve, it is important to have
+at least one term, which is a term with your x variable in it,
+and it cannot be raised to any power higher than one,
+so it has to be raised to the power one,
+and not higher than that, so there has to be one term
+like that, and that will give you a linear curve.
+And so in this figure, we have two linear curves,
+and the purpose of this is just to demonstrate to you
+what the implications are of changing the sign of the slope.
+So if our slope is positive, as is with the red line,
+then your line is going to be upward sloping,
+and if it's negative, then your line is going to be
+downward sloping, as is the case with the blue line.
+So with linear curves, it is very important
+to maintain this functional form generally,
+and the b can be zero, that is something to keep in mind.
+Okay, so the next type of curve is our quadratic curve,
+which is generally of the form y equals ax squared
+plus bx plus c, where c is a constant,
+and so none of the x terms can be raised to a power higher
+than two, so the squared term is the highest exponent
+that it can go to, and this is the most important term
+that we have in a quadratic equation,
+even this term can be zero as well.
+But once you have a squared term,
+then that is your sign that you're dealing
+with a quadratic equation.
+And so over here in this figure,
+we've plotted two examples of a quadratic equation,
+and the red one is where the constant associated
+with the squared term is positive.
+So that has an implication of which direction your curve
+is going to be, if your coefficient associated
+with the squared term is positive,
+then your curve is going to be U-shaped,
+and if it is negative, as we can see with the blue curve
+over here, then it is going to be an inverse
+or upside down U, so that is definitely something
+to remember, and so another implication of this
+is that with quadratic curves, if A is positive,
+then those functions have a minimum point, a lowest point,
+and if the A term has a negative sign,
+then it is going to be an inverse U or an upside down U,
+and the vertex of that is going to be the maximum
+point of that curve.
+So when we are talking about minimum and maximum points
+associated with a certain curve, how you can find that is,
+because remember, we've been talking about maximization
+and minimization, we're optimizing, right?
+So if we are on the consumer side,
+then we want to maximize our utility.
+If we're on the producer side, then we want to minimize
+our costs, so with maximization and minimization,
+it's always important to think of the first order condition,
+which if we see here the minimum or the maximum
+of either function, the slope at that point of either curve
+is zero, right, so that is your point of maximization
+or minimization, so what that means is that you have
+to see where the derivative of your function
+with respect to your input, the first derivative,
+is equal to zero, and that is going to be your minimum
+or maximum point, right?
+So we're going to see an example of that as well later,
+so that will make things clear, okay?
+And now let's move on to our third type of curve
+which doesn't occur as much, but is useful to know
+about anyway, and that is our cubic curve,
+which is the equation for that is generally of this form,
+where y equals ax cubed plus bx squared plus cx plus d,
+where d is the constant, and so the important term
+over here is the cubed term, the highest power
+that an x term can be raised to is three in this,
+and it cannot go higher than that,
+so those are your cubic curves, and when your a,
+the coefficient associated with the cubed term,
+is positive, then we have, so it manifests as this sideways,
+s kind of a curve, as we can see here
+with this blue curve over here, so with that,
+it, what happens is that it's often called a three-step curve,
+so it hits first when your a is positive,
+first it hits a trough, or like it dips,
+then it raises back up to a local minimum
+in the local maximum in this space,
+so it hits a peak locally in this region,
+and then it declines from there on, and conversely,
+when you have a negative coefficient associated
+with your cubed term, then you are going to have a function
+which is like the mirror image of that,
+so it is further inverted, the sideways s is inverted,
+and it hits a peak, and then it hits a local trough,
+so it dips locally in this region,
+and then it increases from there on,
+so that is your cubic curve, and now we are going to bring
+this together and apply it to something that John said,
+which is really important when we're studying
+cost structures, which is that characteristic of this,
+that marginal cost does intersect average cost
+at its lowest point, and that is always true,
+so we're going to see an applied example
+of how that happens, and how you might be able
+to confirm that for yourself with any cost curve
+that you are given.
+So we have, let's look at, we're given this cubic cost curve,
+which is 0.125 cubed cubed minus three cubed squared
+plus 24 Q minus 59, and in order to get the AC,
+or the average cost curve, we just have to divide this
+through by Q, which is going to give us 0.125 Q squared
+minus three Q plus 24 minus 59 over Q,
+and what is our first derivative of this,
+because we're trying to see where the lowest point
+of the average cost curve is, so all we have to do for that
+is to take the derivative of the average cost curve
+with respect to Q and set it equal to zero,
+so what that is going to give us is that our derivative
+is 0.25 Q minus 59 over Q squared minus three, okay,
+and we set this equal to zero, this is the algebra,
+this is a bit complicated, so I'm just going to give you
+the main results of this, and so if you set it equal
+to zero to find the minimum point,
+then you basically get approximately that the minimum cost occurs,
+minimum average cost occurs where Q is approximately equal
+to 13.32846, okay, and now let's keep this in mind
+that this is the lowest point of our AC,
+now we have to look at our marginal cost,
+the other part of this puzzle, so let's take the derivative
+of cost with respect to quantity,
+and that is going to give us our MC,
+which is 0.375 Q squared minus three, okay,
+minus six Q plus 24, and so this is our MC equation,
+now if we set this equation over here equal
+to our AC equation, which again, that is,
+the algebra does get complicated, so we're not going
+to get into that right now, but if you were to set them equal
+to each other and solve for Q, then you are going
+to get approximately Q equals 13.32846, so definitely,
+where the MC is intersecting the AC is in fact
+at its lowest point, so this is something
+that is true always, but another thing that you should note
+here is that logically MC and AC are equal at another point,
+in this case, at least, which is where, I mean, not
+in this case, sorry, but usually MC and AC can equal
+each other at another point besides their intersection,
+which is where both of them are zero,
+so where Q is equal to zero, AC and MC are also going
+to be zero, so that is going to be another point
+where they're equal, but since what concerns us
+are the curves themselves, so the intersection point
+of that is obviously going to be a non-zero point,
+and that's why we can conclude that marginal cost
+does intersect average cost at its lowest point, okay?
+Does anyone have any questions?
+Okay, so let's move on to our second last topic,
+which is the mathematical connection between marginal cost
+and marginal product of labor, so we know that in the short
+run, our amount of capital is fixed, so holding our capital
+constant, then what is the relationship between our marginal
+product of labor and our marginal cost?
+So let's unpack that a bit, so our total cost is equal
+to the sum of our variable cost and our fixed cost,
+and if we were to take the derivative of our total cost,
+with respect to quantity, we would get our marginal cost,
+which is delta VC over delta Q, and the total cost is,
+delta VC over delta Q, and since fixed cost doesn't vary
+with output, so we're going to just set that equal to zero,
+because it doesn't change, so what this tells us is that
+our marginal cost is equal to change in variable cost
+over change in our output, and now let's consider
+this term, so marginal variable cost, let's just think about
+that for a second, our change in variable cost, how else can
+we describe that? So we can also say that the additional
+labor that we're hiring, our additional variable cost,
+with respect to the additional variable that we're hiring,
+is going to be the wage rate multiplied by the change in
+labor, we can see that, so let's substitute this into our
+expression for marginal cost, so that is going to give us,
+so we have VC over delta Q, and that is going to be W into
+delta L over delta Q, which is going to be W multiplied by
+delta L over delta Q, and so this term is, let's look at this
+term, this term is actually the reciprocal of our MPL, right,
+because our marginal product of labor is the marginal product
+the delta of Q with respect to changes in L, right, that's our
+MPL, so we can say that this is, this is going to equal W into
+one over MPL, the reciprocal of MPL, right, so we can also
+express marginal cost in this way, now let's take this as
+well, so let's take this further, so we are continuing with
+our condition that MC is in fact equal to wage over marginal
+product of labor, and so the wage rate, let's say, and this
+is reasonable to assume, that it has been set by the
+labor market, so there is a wage rate, let's hold the wage rate
+constant, and so as your workers become more productive, as your
+MPL increases, then it brings the whole marginal cost down, so
+what we can conclude is that marginal cost and marginal
+product of labor have an inverse relationship, okay, now
+having said that, another thing that I want to like give a bit
+of a prelude to which we're going to get into next week is
+about perfect competition, so in a perfect competition, we are
+going to learn that our price that is charged in the market for
+the good being produced is actually equal to marginal cost,
+so let's put that into this condition that we have derived
+above, about marginal cost, so that is going to be P is equal
+to W over MPL, and then that is going to be price into MPL
+equals W, so the wage rate, especially in perfect
+competition, because we assume that our inputs are homogeneous
+across forms and everything, and everyone is being, everyone is
+being paid the same wage rate, so it is going to be constant
+among all of them, so what this tells us is that labor is being
+paid in accordance with their productivity, so then we can
+conclude that in perfect competition, workers are equally
+productive, so their productivity is homogeneous across forms,
+this is what we can conclude from this, okay, now let's move
+on to our last topic, does anyone have any questions so far?
+No? Okay, then let's finish this, so, yeah, so now we're going
+to just go through an applied exercise of how to derive our
+short run and long run cost curves, so over here, we have an
+example of a football manufacturing business, it has this
+production function that we saw in one of the earlier exercises
+we did today, and two into square root of K into L, and in
+the short run, capital is fixed at 100, and the rental rate
+for capital is equal to one per unit, R is equal to one, and
+the wage rate for labor is W equals four, right, so with that
+let's first derive our short run cost curve, and so let's start
+with our production function, two into KL, so we already know
+what K is, let's plug that in, that is going to be 100 into L,
+let's simplify that a bit, so we have two into 100, square
+root of L, and that is going to be two into 10 into square
+root of L, that is going to be 20 into square root of L, and so
+let's use this to derive an expression for L in terms of Q, so
+what is that going to give us, it's going to be Q, square root
+of L equals Q over 20, and then it's going to be Q squared, and
+20 squared, that is going to be Q squared over 400, so we have
+an expression for L in terms of Q, now, if we, if we do this
+now, if we, let's take this, and we can have our total cost as
+very straightforward, we can just express it as the rental
+rate multiplied by our total units of capital that we're
+employing, and the wage rate multiplied by our total units
+of labor, so let's plug in what we have into this, so we know
+that our R is one, we have K fixed at 100, and W is four, and L,
+we just derived an expression for that in terms of Q, so that
+is going to be Q squared over 400, this will simplify it to
+the denominator being 100 for that, so it's going to be 100
+plus Q squared over 100, right, and so our short run total
+cost curve is 100 plus Q squared over 100, and if we divide
+this through by Q, then we are going to have our short run
+average cost curve, so our short run average cost curve is
+going to be 100 over Q plus Q over 100, okay, and then if we
+were to find the short run marginal cost curve, then that is
+going to be the derivative of our short run total cost with
+respect to quantity, which is going to be 2Q over 100 or Q
+over 50, right, now in the long run, the factory can jointly
+determine what their input mix is going to be, because
+they're both variable in the long run, so it's going to be a
+bit different as we saw in the lectures, that there is a
+seven step procedure for deriving your long run cost curve, so
+let's quickly go over that, so let's start with our production
+function first, and now we are going to set our MRTS equal to
+our input price ratio, the input price ratio, let's assume that
+capital is on the vertical axis, so our price ratio is going to
+be W over R, which is going to be four, so we have that, and if
+we, our MRTS is going to be the ratio of our marginal product of
+labour and marginal product of capital, so if we were to take
+the derivative of each of, the partial derivatives of each of
+these with respect to the input itself respectively, and
+the ratio of these is going to be K over L, and if we set them
+both equal to each other, K over L equals our price ratio, then
+we have an expression for K in terms of L, okay, now let's
+substitute that into our production function, which is
+going to be 2 into square root of L, okay, so that's our
+square root of 4L multiplied by L, and that is going to be
+2, 4L squared, let's simplify that, so that is going to be 2L,
+and we are going to be left with Q equals 4L, if we solve this
+for L, we will have an expression for L in terms of Q,
+which is Q over 4, now taking this, let's solve for K in our
+condition that we have K equals 4L, and let's substitute the
+value we have for L in here in terms of Q, which is Q over 4,
+these two are going to cancel out from, so K is equal to Q,
+we have an expression for that, and now let's substitute this
+into our total cost function, so that is going to be WL, and
+let's just input what we know, so K as we just derived is Q, W
+is Q over 4, now let's plug in the prices, that is 1 into Q
+plus 4 into Q over 4, let's cancel these, so we are left with
+Q plus Q and 2Q, so our long run total cost is 2Q, right, so
+that is all that I had for today, and if anyone has any
+questions, please feel free to ask.
+- Okay, yes, Kashresh, what is your?
+- Yeah, actually not in this expression, but I think just two,
+the two problems that's before.
+- The two problems that's before, yeah sure, we can talk
+about that, yeah.
+- Okay, is it possible for you to slide the pages, or?
+- Yes, I can do that, so do you want to, which part is that?
+- Okay, not this one, like basically I missed one connection
+there and I'm not able to, can you go back, like go back,
+not this one, yeah here, the next page please.
+- This one.
+- This one, yes, so I could not understand this one, like how
+did you come up with DC over, sorry, wait a second, equals to
+zero and then minimum, yeah, like this one I have a problem
+with, can you explain from here, like, you know, when we took
+the derivative of average cost with respect to quantity, and
+we equated it to zero, and after that, like we took a
+derivative of cost, total cost with quantity, like, I think
+I missed some connection here.
+- Okay, so that's what basically we were saying, is that our
+concern is with the average cost and the marginal cost,
+right, so this is our cost function over here, and if we
+divide it through by Q, as we've done over here, then we have
+this function where you can see that clearly it is a quadratic
+function, right, because it has this square term in it, okay?
+Right, so with quadratic functions, they are, and also it's
+a coefficient is positive, right, over here, so what we
+get, so what that tells us is if we were to plot this in our
+quantity on the horizontal axis and cost, and the quantity on
+the horizontal axis and cost on the vertical axis, it would be
+like a U shape, right?
+And so a U shape has a minimum point, to find that minimum
+point, we have to take the derivative of this average cost
+function with respect to Q, the first derivative, and we set
+it equal to zero, okay?
+And so then that is going to be, when we set it equal to zero,
+we are going to back out a value for Q, where the AC is
+negative, because its slope over there is going to be, the
+slope over here is zero, right?
+So if we take the derivative and set it equal to zero, it
+would give us the point where the slope of this curve is
+equal to zero, so it would effectively give us the value for
+Q for which AC is minimum.
+- Okay, so just a mathematical doubt, like is it something,
+for example, if the curve, if we go from left to right, then
+we come at a slope, which is zero, but otherwise that could
+also be the maximum point, like if we go from right to left,
+then we get the maximum, right?
+- If we know, so if you go from left to right from there,
+then it wouldn't have a maximum because it would like
+infinitely continue on.
+So if you were to, I mean, this is a continuous function,
+and if you were to think of it in certain segments, like this
+function, but in this range, then it would have a maximum,
+like it would go to infinity from this point over here,
+which is its inflection point to from left to right over here,
+then that's going to continue to infinity.
+- No, then that would have been a maximum, but yes, like this
+goes to the point that I was talking about earlier about
+local maximum and local minimum, so in a certain range.
+- Okay, somehow this one, like, you know, when you took a
+derivative of this one, cost by quantity, I'm not able to
+think of this expression, like, you know, how did this
+expression come 0.375 Q square, I think I missed something,
+like I'm not able to look clearly.
+- No, so I actually like kind of hand waved over the algebra,
+so I just showed like the results of doing that.
+So I didn't go through the whole steps.
+I didn't show my work.
+- Okay, okay.
+- I was just making a point that if you were to do this
+whole thing, where you took the first order condition from
+the average cost, where you set its first derivative equal
+to zero and that quantity that you get, if you were to take
+the expression for average cost, set it equal to marginal
+cost, you would get their point of intersection and that
+would equal the cost minimizing quantity that you got
+that condition.
+- Got it, thank you.
+- You're welcome, do you have any other question?
+- No, I'm good.
+- Does anyone have any other questions?
+- So what is, hello, what is average various cost A, B, C
+in this picture?
+- In this picture, that would be your, anything that is not
+constant, so it would be the terms that have, that don't
+have Q in it, that would be your average variable cost.
+So if you were to, with, if we were to in our, can you see
+my cursor?
+- Yeah.
+- Okay, so if in this, like we have our total cost over here
+and if we were to only look at our variable cost, if we were
+just to look at VC, then we would not consider this term
+over here, the constant, and we would just work with these.
+So if you were to continue this whole exercise without that
+minus 59 over there, then that is going to be your variable
+cost and then, you know, if you were to divide it through
+by Q, then that would give your average variable cost
+and so on, with marginal costs, it's obviously not relevant
+because it becomes zero anyway.
+- Okay, okay, thank you.
+- You're welcome.
+Okay, so where I think that we can conclude this recitation.
+So thank you everyone who came and,

@@ -1,0 +1,192 @@
+
+Today what we're going to do is a few things.
+We're going to talk about Health Care Economics as sort
+of an application of the kind of stuff
+we learned about in 14.01.
+We're going to talk a bit about the final.
+And then I'll leave you a couple minutes at the end
+to just take time to do your evaluations if you
+haven't done them yett-- to make sure folks get them done.
+We're going to do for most the lecture is talk
+about Health Care Economics.
+None of this material will be on the final.
+This is all just for you to think about a modern policy
+topic and how you can think about it using
+some of the tools that are related
+to what we did in this class.
+So when we think about health care in the U.S.
+We have to consider two facts.
+The first fact is that health care in the U.S.
+Is incredibly expensive.
+Currently in the U.S. We spend about 17% of GDP
+on health care.
+That is larger than any other single sector--
+any other single good.
+It's bigger than cars, it's bigger than houses,
+it's bigger than clothing.
+It's a single expenditure that's the largest in our economy.
+Yes?
+Does that include the insurance stuff
+you were talking about a couple months ago?
+Yes, this includes all.
+This is all health expenditure.
+So health insurance, health care spending, etc.
+
+Actually no, let me back up.
+This does not include insurance.
+It includes expenditures covered by insurance.
+This is all direct health care spending.
+This is also incredibly rapidly growing.
+In 1950-- that's today-- in 1950 this was about 4% of GDP.
+So health care is not only growing in dollar terms,
+it's growing as a share of our economy.
+The latest projections are that by the time
+you guys are retired in 2080, it'll be about 40% of GDP.
+And that by about 2180 it will be 100% of GDP.
+So you should all be doctors.
+Obviously this is not sustainable.
+
+We are not in a situation where this can be sustained.
+One big issue we face in health care
+is what's causing this rise in cost
+and what should the appropriate policy response-- if any-- be?
+One important thing to note that of the 70% GDP in health
+care-- we typically think of Europe
+as having sort of a government run health care system.
+And us having a private health care system.
+Actually, in the U.S. Virtually half of all health care
+spending is done by the government and about half
+done by the private sector.
+So we're about a half and half system.
+So it's not obvious that the solution
+is more or less government.
+Because we're about half and half at this point.
+So that's one issue.
+The other issue is that if you look at this money, what
+are we buying for it?
+Well one way to look at that is to recognize that health
+care in 1950 totally sucked.
+OK, you guys cannot understand how bad health care was.
+Not that long ago.
+OK, in 1950.
+In 1950 a baby born was four times as likely
+to die-- actually given the recent numbers
+more than four times likely to die-- in the first year
+as they are today.
+If you had a heart attack you were four times as likely
+to die in the first year after a heart attack as you are today.
+If you hurt your knee skiing-- you
+guys don't care about babies and heart attacks.
+You care about skiing.
+If you hurt your knee skiing you were
+in the hospital for a week.
+You were on crutches for six weeks.
+You had arthritis the rest of your life.
+Now you hurt your knee skiing, you
+go in for an hour of outpatient arthroscopic surgery.
+You come out, you're skiing the next weekend.
+OK, maybe two weekends later.
+But basically health care is just way, way better.
+And we've talked earlier in the course
+about valuing human life.
+About talking about how do you value the gains.
+We talked about valuing time and valuing life.
+If you look at typical estimates of what life is worth--
+typically economists estimate that a year of life
+is worth about $150,000, $200,000.
+That this suggests that the increase in health spending
+has been worth it.
+That basically we are so much healthier today
+than we were in 1950.
+That actually we are better off as a society spending 17%
+than we were as a society spending 4%.
+The easy way economists think of this--
+here's the way the economists answer the question.
+Does anyone want to go back to 1950's health care
+at 1950's prices?
+And the answer is no.
+That's the revealed preference test,
+that we're happier where we are today
+more than we were in 1950.
+That said those outcomes overall miss enormous heterogeneity
+in those outcomes.
+So if you are a white insured person in a high income
+area in America your health care outcomes
+are by far the best in the world.
+Don't let anybody tell you otherwise.
+Indeed a simple way to see this-- again,
+what's the revealed preference test?
+Every year about a million people
+come to America to get their medical care.
+No one leaves.
+No one goes to France to get surgery.
+But French people come here to get surgery.
+So if you are in the system and have the resources--
+the best in the world.
+But if you're not, our health care system
+is among the worst in the world.
+So white infant mortality is about the same level
+as Sweden or Norway.
+Black infant mortality is twice as high.
+It's the same level as some poor Latin American
+countries like Costa Rica or even poorer countries.
+
+We talked about the inequality-- the difference
+in mortality between areas three miles apart in Baltimore.
+So the problem in the U.S. Is not a problem
+of people in the system.
+The problem is not a problem of average outcomes--
+the actual average outcomes justify what we spent.
+The problem is really twofold.
+The first problem is the heterogeneity outcomes--
+that we've got enormous disparities.
+So the big problem is health care--
+what we call health care disparities.
+That there's groups in society who
+are really not benefiting at all from this enormous expenditure.
+That's problem one.
+Problem two is that while it's worth it on average
+it's also true that we waste a lot of what we spend.
+If you look, for example, across areas of the U.S.--
+there are areas that spend very different amounts but have very
+similar health care outcomes.
+The most famous example of this is a famous article
+by Atul Gawande in the 2009 New Yorker.
+Probably the most famous ever piece of pop health
+care writing.
+He wrote an article comparing Mccallan, Texas and El
+Paso, Texas.
+And what he found here there are two cities-- we
+got any Texans here?
+OK, so you guys know Macallan and El Paso.
+Not that different southern Texas.
+Not that different sort of places.
+Not identical but not super different-- similar demographic
+characteristics.
+Mccallan, Texas had health care expending for the Medicare
+program-- that's a program of health insurance
+for the elderly-- that was twice as large as El Paso per person.
+Twice as large.
+Despite the fact that outcomes were no better.
+Despite the fact people weren't living any longer in Macallan,
+they spent twice as much.
+Which suggests we're wasting a lot of money.
+So I suggest while the 17% of GDP may be worth it on average,
+it's also true that in Europe-- where their mortality is
+about the same if not lower-- they spend 2/3 as much.
+So we have countries that get the same outcomes-- 2/3
+as much-- or areas of America which
+seem to get the same outcome spending about 2/3 as much.
+So the current consensus is of that 17% of GDP, about a third
+of it's probably not productive in terms of improving health.
+That about a third of what we spend
+is actually not improving health.
+So we've got a situation where on average the spending growth
+has been worth it.
+So on average we're better off than we were.
+But at the same time there's still
+substantial inefficiencies.
+Still substantial inefficiencies.
+About a third of what we spend is wasted.
+So that's sort of the set up coming in.
+That's a seven minute diagnosis of the health care system.

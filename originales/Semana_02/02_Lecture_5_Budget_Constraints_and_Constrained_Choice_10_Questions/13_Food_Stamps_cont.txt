@@ -1,0 +1,149 @@
+
+Now what is the problem with that policy?
+Why, in fact, might that policy not even work?
+So we talked about why it has no effect on person y.
+Why might it have no effect on person x either?
+
+With a hint-- as long as there are many people
+in society of both types.
+Can the person x sell his debit card?
+Yes, because as long as there's more than one person y,
+person x could just sell their debit card to person y.
+Person y will pay up to $500.
+Person y will pay $499.99, OK?
+Or 500 if they're indifferent, if they just
+like having the debit card, it's pretty or something.
+OK?
+But they'll pay-- person y will pay up to $500
+because they're indifferent.
+To them it's cash.
+So person x can say ha ha, government.
+I just took that $500 you forced me-- you
+think you're going to force me to take more food.
+No.
+I get $1, I get $0.01 less, but I'm
+going to spend it all on cocaine, just
+like you didn't want me to.
+OK?
+So in fact, even when the government
+tries to be paternalistic, it can't necessarily.
+But that raised an empirical question.
+The empirical question is, how much can person x
+sell these food stamps for?
+How much can person x sell these food stamps for?
+Now one way you could answer that is you
+could go to the black market and have transactions.
+That's kind of dicey, and researchers look like nerds,
+and they're like, ah, no, I don't trust you.
+I'm not going to have this transaction with you.
+OK?
+You can go do that.
+OK?
+Another way you can do it is you can ask, well, in practice,
+if we take people who are getting food stamps
+and cash them out, instead hand them
+the cash, how much less food do they consume than if you
+force them to consume food?
+That is, if we take someone who is getting $500 in food stamps
+and instead give them $500 in cash, how much less food
+do they consume?
+And the answer is about 15%.
+So the answer is, if you give people
+cash instead of food stamps, they consume about 15%
+less food and spend 15% more of the money on other things,
+ranging from shelter to cocaine.
+OK?
+So what that says, think about what that says.
+What that says is by constraining them,
+I was making them less happy by $0.15.
+It's not technically right, but it's
+a good way to think about it.
+Right?
+Because when I unconstrain them, they spend $0.15 on something
+else.
+So they were forced to spend 15 more cents on food
+than they wanted to.
+So that then raises how we can think as a government about
+whether this is a good policy or not.
+Which is, do we think we know so well that these guys are going
+to spend the money badly, that we're
+willing to lower their enjoyment by $0.15-- by shifting
+15% of their spending away from what they'd rather spend it
+on to food.
+So another way to think about this, roughly speaking,
+is is it worth it?
+Is it worth it to shift these people?
+OK?
+And in fact-- so I should say, questions about that?
+Yeah.
+Why is the $0.15 thing not technically correct?
+Oh, it's not technically a correct measure of utility,
+because it's just cents.
+It's actually a monetary representation of utility,
+it's not their actual utility.
+
+So now basically-- so the question
+is, is this a good idea?
+Now a bunch of recent studies have come out,
+actually-- you may have read about some of these,
+if you read policy websites like vox.com or wonkblog.com.
+These are policy websites to cover these kind of-- they
+basically talk a lot about how economics influences
+economic policy.
+It's very interesting websites.
+And what they've done is they've-- there's been a series
+of evaluations of programs in both the US and abroad,
+where they've given people cash and watch what they spent it
+on.
+OK?
+And it turns out that very little of the additional cash
+is spent on drugs and alcohol.
+Most is spent on food, as we'd expect,
+because food stamps only constrains you a bit, by $0.15.
+Mostly spent on food.
+But in developing countries, it also
+has the effect of giving individuals
+money they often use to capitalize new businesses.
+But if you take it in developing countries
+and instead of giving them food, give them
+cash, some of that cash they turn into start-up money
+for entrepreneurial activities.
+So in Uganda, for example, a nonprofit organization
+offered a random group of women $150 and some business
+training.
+$150-- that's, quite frankly, not
+much to a lot of people in this room, most of us in this room.
+But in Uganda that's 50% to 100% of annual income.
+OK?
+In Uganda that's basically doubling their annual income.
+That's big money.
+And they just gave the money and said use it
+on whatever you want.
+What they found was after 18 months, this-- half the women
+they just gave business training,
+half the women they gave the money and the business
+training.
+What they found was after 18 months,
+the women who got the money and the business training
+had twice as high earnings as the women
+who didn't get the money.
+They used that to start new businesses
+and literally double their earnings, OK, above and beyond
+the money we gave them, literally
+their actual underlying earnings.
+OK?
+So this says that maybe we might want
+to stop being so paternalistic and just give people cash.
+OK?
+And I'm not saying we know for sure,
+but I think we have to understand
+that there's a cost to the paternalism of giving people
+food stamps.
+That cost is that people are not consuming what they want.
+We have to ask is it worth it?
+Some of this recent evidence suggests not.
+OK?
+Questions about that?
+All right.
+Why don't we stop there, and we will come back on Monday
+and continue this discussion of consumer theory.

@@ -1,0 +1,222 @@
+
+So the bottom line is, we all have these self control
+problems.
+We all do.
+And basically, it makes sense.
+The question is, how do we build them, something this
+complicated, into our model?
+And the way we do it is by changing the nature of choices
+over time.
+So basically, in our standard model in economics,
+we feature what's called exponential discounting.
+
+What does that mean?
+That means that basically humans, are impatient
+and they'd rather have something now rather than later.
+There's a basic impatience to the human condition.
+You'd rather have something now rather than later.
+This is not about self control at all.
+This is just about fundamental impatience.
+So if the idea is if the interest rate was zero
+and there's no inflation and I offer
+you $100 today or $100 five years from now,
+you want it today-- now, not because of PDV,
+not because of net present value or anything
+because the interest rate was zero.
+Just, you'd rather have the money today.
+We're impatient.
+Human beings are basically impatient.
+So basically, the way we model this,
+the way we model this in our models, is we
+say that if you consider the utility-- take
+the utility of someone who's going
+to consume a fixed amount every period of their life.
+Let's say it's some one who's going to consume a fixed amount
+every period of their life.
+They're going to live capital T periods.
+So we're going to extend from our two period model
+to an infinite model or to a T period model.
+Someone's going to live T periods
+and they're going to consume a constant amount C every period.
+So we say their lifetime utility is the sum from period i equals
+0-- we'll, let's see today, i equals little t--
+to the end of their life, capital T,
+of their consumption each period, consumption period i
+times a factor delta to the i and delta
+is some number less than 1.
+Delta is the discounting factor.
+So basically, my consumption tomorrow
+is worth delta of my consumption today.
+My consumption in two days is delta squared.
+So it's even smaller.
+And by the time you're 50 years form now,
+I really don't give a [MUTED].
+So basically, the bottom line is that the further in the future,
+the less I care about my consumption
+because I'm fundamentally impatient.
+And you notice this function is exponential.
+We assume exponential-- we assume that you discount --
+each period's worth less -- and we assume that it compounds.
+You're exponential discounting.
+Note that this conveniently works in the exact same way
+as the NPV formula works.
+The idea is this sort of-- when we
+talked about the rate of return to savings,
+the idea is, yeah, savings compounds,
+but impatience compounds too.
+Because if we didn't have this kind of feature,
+it'd be hard for economists to rationalize the fact
+that there wasn't more savings in society, right?
+There's lots of opportunities to save in society
+and yet savings is very low.
+If we didn't have impatience, our models
+wouldn't work very well because why wouldn't people save more?
+And the answer is, they don't save
+more because they're impatient.
+OK, so the compounding of having more money build up
+in your account is offset by the compounding of impatience, OK?
+And that's exponential discounting.
+So something worth, let's say, delta--
+let's, for example, say delta is 0.9 annually.
+So that means something a year from now is worth 90% of today.
+Something two years form now is worth 81% of today, et cetera.
+Now, the problem is, if you go to laboratories and run
+experiments on people, you ask them
+to do this kind of thought exercise, that
+isn't what you get.
+What you get to something quite different.
+So if you say to someone-- if you say to someone,
+would you prefer a check for $100 today or $120 in two
+years, they'll take today.
+And that's consistent with delta 0.9, right?
+120, two years, 120 times 0.81 is less than 100.
+So basically, if you say, would you
+like 120 in two years or 100 today, people will say,
+I'll take 100 today.
+And that's nothing wrong-- that's
+perfectly consistent with this model.
+Then you ask people the following question.
+Would you like-- so if it's 100 today versus 120 in a year,
+they say today, which is consistent with delta 0.9.
+[INAUDIBLE]
+What?
+Two years.
+Oh, two years, I'm sorry-- which is
+consistent with-- in two years.
+Consistent with delta 0.9.
+Now you offer them the following deal--
+$100 in six years versus $120 in eight years.
+How should they think about that decision relative
+for the first decision?
+[INAUDIBLE]
+It should be the same because this exponential model,
+we only care about the difference
+between any two periods.
+They're two periods apart.
+This is two periods apart.
+This is two periods apart.
+So they should prefer-- if they prefer this,
+they should prefer this.
+But they don't.
+They prefer this.
+People are willing to be patient in the future.
+They're not going to be patient today.
+It's just like the snacks example.
+People are willing to be patient in the future.
+They're not willing to be patient today,
+which says this model can't be right.
+A model which says that you should
+feel the same about any two year period
+can't be right when you feel differently based
+on when the two year period is.
+
+So now, we have to change the model.
+Now, this has been known in psychology for years.
+And economists said yeah, whatever.
+Psychology, it's stupid and we're not
+going to worry about that.
+But then economists realized, no,
+we actually have to start taking the stuff seriously to explain
+the real world and came up -- and this economist at Harvard
+named David Laibson came up with a very elegant way to summarize
+how this model might work.
+He says, let's augment our model in a simple way.
+Let's say starting next year, it's always the standard model.
+So starting next year, you apply this model.
+But that entire future is discounted by an extra amount
+relative to today.
+So he wrote the utility function that utility
+is today's consumption-- see in period little t today's
+consumption-- plus a factor beta times the sum from i equals
+t plus 1 to capital T of consumption period i
+delta to the i.
+So starting tomorrow-- starting next year,
+I'm sorry-- we have the same exponential function.
+But that entire exponential function
+is discounted by an extra factor beta and beta is less than 1,
+by that extra factor beta relative to today.
+So basically, the bottom line is that essentially,
+what you'd want is you want to say
+you want to take the future function--
+you want it the future function and you
+want to discount that entire future function by an amount
+beta relative to today.
+Now, what you can see is that's a way you can rationalize
+this kind of behavior That's the way
+you can rationalize this kind of behavior
+because what that says is individuals basically--
+individuals are basically patient when
+they get to the future.
+So once you get beyond this year,
+you're the typical patient guy, right?
+But this year, you're impatient about that entire future
+relative to today.
+And that's a way we can build this into this model.
+So that's a of taking take them on.
+Now, I'm never going to ask you to solve this kind of problem.
+It turns out solving this is actually kind of hard.
+You have to actually-- to get this right,
+you actually have to do some iterative solving
+that's quite complicated beyond the math in this course.
+So you'll never actually asked to be solved something
+like this.
+I'm just trying to illustrate how we write these things down.
+OK, all I'm doing is illustrating.
+So this actually turns out still to be pretty hard to solve.
+So it isn't quite the goal we wanted.
+We'd like something that can be taught in 14.01
+and solved in 14.01 and explains this.
+We haven't achieved that goal yet.
+But at least it's something we teach in a grad class
+and solve in a grad class that gets the explanation, OK?
+So the bottom line is, we're getting there.
+But once again, that's the trade off.
+We've complicated the model a relatively minimal amount,
+but we still complicate enough that I can't teach it in 14.01.
+So you see the fundamental modeling trade-off.
+And what this does is this basically
+allows you to see why I want commitment,
+why I want a commitment device.
+Because I know this is my utility function.
+So the way economists model this is
+think of yourself as playing a game-- your future self
+against your today's self.
+Think of a game where you have two
+selves-- your future self and your today self.
+Your future self would like you to be patient.
+Today's self is like, I don't care about that future self.
+I only care about it beta.
+So this is a game being played between the two.
+So the future self would like you to do
+is find a commitment device to get the current self
+to do the right thing.
+And that's why there's the demand for commitment devices--
+because when you solve this dynamically, as we can
+do in a grad class, you see the future self says
+to the current self, get commitment.
+Stop being so impatient.
+Get rid of your self control problem, OK?
+Questions about that?
+All right, so that's sort of a way that we write this down.
+It's still hard, but it gives you insight
+into how economists can calculate these hard problems.

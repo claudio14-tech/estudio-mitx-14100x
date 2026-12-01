@@ -1,0 +1,101 @@
+
+What I want to do now is talk about some other behavioral
+insights that we're even having a hard time writing
+even graduate student models about or at least models
+that I can-- this model, I can set up in 1,401.
+I can't solve in 1,401.
+The models I teach about now, I can't even
+set up in 1,401, not to mention not solve here.
+But there's other behavioral insights
+which we're working to incorporate in economic models.
+So one, for example, one of the most famous ones
+that won the Nobel Prize for a guy named Daniel Kahneman who's
+an actual psychologist, he won the Nobel Prize in economics
+for coming up with what's called loss aversion.
+The loss aversion principle is that basically, individuals
+care more about losing than they do about winning.
+Now, we said that already, right?
+We said that's just risk aversion.
+Loss aversion, however, says something starker.
+It says that there's an extra amount beyond your typical risk
+aversion where you really don't want to lose relative to where
+you are today.
+So for example, the model we taught
+said that we should all be pretty
+indifferent among small gambles.
+So for people in this room, losing $10 versus winning $10
+you should be pretty indifferent.
+That's pretty small relative to your income, OK?
+Certainly for me, it is.
+And yet, we find that people will not take those gambles.
+And the reason we think is not because they're
+super risk averse but because they really don't like losing.
+They're so afraid of losing.
+So a simple way to do this, which is due to an economist
+named Matt Rabin, sort of the leading behavioral economist,
+is to say let's extend the implications.
+Let's say, as many people will do,
+that-- let's say I offer you a 50/50 shot.
+50%, win $11-- 50%, lose 10.
+I'm not going to ask you now because you'll all
+give the answers you think I want to hear
+and nobody raised their hand anyway.
+But if you were honest about it, many of you
+would not take this gamble.
+Many of you would not take this gamble if you think about it.
+Now, let's say, fine.
+Let's say you wouldn't take it and let's say,
+given your wealth level, what level of risk aversion
+that implies.
+Well, to be consistent, if you wouldn't take that gamble,
+you would also not take the following gamble-- 50% win,
+$2,000-- actually, $2,090-- 50%, lose $800.
+Now, once again, you might think,
+well, yeah, I might not take that gamble, OK?
+I'm pretty risk averse and I take that gamble.
+But you know what else you'd turn down?
+You'd turn down the gamble which is 50%
+lose $1,000, 50% win infinity.
+Would you take that gamble?
+If you would then, you should've taken this gamble, OK?
+That is, any risk aversion which would
+say you wouldn't take this gamble
+would say you wouldn't take that gamble or this gamble.
+The point is the fact that people are turning down
+low stakes gambles suggests that it can't be risk aversion alone
+that explains it.
+There must be something else going on.
+And what we think is going on is that basically, people
+have-- they don't like to give up what they have.
+People have what we call endowment effects, which
+is basically I'm much sadder about giving up what I have
+than I am about getting something new.
+So here's the best possible explanation.
+It's a wonderful study.
+They ran an experiment where they randomly selected people.
+And half the people got a mug worth $5
+and half the people didn't get a mug worth $5.
+And they then said the people who didn't get the mug,
+would you buy a mug-- would you buy this mug for-- how much
+would you pay me to buy this mug?
+It's a mug that sells under $5.
+And people who didn't get the mug, they pay $3.50.
+So the people who weren't endowed,
+the people with no mug would pay on average $3.50.
+The identical set of people randomly assigned
+who were given the mug, they asked,
+how much would I have to pay you to buy this mug from you?
+The answer-- $7.
+
+These are identical people facing the identical choice.
+Either way, it's do you end up with a mug
+or not end up with a mug.
+And people who had the mug were twice as reluctant to sell it
+as people who didn't have the mug wouldn't want to buy it.
+That's an endowment effect.
+That's basically a behavior-- a psychological insight
+that we need to incorporate into our models,
+that people really don't like losing what they have.
+And that's why they won't take gambles
+that make a lot of sense.
+Questions about that.

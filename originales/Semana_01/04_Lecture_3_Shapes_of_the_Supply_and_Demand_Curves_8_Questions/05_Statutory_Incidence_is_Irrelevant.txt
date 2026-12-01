@@ -1,0 +1,96 @@
+
+That actually is a good segue to the rule two
+about tax incidence.
+Rule two about tax incidence.
+Rule two is the side of the market on which the tax is
+imposed is irrelevant.
+
+The side of the market on which the tax is imposed
+is irrelevant.
+It doesn't matter who pays the tax to the government.
+You get the same outcome.
+This is really exciting.
+OK?
+So let's now look at figure 3-5.
+Figure 3-5 is the same $0.50 tax,
+but now it's levied on consumers.
+So now when you go to the gas station and you buy a gallon
+of gas-- it's hard to think how this would work,
+but imagine something where you stick your credit card
+in to buy a gallon of gas, for every gallon you buy,
+an extra $0.50 gets charged to your credit card, OK?
+Just think of it that way.
+Literally you are bearing the taxes to consumers.
+It's not the way gas tax usually works, but bear with me.
+So every gallon you buy, you pay an extra $0.50.
+OK?
+Well, then you might think, so if I said to you, you know,
+what, as president I am going to change the tax.
+No longer will the gas station pay the $0.50,
+you'll pay $0.50.
+Can you imagine the reaction?
+People'd be up in arms.
+That's crazy.
+The gas station used to have to pay, now I have to pay.
+That's an unbelievably unfair thing to do.
+And I would say, well, you obviously haven't taken 14.01,
+because if you look at figure 3-5,
+we can see that isn't an unfair thing to do.
+In fact, it has no effect at all.
+Why's that?
+Well, let's think about what the market happens when
+I levy this tax on consumers.
+Now, consumers say, gee, I used to be willing to buy 100
+billion gallons at $1.50.
+But now I'm only willing to pay $1 for 100 billion gallons,
+because I have to pay $0.50 to the government for every gallon
+I buy.
+My demand curve is going to shift inward.
+OK?
+I'm going to want less gas.
+It's going to shift inward by $0.50.
+Now, producers are going to say, whoa.
+If you want less gas, I'm going to have to cut the price
+so that I-- if demand drops, I'm going to cut the price
+and we're going to reach a new equilibrium of point D with
+a market price of $1.30 and 90 billion gallons being sold.
+Point one to notice is you flip back to figure 3-4,
+OK, point one to notice is that that's the same quantity.
+Either way, if you levy the tax on producers or consumers,
+either way you sell 90 billion gallons.
+Point two to notice, if we do the math,
+is the burdens are the same.
+What's the burden on consumers?
+Let's put this down here again.
+What's the burden on consumers?
+Well, it's the post-tax price, which is $1.30,
+minus the pre-tax price, which is $1.50.
+So that's negative $0.20.
+Plus the check they sent to the government,
+or the credit charge they get, which is $0.50.
+Minus $0.20 plus $0.50 is $0.30, exactly the same burden as last
+time.
+What's the burden on producers?
+Well, their pre-tax price was $1.50, OK?
+There post-tax price is $1.30.
+So they bear a $0.20 burden.
+OK, they bear a $0.20 burden, just like they did before.
+Nothing has changed.
+Even though we've completely change
+who's sending the money to the government,
+the market reaction has left us in the exact same place.
+Regardless of who pays the tax, the consumer bears $0.30
+and the producer bears $0.20.
+And it doesn't matter who sends the check in to the government,
+and that's because the naive way of thinking about this
+ignores the fact that markets react.
+And that's a fundamental lesson in this class.
+You'll read news stories and they'll say,
+well, this'll do this.
+And what I want you to be able say
+is, wait a second, that ignores how
+the market's going to react.
+That ignores the fact that this change will
+be offset by market reactions.
+OK?
+Questions about?

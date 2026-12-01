@@ -1,0 +1,164 @@
+
+Now, you might say, well, why couldn't it go further?
+Why couldn't they actually lose money?
+Well actually, let's talk about losing money.
+Let's talk about IBM.
+OK?
+Figure 11 2.
+IBM was living the sweet life before 1990.
+They had all these big mainframes.
+They sold them for gobs of money.
+They made tons of money.
+And so now let's consider what happens when the PCs come along
+and all of a sudden IBM starts getting killed.
+Nobody wants the big mainframes anymore.
+Everyone wants Dell PCs.
+So suddenly IBM starts losing money.
+So now, in figure 11 2, we have IBM's marginal cost and average
+cost curve.
+Let's look at the market for mainframes now.
+So figure 11 1 was the market for PCs.
+Now we're in the market for mainframes.
+OK now, figure 11 2 is the market for mainframes.
+In the market for mainframes, once again
+we have a number of identical firms.
+We'll assume we have a number of identical firms
+in the market for mainframes.
+In the market for mainframes, where they're initially
+at the supply curve SR1.
+It's pretty flat because it's a well-established market.
+Lots of firms already in this market.
+My graduation speaker in 1987 for MIT
+was a guy named Ken Olsen.
+Who at that point was one of the most important people
+in the computer business.
+Anyone know who Ken Olsen was?
+No, none of you do.
+He ran what was called DEC.
+DEC was the big manufacturer of mainframes, one
+of the biggest in the nation.
+In 1987 he was my graduation speaker,
+by 1993 he was out of a job.
+Basically, this industry just got destroyed, by PCs.
+So basically you start at this very flat curve SR1.
+That intersects the demand curve at a price P1.
+Remember, in the short run, as long as price
+is greater than average variable cost,
+IBM will still produce at a loss.
+They will find the point where P equals marginal cost, that's
+at the point little q1.
+And they will face losses of the difference
+between that price and their average cost at that point.
+So they'll face a loss of the shaded rectangle.
+Now, they'll still produce, because that's IBM.
+They've got all these fixed costs,
+they've invested all this money in their business.
+But they're going to produce at a loss.
+Other companies are going to say forget it, we're not IBM,
+we're DEC.
+We don't have IBM's resources to pay the fixed costs.
+We're out of here.
+They'll leave.
+As they leave, the supply curve steepens.
+Just like more entry flattens the supply curve,
+exit steepens the supply curve.
+You move to a higher price.
+And IBM's losses fall.
+And this continues, this exit continues,
+until profits are zero.
+It's the same argument from the other side.
+If there's money being lost, firms will exit,
+and they'll continue until there's
+no more money being lost.
+They might overshoot in monies being raised,
+then there'll be entry.
+That will go back and forth until we get to Figure 11 3,
+which is pointing out that in the long run,
+with identical firms, the market supply curve
+is a perfectly elastic flat line.
+In the long run, you'll have a series of firms
+all producing at the point where price
+equals minimum average cost.
+So in this diagram, this is forget
+the fact-- you don't have to worry about the values in the x
+and y-axis, just think of the illustration--
+the point is you've got a series of firms
+that have marginal cost curves, which are all supply curves.
+Remember last time we unveiled where
+a supply curve comes from.
+It's a long run marginal cost curve.
+That long run marginal cost curve will intersect long run
+average cost at long run average cost minimum,
+and by the proof I so eloquently presented earlier,
+you will see that all firms will end up at that point
+where marginal cost equals minimum average cost.
+And therefore the long run market supply curve
+will be a flat line at the minimum average cost level.
+So what we've proved here is the long run supply curve, long run
+supply, with identical firms, and free entry and exit,
+will be perfectly elastic, at minimum average cost.
+
+So that-- we have just proven that competition
+leads to cost minimization.
+
+Competition leads to cost minimization.
+The fact that firms can enter and exit
+when there's money to be made, means
+they will do so until there's no more money
+to be made in this extreme case of perfect competition.
+And there's only no more money to be
+made when every firm is producing
+as efficiently as possible.
+Think of it the other way.
+If there are firms that are producing inefficiently,
+then another firm could come and produce efficiently
+and make money.
+If I'm producing inefficiently, and I'm
+producing at a cost of 8, and selling for 8,
+and someone else can come in and produce at 6 and sell for 8,
+they'll come in and make profits for a while
+until someone else realizes hey, I can sell at 6 too
+and I'll come in, or 6.1 and I'll come in.
+And it will keep going, battling back and forth until there's
+no profit to be made.
+Now obviously it's sort of an extreme case.
+Obviously you could be back and forth.
+There's an infinitesimal epsilon profit to be made.
+But zero is sort of the useful benchmark to be thinking about.
+So if firms don't cost minimize they'll just
+get out of the market, they'll just
+be chased out of the market.
+There's an example where this is going on right now,
+which you can see in the real world, which
+is fast food in Russia.
+In Russia before the 1990s there were no McDonald's.
+There was no capitalistic burgers.
+There was no fast food.
+McDonald's opened its first restaurant in 1990,
+and there were huge lines.
+Basically people just lined up and they
+made-- they could charge whatever they wanted
+for their crappy burgers.
+Because people were very excited to have crappy burgers.
+And then they made so much money that now they're
+growing rapidly.
+Indeed in 2013, McDonald's opened 357 restaurants
+in Russia, and it plans to open another 150
+over the next three years.
+But McDonald's is now not alone.
+Subway has 400 shops.
+Wendy's, KFC, Burger King, have already entered the market
+with new restaurants.
+And basically, pizza places-- the number
+of pizza places in Moscow is growing rapidly,
+and basically Perloff says that it costs about $400,000
+to set up a Papa John's store in Moscow which
+can turn an operating profit in three months.
+So basically, we're seeing this massive entry of fast food
+into this Russian market.
+And that will continued until there's no more money
+to be made.
+But right now we're in this period of massive entry.
+And that sort of example is playing out in reality.
+All right?
+Questions about that?

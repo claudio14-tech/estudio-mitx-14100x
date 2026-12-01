@@ -1,0 +1,141 @@
+
+Now, you might be wondering why this at all relates
+to point one, which is the shapes of supply and demand.
+And now I'll come to the last point, the third rule
+of tax incidence, which is why it's
+shaped by supply and demand.
+The third rule of tax incidence is that incidence
+is determined by elasticities.
+
+Incidence is determined by elasticities.
+
+So far, we've talked about a case where regards to the taxes
+levied on, consumers bear $0.30, producers bear $0.20.
+But that is one of many possible outcomes.
+And what determines the outcome of how
+you split the burden is the elasticities of supply
+and demand.
+So let's look at figure 3-6 to talk about who bears taxes.
+
+OK-- figure 3-6.
+In figure 3-6 we're going to just focus
+on the tax on the gas station.
+You should be able at your leisure
+to work out the same example of the tax on the individual,
+on the person, because remember, you get the same answer.
+You should be able to show yourself that at home.
+Let's just focus on the tax on the gas station.
+Let's start with the world of inelastic demand, what
+someone suggested.
+That gas is demand- inelastic.
+People have to drive a certain distance,
+and they have to get there in their car.
+They can't get there any other way, so gas.
+And there's no electric cars.
+So gas is perfectly inelasticly demanded.
+In that situation, we now levy a $0.50 tax on the gas station.
+The gas station shifts their supply curve up $0.50.
+And the price rises by the full $0.50 because the gas station
+can.
+They can rise it the full $0.50.
+Previously, they couldn't rise it by the full $0.50.
+So if you go back to figure 3-4, here the gas station
+couldn't increase the price from $1.50 to $2 because people
+wouldn't buy any more.
+You were off the demand curve.
+You had to bring it back down to $1.80 to get them to buy.
+Well here, that's not true.
+Now you just go to the full $2.
+People have to buy because it's inelastic.
+So what are the tax burdens now?
+What's the consumer tax burden?
+Pre-tax price, which is $1.50, minus post-tax price,
+which is $2, plus they pay nothing.
+So it's $0.50.
+What's a producer tax burden?
+0.
+Their price goes up $0.50.
+They send a $0.50 cent check to the government at 0.
+So now the burden is falling on consumers
+even though the tax was totally levied on producers.
+The burden is totally on consumers.
+Now let's flip it around.
+And the second figure, let's look at a tax
+in a perfectly elastic demand case,
+in a perfectly elastic demand case.
+
+In the perfectly elastic demand case, now the firm says, gee.
+The gas station says, gee, you've levied a $0.50 tax
+on me.
+I'm going to shift up my supply curve by $0.50.
+But you know what?
+I can't raise the price.
+I have to stick with--
+I can't raise the price of $1.50.
+So I'm going to have to eat the entire tax.
+The $1.50 has to stay, because if I raise the price $1.51--
+it's a weird thing with gas.
+But imagine.
+Think about this one gas station on a corner with our other gas
+stations.
+They always all have the same price or close.
+One gas station tried to charge a nickel more.
+Everyone would just go to one of the opposite corner.
+So if you tax them $0.50, they have to eat it.
+They can't pass it on to the consumer.
+So what happens here is the price stays at $1.50.
+The consumer burden is 0 because pre and post-tax prices--
+say that five times fast--
+are the same.
+The producer burden is now the full $0.50 because the price
+hasn't changed, but they have to send the $0.50 check
+in to the government.
+So our fundamental rule is that elasticities
+determine incidence.
+So the other way I think about it is suck parties bear taxes.
+Slippery parties avoid taxes.
+Stuck parties bear taxes.
+Slippery parties avoid taxes.
+What I mean by that is if you're stuck,
+if you have to buy that insulin, then you can't avoid the tax.
+You're stuck with tax.
+And the supplier knows you are.
+So they're going to hit you for the full amount of the tax.
+If you're slippery, if you can just go across the street
+instead, you won't bear the tax because the supplier
+can't make you bear it.
+You say, forget it.
+I'm outta here.
+I like to think of this-- now, this isn't the proper way
+to think about it, but good intuition,
+proper, mathematical way to think of intuition.
+Think of it as negotiating power.
+Consumers have no negotiating power in the first case.
+So firms just screw them.
+In the second case, consumers have
+infinite negotiating power.
+So they screw the firms.
+So you think about the taxes as being
+about negotiating power, which is
+determined by the elasticity.
+Now, I've done the extreme cases here.
+But you should see the general point
+that as curves get more elastic, the incidence is going
+to be borne by the other party.
+So as the demand curve gets more elastic,
+the supplier bears more of the incidence.
+Likewise, you can show yourself at home.
+As the supply curve gets more elastic,
+the demander is going to bear more of the incidence.
+Now, when we get to extreme, weird outcomes,
+like when both are perfectly elastic
+or both are perfectly inelastic.
+And the answer is we don't know what to do then because that
+doesn't actually exist.
+There's no such thing as perfectly elastic demand
+or perfectly inelastic supply.
+But nonetheless, you can see the-- one
+you say the the general principles involved here,
+which is elasticity's determined incidence.
+OK.
+Questions about that?

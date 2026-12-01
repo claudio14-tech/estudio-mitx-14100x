@@ -1,0 +1,158 @@
+
+All right.
+Let's get started.
+Thank you for braving the rain.
+I appreciate it.
+Hopefully, the lecture will be a good reward because today we're
+going to take the sort of abstract tools
+that we learned last time, income substitution effects,
+and apply them in a much more interesting setting, which
+is thinking about labor supply.
+So we're going to be talking about deriving labor supply,
+that is, using the tools of utility maximization
+to model how people decide how hard to work.
+So using the tools of utility maximization
+to model how people decide how hard they're going to work.
+So now, if we think about pizza versus movies,
+we're thinking about people taking a budget
+and allocating it across two goods.
+If we think about working, if you work, you bring home money.
+That's good.
+But you work-- and here's the part
+which is shocking to MIT students-- that's bad.
+It turns out for most Americans they like not working.
+Can you believe it?
+I mean, it's very odd for us here at MIT.
+It's something you all struggle with.
+But actually for most Americans, leisure is a normal good.
+For most Americans as they get richer,
+they want more leisure, not more work.
+Strange, right?
+But that's kind of the way life works.
+So what that means is we've got a situation where
+we've got a good, which is income,
+and a bad, which is working.
+Now, we've talked about how we model trading off two goods.
+We haven't talked about how we deal with a good and a bad.
+And the answer is we don't.
+The answer is trying to model a good
+and a bad would be too hard.
+What we do instead is we use a trick.
+We model one good, which is how much you
+get to eat with the money you earn,
+and another good, which is not working.
+We solve for your amount of leisure,
+and then we use your budget constraint
+to invert how much labor supply that implies.
+OK.
+So what we're going to do is we're
+going to use the fundamental equation of the number of hours
+you work.
+
+The number of hours you work is 24 hours
+minus the amount of leisure that you take,
+minus the amount of leisure you take.
+So basically what we're saying is we can,
+if we solve for leisure, we can then just
+invert to get how hard you work.
+Now, leisure is a good.
+We know how to model the trade off between goods.
+Work is a bad.
+So the trick here in modeling how hard you're going to work
+is we're not going to explicitly model your hours of work.
+We're going to model your hours of leisure
+and then invert that through this formulation
+to get your hours of work.
+OK.
+So the general modeling trick here
+is when you have a bad, you turn it into a good.
+Model the good, and then invert it back to get the bad.
+OK.
+And that's the trick we're going to use here.
+So if you look at Figure 7.1, this
+is how we're going to model people's decision on how much
+leisure to take and, therefore, by this equation, how
+many hours to work.
+So here we have a graph in goods leisure space.
+So on the x-axis is hours of leisure,
+call that N. You can call it H, little l, N, whatever.
+We use different terms.
+We need to be more consistent.
+Little l-- or that should be a little l,
+or it can also be referred to as N. I don't
+know where N comes from, it's just what the book uses.
+So basically, you've got leisure on the x-axis.
+Likewise, work goes the other way.
+So as you take more leisure, you're working less.
+On the y-axis, you have goods, the number of goods.
+And to make life easier, we're going
+to assume all goods cost 1.
+We'll assume there's one composite good out there,
+and the price is 1 just to make life easy.
+Now we think of your decision is, how hard do I work?
+And your trade-off is the harder I work, the more stuff I get.
+But the harder I work, the less leisure I get.
+And remember, unlike MIT students, I like leisure.
+So if you look at the budget constraint, what it says
+is you can take 24 hours of leisure and consume nothing.
+That's the point on the x-axis, 24.
+Or you can take no leisure and have
+24 times w units of consumption, where w is your wage.
+So if you work 24 hours a day, you'll
+earn 24 times w, against the price
+of goods is 1, that means you buy 24 times w goods.
+And that's your trade-off.
+That's what's called the labor-leisure trade-off.
+OK.
+That basically the harder that you work,
+the more goods you have, but the less leisure you have.
+Now, the slope of this line is minus w.
+The slope of this budget constraint minus w.
+So what that's saying is-- now, remember what this slope is.
+We always said the slope was the ratio
+of the price of the good on the x-axis
+to the price of the good on the y-axis.
+That was how we defined the slope of a budget constraint,
+right?
+It was movies over pizzas before.
+Now it's leisure over other goods.
+Well, this is 1.
+We said this is 1 by definition.
+So what we're saying is the price of leisure is the wage.
+How does that make sense?
+In what sense is the price of leisure the wage?
+Could someone tell me?
+Yeah.
+It's what you're giving up, like how much you're having
+to be paid to give up an hour.
+Yeah.
+We learned this term before.
+It's an opportunity cost.
+Exactly.
+Exactly right.
+The opportunity cost of leisure is
+the wage you could be earning.
+So it's sort of a weird way to think of it.
+Economists have weird ways of thinking about things.
+But the idea is when you're sitting around watching TV,
+you are spending money.
+What money are you spending?
+The money you could be earning during that hour
+you're watching TV.
+There is an opportunity cost to watching
+TV, which is you could be working that hour.
+And I don't tell MIT students this.
+They already feel guilty enough watching TV.
+
+But the opportunity cost of doing so
+is the wage you're giving up by watching that TV.
+So the wage rate is the price of leisure in terms of the goods
+you could buy.
+The price of leisure in terms of the goods you could buy.
+Questions about that.
+Sort of a weird concept, but that's
+important to think about.
+So the two weird concepts here are
+leisure is something you like.
+And the price of leisure is the wage
+that you're forgoing by sitting around.

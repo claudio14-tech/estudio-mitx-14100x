@@ -1,0 +1,295 @@
+
+All right, let's do another example.
+That's the minimum wage.
+Well, the same example.
+Another important example that's not
+really relevant in your lifetime so much
+but becomes a political topic at times is gas price ceilings.
+I'm sure you remember the discussion when gas prices were
+very high a few years ago, there was debates about, gee,
+we should cap the price of gas.
+This is too high, let's do something about this, OK?
+We've had that debate periodically
+whenever gas prices get high.
+But in fact, we actually did something
+about this in the 1970s.
+So when I was a kid long ago, when the dinosaurs hadn't even
+melted yet and produced gasoline,
+gas was very, very cheap.
+Then something happened, they form
+something called The Organization of Petroleum
+Exporting Countries or OPEC, which
+was a cartel of the type we'll discuss in about 10 lectures.
+And that cartel got together and raised the price of gasoline
+enormously in the early 1970s.
+And people freaked out, because they were used to paying like
+$0.40 a gallon or $0.35 a gallon,
+it went up to like $1 a gallon.
+I know it sounds crazy cheap now right, but people went nuts.
+And they said, well, gee, we can't have this.
+We can't have a gas price rise .
+And we have to cap it.
+So let's look at what happened.
+Let's start with, in figure 2-6, you've
+got the-- let's start with, basically,
+the market before the cap.
+So this is what happened in 1973.
+So before 1973, we were at equilibrium point e_1.
+We were at equilibrium point e_1 before 1973,
+a very low price and a high quantity.
+Then OPEC forms, and they say, you know what?
+We're going to constrain supply.
+What OPEC basically just said, we're
+going to not produce as much oil.
+We're just going to shut down some wells
+and raise the price for us.
+And we'll talk later about why that
+was a smart thing for them to do and how that made them money.
+How actually producing less made them money,
+because it raised the price enough,
+it overcame the quantity they lost.
+So basically, OPEC said, we're shutting it down.
+We're only going to produce-- we're going to move to this new
+supply curve, S^2.
+And the new equilibrium is therefore
+going to be at a much higher price and a lower
+quantity of gas.
+Well, America at this point, I mean,
+you have no idea how big the cars were.
+Now, they weren't, like, SUV big,
+but they were like-- you've seen the old movies-- they
+were long.
+I mean, they were crazy big gas inefficient cars.
+And people were like, I want my gas.
+I want to drive all over the place for cheap gas.
+They got upset.
+So they said to the government, you've
+got to put in a gas price ceiling.
+And the government did.
+The government said, you know what?
+We're going to fight back against OPEC,
+and we are, as in figure 2-7, going to put in a gas price
+ceiling at the old price.
+It wasn't quite the old price, but this makes the diagram
+a little easier to see, OK?
+We're going to put in a gas price ceiling,
+and we're going to say gasoline stations,
+you cannot charge more than the old price P_1.
+We're going to make that P upper bar.
+That's going to be your price ceiling.
+You cannot charge more than this.
+Well, what happens now?
+Now we have a situation where a consumer's
+like, yay, government, good job, government.
+We wanted to pay that price and you let us.
+Now we're going to go get gas.
+And the gas stations say, uh-uh, not so fast.
+OPEC's still there, they're still
+making us pay a fortune for our gas.
+So if you're going to keep the price at P upper bar,
+we're only willing to sell Q_s gallons of gas.
+We're not going to sell you as much gas,
+because we're going to lose money, we can't do that.
+So suddenly, you have a massive excess demand.
+At that price ceiling the government's set up,
+you have people wanting Q_d gallons of gas,
+but gas stations only being willing to sell
+Q_s gallons of gas.
+And you end up with what?
+So what's the new equilibrium?
+Someone tell me, what's the new equilibrium?
+What's the new equilibrium quantity and price?
+Yeah?
+Q_s?
+What?
+Q_s.
+Q_s, and the price at P upper bar.
+You end up with the gas stations selling
+what they're going to sell.
+And you end up with massive excess demand.
+OK?
+Now, I want to take this example and talk to you about how this
+teaches us why government interventions can
+be so damaging in the market, why they can be so damaging.
+Why is this a problem?
+Why do we care?
+So you end up with this excess demand thing.
+It's just a name on a chart.
+Why do we care?
+Now, later in the semester, we're
+going to talk about something called welfare economics.
+Welfare economics, welfare means meaning well-being.
+Welfare economics is how you actually measure well-being
+through diagrams like this.
+But we're not there yet.
+So what we're going to do now is we're just
+going to talk more generally.
+About what is the damage that's done by this gas price ceiling?
+And there's two types of damage that's done,
+two types of damage.
+The first is lost efficiency.
+Now, we haven't formally defined efficiency yet,
+but let me informally define it for you.
+Efficiency, the efficient outcome,
+is defined as one where all trades that make
+both parties happy get made.
+So in the efficient outcome, all trades
+that make both parties happy get made.
+So if you have a trade that I'd be
+willing to make with Donghee, and we are unable to make that,
+then that is an inefficient outcome.
+Well, here you see this is an inefficient outcome,
+because I would be willing to pay more to get more gas.
+You would be willing, the gas station would be willing,
+to sell me more gas at a higher price, and that can't happen.
+So since we've moved away from the perfect market equilibrium
+of e_2, where the market wants to be,
+there's an inefficiency, because trades
+that would make both parties better off are not happening.
+We're going to come in a minute to why
+this might be a good idea and why it might be a bad idea.
+So the number one cost of this, the main reason
+this is a bad idea, is that there's a loss to society.
+And we'll talk later how you measure the size of that loss,
+but for now, just understand the concept.
+Both parties want to trade and they can't and that's bad, OK?
+So that's the first problem.
+So the cost to society is the cost
+of trades that don't get made, OK?
+Basically the pie is not getting maximized.
+If we think about the notion that the market economy is
+maximizing the size of the pie, the size of that pie
+is not getting maximized.
+That pie could get bigger with more gas being
+sold at a higher price, and that's not happening.
+The second problem, which is a little more subtle,
+is allocation problems, which is,
+when there's excess demand, who gets the gas?
+We've just said people want Q_d gallons.
+The stations only going to sell Q_s gallons.
+What decides who gets the Q_s when
+there's all this excess demand?
+Now, once again, in the perfectly competitive
+equilibrium of world e_2, that's not an issue.
+Basically, people who are willing to pay that market
+price get it, people who aren't don't.
+And if more people wanted to pay the market price,
+the market price would go up, OK?
+But in this case, the market price
+can't adjust to equilibriate those,
+so we need some other mechanism.
+In the 1970s, that mechanism was waiting in line for gas.
+There were gas lines that would snake around
+the block, as people would wait in line to get their gas,
+because there was a limit to the amount that
+was available at that low price, so you
+had to basically wait in line.
+Now, that has two problems.
+The first problem is, you're wasting a lot of gas.
+These are huge gas guzzler cars that get like eight miles
+to the gallon.
+They're probably using a gallon waiting in line
+to buy a gallon.
+So first of all, that's a huge waste, that's
+a shrinkage of size of the pie.
+That's resources being wasted.
+Second, and more importantly, people
+that are sitting in their car in line
+could be engaged in more productive activities that
+make the pie bigger.
+People are missing work or missing leisure,
+missing things that make them happy, to sit in a car.
+Now, side note, they did a study a number of years
+ago to measure people's happiness.
+And the way they did it is, they put one of these little things
+on them.
+And every 15 minutes, it would buzz,
+and you'd have to check in on happy you are
+and how sad you are.
+And they figured out which things make
+people happiest and saddest.
+So there was a big gender difference.
+What makes women happiest is spending time
+with their partners, typically male partners,
+but with their partners.
+What makes men happiest is hanging out with their buddies.
+Interesting.
+But what makes everyone saddest?
+Commuting.
+Everyone hates commuting.
+Everyone hates sitting in their car,
+because they could be doing something more productive.
+And of course, this is pre-cell-phones.
+So you couldn't do anything productive in the car.
+At least if you're stuck in a line now,
+you could be on your cell phone.
+Not texting, but talking.
+
+So there is a major inefficiency of people waiting
+in line, which is, there's productive activities they
+could be engaged in, and they're not getting engaged in.
+And that's another form of efficiency cost.
+So the costs here are, the pie is being really shrunk,
+because you're wasting gas and you're
+wasting time which could be going
+to making a more productive society and a happier society.
+Now, what's the benefit counteracting this?
+It's the benefit of equity, which
+is that everyone gets to pay a low price for gas.
+And if the price goes up, the people who will be squeezed out
+might be the lowest income people who can't afford it.
+So this is back to the equity efficiency tradeoff
+that I may have mentioned last time, which is the notion that,
+basically, sometimes what's the fairest thing to do
+can also be something which can make the economy operate
+less efficiently.
+And you have to evaluate that tradeoff.
+Now, in fact, in this case, it turned out
+it wasn't very equitable, it's not,
+because a lot of the people who-- in this case,
+it was equitable, because the poor people are the ones who
+could afford to wait in line, but they weren't necessarily
+the ones who could afford to pay the extra gas they
+had to pay while they waited in line.
+So it's not clear.
+This is a pretty bad solution.
+If your solution's equity-- if your question is treating
+poor people more fairly, there's a lot better way to do it.
+
+So basically, this is going to come
+to a fundamental debate that will
+hang over this entire semester and indeed
+over the entire field of economics, which is
+the efficiency equity tradeoff.
+Which is, typically, if we want to distribute
+the pie differently, the pie's going to shrink, not always,
+but generally.
+So the market equilibrium, like point e_2,
+will be what is pie maximizing, it
+will deliver the largest economy but not the fairest economy.
+And if you want to make the economy fairer,
+you do things which shrink the size of the economy,
+and that's a tradeoff.
+And once again, this is the annoying
+feature of this course, it's all about tradeoffs.
+Yeah?
+What if they put a restriction on the OPEC countries
+getting together and fixing the price?
+Excellent question.
+So the other thing is you can attack this at its root cause.
+Indeed, we do this in the US.
+We have what's called the antitrust laws which
+keep companies from doing exactly this.
+Unfortunately, we don't have any jurisdiction over the OPEC
+companies, so we can't really do that.
+Now, it turns out it's pretty hard to keep a cartel going.
+And we'll talk about why in about 10 or 11 lectures.
+But we have no jurisdiction, we do in the US.
+So right now, for example, my colleague Nancy Rose
+is the Chief Economist at the Department of Justice.
+Four of the biggest insurers in America
+proposed two different mergers, and she
+gets to decide if they get to do it or not, cool.
+She gets to decide if that violates the antitrust law
+or not, pretty exciting.
+And we'll come back to that set of issues later.

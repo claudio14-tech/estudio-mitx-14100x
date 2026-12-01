@@ -1,0 +1,239 @@
+
+Welcome.
+My name is Gustavo.
+And today, we'll be discussing the consumer choice problem,
+which is the first constraint optimization
+problem you're going to see.
+And it is going to be the basis of most
+of what is done in micro or macroeconomics today.
+So this idea is going to be, there is a utility of functions
+over goods A and B. That is the square root of A times
+the square root of B. So this agent
+is valuing bundles of A and B according to this utility
+function.
+The price [INAUDIBLE] of A is 1.
+The price for B is 2.
+And it has an income, which I'm going to call I, of 2.
+And then, the first thing we're going to do
+is we're going to write the budget constraint.
+So how much of goods A and B can this consumer buy?
+And we're going to write this optimization problem.
+And then, later on, we're going to solve the optimization
+problem and then change prices to see how this just
+changed the optimal bundle this consumer is choosing.
+All right, so what is the budget constraint of the consumer?
+The budget constraint of the consumer
+represents how much of both goods this consumer can buy.
+So if the consumer buy A units of good A and B
+units of good B, his budget constraint
+is going to be given by this.
+PA times A is the price per unit times the amount
+that he is consuming.
+PB times B is the price per unit plus the amount
+he is consuming for B. So the sum of this
+is the total amount he is consuming
+has to be equal to his income.
+In our exercise, we're going to have
+that this would be written as A plus 2B is equal to 2,
+as we are replacing the values that we
+have in the [INAUDIBLE].
+So this here will be our budget constraint.
+The optimization problem of the consumer
+would be given by maximizing the utility.
+So he's going to maximize the utility of A and B.
+And I'm going to write A and B below the max.
+This notation means that the consumer is choosing A and B.
+So anytime you write some variables
+below the max, this means that this
+is the variable that a consumer is choosing
+subject to the budget constraint, which we found out
+is A plus 2B is equal to 2.
+So the problem of the consumer will be maximizing the utility.
+Square root of A times square root of B,
+choosing A and B subject to the budget constraint.
+This is the basic problem of the consumer.
+All right, now to solve this problem,
+we're going to introduce this concept that
+is called the marginal rate of substitution.
+
+And what we're going to try to find
+is, what is the marginal rate of substitution of this utility
+function?
+
+The marginal rate of substitution
+is given by MRS between goods A and B is
+the marginal utility over good A and over the marginal utility
+of good B.
+What this term is capturing is capturing
+how much are you willing to trade good A for good B?
+So if you have an MRS of 2, for instance,
+are you willing to give up 2 units of good B
+for 1 extra unit of good A?
+And we're going to compute this by taking
+the marginal utilities of the utility function.
+So the marginal utility of A will
+be 1/2 taking the derivative A to the minus 1/2 times B 1/2.
+So we're taking the derivative, A, is the square root.
+So the exponent is falling down.
+We're taking minus 1 on the exponent
+and just multiplying by the term on B.
+And for B, we can do the analogous computation.
+All right, the 1/2 is going to cancel with the 1/2.
+We can put the A to the minus 1/2
+into the denominator and the B to the minus 1/2
+into the numerator.
+And we're going to get that this will be minus B over A. This
+is the rate at which this consumer is willing to trade
+between goods A and B.
+And why is this important?
+Because the solution to the consumer choice problem--
+so which rules, what we're trying to find in item 3--
+what are the A and B at the optimal?
+So what is the value of A and B that
+maximizes the consumer utility?
+So to maximize the consumer utility,
+we're going to have to satisfy two conditions.
+The first is that the marginal rate of substitution between A
+and B is equal to the price ratio of A and B.
+And the second is the budget constraint.
+
+So the idea is the marginal rate is
+how much this agent is willing to trade goods A and B.
+And the ratio of price is how much the market is
+willing to trade goods A and B. It
+has to be that how much this agent is willing to trade
+between these two goods is equivalent to how
+much the market is willing to trade between these two goods.
+And at the same time, the consumer
+has to be spending in his budget from this problem
+that we found out.
+All right, so if we write this out with the prices
+that we have, we're going to have
+that the marginal rate of substitution
+has to be equal to minus 1/2.
+And then the budget constraint must be valid.
+From item 2, we know what the marginal rate of substitution
+is.
+So then we can replace into equation 1.
+
+We're going to have that minus B rate will be minus 1/2,
+which will imply that 2B is equal to A.
+And then, we're going to call this the equation 3.
+So what it's telling us is that, at any point
+in the [INAUDIBLE],, it must be that the consumer is choosing
+a B, and A has to be twice as large as B.
+So now we're going to replace equation 3 into our budget
+constraint, which is equation 2, to find the levels of A and B.
+So we have that A plus 2B is equal to 2.
+But we know that 2B is equal to A, which
+means that 2A is equal to 2.
+So A will be equal to 1.
+
+So the important thing to notice in here
+is that the first equation, the marginal rate of substitution,
+is going to give us a relation between A and B.
+And then, when we replace back into the budget constraint,
+we're going to find the levels of A and B.
+So A will be equal to 1.
+We can replace it back into our equation 3
+to find that B will be equal to 1/2.
+So this is what is the optimal for this consumer,
+is you're consuming A equal to 1 and B equals to 1/2.
+So this is the solution with the problem
+that we can find by using the marginal rate of substitution
+equal to the ratio of prices condition and the budget
+constraint.
+All right, and now, the last item that we wanted to explore
+is, what happens if the price of B goes to 4?
+
+And how can we interpret the changes?
+So what is going to happen if the price of B is equal to 4?
+The price of B being equal to 4 means that
+is going to change our first condition,
+the marginal rate of substitution
+is equal to the ratio of prices condition.
+And then, this is going to change
+how much you consume of A and how much you consume of B.
+All right, so now let's re-solve this problem.
+We know we essentially have to rewrite
+the system that we wrote above.
+So the marginal rate of substitution of A and B
+now has to be equal to minus 1/4.
+We know that the marginal rate of substitution of A and B
+is equal to minus B over A. So from this, it's
+going to come out that 4B is equal to A.
+We can now replace this into the budget constraint.
+We're going to find that 2A is still equal to 2.
+So the optimal A is still 1.
+And we can continue up here.
+If A is equal to 1, we're going to have
+that the optimal level of B will be 1/4.
+So as the price of B is changing,
+the quantity that we consume of B is reducing.
+And the quantity that we consume of A is not changing.
+Is this surprising?
+How would you interpret this fact?
+So and this is the last thing that we want to understand
+is how to interpret the changes in the quantity you consume
+of A and the quantity you consume of B
+when there are changes in prices.
+All right, so how can we interpret the changes?
+So to interpret how much consumption
+is changing when you change prices,
+we have to use the concepts which
+we've seen of income and substitution effects.
+We're first going to talk about the substitution effect.
+
+All right, so once one good gets more expensive,
+the substitution effect is going to tell you
+that you're going to consume less of this good
+because it's more expensive and more of the goods that are now
+relatively cheaper.
+So the substitution effect is going
+to tell you that you should, whenever the price of good B
+is increasing, you should consume less of B--
+because it's now relatively more expensive-- but more of A,
+because it's now relatively cheaper.
+
+The income effect, on the other hand,
+is going to tell you that when the price of a good changes,
+this is changing your purchase power.
+So you can buy less goods with the amount of income
+that you had before because the price of B is now increasing.
+So when the price of B is now increasing,
+you will consume less of both goods, less of B and less of A.
+So the substitution effect is telling
+that you are going to consume less of B.
+And the income effect is telling that you're
+going to consume less of B. So overall, you're
+going to be consuming a lot less of B.
+So this is why B is reducing from 1/2 to 1/4, right?
+On the other hand, for A, the substitution effect
+is telling that we should increase the amount that you
+consume of good A, while the income effect is telling
+that you should decrease the amount that you consume
+for good A. What you're going to have is
+that, in this setting with these preferences and these prices,
+these two effects are going to cancel out.
+So that's why the effect on A is 0.
+So that's why you're consuming the same amount of A
+as you had before.
+It's not because the price of B does not
+affect A. It's because the substitution effect is
+canceling out the income effect for this particular set
+of preferences.
+All right, so we set up the problem, the consumer problem,
+based on the budget constraint and his preferences.
+We solved it.
+And then, we changed the prices to show
+how those changes in prices affect the choices
+that this consumer made.
+And then, we interpret this through the income
+and substitution effects and show
+that it is possible that the income and substitution
+effects cancel out each other such
+that [INAUDIBLE] don't change the quality of one
+good when you change the price of the other.
+But for the price of the good--
+in this case B-- that is increasing,
+you're going to really decrease the amount that you consume.

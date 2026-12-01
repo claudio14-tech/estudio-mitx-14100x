@@ -1,0 +1,86 @@
+
+All right, let's get started.
+Today we're going to make a very important shift
+in the focus of the course, which
+is-- today's the day where we're going to move from talking
+about purely positive analysis-- which we've been doing so far,
+which is the discussion of the way things are--
+towards normative analysis, which
+is the discussion of the way things should be.
+So we're going to start to actually move away
+from discussing things like why a minimum wage changes
+employment levels, to, is a minimum wage
+a good idea or not?
+So today we really shift towards trying
+to show how economics can be used
+to actually draw conclusions about what makes people
+best off.
+So, a great way to motivate this is
+to think about perfect competition.
+In perfect competition we showed that under perfect competition
+we showed that in the long run, there will be zero profits.
+All firms will produce at the minimum average cost.
+OK?
+Now, the question that we showed-- you
+should be able to show that after what you
+learned in class.
+We didn't talk about, is that a good thing or a bad thing?
+On the one hand, that's a good thing, it seems.
+Like all firms are producing as efficiently as possible.
+That seems good.
+On the other hand, as future budding entrepreneurs,
+do you really want to work in a world of no profit?
+Is that sort of a world that's very attractive to us
+going forward-- a world where firms can't make any money?
+So, is this a good thing or a bad thing?
+It's actually not clear.
+We just know it's a thing.
+And so what we're going to do now
+is start to move forward towards talking about what
+we call "welfare economics."
+Now, we use the term "welfare" in two senses.
+You might have heard the term "welfare" refer
+to sort of cash transfers to poor people.
+But that's not the sense in which we mean here.
+The sense in which economists mean "welfare,"
+is a measure of well-being.
+So welfare is well-being.
+So we're going to start talking about the economics
+of well-being, and measuring well-being.
+Now, you might-- if you cast your mind back
+to the first consumer lectures, you might say, gee,
+we have a bit of a problem, which
+is you told us that utils aren't a thing.
+You told us that you can't use utility functions
+to get a quantitative cardinal measure of well-being--
+just an ordinal measure.
+So how can we measure well-being if utils aren't a thing?
+And the answer is, we're going to use a slight trick.
+And the trick we're going to use is
+we're going to actually measure welfare in terms of dollars,
+which we can measure.
+And the way we're going to do that
+is through the slight trick of what we
+call "compensating variation."
+Compensating variation.
+And the way compensating variation works
+can be described very simply as, instead of asking--
+if I do something that makes you worse off,
+I don't ask how many utils are you sadder.
+I ask, how much would I have to pay
+you to avoid that thing that made you worse off?
+OK, once again.
+If I'm going to do something that makes you worse off,
+I don't ask, how many utils less happy are you?
+I ask, how many dollars would it take to offset
+how much sadder you are?
+And in that way, I measure in dollars your change in utility.
+So if you couldn't get Katy Perry tickets, I don't ask you,
+how much sadder are you that you couldn't
+get Katy Perry tickets?
+I say, how much money do I have to give you to make up the fact
+that you couldn't get Katy Perry tickets?
+Or alternatively, how much would you
+have paid to get those Katy Perry tickets?
+So you can see where this is going
+to lead into the kind of analysis we've done.

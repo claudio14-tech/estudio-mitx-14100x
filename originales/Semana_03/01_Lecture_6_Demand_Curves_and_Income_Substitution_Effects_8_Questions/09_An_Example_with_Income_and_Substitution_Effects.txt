@@ -1,0 +1,273 @@
+
+Now since income and substitution effects
+are so important, I actually want
+to spend the last bit of lecture actually
+going through a bit of the math of how we derived them.
+Because income substitution effects are hard,
+but it's going to be an important concept next time,
+just to give you a hint of-- I find this stuff rather dry.
+But next time I'll come back to, we're
+going to start talking about how people make decisions
+about how hard to work.
+And their income substitution effects
+are going to be actually very exciting
+and lead to some very interesting insights.
+But first we have to understand mathematically how to use them.
+So what we have here, so that I don't screw up
+the math any worse than I have, we actually
+have it written down, in a handout,
+the example of how to do the math of income substitution
+effects.
+So I just want to work this through with you
+all so that we can understand what these mean
+and how to work with them.
+So if you go to the handout, we have a particular example
+that we're going to work through.
+So we have a utility function of the form,
+you have two goods, x and y, the utilities of the form
+x plus 2 square root of y.
+This is a particularly interesting kind of utility.
+We've been working with utility function of the form
+like square root of x times y.
+This is a different kind of utility function
+which is easy to work with income substitution effects
+because it's called the quasi-linear utility.
+What's nice about the quasi-linear utility
+is when I change, that the goods are
+really independent in my utility function-- they're additive.
+And that makes this utility function particularly
+easy to work with when we're deriving income
+and substitution effects.
+It's a lot harder when we do the square root of P times M
+type utility functions.
+So this is a particularly easy kind of utility function
+to work with, quasi-linear.
+And we're going to throw a few parameters.
+So the price of good x is 1.
+The price is good y is 1.
+And your income is 5.
+How we're going to solve this?
+Well, let's first solve for what is
+your optimal bundle at those prices and that income.
+Well let's go through how we solve a problem like this.
+So what do we know?
+We know the slope of the indifference curve, the MRS,
+is the marginal utility of good x--
+that's U_x-- over the marginal utility of good y.
+If you differentiate, that's 1 over 1
+over the square root of y, or the square root of y,
+so marginal rate of substitution is square root of y.
+I'm going to go through this.
+And like I told you the first lecture,
+I'm going faster and faster unless you interrupt me.
+So if there's any questions, please
+do not hesitate to ask here, OK?
+So marginal rate of substitution is square root of y.
+The slope of the budget constraint,
+we set the marginal rate of substitution
+equal to the price ratio.
+That's 1.
+We made that easy here.
+So the answer is the square root of y equals 1 or y equals 1.
+So you can assume 1 unit of good y.
+We could plug that back into the budget constraint
+and see that means you consume 4 units of good x.
+That's how we solve a problem like this.
+Now, let's imagine the price changes.
+Let's imagine the price of x increases.
+So the new price is P'_x equals 2.
+Now how do we solve the new optimal bundle?
+Well, we just follow this same relationship.
+But we know the price ratio is going
+to change, which means the marginal utilities are
+going to change, which means the quantities are going to change.
+So we have the MRS. The function's the same.
+The marginal rate of substitution is not changed.
+The underlying function, the ratio of marginal utilities
+has not changed as a function.
+But the slope of the budget constraints changed.
+So now we set the MRS equals slope of the budget constraint.
+Now we set square root of y equal to 2,
+which gives a new answer y equals 4.
+So now instead of choosing a previous y equals 1,
+you now choose y equals 4.
+Think about why that happened for a second.
+The price ratio-- the price of x went up relative
+to the price of y.
+That means you're going to want to equate this
+by having the marginal utility of x
+go up relative to the marginal income utility of y.
+How are you going to do that-- by having less x and more y.
+So you're going to have more y.
+Now we have a new budget constraint.
+Remember, the budget constraints changes.
+Now it's 2x plus y equals 5.
+So that means the optimal bundle is that y
+equals 4 and x equals 1/2.
+So this is the downward sloping demand curve we're used to.
+The price of x went up.
+You consume less of it.
+But here there's not a zero cross price elasticity.
+Remember the first example in lecture with pizza and movies.
+When the price of movies changed,
+it did not change your consumption of pizza.
+There was a zero cross price elasticity.
+Here there's a non-zero cross price elasticity.
+When the price of x goes up, y changes.
+So the price of x going up doesn't just
+lower your demand of x, it raises your demand for y.
+So this is not a zero cross price elasticity case.
+That's not true with this quasi-linear utility function.
+Questions about that?
+Now let's decompose this effect we just saw into the income
+and substitution effects.
+Let's do it mathematically.
+Well how do we do that?
+Well what's the substitution effect?
+The substitution effect is, what is
+the amount you consume at the new prices but the old utility
+level?
+Now graphically we did that by keeping you
+on the same indifference curve.
+Mathematically we can do it by keeping you
+at the same value of utility-- the same value of utility.
+So we can actually solve for what
+was your utility at the old price level.
+Now remember, this quantity means nothing in reality.
+It's just going to be a device we're going
+to use to solve the problem.
+But your utility had a value of 6.
+At the old bundle, you consumed 4 units of x and 1 unit of y,
+and gave a utility of 6.
+That was your utility at the old bundle.
+So we'd like to know is the point at which
+you get that same level of utility, but at the new prices.
+So what you want is you want the same level
+of utility but the new prices.
+Now remember, the slope of the new budget constraint
+is going to be equal to the MRS at any tangency.
+The slope of the new budget constraint
+will equal your MRS, which is square root of y.
+That's always true.
+If you're at a tangency, that's true.
+That's a tangency condition.
+So that's where you get Px over Py equals square root of y.
+That's always true in an optimum.
+That implies that at that new price ratio, y equals 4.
+
+So we need to find the bundle that
+satisfies y equals 4, but has a utility of 6.
+Well how do we do that?
+We just say well, x plus 2 squared of 4 equal 6.
+That implies x equals 2.
+So that implies the bundle we're looking
+for is a bundle were y equals 4 and x equals 2.
+Let me do that again.
+You want to be at the old utility level, which
+means utility level of 6.
+And you want to be at a tangency between the old indifference
+curve and the new budget constraint.
+Well that tangency will feature the fact
+that the slope of the new budget constraint, which is 2,
+equals the marginal rate of substitution,
+which is square root of y.
+So that's going to mean that y is 4.
+If y is for 4 and utility's constant,
+that means x must be 2.
+So the substitution effect leads us
+to a bundle where y equals 4 and x equals 2.
+Questions about that?
+So substitution effect has led us to consume less x.
+Remember that rule.
+The price of x has gone up, x goes down.
+Substitution effect always goes that way.
+So we know we're consuming less x with the substitution effect.
+We're not sure what's happening with the income effect.
+It depends if it's good, normal, or inferior.
+So let's do the income effect.
+So the income effect is going to move us
+from the point-- whoops, we lost the last page here.
+Donghee, is there supposed to be a last page of the handout,
+or did I not get one in mine?
+Do you guys have a page 4 of your handout?
+Supposed to be a page 4?
+Well we lost-- is supposed to be a page 4?
+Oh no?
+OK, Fine.
+So the income effect-- the income effect,
+we just say what the income effect is.
+The income effect is simply the change.
+We know the substitution effect.
+In some sense we're going to solve the income
+effect as a residual.
+We know the substitution effect.
+It took us to x equals 2 and y equals 4.
+We know from a minute ago what the total effect of the price
+change was, right?
+Flip back.
+We know the total effect the price
+change is going to take us to x equals 1/2 and y equals 4.
+Therefore the income effect is taking x from 2 to 1/2.
+This income effect you're going to really solve as a residual.
+We could go back and solve it directly,
+but it's easier to do it as a residual
+because we know the substitution effect.
+So bottom line is, you solve for the overall price change.
+We showed you how to do that.
+You solve for the substitution effect.
+That's on page 3.
+Then what you do is you say, well, the income effect's
+going to be the difference between the total effect
+and the substitution effect.
+So the income effect is going to be taking x from 2 to 1/2.
+So it's going to be a minus 1/2 effect on x.
+Therefore this is a normal good.
+It's a normal good because the price of x is going up.
+Therefore we're poor.
+Therefore we consume less of x.
+So what's interesting about the quasi-linear utility function,
+if you go back to earlier on the handout--
+go back to figure 6-3.
+So in figure 6-3, this was our square root utility function.
+In figure 6-3, both the substitution effect
+and the income effect affect both goods.
+The substitution effect affects both goods,
+the income effect affects both goods.
+But the net effect for pizza cancels.
+So the substitution effect and the income effect for pizzas
+cancel.
+And that's why you end up with this case,
+with no cross price elasticity.
+Now let's look at the case we're just looking at.
+Now go back to the last page of the handout.
+Here, the income effect does not-- the substitution
+effect affects both x and y, as it did in the previous case.
+But now there's no income effect on good y.
+There's no income effect on good y.
+So good y goes to 4 in the substitution effect case,
+but it stays at 4 even after the income effect.
+That's what happens to a quasi-linear utility function.
+That's why we like to use it.
+A quasi-linear utility function has the feature
+that when you change the price of one good,
+it has no income effect on demand for the other good.
+So here we see, unlike the first case,
+there is a cross price effect.
+But also unlike the first case, there
+is no income effect on good y.
+And that's just a feature of this quasi-linear utility
+function.
+It's just the nature of the way we write this down.
+Questions about that?
+That math is hard.
+That's why I wanted to walk through it.
+You'll walk through it more in section.
+In section we'll go through sort of a fuller example.
+But this just sort of shows you the kind of-- I
+hope what we've done here is this triumvirate
+we're trying to achieve, which is intuition, graphical,
+and mathematical, hopefully the income and substitution
+effects you have all three at the end of the day.
+So go home and work on that.
+We'll come back next time and talk
+about how we apply this thinking about labor supply.

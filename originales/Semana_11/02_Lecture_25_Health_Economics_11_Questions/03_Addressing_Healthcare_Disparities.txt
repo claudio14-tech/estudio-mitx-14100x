@@ -1,0 +1,297 @@
+
+So the question is, given that, how should we, as economists,
+think about addressing these problems within the health care
+system?
+Well, let's focus first on the disparities piece
+and then we'll focus on the cost piece.
+For the disparities piece, the fundamental correlate
+of not having access to the system in the US
+is being uninsured.
+So in the US, currently about 88% of Americans
+have health insurance.
+Before Obamacare it was more like 83%
+have health insurance-- mostly through their employer.
+So the typical way you get health insurance in America,
+the way most of you get health insurance is on the job.
+Sometimes you get health insurance
+through the government.
+If you're old, you get health insurance
+to the Medicare program.
+So Medicare is for the elderly.
+If you're poor, you get health insurance
+through the Medicaid program.
+Medicaid's a program for the poor.
+These are government programs.
+So basically, most Americans get heath insurance
+from their employer.
+The majority of the remainder get health insurance
+through one of these government programs.
+And then currently, about 12% of Americans
+have no health insurance.
+Now what I've left out of course is that there
+are people who buy health insurance
+but not through their employer.
+That's a very small share of Americans.
+Before Obamacare, it was about 7%
+of Americans bought health insurance on their own.
+They had private individual purchase.
+So the question is-- so people have always had the choice.
+If you work for an employer-- if you have good health insurance,
+the employer pays part of it, people take it.
+But there's lots of uninsured people
+who work for employers who don't offer health insurance.
+And the question is, is there a market failure?
+Is there a reason why we think this health insurance
+market isn't working in the way 1401 says it should?
+The fact that there's all these people without health insurance
+doesn't mean there's a problem.
+There's many more people without large-screen TVs or nice cars.
+We don't necessarily think there's
+a failure in the market for nice cars or large-screen TVs.
+The fact that people aren't insured by itself
+is not a problem.
+Let's be clear about that.
+Just because we have some normative view of a good.
+The fact that people are consuming
+what our normative view says is appropriate does not
+mean the market is broken.
+That could just reflect tastes.
+The market is broken only if we think that market outcome is
+not reflecting the proper function in the economy,
+like in the case of monopoly, for example, or other things.
+Or in the case as we talked about last time
+of an externality.
+Remember an externality is a case where
+when I consume something, my decision to consume a good
+doesn't account for the effect it has on you.
+So the question is, are there sort
+of market failures in the purchase of health insurance?
+And the answer is almost certainly yes.
+Once again, I'm going to talk pre-Obamacare here
+when I think about this.
+The answer is obviously yes.
+And those market failures exist in two forms.
+The first form is a classic externality argument
+that we talked about two lectures ago-- which is,
+by my being uninsured, I impose a cost on you.
+The classic example is, let's say that I, being uninsured,
+get at risk of getting the flu.
+I'm uninsured.
+I have a risk getting the flu.
+And I've decided well, if I get the flu,
+the winter is coming up anyway.
+I'm done teaching after today.
+Let's say I come to class and I have the flu.
+I'm not teaching after today.
+If I get sick, who cares?
+I'm just going to be sitting at home next week anyway.
+But if I get you sick for next week,
+you guys are screwed, right?
+But I don't care.
+That's an externality.
+My decision about whether to avoid getting sick
+is about my cost and benefits not yours.
+So you, as a society, are going to want
+to make sure I'm insured and taking care of myself.
+So it's a classic external argument.
+Or even more-- let's take the guys in the room.
+I'm excluding the women because there
+is some chance you could get pregnant.
+Guys in this room are basically indestructible.
+There's basically no medical costs, largely,
+for most guys in this room.
+There will be no medical spending
+over the next several years of any note.
+But there is going to be probably one of you who
+will get in an accident and need medical care.
+You'll hurt yourself in some probably stupidly risky way,
+and you'll need medical care.
+And if you're uninsured, you won't have the money
+to pay for that medical care.
+So what will happen is the hospital
+will have to charge the rest of us who are
+insured for that medical care.
+And that's a kind of externality too.
+Because you, in your decision about whether to get insured,
+will say, well, I don't care if I get hurt.
+Because if get hurt, the only way I'll get hurt
+is if I get hit by a car.
+If I get hit by a car, I won't pay.
+The hospital will pay because I can't afford it anyway.
+So you say I'm not going to get insurance.
+But I face a higher bill because the hospital,
+since you won't pay, has to charge me
+more as an insured person.
+So that's an externality too.
+So there's externalities associated
+with being uninsured.
+That's the kind of market failure
+that we talked about with smoking.
+Questions about that?
+
+The other kind of market failure is a market failure
+which is an informational failure
+in the market for insurance.
+And this is something, if you take 1403 or 1404,
+you'll talk a lot more about--or my course, 1441,
+you talk a lot more about.
+If I had three more lectures, this
+would have been one of them, which
+is to talk about the problem of what
+we call "adverse selection" in the insurance market.
+A major economic concept.
+So I'm going to give you a very quick, intuitive view
+of adverse selection.
+There's a lot deeper economics behind it,
+but hopefully, with what you know so far, 1401,
+this will be enough.
+So the idea is the following.
+Let's say the bottom line is when we come to insurance,
+the problem is you know more about your health
+than the insurer does.
+So let's say MIT comes to an insurer and says,
+insurer, we want you to offer insurance to all our employees.
+If you add MIT and Lincoln Lab, that's like 10,000 employees.
+We want you to insure our 10,000 employees.
+The insurer says, well, look, 10,000 employees,
+I can pretty much use the law of large numbers
+to figure out what I expect the cost to be.
+I know enough about health care costs and populations
+that I can essentially predict what their health care
+costs are going to be if I have a large enough sample.
+So I say, sure, I'll predict your costs and I'll charge you
+that much plus some profit.
+The next day I come to the door as John Gruber, individual,
+and I knock and I say, I want health insurance.
+And they look at me and they say, gee,
+I don't know about you.
+You could be someone who likes to skydive.
+You could be someone engaged in risky sexual behavior.
+I don't know these things about you.
+So basically, if I offer you insurance,
+I could get taken to the cleaners.
+I don't know what to charge you because I don't know enough
+about you.
+So if you come to me for insurance, I'm going to say no
+or I'm a charge you a fortune to cover
+the eventuality that you're the sick person I'm worried about.
+And I could say, really, honestly, I'm, like,
+a-stay-at-home guy, happily married,
+I'm afraid of skydiving.
+Don't worry about me.
+But I can't prove that.
+So as a result, insurers, because of this information
+failure-- since you have information the insurers don't,
+they are worried about insuring you
+because they're worried about losing money.
+And therefore, when individuals come as opposed
+to large groups, they'll say, no thank you
+or they'll charge a fortune.
+As a result, the private individual purchase market
+in the US before the Affordable Care Act
+fundamentally didn't work.
+It was a market where insurers would say,
+I don't like the look of you.
+I'm not selling you insurance.
+Or they'd say, hey, you got sick,
+I'm taking away your insurance.
+Which seems sort of crazy, right?
+The whole idea of insurance is to be there if you get sick.
+Or to charge you more if you got sick-- none of these which
+are the features of insurance.
+What's insurance?
+We talked about this in the uncertainty lecture.
+Insurance is something where I pay in advance to make
+sure I'm covered if I'm sick.
+If insurance is a feature that I pay in advance,
+then I lose it if I'm sick, that's not insurance.
+And that's the world individuals faced before January 1, 2014.
+It's basically, face this world where essentially insurance
+wasn't really working unless they
+were part of a large group like an employer.
+Yeah?
+Is this really specific to things like insurance--
+is there another example?
+Great.
+Excellent question.
+Here's a classic example that won George Akerlof
+off the Nobel Prize, which is the so-called "lemons problem,"
+which is let's say I have a used car that I want to sell to you.
+And this especially-- he wrote this article in 1970,
+when we didn't have CARFAX and stuff.
+I have a used car I want to sell to you.
+And I know in my heart this car, truthfully, is worth 5 grand.
+For a car like that, you're willing to pay 5 grand.
+Therefore, that's a transaction that
+would be maximizing social welfare
+if we did that transaction.
+But you are worried-- why are you selling this car?
+It looks pretty good.
+There must be something I don't know that's wrong with it.
+Therefore, I won't buy it unless I can only pay 4 grand,
+so I've a grand in the bank in case something goes wrong.
+Well, I'm not going to sell it to you for 4 grand.
+Therefore, I don't sell.
+Therefore, a transaction which would have made society
+better off doesn't happen.
+So any time there's asymmetric information,
+this sort of market failure can occur.
+So we talk about markets failures,
+we talked about externalities as a classic example
+of when the government might need to be involved.
+This is another example where the government might
+need to be involved, which is these kinds
+of asymmetric information can lead to these kinds of market
+failures.
+Insurance markets are a classic example.
+So what do you do?
+What do you do if you have adverse selection problem which
+is causing people to be uninsured which
+is causing these disparities?
+Well for years in the US, we'd been
+stuck between two extreme views about this.
+One view on the left has been, look,
+let's do what Canada does.
+Let's just give free health insurance to everyone.
+We get rid of the adverse selection.
+We don't worry about whether you're sick or not.
+Everyone gets health insurance.
+We're done.
+No more adverse selection, no more anything.
+We get rid of disparities because everyone's
+got health insurance.
+That, in principle, could work.
+In practice, it's politically very, very difficult in the US
+to conceive of that.
+Because what we've done in the US
+we tried-- this has been proposed and tried
+for more than 100 years to kind of have
+a single-payer-type system.
+And every time it's failed.
+We've put in place pieces of a system to cover people.
+So after World War II, we put in tax breaks
+that set up the employer-sponsored health
+insurance system.
+In the 1960s, we set up the Medicare and Medicaid program.
+The result is today we have a system where
+the vast majority of Americans are insured and are pretty
+happy with their insurance.
+So it's hard to take that all away and offer a new system.
+That doesn't work very well electorally.
+So politically, it's very difficult to have single-payer.
+It's proved politically impossible.
+On the right, the solution-- so on the left,
+they said single-payer.
+That's proved politically very difficult. On the right,
+they've said, look, let's just give uninsured people
+more money so they can go buy health insurance.
+Let's give tax credits to people to go buy health insurance.
+Well, that hasn't worked because more money doesn't solve this.
+If I come in to you and I say, fine, I'll
+pay you an extra $1,000 for insurance.
+They say, no, I'm worried you're a skydiver.
+I'm not going to do it.
+So that doesn't really solve the problem.
+So we've been stuck between these two extremes.
+One that might solve it, but it's politically impossible.
+One that doesn't really solve it.

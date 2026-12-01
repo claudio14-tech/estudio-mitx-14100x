@@ -1,0 +1,103 @@
+
+Now, with exports, you have the flip side.
+
+Now let's think about exports.
+Let's think about the market for computers.
+
+Now, you might think for a second, well, wait a second.
+If imports make us better off, exports
+must make us worse off, right?
+Well, in fact, you'd be wrong.
+And that's why-- I'm sure none of you thought that.
+But if you were, say, a Harvard student,
+you might have thought that.
+None of you thought that.
+But basically, that's wrong.
+So let's look at figure 18-7.
+OK, here's the domestic market for computers.
+Initially, there's a domestic supply
+and a domestic-- I'm skipping right to the more complicated
+graph here.
+Initially, we're in equillibrium at q sub a and price p sub a.
+Now let's say we open up the world to export of computers.
+Well, what does that do?
+That means that now, there's less supply of computers to US.
+Why?
+Because now, we're shipping them off to other countries.
+So now, we've shrunk the supply of computers to the US.
+So at that lower supply, because we're
+a net exporter of computers, there's
+fewer computers to sell here.
+Before, every computer that's made had to be sold here.
+Now, they can be sold elsewhere.
+So that shifts up in the world supply.
+That means that domestic consumers now only
+want c sub t computers.
+They want fewer computers.
+
+They want fewer computers at that point.
+
+And so the price is going to rise to p sub w.
+With that higher price, what happens to domestic producers
+of computers?
+They want to produce more because the price has gone up.
+So domestic computer producers now
+increase their production to q sub t.
+So now, domestic consumers only want c sub t.
+Domestic producers want to produce q sub t.
+The difference is exports.
+We're now consuming only c sub t but producing q sub t,
+and we're exporting the rest to the rest of the world.
+Now, let's stop here and say, wait a second.
+That's bad for consumers.
+Consumers, they benefit from imports.
+They get all these cheap roses.
+Now we're screwed.
+We get expensive computers.
+That's terrible.
+It is bad for consumers.
+But remember, it's good for producers.
+Look at figure 18-8.
+Now what's happened?
+Before this export market opened,
+consumers had consumer surplus of w,
+and producers had producer surplus of x.
+Now, we opened it up to international trade.
+Consumer surplus, now international trade--
+I'm sorry.
+Before-- I'm sorry-- consumers had w plus x.
+My bad.
+Let me go back up.
+Before international trade, consumers
+had w plus x, producers had y.
+Because the original equilibrium was at a.
+Consumers had w plus x.
+Producers had y.
+Now, we open it up to international trade.
+Consumer surplus shrinks to w.
+They lose x.
+They're worse off.
+That's bad.
+But look at how much happier producers are.
+They now get x plus y plus z.
+They get all this extra surplus, domestic producers.
+They're way happier.
+And on net, society is z better off.
+So imports make consumers better off much more
+than they hurt producers.
+Exports help producers much more than it hurts consumers.
+So on net, society's better off in each case.
+It's just different parties are winning and losing.
+But total social welfare has gone up in each case.
+
+So basically, that is why economists argue
+international trade is good.
+Because in either case, it allows us to specialize.
+It allows us to export what we're good at, therefore
+making producers better off.
+It allows us to import what we're bad at, therefore
+making consumers better off.
+And in both cases, the gain to the winning party
+exceeds the loss to the losing party.
+OK?
+Questions about that?

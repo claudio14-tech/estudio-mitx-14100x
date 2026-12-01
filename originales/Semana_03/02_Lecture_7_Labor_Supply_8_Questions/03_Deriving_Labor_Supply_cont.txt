@@ -1,0 +1,289 @@
+
+Now, once we've defined that, now we can just
+use the same tools we already learned
+the last couple lectures.
+We can just optimize.
+We have some indifference curve, where
+people have a utility that's defined over--
+they have a utility which is U of consumption and leisure.
+Let's call it N, like Perloff does.
+OK?
+They have utility over consumption and leisure.
+OK?
+And they just maximize that, with respect
+to this budget constraint.
+So this indifference curve gives you the-- comes out
+of these preferences.
+We know how to solve for that.
+We know that the optimum is the tangency, which
+is the indifference curve of the budget constraint.
+So we can solve for the optimal amount of leisure.
+And having solved for that, we can
+use this formula-- technical formula--
+to go back and solve for the optimal amount of labor.
+And that's how we figure out how hard you're going to work.
+So I've just told you how to use the tools that we've developed
+in consumer theory to determine how hard individuals are going
+to work.
+Yeah?
+So on the board is P_x leisure or business?
+P_x leisure-- this the general form.
+P_x would be w.
+That's the price of leisure.
+OK.
+So P_x would be w.
+OK?
+That's the price of leisure.
+The slope of the budget constraint
+is the ratio of those two prices.
+The price of-- So this is 1, and this is w.
+So is it leisure over goods or goods over leisure?
+Well, we typically write it as leisure over goods.
+We typically write it as the price
+of the good on the x-axis over the price
+of the good on the y-axis, because of the redefining
+slope of the budget constraint.
+OK?
+Other questions?
+All right, so now, since you understand that,
+now we get to talk about why income and substitution
+effects are so interesting.
+OK?
+And to do that, we look at figure 7-2.
+
+And look at income and substitution effects
+on the leisure decision, and therefore
+the labor supply decision.
+So let's start with an initial budget constraint BC_1.
+Individuals are choosing to take N_1 hours of leisure--
+therefore, 24 minus N_1 hours of work-- and consume C_1.
+See that at point A. Now let's imagine the wage rate goes up.
+The wage rate goes up, so the slope steepens.
+OK?
+The wage rate goes up.
+So this is a steeper slope-- now this budget constraint.
+When that wage rate goes up, you end up
+taking fewer hours of leisure.
+You shift from N_1 to N_3-- and consuming more,
+point C. So it's sort of a natural thing.
+You get paid more, so you work harder.
+Right?
+You get paid more, you take less leisure, you work harder.
+But now let's break that down in income substitution effects.
+The substitution effect is the price of leisure has gone up,
+which, by definition, has to lead you to take less leisure.
+That's definitional-- 0 or non-positive.
+It can't lead to increase.
+It typically leads you to decrease.
+So you will move from point N_1 to point N_2.
+So remember how we get that?
+We draw that imaginary budget constraint
+that intersects the original indifference curve.
+So the imaginary budget constraint is BC star.
+That intersects the original indifference curve at point B.
+So the substitution effect is moving from point A
+to point B. Yeah?
+Question for you-- so if you're making more money,
+wouldn't you want to work less, since you're getting--
+Great question, great question-- so now,
+let's come to the income effect.
+The income effect-- you're talking about an extreme case
+we'll get to in one minute.
+But the income effect typically, for a normal good-- remember,
+it worked the same direction as the substitution effect.
+Here, the income effect works in the opposite direction
+of the substitution effect.
+Why is that?
+Why does the income effect go the opposite direction?
+Why?
+Yeah?
+Because usually it works out that you
+feel poorer when prices go up, and now you feel richer.
+Exactly, because the price going up makes you richer.
+And if you're richer, you want more of everything,
+including leisure.
+So here, the price increase doesn't
+go to the producer of pizza and movies.
+It goes to you.
+So the price going up makes you richer,
+which means you want more leisure.
+So now the effects conflict.
+On the one hand, every hour you work, you take home more money.
+You're thinking, gee.
+I want to work more.
+On the other hand, you're thinking, wow.
+All the hours I worked already, I'm richer.
+I want to work less.
+And those conflict.
+OK?
+And in fact, you can get-- as in figure 7-3, as was suggested up
+here-- you could actually get the income effect dominating
+the substitution effect.
+Now once again, I haven't mentioned inferior goods here.
+There's nothing about giving goods that are inferior.
+This is all normal.
+OK?
+But you can actually get the income effect
+where the wage goes up, and leisure goes up,
+or labor supply goes down.
+That is, you work less at a higher wage.
+And the instincts-- why don't you explain your intuition
+for that?
+Why do you think that might be natural?
+I have no comment.
+What?
+No, go ahead.
+I totally blanked out.
+I'm sorry.
+OK, well-- OK so basically, the reason
+that we think that that might actually not be a crazy case
+is because people might have, for example, a target income.
+So imagine, for example, you're working.
+You're a 16-year-old, and the only reason you're working
+is because you want to buy a bike.
+OK?
+You're 16 and you want to buy a bike.
+And the bike's $1,000.
+OK?
+And you're making $10 an hour, so you
+know you have to work 100 hours to get it.
+Now, suddenly, they raise your wage to $20 an hour.
+You work less, because you don't like working.
+You don't work for any other reason,
+other than to get the bike.
+So you can make enough money for the bike now in 50 hours.
+You don't have to work 100 hours.
+So if you have target income, by definition,
+the income effect dominates the substitution effect.
+OK?
+So now, I'm not saying that's a general case.
+I'm just saying, that's the way I like
+to think of the intuition here.
+I find this very hard-- this intuition
+income effects going the other way as substitution effects.
+And I find the useful way to think
+about it is to think about the target income case, which
+is basically the notion that, look.
+Why wouldn't income effects dominate substitution effects
+if someone has a goal on how much you want to make?
+Then when the wage goes up, you work less, not more.
+So it's ambiguous which way that goes.
+It's ambiguous which way that goes.
+So basically, if-- so the bottom line
+is, if the wage goes up-- OK, if the wage goes up--
+then there's a substitution effect,
+which we know leads leisure to go down,
+which means it leads hours of work to go up.
+That has to happen, by the substitution effect.
+But we also know there's an income effect, which does what?
+What does the income effect do?
+Someone raise their hand and tell me.
+What's the income effect do here?
+Yeah?
+The number of hours of leisure goes up.
+The number of hours of leisure goes up?
+Maybe, maybe not-- what's the case in which it wouldn't?
+Can anyone remember?
+You're right, in general.
+But there's one particular case where
+that wouldn't be true, which we talked about last time.
+
+What about-- under what conditions-- what about leisure
+would make it not go up?
+[INAUDIBLE] normal good?
+If it's an inferior good-- so actually,
+there is an uncertain effect on leisure and therefore,
+an uncertain effect on hours.
+It depends if leisure's normal or inferior.
+I assumed it was normal, so far.
+So if leisure is normal, then N goes up.
+OK?
+And that leads H to go down, and the net is ambiguous.
+OK?
+So here, the net-- so the substitution-- was always H
+goes up.
+So here, the net is ambiguous.
+OK?
+But if it's inferior, then N is going
+to go down, which means H will go up, which means,
+clearly, H will go up from the wage change.
+OK?
+So let me go through it again.
+The substitution effect is when the wage goes up,
+you take less leisure and work more.
+The income effect is uncertain.
+If it's a normal good, you take more leisure and work less,
+and that offsets the substitution effect,
+leading to an uncertain net outcome,
+as we showed in those two figures.
+But if it's an inferior good, leisure would go down.
+And that works the same direction
+as the substitution effect, so hours would definitely go up.
+So going back to last time, with movies and pizza--
+if leisure is inferior, then we're
+in the same case we were before, where goods were normal.
+It's the flip.
+Before, when goods were inferior,
+we got the uncertain case of the possible Giffen good.
+OK?
+Here, that's the normal case, and the unusual case
+is where, actually, we get a certain outcome.
+OK?
+Questions about that?
+So basically, the bottom line is,
+we don't know what's going to happen when the wage goes up.
+And I think your intuition can work both ways.
+You can think, oh, I'm making more.
+I'm going to work harder.
+Oh, I'm making more.
+I can work less.
+And it's not clear which way that's going to go.
+OK?
+So basically, you see-- in figure 7-2 and 7-3-- two
+different cases for where leisure's a normal good.
+OK?
+And it's not clear which way that's going to end up.
+Now, let's go back to imagining leisure as a normal good.
+And let's go back to the case economists typically think of.
+Let's imagine substitution effects dominate.
+OK?
+Let's assume, for a minute, substitution effects dominate.
+Then we can go to figure 7-4, which shows us how
+to draw a labor supply curve.
+Remember, we used the labor supply curve way back
+in the second lecture.
+We talked about the minimum wage.
+We had a labor supply curve, remember?
+Well, here's where it comes from.
+First of all, you have a consumer choice problem.
+The wage goes up, and people move from A to B.
+So I'm assuming substitution effects dominate.
+That is, as the wage goes up, people
+want less leisure and more hours.
+You can draw that down to draw a graph in leisure wage
+space, which shows a downward-sloping demand
+for leisure curve.
+As the price of leisure goes up-- which is the wage--
+you want less of it.
+You invert that through this formula--
+through 24 minus N-- OK?
+And you end up with an upward-sloping labor supply
+curve.
+And that's where labor supply comes from.
+OK?
+So the bottom line is, if substitution effects dominate,
+or if leisure is an inferior good--
+if either the substitution effects dominate and leisure
+is a normal good, or if leisure is an inferior good,
+then you'll get an upward-sloping labor supply
+curve.
+But if it was the case that income effects dominated,
+you would get what we call a backward-bending or
+downward-sloping labor supply curve, where a higher
+wage would lead to less work.
+OK?
+And that would be true.
+And now you know that's not implausible.
+That's just saying income effects are dominating.
+OK?
+Questions about that?

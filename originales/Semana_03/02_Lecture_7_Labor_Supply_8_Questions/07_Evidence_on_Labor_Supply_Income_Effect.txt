@@ -1,0 +1,259 @@
+
+Now let's go to the income effect.
+And actually this relates a bit to the earlier answer,
+but not quite the way you gave it.
+Let's think about the income effect.
+I think that's a bit trickier, even.
+What is going to determine?
+The thing about the income effect
+is it's the fact that you're richer
+because the wage went up.
+
+Who basically is made richer when the wage goes up?
+Yeah?
+[INAUDIBLE]
+Yeah, basically if you're not working,
+there's no income effect.
+You can't be made richer on something you're not doing.
+So the income effect is going to be larger
+for men, because they're the ones actually making the money.
+So they actually see the higher wages.
+For women, it's going to be smaller.
+Because they're not earning many hours,
+so they don't get a big boost in their income from the fact
+the wage went up.
+Yeah?
+Why wouldn't it be proportional, if a stay at home mom
+or whatever, she's pretty much spending his income--
+Great question.
+I'm ignoring family sharing.
+I'm sort of saying this is a family that
+doesn't share money.
+
+This is sort of the complete rejection of family utility
+that I talked about last time.
+So basically what does this say then therefore we
+think the relative labor supply curve should
+look like for men and women?
+
+When the wage goes up, what will happen to men's labor supply?
+
+Raise your hands.
+What's going to happen to men's labor supply
+when the wage goes up?
+Yeah?
+It'll go up [INAUDIBLE].
+It will go up why?
+Because they're more willing to substitute--
+No, the substitution effect is small.
+But the income effect is large.
+So if anything, It's going to go down.
+Because the substitution effect-- it's a good try.
+It's a good try.
+I appreciate the effort.
+At least you're not just criticizing me.
+You're trying.
+So basically-- I'm sorry.
+I'm not that thin skinned, normally.
+It's my birthday today, so I'm a little sensitive.
+
+(SINGING) Happy Birthday to you-- Happy Birthday to you.
+Happy Birthday dear Professor Gruber--
+
+Thank you, Thank you very much.
+
+Very nice.
+Thank you very much.
+So for men, you see they're going to say look, if anything,
+their labor supply might go down when wages go up.
+Whereas women are going to have a much more elastic labor
+supply.
+Their labor supply is going to go up
+because they have this big substitution
+effect and no income effect.
+Remember, the substitution effect
+is what's leading you to work more when the wage goes up.
+The income effects go in the opposite direction.
+So for men, you're going to have this thing
+of this small substitution effect,
+this big offsetting income effect.
+And in fact, if you look at the evidence from this era,
+you actually get that for men there was basically
+no labor supply left.
+It was basically 0.
+It didn't go up, it didn't go down.
+Basically, men, you changed the wage,
+they just worked their 40 hours.
+That wasn't a big effect.
+Whereas for women, there was a very large labor supply
+elasticity.
+Close to 1.
+That basically for every 1% wages went up,
+women worked about 1% more.
+Whereas for men, it was pretty much close to 0.
+Now what's interesting is what do
+we think has happened over time with these labor supply
+elasticities?
+We've actually done studies now that study decade by decade.
+Yes, these labor supply elasticities over time.
+Someone raise their hand and tell me what they think
+is happening to these labor supply elasticities over time.
+
+So raise their hand and tell me.
+Yeah?
+Have they, like, evened out?
+Well certainly, what's interesting is the women's
+labor supply elasticity has come down a lot.
+
+When we first had our kid, my wife's like, if I stay at home
+I spend all day hanging out with nannies.
+Because other women are working.
+So the women's labor supply-- but what's interesting
+is the men's has not gone up.
+The difference is it's just more childcare.
+Based on what happens when the wage goes up
+is women work more.
+Women respond less.
+Men still don't respond.
+And basically, we're just in a world
+where essentially we're getting to the point
+where everyone's working all the time no matter what
+the wage is.
+And kids are in childcare.
+And that's kind of the new model of the economy.
+So what's striking is it's converged,
+but not because both sides have moved.
+It's converged because the female supple labor elasticity
+has come down a lot, but the male hasn't really
+changed, which is interesting.
+
+Now how do we know this?
+How do we learn this sort of stuff?
+One way to do it you could say well, you can just ask
+do people with higher wages work more?
+Do people with higher wages-- That's a bad ring.
+Do people with higher wages work more?
+You could just ask that.
+Why would the answer to that not necessarily be a causal--
+remember we talked about correlation
+versus causality and the doctors in Russia.
+If I said well, gee, people with higher wages work more.
+Therefore higher wages cause more work.
+Why would that not necessarily be a causal statement?
+What the difficulty-- yeah?
+The curves for how much a person wants to work, that's probably,
+like, the same individual if you adjust their behavior.
+And then you're talking about--
+Two different individuals.
+Yeah, two different individuals.
+And why might those individuals differ
+in a way which makes it hard to draw that conclusion?
+[INAUDIBLE] people value work and leisure--
+
+Yeah, let's say there's two types.
+Let's say there's the two types.
+There's the MIT type and the Harvard type.
+And the MIT type likes to work super hard, and as a result,
+they get paid a lot.
+The Harvard type doesn't look like to work very hard.
+And so they don't get paid very much.
+Well, that's not saying the high wage caused the MIT type
+to work hard.
+They just say we work hard because we're nerds.
+So basically, it's not about the wage causing hard work.
+It's about a third factor causing both.
+So you can't just say higher wages cause more work
+and claim it's because of the effect of the wage.
+What you need is you need some kind of experiment to look at.
+And in fact, in the 1970s they actually ran
+a pretty cool experiment.
+They actually ran what's called The Negative Income Tax
+Experiment.
+The NIT, not the basketball tournament,
+but the Negative Income Tax Experiment.
+And the Negative Impact Experiment,
+they actually varied-- they didn't vary people's wages
+because people had jobs-- they actually took over their taxes.
+They said you're going to pay tax to the federal government
+anymore.
+We'll pay them for you.
+We're going to vary how much tax you pay.
+Some of you are going to pay a lot of tax, some of you
+will pay less.
+So your net take home wage, which
+is after all, what matters.
+What you care about is what you take home.
+Your net take home wage is going to vary randomly.
+Some of you are going to suddenly start
+taking home a lot more, suddenly going to take home a lot less.
+And it's going to be random.
+So you don't have to worry about this problem
+of different people earning different amounts.
+And what you find is exactly what we learned here.
+That the men didn't really respond
+and the women responded a lot.
+Now that's an old study.
+There's actually a really interesting more recent study
+which is to look at lottery winners.
+So what a couple studies in this vein have done
+is they've collected data on people who play the lottery.
+And conditional on playing the lottery,
+it's random whether you win.
+That's pretty convincing unless you're Whitey Bulger.
+How many have seen Black Mass yet?
+None of you?
+Wow.
+You guys?
+OK, good.
+Some people like think pleasure is a normal good.
+Black Mass is excellent and Whitey Bulger of course,
+was this famous crook in Boston who
+happened to win the lottery in 1980 something in Boston.
+Statistically unlikely, but there you go.
+So unless you're Whitey Bulger, winning the lottery
+is a random thing.
+So basically in some sense, you can take two people who are
+identical, they both play the lottery,
+but one won and one didn't.
+That's the only difference between them.
+And you can ask what happened to labor supply
+to the person who won the lottery.
+So these studies have looked at that.
+And what they found that people who win the lottery do
+work less, but surprisingly little less.
+People that win the lottery, the average winner
+got about $55,000.
+So it's the megabucks winners.
+Big winners.
+Got $55,000 a year and earned only $1,900 less as a result.
+Is this testing substitution effects,
+income effects, or both?
+The lottery example?
+If I look at lottery winners versus non lottery winners,
+am I estimating substitution effects, income effects,
+or both?
+Income effect only.
+Because there's nothing changed the relative price of leisure
+here.
+It's only shifted your income.
+So it's saying the income effects are pretty small.
+Yeah?
+So if they're getting $5,000 a year,
+doesn't that in effect, change their wages?
+There's a certain numbers of hours
+that you would work a year?
+No, no.
+They got a gift.
+They literally got a got a check $55,000.
+And then they then could decide if they're going to work less
+or not.
+They have a job.
+They're working a certain amount making $50,000.
+I suddenly say here's a check, $55,000.
+What are you going to do now?
+And they take their $50,000 they were earning and earn $48,000.
+You'd think they might say screw it.
+I'm going to quit.
+I could have the same income and all leisure.
+But they-- surprisingly little effect in the labor supply.
+Now questions about that?

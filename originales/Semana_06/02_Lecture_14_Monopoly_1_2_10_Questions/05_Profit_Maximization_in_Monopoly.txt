@@ -1,0 +1,184 @@
+
+OK.
+Now let's take this and talk about how
+a monopolist maximizes profits.
+Let's talk about monopoly profit maximization.
+Go to Figure 14-4 which is a bit busy.
+So let's slowly go through figure 14-4.
+Here's a monopolist.
+He faces demand of the form q equals 24 minus p.
+OK?
+And we're going to say, in this case,
+we're going to assume that his cost function is
+c equals 12 plus q squared.
+Remember, that could be big Q or little q
+because there's only one player in the market.
+I made it big Q. But it could be either.
+OK?
+12 plus q squared.
+Now recall, armed with these two,
+you can tell me what the profit maximizing quantity is.
+How can we solve for the problem maximizing quantity?
+What rule are we going to use?
+What's our fundamental rule of profit maximization?
+Marginal revenue equals marginal cost.
+So we're going to set marginal revenue equal to marginal cost.
+Marginal revenue, in this case, is 24 minus 2Q.
+
+OK?
+Marginal cost, in this case, is what?
+2Q.
+
+I just differentiated that.
+I inverted that and differentiated it.
+I differentiated that.
+So 24 minus two equals to 2Q.
+Therefore Q star equals six.
+The monopolist is going to produce six units.
+And we can see we could see two stars equal six
+because we can see-- now go to your diagram.
+That's where marginal revenue equals marginal cost.
+Marginal revenue equals marginal cost at six units.
+OK?
+Marginal because revenue equals marginal cost at six units.
+We just solve for mathematically there.
+You can see from your graph here.
+OK.
+Questions about that?
+Now what's the price?
+Quantity is six.
+What's the price?
+
+Who said 18?
+Someone said 18.
+OK.
+Why?
+You're matching with the demand curve.
+Yeah.
+OK.
+This is good.
+Usually less intelligent previous years
+weren't as smart as you guys.
+They would say 12.
+Because they would say, well, look.
+There's this intersection at six.
+And we follow the dotted line over to the y-axis.
+That's 12.
+But what's wrong about that is exactly
+what this gentleman said.
+That does not respect the demand curve.
+The monopolist has to respect the demand curve.
+If he wants to sell six, he gets to charge 18.
+If he charges 12, he's not going to sell six.
+At 12, people want some much bigger number.
+So to sell six, he's going to charge 18.
+So here is the thing that's going
+to mess you up on the monopoly profit maximization.
+OK?
+This is the thing you've got to get right.
+OK?
+Marginal cost equals marginal revenue gives you the quantity.
+The price comes from taking that quantity
+and plugging it back into the demand function.
+You have to respect the demand curve.
+OK?
+So to get the price that's going to go along with that quantity,
+you have to respect the demand curve.
+And so the profit maximization is not
+going to be six units at a price of 12.
+It's going to be six units at a price of 18.
+Now we can see that if this is a perfectly competitive firm,
+would they produce more than six units or less than six units?
+Look at this graph.
+There's a perfectly competitive firm.
+Well, first of all, they would face downwardly sloping demand.
+But if this was not a monopolist,
+this was a firm in a competitive market
+and they were facing a downward sloping demand,
+they would produce more because they'd
+set marginal cost equal to-- they would do the marginal cost
+equals price.
+And they would end up choosing a higher point.
+OK?
+But the monopolist does not.
+OK?
+The monopolist chooses 18.
+And the monopoly profits are-- his marginal cost
+at that level, we can read off the marginal cost curve.
+His marginal cost is 12.
+His average cost is eight.
+OK?
+So his average cost at a production of six is eight.
+So his profits are 18 minus eight times six,
+or profits of 60.
+His profits are 60.
+He's made this huge profit square.
+OK?
+And indeed, you could show yourself
+it's not profit maximized if you produced another unit.
+You might say, look.
+This is crazy.
+That monopolist could sell a seventh unit
+at above marginal cost.
+Why not do that?
+Right?
+If you're the competitive firm and you
+could sell another unit above marginal costs,
+you will do that.
+Well, here the monopolist-- if he
+sells the seventh unit-- what would
+he have to charge to sell the seventh unit?
+What price would he have to charge?
+What?
+17.
+17.
+And what would his marginal cost be for the seventh unit?
+OK.
+The price of the 17th unit, the price of the next unit-- I'm
+sorry.
+The price of the seventh unit would be 17.
+What would the marginal cost be?
+Marginal cost would be 14.
+He would make money.
+Why doesn't he sell that next unit?
+Because the loss on the previous unit--
+Because that's not his marginal revenue.
+That's the price.
+His marginal revenue has to account for the fact
+that he loses money on the previous units,
+that now in those previous six units
+he only gets to charge 17 instead of 18.
+So his total profits would be 7 times
+17 minus 12 plus 7 squared.
+OK?
+Which is 58.
+Which is less than the 60 he made.
+So he even though he makes money on the margin
+by selling the next unit, he loses money overall.
+Because he poisons all his other sales.
+OK?
+So even though the price is above the marginal cost,
+he doesn't sell that unit because price
+isn't marginal revenue.
+Marginal revenue incorporates all the money
+he loses on the previous units.
+OK?
+Questions about that?
+Now notice one last thing.
+Even monopolists have to obey the shutdown rule.
+So we also in the short run have to always check
+the shutdown rule condition, which
+we have to make sure the price is greater
+than the average variable cost.
+OK?
+In this case, 18 is greater than six.
+So he produces.
+But remember to check that shutdown rule in the short run.
+OK?
+So the bottom line is the monopolist maximizes profits
+by setting marginal revenue equal to marginal cost.
+That is not price.
+That is marginal revenue.
+And that will result in the monopolist
+producing fewer units and not producing units
+even though his marginal cost is below the market price.

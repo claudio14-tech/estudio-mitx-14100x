@@ -1,0 +1,843 @@
+1
+00:00:01,630 --> 00:00:08,119
+OK, well, now we've just said, look, we tax a lot in the US.
+
+2
+00:00:08,119 --> 00:00:12,290
+Basically taxes amount to about 20% of our economy.
+
+3
+00:00:12,290 --> 00:00:14,430
+That's a big share of our economy.
+
+4
+00:00:14,430 --> 00:00:16,400
+So it matters who bears them.
+
+5
+00:00:16,400 --> 00:00:18,670
+It's actually a pretty important topic.
+
+6
+00:00:18,670 --> 00:00:21,340
+If we've just learned that, god, we have no idea.
+
+7
+00:00:21,340 --> 00:00:24,670
+We have 20% of economy's taxes, and we actually
+
+8
+00:00:24,670 --> 00:00:27,720
+don't know who bears them unless we have these elasticities.
+
+9
+00:00:27,720 --> 00:00:31,570
+That makes elasticities pretty important numbers
+
+10
+00:00:31,570 --> 00:00:35,180
+Basically, think about, if you think about, in the real world,
+
+11
+00:00:35,180 --> 00:00:37,730
+a tax on gasoline.
+
+12
+00:00:37,730 --> 00:00:39,980
+We tax hundreds of billions of dollars
+
+13
+00:00:39,980 --> 00:00:42,404
+of gas taxes every year.
+
+14
+00:00:42,404 --> 00:00:44,070
+We'd like to know who bears those taxes.
+
+15
+00:00:44,070 --> 00:00:46,147
+That means we'd like to know the elasticities.
+
+16
+00:00:46,147 --> 00:00:47,730
+So the last thing I want to talk about
+
+17
+00:00:47,730 --> 00:00:51,210
+is how do economists go about getting these elasticities?
+
+18
+00:00:51,210 --> 00:00:55,800
+How do we estimate elasticities?
+
+19
+00:00:55,800 --> 00:00:59,520
+Estimating elasticities.
+
+20
+00:01:07,005 --> 00:01:08,005
+Estimating elasticities.
+
+21
+00:01:10,520 --> 00:01:13,380
+OK, so let's get to estimating elasticities.
+
+22
+00:01:13,380 --> 00:01:15,492
+So these elasticities are really, really important
+
+23
+00:01:15,492 --> 00:01:17,700
+for government policy for thinking about the fairness
+
+24
+00:01:17,700 --> 00:01:20,510
+of tax policy.
+
+25
+00:01:20,510 --> 00:01:23,210
+But estimating them turns out to be very hard.
+
+26
+00:01:23,210 --> 00:01:26,330
+Which is great because that's how come I have a job.
+
+27
+00:01:26,330 --> 00:01:28,080
+If it was easy I wouldn't have a job.
+
+28
+00:01:28,080 --> 00:01:31,360
+Most of what I do is estimate elasticities.
+
+29
+00:01:31,360 --> 00:01:33,501
+It's more exciting than it sounds.
+
+30
+00:01:33,501 --> 00:01:35,500
+And the reason it's more exciting than it sounds
+
+31
+00:01:35,500 --> 00:01:38,050
+is because estimating elasticities
+
+32
+00:01:38,050 --> 00:01:40,530
+means struggling with the fundamental issue
+
+33
+00:01:40,530 --> 00:01:41,420
+of statistics.
+
+34
+00:01:41,420 --> 00:01:44,670
+Which is separating correlation from causality.
+
+35
+00:01:48,170 --> 00:01:50,170
+If you want to estimate an elasticity,
+
+36
+00:01:50,170 --> 00:01:53,760
+you have to be able to separate correlation from causality.
+
+37
+00:01:53,760 --> 00:01:57,480
+Correlation as we know, is when two variables move together.
+
+38
+00:01:57,480 --> 00:02:02,220
+Causality is when one causes the other to move.
+
+39
+00:02:02,220 --> 00:02:04,630
+If something's correlated, there's not necessarily
+
+40
+00:02:04,630 --> 00:02:06,780
+a causal relationship.
+
+41
+00:02:06,780 --> 00:02:10,894
+And yet that's not understood by most people.
+
+42
+00:02:10,894 --> 00:02:11,810
+Some classic examples.
+
+43
+00:02:11,810 --> 00:02:14,880
+My favorite example comes from a famous econometrics textbook
+
+44
+00:02:14,880 --> 00:02:17,980
+about a cholera epidemic in Russia in the Middle Ages.
+
+45
+00:02:17,980 --> 00:02:20,432
+There's a cholera epidemic and people
+
+46
+00:02:20,432 --> 00:02:21,640
+are dying all over the place.
+
+47
+00:02:21,640 --> 00:02:24,864
+So the government in its wisdom said, look, its cholera
+
+48
+00:02:24,864 --> 00:02:27,030
+because having different effects in different areas.
+
+49
+00:02:27,030 --> 00:02:28,530
+We have a certain number of doctors.
+
+50
+00:02:28,530 --> 00:02:30,040
+Let's send the doctors to the area
+
+51
+00:02:30,040 --> 00:02:32,610
+where the cholera epidemic is the worst so they can treat it.
+
+52
+00:02:32,610 --> 00:02:33,710
+So they did.
+
+53
+00:02:33,710 --> 00:02:35,940
+And the people sat around and said you know what?
+
+54
+00:02:35,940 --> 00:02:37,420
+Did you notice that wherever there's more doctors
+
+55
+00:02:37,420 --> 00:02:38,550
+there's more cholera?
+
+56
+00:02:38,550 --> 00:02:41,280
+So they started killing the doctors.
+
+57
+00:02:41,280 --> 00:02:41,915
+True story.
+
+58
+00:02:41,915 --> 00:02:45,020
+Something happened here recently with Ebola too.
+
+59
+00:02:45,020 --> 00:02:45,681
+Really?
+
+60
+00:02:45,681 --> 00:02:46,181
+Yes.
+
+61
+00:02:46,181 --> 00:02:49,571
+The aid workers were attacked repeatedly.
+
+62
+00:02:49,571 --> 00:02:50,070
+Wow.
+
+63
+00:02:50,070 --> 00:02:52,111
+If you could send me a link to something on that.
+
+64
+00:02:52,111 --> 00:02:56,150
+I'd love to use that, a little more modern example.
+
+65
+00:02:56,150 --> 00:02:58,720
+So basically that's a problem with correlation causality.
+
+66
+00:02:58,720 --> 00:03:01,230
+Now this isn't actually just an ancient problem,
+
+67
+00:03:01,230 --> 00:03:03,330
+or third world problem.
+
+68
+00:03:03,330 --> 00:03:04,970
+One of my favorite things I like to do
+
+69
+00:03:04,970 --> 00:03:08,450
+is pick on our lesser institution up the street.
+
+70
+00:03:08,450 --> 00:03:11,590
+In 1988-- oh, that's right we have some Harvard students
+
+71
+00:03:11,590 --> 00:03:12,090
+here.
+
+72
+00:03:12,090 --> 00:03:12,903
+I'll talk slower.
+
+73
+00:03:17,770 --> 00:03:23,670
+In 1988, a Harvard University dean conducted a series
+
+74
+00:03:23,670 --> 00:03:28,610
+of interviews with students and found that those who take
+
+75
+00:03:28,610 --> 00:03:30,944
+an SAT preparation courses, which wasn't-- now everybody
+
+76
+00:03:30,944 --> 00:03:32,193
+takes SAT preparation courses.
+
+77
+00:03:32,193 --> 00:03:34,340
+Back then it was not a very widespread phenomena.
+
+78
+00:03:34,340 --> 00:03:36,340
+Not as widespread.
+
+79
+00:03:36,340 --> 00:03:39,920
+Those who take SAT courses scored an average of 63
+
+80
+00:03:39,920 --> 00:03:42,297
+points lower out of the 1600 points that
+
+81
+00:03:42,297 --> 00:03:43,990
+were available at that time.
+
+82
+00:03:43,990 --> 00:03:46,320
+The dean concluded that people should not
+
+83
+00:03:46,320 --> 00:03:48,400
+take SAT preparation courses.
+
+84
+00:03:48,400 --> 00:03:49,650
+They were bad for you.
+
+85
+00:03:49,650 --> 00:03:52,800
+Because people who took them scored lower.
+
+86
+00:03:52,800 --> 00:03:55,020
+This is another excellent example
+
+87
+00:03:55,020 --> 00:03:58,070
+of confusing correlation with causality.
+
+88
+00:03:58,070 --> 00:04:00,140
+Because what the dean did not consider is
+
+89
+00:04:00,140 --> 00:04:02,760
+who decides to take the SAT courses?
+
+90
+00:04:02,760 --> 00:04:05,770
+Maybe kids who need more help on their SATs.
+
+91
+00:04:05,770 --> 00:04:07,830
+So the fact they scored lower might not
+
+92
+00:04:07,830 --> 00:04:09,995
+mean the SAT courses hurt them.
+
+93
+00:04:09,995 --> 00:04:11,370
+It might mean they were just guys
+
+94
+00:04:11,370 --> 00:04:12,470
+who are going to score lower anyway
+
+95
+00:04:12,470 --> 00:04:13,960
+and maybe the SAT course helped them.
+
+96
+00:04:13,960 --> 00:04:15,834
+Maybe they would have scored 200 points lower
+
+97
+00:04:15,834 --> 00:04:19,170
+because taking the course they only scored 63 points lower.
+
+98
+00:04:19,170 --> 00:04:23,530
+So what the dean did was confuse correlation and causality.
+
+99
+00:04:23,530 --> 00:04:25,655
+The course did not choose students-- cause students
+
+100
+00:04:25,655 --> 00:04:28,040
+to do worse on their SATs.
+
+101
+00:04:28,040 --> 00:04:29,680
+It was just a correlation between those
+
+102
+00:04:29,680 --> 00:04:33,930
+taking the course and those who did worse on their SATs.
+
+103
+00:04:33,930 --> 00:04:37,700
+This turns out to be a critical issue when we try to estimate
+
+104
+00:04:37,700 --> 00:04:41,000
+elasticities in the real world.
+
+105
+00:04:41,000 --> 00:04:47,580
+So to see that let's look at figure 3.7.
+
+106
+00:04:47,580 --> 00:04:51,910
+And let's imagine that we need to understand--
+
+107
+00:04:51,910 --> 00:04:55,380
+we want to tax pork, and we need to understand
+
+108
+00:04:55,380 --> 00:04:56,642
+who's going to bear that tax.
+
+109
+00:04:56,642 --> 00:04:57,850
+We need to know elasticities.
+
+110
+00:04:57,850 --> 00:04:59,002
+If we're going to tax pork, we want
+
+111
+00:04:59,002 --> 00:05:00,377
+to know who's going to bear that.
+
+112
+00:05:00,377 --> 00:05:02,440
+The pork producers or pork consumers?
+
+113
+00:05:02,440 --> 00:05:05,595
+So we want the elasticity of demand, or the elasticity
+
+114
+00:05:05,595 --> 00:05:08,590
+of supply, for pork.
+
+115
+00:05:13,410 --> 00:05:20,050
+So let's imagine that what we said is, Gee.
+
+116
+00:05:20,050 --> 00:05:22,830
+What we said is we're going to look at what happens
+
+117
+00:05:22,830 --> 00:05:25,044
+when the price of beef rises.
+
+118
+00:05:25,044 --> 00:05:26,710
+Remember when the price of beef rises it
+
+119
+00:05:26,710 --> 00:05:28,760
+shifts the demand for pork out.
+
+120
+00:05:28,760 --> 00:05:31,770
+So people want more pork, and they'll pay a higher price.
+
+121
+00:05:31,770 --> 00:05:35,420
+They move from point e_1 to point e_2 prime.
+
+122
+00:05:35,420 --> 00:05:38,840
+So what does that imply the elasticity is?
+
+123
+00:05:38,840 --> 00:05:40,180
+Positive.
+
+124
+00:05:40,180 --> 00:05:42,870
+It implies that a higher price leads to higher quantity.
+
+125
+00:05:42,870 --> 00:05:45,880
+So you looked at that experiment and say, holy [MUTED] I
+
+126
+00:05:45,880 --> 00:05:47,740
+invalidated the rules of 14.01.
+
+127
+00:05:47,740 --> 00:05:50,130
+We have a positive elasticity of demand for pork.
+
+128
+00:05:50,130 --> 00:05:53,180
+The price rose and the quantity rose.
+
+129
+00:05:53,180 --> 00:05:54,800
+Well, you'd be wrong.
+
+130
+00:05:54,800 --> 00:05:57,340
+You'd be wrong because you'd be looking at a correlation
+
+131
+00:05:57,340 --> 00:05:58,680
+not a causality.
+
+132
+00:05:58,680 --> 00:06:02,260
+The price increase did not cause that demand increase.
+
+133
+00:06:02,260 --> 00:06:06,580
+The price increase was because demand increased.
+
+134
+00:06:06,580 --> 00:06:10,660
+However, on the other hand-- On the other hand,
+
+135
+00:06:10,660 --> 00:06:16,170
+if you looked at, say a rise in the price of hogs.
+
+136
+00:06:16,170 --> 00:06:20,120
+Then you'd say, Gee, the price rose, the quantity fell.
+
+137
+00:06:20,120 --> 00:06:24,120
+That would give you a correct sign to elasticity.
+
+138
+00:06:24,120 --> 00:06:26,050
+Basically the key with estimating elasticity
+
+139
+00:06:26,050 --> 00:06:28,060
+is we have to ask ourselves, Is this
+
+140
+00:06:28,060 --> 00:06:33,960
+a shift of the demand curve or a shift along the demand curve?
+
+141
+00:06:33,960 --> 00:06:38,420
+The elasticity measures the slope along the demand curve.
+
+142
+00:06:38,420 --> 00:06:41,300
+A shift of the demand curve is the elasticity.
+
+143
+00:06:44,070 --> 00:06:48,240
+And that is what's measured when we go from e_1 to e_2.
+
+144
+00:06:48,240 --> 00:06:50,680
+But when we go from e_1 to e_2 prime,
+
+145
+00:06:50,680 --> 00:06:54,450
+we're measuring a shift of the demand curve.
+
+146
+00:06:54,450 --> 00:06:58,020
+We're not measuring anything about the elasticity of demand.
+
+147
+00:06:58,020 --> 00:06:59,440
+Now what are we getting?
+
+148
+00:06:59,440 --> 00:07:01,970
+Going from e_1 to e_2 prime?
+
+149
+00:07:01,970 --> 00:07:03,110
+What are we measuring?
+
+150
+00:07:03,110 --> 00:07:06,911
+If you take delta Q. If you take the percentage change in Q,
+
+151
+00:07:06,911 --> 00:07:09,160
+a percent change in price, going from e_1 to e_2 prime
+
+152
+00:07:09,160 --> 00:07:09,810
+what are you measuring?
+
+153
+00:07:09,810 --> 00:07:11,393
+Somebody raise their hand and tell me.
+
+154
+00:07:11,393 --> 00:07:12,340
+Elasticity of supply.
+
+155
+00:07:12,340 --> 00:07:14,030
+Elasticity of supply.
+
+156
+00:07:14,030 --> 00:07:16,130
+Because you're moving along the supply curve.
+
+157
+00:07:16,130 --> 00:07:17,960
+We need to know both slopes.
+
+158
+00:07:17,960 --> 00:07:19,470
+So that's why it's positive.
+
+159
+00:07:19,470 --> 00:07:21,830
+The elasticity of supply will be non-negative.
+
+160
+00:07:21,830 --> 00:07:24,640
+Because a higher price will call forth a higher quantity.
+
+161
+00:07:24,640 --> 00:07:26,700
+You're measuring that.
+
+162
+00:07:26,700 --> 00:07:30,670
+So the key thing is that we need to isolate shifts
+
+163
+00:07:30,670 --> 00:07:31,729
+in supply curves.
+
+164
+00:07:31,729 --> 00:07:33,770
+So let's focus on estimating elasticity of demand
+
+165
+00:07:33,770 --> 00:07:34,600
+for a moment.
+
+166
+00:07:34,600 --> 00:07:38,480
+If you want estimate the elasticity of demand,
+
+167
+00:07:38,480 --> 00:07:43,170
+you have to isolate a shift in the supply curve.
+
+168
+00:07:43,170 --> 00:07:49,200
+However, that is sometimes harder than it seems.
+
+169
+00:07:49,200 --> 00:07:50,682
+And let's talk about why.
+
+170
+00:07:50,682 --> 00:07:52,140
+Let's think again about the example
+
+171
+00:07:52,140 --> 00:07:56,390
+I keep using about a drought that raises the price of hogs.
+
+172
+00:07:56,390 --> 00:07:58,029
+And therefore causes a supply shift in.
+
+173
+00:07:58,029 --> 00:08:00,070
+Now according to everything I've told you so far,
+
+174
+00:08:00,070 --> 00:08:01,444
+that'd be a great way to estimate
+
+175
+00:08:01,444 --> 00:08:04,990
+the elasticity of demand.
+
+176
+00:08:04,990 --> 00:08:08,351
+Can anyone tell me why that might not be such a great way?
+
+177
+00:08:08,351 --> 00:08:08,850
+Yeah.
+
+178
+00:08:08,850 --> 00:08:11,510
+Just the drought is also going to affect the price of beef.
+
+179
+00:08:11,510 --> 00:08:12,410
+Exactly.
+
+180
+00:08:12,410 --> 00:08:15,120
+Because the drought doesn't just affect the market for pork.
+
+181
+00:08:15,120 --> 00:08:16,690
+It affects the market for beef too.
+
+182
+00:08:16,690 --> 00:08:18,220
+And if the drought raised the price of beef,
+
+183
+00:08:18,220 --> 00:08:19,178
+what's going to happen?
+
+184
+00:08:22,850 --> 00:08:25,150
+The demand for pork will increase.
+
+185
+00:08:25,150 --> 00:08:32,090
+So we can see that in figure 3.8.
+
+186
+00:08:32,090 --> 00:08:37,460
+Now the drought caused the supply curve for pork
+
+187
+00:08:37,460 --> 00:08:38,630
+to shift in.
+
+188
+00:08:38,630 --> 00:08:42,190
+But it also caused the demand curve for pork to shift out.
+
+189
+00:08:42,190 --> 00:08:44,930
+Because suddenly beef got more expensive too.
+
+190
+00:08:44,930 --> 00:08:47,520
+So if we estimated the elasticity,
+
+191
+00:08:47,520 --> 00:08:51,460
+we would estimate delta-- we'd have to make the percentage
+
+192
+00:08:51,460 --> 00:08:54,930
+change from Q1 to Q2 over the sudden change in price.
+
+193
+00:08:54,930 --> 00:08:56,840
+But that's not the right elasticity.
+
+194
+00:08:56,840 --> 00:08:58,810
+That's not the slope of the demand curve.
+
+195
+00:08:58,810 --> 00:09:01,994
+That's slope of the demand curve plus an extra bit.
+
+196
+00:09:01,994 --> 00:09:02,910
+Or minus an extra bit.
+
+197
+00:09:02,910 --> 00:09:03,410
+I'm sorry.
+
+198
+00:09:03,410 --> 00:09:05,032
+You get it too low in elasticity.
+
+199
+00:09:05,032 --> 00:09:05,990
+Because it'd be offset.
+
+200
+00:09:05,990 --> 00:09:08,690
+Indeed, you can imagine a world where you could actually
+
+201
+00:09:08,690 --> 00:09:09,840
+get a zero elasticity.
+
+202
+00:09:09,840 --> 00:09:11,780
+If there was a big enough shift in demand,
+
+203
+00:09:11,780 --> 00:09:14,280
+you could end up with the quantity of pork unchanged.
+
+204
+00:09:14,280 --> 00:09:17,222
+Imagine that the drought caused a rise
+
+205
+00:09:17,222 --> 00:09:19,430
+in the price of pork and a rise in the price of beef.
+
+206
+00:09:19,430 --> 00:09:22,390
+And imagine beef and pork were very good substitutes.
+
+207
+00:09:22,390 --> 00:09:26,100
+You could end up in a situation where you stayed at Q_1.
+
+208
+00:09:26,100 --> 00:09:28,810
+And if you would then estimate-- say Wow, the price of hogs
+
+209
+00:09:28,810 --> 00:09:32,022
+just went up, and pork demand didn't change.
+
+210
+00:09:32,022 --> 00:09:33,480
+Therefore pork demand is inelastic.
+
+211
+00:09:33,480 --> 00:09:35,980
+And you'd be wrong.

@@ -1,0 +1,219 @@
+
+So let's start with topic-- with this first topic,
+which is choosing the optimal allocation--
+
+choosing the optimal allocation.
+OK.
+So, basically, as we highlighted with the perfectly competitive
+versus perfectly price discriminating case,
+the variety of outcomes that deliver the same total size
+of the pie in the economy, and the question is--
+how do we side--
+how do we decide between them?
+How do we evaluate who gets the money?
+And the way we do that is by creating what we
+call a social welfare function.
+
+That is-- what we do is we basically take
+the same tools we've worked with at the individual level
+and bring them up to the social level.
+Essentially, the social welfare function
+is essentially an utility function for society.
+It essentially says how does society
+weight the utility of different members?
+In other words, the social welfare function
+is some function of the utility of person one,
+utility of person two, all the way to the utility
+person 350 million--
+350 million people in America.
+It's some function that takes everybody's utility
+and aggregates it into a number.
+And that represents social welfare.
+Just like utility takes our consumption
+of each good and aggregates into a number.
+It's the same basic idea.
+So consider, for example, Figure 22.1.
+This is our typical indifference mapping,
+but now we're not choosing between pizza and movies,
+or what you could consumption today and consumption tomorrow,
+but rather between individuals.
+In this case, Homer and Ned.
+OK.
+And what this says is just as I have combinations of pizza
+and movies that leave me indifferent,
+society's combinations of resources
+allocated across Homer and Ned, which
+leaves society indifferent.
+That is what these ISO welfare curves
+show you is the combination of resource allocations
+that leave society indifferent.
+So society is indifferent.
+Between Homer having U1H and Ned having U1N.
+That is, Ned having relatively high utility home
+or having relatively low.
+And Homer having U2H and Ned having U2N.
+That is, Homer having higher utility.
+Ned having lower.
+OK.
+So these are basically--
+these ISO welfare curves represent the maximization
+of this social welfare function.
+They represent the points, just like indifference curves
+represent the points across goods
+among which indifferent, this represents
+the allocation across individuals among which
+among are indifferent.
+Now, of course, the trick is, with utility functions--
+well, before you took this course,
+you had no intuition what utility function looked like,
+but we have some sense of what utility function looks
+like now with diminishing margin utility, et cetera.
+What is a social welfare function look like?
+How can we possibly aggregate our feelings
+about everybody in society?
+Well, there's a couple common forms that
+are typically used to help think about allocation decisions.
+The first typical form is what we
+call the utilitarian social welfare function,
+due to Jeremy Bentham.
+If you visit University College London,
+they actually had his head on display for a while
+till some kids took it out and used it as a soccer ball.
+And they had to put it away.
+But he's a famous philosopher from the UK.
+And he developed the utilitarian social welfare function,
+which simply said, the social welfare function
+of some society is the sum of all the individual utilities.
+So if U1 plus U2 plus all that out,
+plus all the way to U350 million.
+You just literally add up everybody's utility.
+And that is your total social welfare.
+It's a pretty intuitive--
+it's a pretty intuitive idea.
+So, basically, we say everyone in society
+is given equal weight.
+We're not drawing any judgments about who
+we care more or less about.
+This is sort of a non-judgemental social welfare
+function.
+It simply says we care equally about everyone,
+just add them up.
+So what that says is that I'm in--
+as long-- if transferring goods from person one to person two
+makes person two happier than it makes person one sadder,
+we should do it.
+In other words, if transferring utils from the homeless--
+if transferring a dollar from a homeless guy to Bill Gates--
+from a homeless guy to Bill Gates--
+makes Bill Gates, and it makes the homeless guy sadder,
+we should do it.
+We don't care more about--
+we're indifferent between Bill Gates and the homeless guy.
+We just want to do what maximize utility.
+So now, does that mean that we are indifferent about who
+has the dollars?
+Does that mean since we're just--
+we're indifferent among utility, does that
+mean we're indifferent among dollars?
+No, it doesn't, and why not?
+Why does being indifferent among utility,
+that is I don't care who has the utils,
+mean we're not indifferent among dollars.
+That is, I don't care as dollars.
+Yeah.
+You would have diminishing marginal utility?
+Exactly, because diminishing marginal utility, indeed,
+if everyone had the same utility function, OK,
+for the same utility function, this--
+if everyone had the same utility function,
+this would say we want to redistribute until everyone
+had the same income.
+Why?
+Because if we had the same utility function,
+then diminishing marginal utility
+would say that if I have more money than you,
+we're better off taking some for me, giving it to you.
+So this is quite striking.
+This says that in a world where we're indifferent among people,
+there's no goody liberal--
+goody two-shoes liberals or harsh conservatives here.
+We are just indifferent among everyone.
+In such a world, we would want massive income redistribution.
+Why?
+Because as long as it's a diminishing marginal utility,
+a dollar a poor person makes them
+much happier than a dollar for a rich person makes them sadder.
+So this to me is really one of the most striking things
+that we'll learn as we think about this topic is
+that redistribution of income is not
+a fundamentally socialist or even liberal concept.
+Redistributing income simply follows from the notion
+that we're indifferent among people in society.
+And plus the diminishing marginal utility.
+Those two things give you redistribution of income.
+OK.
+Now this isn't-- despite that, this is often viewed
+as a fairly conservative social welfare function.
+The much more liberal parallel would
+be what's called a Rawlsian social welfare function.
+John Rawls was a famous philosopher at Harvard.
+He said, look, we shouldn't care about everyone in society
+equally.
+We should care about making sure society's worst off member
+is as good as possible.
+OK.
+So the Rawlsian social welfare function
+is the min of U1, U2, dot dot dot dot.
+That is all we care about is making sure
+that the worst off person is as good off as possible.
+Maximize-- it's a maxi-min social welfare function.
+We want to maximize utility of the worst off person.
+OK.
+Now that has some appeal.
+The way Rawls approached this, was he said,
+look, think about ourselves behind what he
+called the veil of ignorance.
+Think about yourself before you're born.
+You're not born yet, and you have no idea
+what you will be born into.
+You are equally likely born to the richest member of society
+and the poorest member of society.
+Equal probabilities throughout the distribution.
+In such a world, he argued, we would
+want to make sure that the poorest person is as well
+off as possible because we're afraid of being
+born that poorest person.
+In other words, the highly risk adverse individual,
+from behind a veil of ignorance, he claimed,
+would like this social welfare function.
+Now that is sort of appealing.
+However, it has the unappealing feature
+that this social welfare function says
+that, let's say that everyone else in the world
+has exactly $40,000, except I have a million dollars
+and this guy has $399,000--
+has $39,000-- I'm sorry.
+Everyone else in the world has $40,000, but I have a million
+and he has $399,999.
+He's $1 short.
+Rawls says that we are better off
+taking all my-- taking $960,000 from me to give $1 to him.
+Right?
+Because all we care about is him,
+he's the worst off member of society.
+OK.
+So if I have a trait of taking 960 from me to get--
+talk about a leaky bucket--
+if taking $960,000 from me delivers only $1 to him,
+Rawls would say, it's worth it.
+That's a little bit silly.
+Right?
+It's hard to imagine that we'd actually
+have those preferences.
+So this is sort of an extreme liberal version, which
+is make the poorest person as wealthy as possible, which
+has some appeal, because, in some sense,
+it would protect us all from being that poorest person.
+But also has some negative-- negative effects,
+which would imply sort of over extreme distribution
+in certain situations.

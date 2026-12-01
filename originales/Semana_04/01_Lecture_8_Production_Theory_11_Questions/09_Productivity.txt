@@ -1,0 +1,250 @@
+
+Now the last thing I want to cover
+comes to a comment that was made earlier,
+which is the issue of productivity
+and technological change.
+
+And here we will come back to the Debbie Downer
+of economics, Thomas Malthus.
+
+Malthus is a guy who must not have been treated
+very well by his parents or something,
+because this guy was really depressed.
+OK?
+And basically, Malthus' point was, look,
+let's think about the production of food.
+OK?
+Think about the production of food.
+He wrote this in 1798.
+We weren't producing a whole lot of interesting stuff.
+Food was kind of the main thing we produced.
+So let's think about the production of food.
+He said, think about the inputs to food.
+He said, the inputs for food are fundamentally--
+the inputs for food are labor, which
+is flexible-- you can change how much labor you
+have working on a farm-- and land, which is not.
+We are endowed with this certain Earth.
+Unless Matt Damon's successful, we're not going to get to Mars.
+OK?
+We've got basically this certain Earth.
+It's a fixed amount of land.
+OK?
+And so what Malthus pointed out is, when it comes to farming,
+the short run is the long run.
+He said, look, in the long run, we talk about all of our inputs
+being variable.
+But in the long run, land is not variable.
+Land is fixed.
+There's a fixed amount of land on this Earth.
+So he said, we've got the following problem.
+We've got population constantly growing.
+OK?
+Yet we only have a level of productivity
+where there's some maximum.
+At some point, we've maxed out how much we can produce off
+this land, right?
+We can have 1,000 workers on each acre picking
+individual pea pods, but ultimately the land is fixed.
+Yet population continues to grow, so we are screwed.
+So his conclusion was, Earth was destined
+to endless cycles of famine, because basically
+what would happen is, we'd run out of ability
+to produce food in this land, we'd
+have to starve our population back down so we could start
+another cycle again of using the land to being
+able to feed people.
+OK?
+So that's pretty sad.
+And he wrote this book.
+And since Malthus wrote this book in 1798,
+the world population has risen 800%--
+actually closer to 1,000% now since Malthus wrote his book.
+And we're fatter than ever.
+OK?
+Granted, there's starvation around the world,
+although as the Nobel Prize-winning economist Amartya
+Sen pointed out, famines are not about technology.
+Famines are about politics.
+What Sen pointed out is, there's never
+been a famine in a democracy.
+Think about it for a minute.
+What Sen said, if you think about famines,
+they're always in dictatorships, and they're always about--
+or places with broken-down government
+where basically, it's just about not being
+able to distribute food fairly.
+There's never been a famine in a democracy.
+So famines are not about technology.
+There's plenty of food to feed the world.
+Famines are about a breakdown of civil society and other reasons
+that food is not getting distributed fairly.
+OK.
+So coming back, by and large, we have
+plenty of food in the world, despite the fact
+the population's grown 1,000%.
+And why is that?
+What did Malthus miss?
+The amount of land is fixed.
+He's right.
+What did he miss?
+Technological improvement.
+What he missed is the fact that land is fixed,
+but the arability of that land is not.
+The amount of food you can produce on a given acre of land
+has gone up enormously.
+Fertilizers, tractors, all the specialized kind
+of stuff we can do in farming-- now I've
+extended the knowledge of my farming
+with the words "fertilizer" and "tractors."
+But basically-- seriously, we have disease-resistant seeds.
+We have better land management practices.
+And the result is that production of food
+is actually rising per capita.
+We're better and better at producing food.
+Indeed, world food consumption per capita is up 40%
+since 1950, despite a rapidly growing population.
+So what Malthus missed, and what we haven't taught so far,
+is that actually, the right production function
+is Q is really A times F of L and K,
+where A is some productivity factor-- that basically, we
+can improve the quantity over time; that technology changes;
+that there's some productivity factor which improves-- which
+can improve over time and which can offset
+the limitation of technology.
+So Malthus' point was, we're doomed
+by the ever-diminishing product of labor.
+What he missed is, offsetting that ever-diminishing product
+of labor is the ever-increasing technology in the farm sector.
+This is not just true in agriculture.
+Look at one of the most famous examples
+of production outside of agriculture,
+which is car production.
+Basically, before the early 1900s,
+car production was an incredibly laborious, intensive process
+where these skilled craftsman went through and built the car.
+Then Henry Ford came along and said,
+basically, we can just make a car with interchangeable parts.
+And we could have people stand at different parts
+of the conveyor belt and do their part.
+They can specialize, and we can increase the productivity
+of producing cars.
+And that's exactly what he did.
+Now this seems obvious to us now,
+but that was totally radical at the time
+when Henry Ford thought of this.
+And he basically, almost overnight,
+could produce a car at half the cost of his rivals.
+And he revolutionized the way cars are built.
+Now in fact, we might think, OK, that's all well and good,
+but the assembly line's the assembly line--
+we're done with that.
+But in fact, as Perloff points out in this book,
+we're far from done.
+He talks about this company called
+Tata, which we have a relationship with here at MIT.
+They produce the Nano, which is a car for $2,500.
+OK?
+How does this work?
+Well, it's much lighter.
+It's smaller, but it has more room because it does things
+like pushing the wheel wells to the outside of the car
+to create more room for passengers to sit in the car.
+And it minimizes the moving parts so they're easily
+exchangeable and you can easily fix what's wrong with the car.
+So basically, for a given amount of capital and labor,
+we're able to produce more.
+So this is a constantly ongoing process, this process
+of technological improvement.
+And it turns out to be ultimately
+perhaps the most important question in economics,
+which is, what determines improvements in productivity?
+Because really, ultimately, given
+that the amount of capital and labor-- based on--
+let me back up.
+Ultimately what do we care about?
+In the long run, we care about our standard of living.
+
+We care about-- which is essentially Q per capita.
+OK?
+Roughly speaking, this is all that matters
+in the long run-- how much we have
+over how many people we got.
+OK?
+That's what matters.
+We care about our standard of living.
+OK?
+And what drives the standard of living?
+Well, in the long run, it's the amount of workers,
+it's the amount of machines, and it's technological progress.
+Now workers, we know how to make more of them.
+Capital, we'll talk about where that comes from later.
+We'll talk about how actually, increased savings by society
+leads to more capital and more machines.
+And we'll talk about that towards the end
+of the semester.
+But the key thing that we want to focus on now
+is, what about technological progress?
+What drives that?
+Well, what's interesting is that until 1973-- from World War
+II to 1973, we had very rapidly rising technological processes.
+This can be measured very readily, because you can just
+measure for any given amount of workers and capital
+how much is produced.
+And from World War II to 1973, productivity grew by about 2.4%
+a year.
+So a given worker with a given machine
+could produce 2.4% more stuff year over year over year.
+That's impressive.
+That means that literally by doing nothing but just
+continuing to have the same workers, the same machines,
+we're 2.4% richer every single year.
+OK?
+But from 1973 to the early 1990s,
+productivity fell to less than 1% a year-- productivity growth
+to less than 1% a year.
+So if you think about it, that means over-- from 1973--
+so if you take this 20-year from '73 to the early '90s, that
+means our economy was at least a third smaller than it
+would have been.
+Literally, the US economy was a third smaller
+than it would have been had we continued
+with that productivity growth.
+That's a really big difference.
+OK?
+Imagine all of you being a third richer.
+OK?
+That matters.
+OK?
+So what happened?
+Well, one reason is that basically-- one reason why
+we were suddenly less productive as a society
+was that essentially, we saved less.
+And savings is a key driver, as I'll
+talk about later, towards accumulating capital
+and productivity growth.
+But in general, we don't really have
+great theories for why there was such a productivity slowdown.
+However, we do know though the productivity slowdown
+ended around the early 1990s and picked up again.
+And until-- from about 1993 till the recession started in 2008,
+productivity was back to growing about 2.3% a year.
+So a productivity slowdown started in the mid-'70s, then
+picked up again starting in the early '90s and was back
+to a historical rate of about 2.3% a year.
+Then it got killed in the recession,
+but that's a temporary-- this is a long-run concept.
+It's hard to know what to make of a bad few years.
+But over the long run, it picked back up.
+Now the question is, why?
+What happened?
+And the general answer is, people
+think it was the IT revolution-- that essentially,
+the introduction to the computerization,
+the internetization of the workplace led
+to a massive increase of productivity per worker.
+OK?
+So that's the leading theory for why productivity finally
+started growing again.
+Many people call it the Second Industrial Revolution--
+the Digital Revolution.

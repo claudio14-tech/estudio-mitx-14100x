@@ -1,0 +1,183 @@
+
+Why don't we get started.
+Thanks everyone for coming on this Thanksgiving holiday.
+I like to reward the people who show up to this one
+by giving an answer to the question on the final.
+So since you guys showed up, one of the answers is true.
+So let's focus today, continue our discussion of capital
+markets and how people make choices over time.
+So today we're going to take what we learned last time
+and talk about how people make choices when payments occur
+in different periods of time.
+Remember, you can't treat payments
+at different periods of time the same.
+A payment tomorrow is not worth the same as a payment today.
+A payment next year is not worth the same
+as a payment this year.
+And so to make choices over time,
+how do we figure out-- how do we compare different choices that
+may pay off in different periods?
+And the answer is really quite simple.
+We just pick the option with the highest present value.
+So if you face a choice across options
+that pay off in different periods,
+you want to choose the option with the highest present value.
+So for example, let's consider a professional athlete who's
+thinking about two contracts.
+The first contract pays $1 million today
+and the second contract pays $500,000 today and $1.5 million
+in 10 years.
+
+How should the professional athlete, having taken 1401,
+consider-- there was a pitcher on the San Diego Padres
+who went to MIT.
+So we have had at least one professional athlete--
+how would they consider making this decision?
+Well, you can't just add them up,
+even though press reports would do so.
+Press reports would say this is a $1 million
+contract that is a $2 million contract.
+That's what you read in the press coverage.
+But you know you can't just compare them
+that way because they pay in different periods.
+You have to compare their present values.
+Well, the present value of the first contract is $1 million,
+that's the present value of the first contract
+because it's paid today.
+The present value of the second contract
+is $500,000 plus $1.5 million discounted to today.
+So over 1.1 plus I to the 10th because it pays in 10 years.
+So you've got to take that $1.5 million in the future
+and discount it today.
+And you want to ask is that greater or less
+than $1 million.
+If it's greater than $1 million, you take the second contract.
+If it's less then $1 million, then you don't.
+So for example if the interest rate is 7%,
+the present value of this contract is $1.3 million.
+So you take it.
+Yeah, I'm sorry.
+Why are you using nominal rate?
+We're using nominal rate because these are the actual dollars
+you get in the future.
+We use the nominal rate not the real rate
+because we're discounting the actual dollars you
+get-- this is actually hard.
+I actually debate with [? Dongee ?] about this.
+But we want to use the nominal-- [? Dongee ?] was right,
+by the way.
+I was wrong.
+We want to use the nominal rate because we're actually
+looking at the nominal dollars you get in the future.
+So that you using the nominal dollars you get in the future
+you're use the nominal rate.
+And so basically, if that nominal rate was 7%,
+then you'd want to then the present value
+would be $1.3 million.
+And you'd say that's a great deal, I'll take it.
+But if, for example, the interest rate was 14%,
+the present value would be $0.9 million.
+And you wouldn't want to take it.
+So the point is in comparing these options, which
+option you take is going to depend on the discount rate,
+on the interest rate.
+You can't simply to add up the dollars
+because the dollars are paid in different periods of time.
+And the point is the reason this is a worse
+deal at a high interest rate is because at the high interest
+rate, I could have taken the $1 million today and invested it.
+And in 10 years, I would have had much more
+than taking $500,000 today, investing it and having
+the $1.5 million paid in 10 years.
+So the higher the interest rate, the more you want to get
+paid today.
+The lower the interest rate, the less sad
+you are about being paid in the future.
+That's the key insight of weighting these contracts.
+Weighting these present value contracts.
+So the idea of present value is to bring
+all these future dollars into today's terms
+so that you can compare apples to apples.
+Let's do-- I'm a sports nut.
+We might not have any sports fans, but let's do one example.
+You don't need to write this down.
+But let's do one example for those
+who follow sports-- which is, those who follow sports,
+follow baseball, will know of a pitcher named Max Scherzer.
+Max Scherzer was one of the best pitchers in baseball,
+and last year in the off-season, he signed a $210 million
+contract with the Washington Nationals for seven years.
+So a seven-year $210 million contract.
+At the time, that was the 10th richest contract ever signed
+in baseball and the second richest ever for a pitcher,
+just slightly behind-- I think it was either Felix Hernandez
+or Clayton Kershaw.
+I'm not sure who was richer at that point.
+So it was the second highest contract in baseball history.
+However, it then became revealed that while it
+was a seven-year contract, the $30 million was not $30 million
+for just seven years.
+It was $15 million for each of 14 years.
+Now to the casual observer, you just
+say fine, whatever, it's $210 million dollars.
+But not to you guys.
+You're not the casual observer.
+You recognize that that's worth less.
+That in fact, if we use a 5% discount rate,
+that contract is only worth about $166 million dollars,
+not $210 million dollars, which is good for 20th overall
+and only fourth among pitchers.
+And if you're Max Scherzer, you want
+to feel good about yourself.
+You want to say I've got the second richest contract ever
+for a pitcher.
+But we know we have to tell Max, I'm sorry,
+you actually own the fourth highest contract ever
+because you didn't account for the fact that's paid over
+14 years not over 7 years.
+So basically, that's a common issue
+that people face in dealing with these decisions.
+Here's another example we see a lot-- Mega Millions.
+Let's come back to the lottery.
+There was a recent Mega Millions about a year
+ago where someone won $290 million.
+And we're like, wow, that's incredible, $290 million.
+Well, the way this works, you don't get a check
+for $290 million.
+What you get is it's paid out over 20 years.
+When you win a lottery, a big lottery like the Mega Millions,
+they pay it out for 20 years.
+So they pay you $14.5 million a year for 20 years.
+So actually, in present value terms, that $290 million
+if the discount rate was-- let me back up.
+Often actually, you're given a choice.
+You're given a choice.
+Would you like $290 million spread over 20 years
+or would you like a lump sum today?
+And the lump sum they get today is typically
+at a fairly high discount rate, usually about 7% or more.
+So your choice would be something like $290 million
+over 20 years or like $160 million today.
+Usually it's a little more than half as much.
+And basically, it's equivalent at about a 7% interest rate.
+So typically what people will get
+is a choice between a payment today or payment
+over 20 years that equilibrate at about a 7% interest rate.
+So which you take should depend on what
+you think the rate of interest you
+can earn on the payment today is.
+If you think you can earn more than 7%, take the money today.
+If you think you can't, let it be paid out over time.
+But the bottom line is, when you hear $290 million,
+it's not $290 million.
+It's a lowly $164 million.
+So nobody is hurting, but they're not
+getting as much as advertised.
+So the point is whenever you hear a number that's paid out
+over time, you cannot simply add those numbers up.
+Just like you can't add the values of steak and gold
+and apples.
+You've got to weight them differently.
+And that's what present value does.
+It allows you to weight it differently.
+Questions about that?

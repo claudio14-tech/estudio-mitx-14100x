@@ -1,0 +1,230 @@
+
+Now we get into a little bit of a purely theoretical space,
+which is going to be-- quite frankly
+you know I'm disappointed my mom's here for this lecture.
+It's a little bit boring quite frankly today.
+It's worse because I find the pure theory kind of boring.
+But you'll understand by next time
+why it turns out to be a very critical component
+of everything we'll do for consumer theory.
+Which is to actually-- so we did income shifts where we actually
+talk about decomposing the effects of price changes.
+Decomposing the effects-- so decomposing price changes.
+
+So this is a little bit of spinach
+we have to eat to get to the dessert of under-- of some fun
+applications we can do with it.
+OK.
+Now, we all know from the very first lecture
+that if you raise the price of a good people want less of it.
+OK?
+Demand curves slope down.
+OK?
+It turns out that really that response
+is a combination of two different effects at work.
+So when the price goes up, quantity demanded goes down.
+That turns out to be two different effects at work.
+One we call the substitution effect.
+And one we call the income effect.
+The substitution effect and the income effect.
+So the two effects are-- the substitution effect
+is, when a price goes up, how much less of that good
+do you want, holding your utility constant?
+The substitution effect is how much less of the good
+do you want, holding your utility constant.
+The income effect is, how much less of the good
+do you want because you're poorer?
+OK?
+The income effect is, so in other words, holding prices
+constant how much the income effect
+is holding prices constant, how much less of the good
+do you want because you're effectively poorer?
+So the substitution effect is holding utility constant,
+how much less of the good do you want because the price
+ratio has changed?
+The income effect is, holding prices constant,
+how much less do you want because you're effectively
+poorer.
+OK?
+So this is pretty hard.
+So let's actually go and look at it graphically.
+OK?
+So let's go to figure 6-3.
+We're going to do a number of figures of this type
+so you get used them.
+So looking at figure 6-3.
+
+We are initially at a point like A. With the price ratio
+we talked about last time.
+With the price of-- we have up there.
+Movies are 8 bucks, pizza is 16 bucks.
+OK?
+We're at point A and you're choosing
+three pizzas and six movies, and you're
+on budget constraint one.
+Now as I talked about a few minutes ago,
+imagine the price of movies rises from 8 bucks to 12 bucks.
+Your budget constraint pivots inward to BC_2
+and you choose a new point C. We just
+did that a few minutes ago, you choose fewer movies.
+You move from 6 to 4 movies.
+What I'm saying is that reduction of movies
+actually is composed of two different steps that
+happen simultaneously, but are important theoretically
+to distinguish.
+The first step is the substitution effect,
+which is, forget about the fact that the price of movies
+going up has constrained your opportunity set.
+Forget about that for a minute.
+Forget about the fact you're effectively
+poorer because the price of movies have gone up.
+Instead ask, how many fewer movies
+do you want just because movies have gotten more expensive.
+OK?
+How do we tell that?
+We tell that by drawing an imaginary budget constraint,
+that's the BC prime.
+That's, its dashed because it's not
+a real budget constraint it's just a theoretical concept.
+And that budget constraint has two features.
+It has the new slope, so it's parallel
+to the new budget constraint.
+So it's the same slope of BC_2, that's feature one.
+It's slope is the new price ratio,
+but it's tangent to the old indifference curve.
+So it's asking, holding utility constant, which we do along
+any indifference curve, right, holding utility constant,
+how many fewer movies do you want just because movies
+have gotten more expensive?
+Holding utility constant, how many
+movies-- how many fewer movies do you
+want just because movies have gotten more expensive?
+OK?
+We call this notion-- we call this the notion
+of the substitution effect.
+
+We also have a name for this.
+We call this the notion of compensated demand, that
+is compensating you for how much poorer you are because movies
+have gotten more expensive.
+If we compensate you so your utility's no lower,
+how many fewer movies do you want?
+And the key point here is that the substitution effect
+is always negative-- is always negative.
+That is, if I make you no poorer by raising the price of movies,
+but I raise the price of movies, you will always
+choose fewer movies-- you will always choose fewer movies.
+OK?
+Now there are two ways to prove this proposition.
+The first way is graphically.
+Let's look again at figure 6-3.
+OK?
+If point B is on the same indifference curve as point A,
+and yet it is tangent to a steeper budget constraint,
+it must be to the left of point A. Right?
+So graphically you can see this if point B is going
+to be on the same indifference curve as point A,
+but it's going to be tangent to this new steeper budget
+constraint, it must be to the left to point A.
+So graphically we can see it right away.
+But let's actually do it mathematically
+because that's going to become important later.
+Let's actually do a little mathematical proof.
+OK?
+Which is, let's think about what the substitution effect does.
+It puts you at a tangency between the indifference
+curve and prices.
+We know at such a tangency, the marginal utility
+of movies over the marginal utility of pizza
+equals the price of movies over the price of pizza.
+We showed last time that is true at the optimum.
+Right?
+The price ratio has just risen.
+The price of movies has just gone up relative
+to the price of pizza.
+Since we're still going to be tangent to the indifference
+curve, that means this must go up too.
+If the price ratio goes up that means the marginal rate
+of substitution must go up.
+How do you make the marginal rate of substitution go up?
+How do you do that in reality?
+You don't control your marginal rate of substitution.
+What do you actually do in reality?
+Let's get some other folks involved.
+Someone else tell me.
+Yeah?
+You can decrease proportion.
+You have to change how you bound the goods.
+
+Right, and so how do I-- what do I
+do in particular about my bundle of movies and pizza?
+If I want to make this go up-- I want
+to make my marginal utility of movies fall, I'm sorry
+rise, when my marginal utility of pizzas fall,
+how do I do that?
+Just make every piece smaller.
+
+Remember marginal utility is inversely related.
+Yeah, go ahead.
+You can take away movies and buy more pizza.
+Exactly, because remember the marginal utility
+is a negative function of the quantity.
+So if I take away movies, that makes this go up.
+If I replace them with pizzas, that makes this go down.
+So that makes this whole ratio go up.
+OK?
+So if I have to-- if the price goes up,
+therefore this ratio goes up, therefore
+I have to be substituting for pizza into movies.
+So by definition, the substitution effect
+is negative.
+OK?
+You have to be substituting for pizza into movies
+if you want to keep that relationship constant.
+OK?
+So the substitution effect is always negative.
+Now, the substitution effect doesn't really
+make sense unless we pair-- I'm going fast
+but you gotta get through this and then go back--
+doesn't really make sense unless you pair it
+with the income effect.
+OK?
+So let's now say-- the income effect is saying remember,
+holding the prices constant, what
+is the effect on your demand of being effectively poorer?
+Well how do we do that?
+Well we can see that directly in our graph.
+Because holding the prices constant
+means moving from BC prime to BC_2.
+Because BC prime was drawn to be parallel to BC_2.
+So we could basically say as you move from BC prime
+to BC_2, what happens to the amount of movies you want?
+Well at BC prime you want 4.89 movies,
+at BC_2 you want 4 movies, so the income effect
+is a 0.89 drop in movies.
+So the income effect is, how many
+fewer movies you want because you're effectively poorer.
+Now once again, this is theoretical.
+But it's very important because it highlights
+a price change has two pieces.
+The one piece is, it's changing the relative price
+that you have to pay across different goods.
+And that's going to affect your consumption.
+The second is, it's changing your underlying resources,
+and that's going to affect your consumption.
+OK?
+And as a result, those two things
+come together to form the total response to the price change.
+OK.
+So once again, it's changed our relative prices
+and that's going to affect you consumption.
+It's changing your effective income, your opportunity set,
+and that's going to affect your consumption.
+And those two work together to determine the final change.
+In this case, you get a 0.89 from the first effect,
+I'm sorry you get a 1.11 from the first effect,
+then you get a 0.89 from the second effect,
+they add up to the total change of 2.
+OK?
+That's pretty hard stuff.
+Questions about that?

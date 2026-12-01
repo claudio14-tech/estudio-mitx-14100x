@@ -1,0 +1,118 @@
+
+Now that is a good transition to the next thing
+I want to talk about, which I sort of implicitly
+talked about a bit, which is how do we now
+compare the different market equilibria?
+We've now talked about the three types of markets-- monopoly,
+perfect competition, oligopoly.
+How can we actually think about comparing them?
+What's the implications of each?
+So let's think about the three forms of market organization--
+monopoly, oligopoly, and perfect competition.
+And let's think about our United Airlines, American Airlines
+example.
+And I ask-- with these three market organizations,
+what do we get for the total market quantity,
+and what do we get for the profits per firm?
+
+Well, if there's a monopoly-- that is,
+if there's a cooperative cartel, then we
+know the total quantity in the market is 96 flights
+and the profits for a firm are 4608.
+We solved that.
+If there's an oligopoly-- that is,
+a non-cooperative oligopolistic market, then
+the quantity produced is 128.
+Each firm produces 64 and each firm makes profits of 4096.
+Now we haven't solved for this, but one of you guys
+can tell me-- if this is a perfectly competitive market,
+how many units will be produced at what price?
+It's a perfectly competitive market.
+If we suddenly said this was perfectly competitive--
+and obviously it going be hard to think so with only two
+firms-- but imagine it was perfectly competitive,
+what will would be the quantity produced
+at what price if this market was perfectly competitive?
+
+Yeah?
+They produce 192.
+They produced 192, and how'd you get that?
+Setting the price to the marginal cost.
+Because of the perfectly competitive market--
+that's the key.
+Price would equal marginal costs.
+So the price-- so what were the profits per firm be?
+0-- in the long run, a perfectly competitive market is 0 profits
+and there'd be 192 flights.
+
+So what you see is that the more cooperative
+the equilibrium gets-- here is totally uncooperative.
+It's a million firms competing, driving the marginal price
+to marginal cost.
+Here it's some cooperative but not totally.
+It's fewer firms, but they're fighting against each other.
+Here it's totally cooperative.
+What you can see is it gets better for firms,
+but fewer units get sold.
+
+What does this mean for welfare?
+Well, we could solve for consumer and producer surplus
+in all these cases.
+It would take a little time.
+But you now have the tools that you
+can solve for consumer and producer surplus
+for each one of these cases.
+What you're going to find is that as you
+move to a competitive market, producer surplus falls
+but total welfare goes up.
+Consumer surplus is rising more than producer surplus is
+falling because you're reducing the deadweight loss.
+Remember, go back to our first lecture on welfare.
+The perfectly competitive outcome
+is the welfare maximizing outcome.
+The perfectly competitive outcome
+is the outcome that maximizes the sum of producer
+and consumer surplus.
+So by definition, we know this is
+the best case for the total size of the surplus.
+It turns out that it's not a terrible rule
+to say that the welfare of the market
+is proportional to quantity sold within any given market.
+Because, basically, the lower the quantity,
+the more the deadweight loss is essentially
+proportional to quantity.
+If you've got a market which starts in perfect competition
+with 192 units sold, then as those units
+sold fall that means you're moving away from the welfare
+maximization towards-- and creating deadweight loss.
+And that restriction in quantity is trades that aren't made.
+In other words, this is a market where
+if every trade that was valuable was made,
+you'd see 192 flights.
+So if you only see 96 flights that means
+there's 96 more flights that would be value creating
+that are not happening.
+And that causes deadweight loss.
+So what we're saying is the more monopolistic
+is the market, the more deadweight loss there is.
+The better for consumers -- the better for producers,
+but the worse for society.
+And that's how we compare these.
+Now where oligopoly ends up between these two extremes--
+that's what 14.12 is all about-- the course 14.12 is all about.
+You could have an oligopoly as a case that end up close to here
+or close to here.
+So oligopoly is, in some sense, just the middle.
+And where it is in the middle is hugely variable and hugely
+hard to figure out and depends on an enormous number of things
+that we have a whole course devoted to.
+We just know that it's in the middle here
+between the extremes of perfect competition and monopoly.
+And where it ends up depends on a host of factors.
+We've done one example where it ends up sort of halfway
+in between, but that's just sort of an arbitrary formulation.
+In general, we just know it ends up,
+with several firms competing, you're worse off as a society
+than with perfect competition, but better off than
+if it's a monopoly.
+Any questions about that?

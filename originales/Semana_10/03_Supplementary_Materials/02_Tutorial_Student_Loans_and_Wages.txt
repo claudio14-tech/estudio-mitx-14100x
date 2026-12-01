@@ -1,0 +1,124 @@
+
+Welcome.
+So today we're going to be discussing this student loans
+and wages example, which is going to relate student
+loans with first wages from people that are now
+graduating from college.
+Right?
+So for that, we're going to use this choice
+under uncertainty framework together with tax and policy
+design.
+So we're going to start with two economic agents, Oliver
+and Dan.
+So Oliver has this offer of $85,000 after college.
+He can either take the offer or, if he rejects this offer,
+he's going to get an offer of $160,000,
+but only with probably of 50%, or an offer of $40,000
+with a probability of 50%.
+So he can either take the safety or he can go to the lottery
+if he rejects this offer.
+He has a utility over consumption of square root.
+Right?
+And we're going to have Ben, which
+is the second character, which is
+in the same situation as Oliver.
+He has the same offer, and if he rejects,
+he's going to play the same lottery,
+but then has to make $27,400 in payments of student loans
+during this first year.
+Right?
+So we're going to start asking, does Oliver accept or reject
+the offer?
+Right?
+So the expected utility of Oliver if he accepts the offer
+is going to be given by the square root of 85,000,
+because he's going to make $85,000 for sure.
+Right?
+What if Oliver rejects the offer?
+So his expected utility of rejecting the offer
+is going to be 0.5, which is the probability that he's
+going to get the high offer, times his utility
+with the high offer, plus 0.5 that he's
+going to get the low offer times his utility at the low offer.
+Right?
+So if you do math, this is going to come out as 0.5 times 400
+plus 0.5 times 200, which is 300, which
+is the square root of 90,000.
+Right?
+So for Oliver, the lottery of either having
+160,000 with 50% or 40,000 with 50%
+is equivalent of having $90,000 for sure, which
+is more than the offer that he currently has,
+which is of $85,000.
+So Oliver rejects the offer.
+
+And in fact, he would reject any offer below $90,000.
+Right?
+Our second question is going to be about Dan.
+So what about Dan?
+
+Is Dan going to accept or reject the offer?
+
+So if Dan accepts the offer, his expected utility
+of accepting the offer is going to be $85,000 minus the 27,400
+he must make in student loan payments, which
+is the square root of $57,600, which is 240.
+Right?
+On the other hand, if he rejects,
+he's going to have a utility given
+by 0.5 times 160,000 minus his 27,400 plus the 0.5 40,000
+minus 27,400.
+So if you put this in a calculator and you do the math,
+this is going to come out to around 238.
+Right?
+So for Dan, because he has the student loans,
+then he's going to accept the offer.
+
+So Dan not only is going to consume
+less because he has the student loans,
+but he's going to consume less on average,
+because this expected wage from this lottery is $100,000.
+And Dan has an expected wage of $100,000,
+and then is going to have an expected wage of $85,000.
+Right?
+So this is a case where just by having student loans is
+changing the way Dan is going to approach the labor market,
+because he has to pay back his loans, so he cannot afford,
+really, to get this bad job, while Oliver can actually play
+the lottery, and even if he does get the bad job,
+this is not so bad for him.
+Right?
+So imagine now the government designs
+a new policy, which is, you're going
+to pay 19% of your income, regardless of what it is,
+in student loans.
+Right?
+So this is what people generally call income-based repayment.
+
+The idea is, this is a fixed repayment.
+You have to pay $27,000.
+In this case, you are going to pay 19% of your income,
+and that's going to be all of the payments you make.
+What would Dan do now in this case?
+So his expected utility of accepting
+is going to be 0.81, which is 1 minus the 19%,
+times 85,000, which is 0.9 times the 85,000.
+And his expected utility of rejecting is 0.5 times
+0.81 times the 160,000 plus 0.5 times the 81 times the 40,000.
+So note that this all comes down to 0.9 times
+whatever it was inside, which is the expected utility for Dan.
+So this comes out as 0.9 times the square root of 90,000.
+Right?
+So now in this case, what we're going to have
+is that Dan is going to reject the offer.
+
+So this is an example where the design of the repayment plan,
+so the design of the policy, is going
+to affect not only how much Dan is actually paying in the end,
+but also what decisions Dan is making after he has
+to pay for his student loan.
+So in this case, he would reject the offer,
+and he would go for the lottery, which
+has a higher expected value, rather than in this case where,
+because he has to make fixed payments,
+he's going to reject the offer.

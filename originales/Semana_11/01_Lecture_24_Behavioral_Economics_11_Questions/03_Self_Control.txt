@@ -1,0 +1,202 @@
+
+So let's start by talking about the time inconsistency
+model, which as I said is really this sort of workhorse--
+inconsistency model-- which is sort of the workhorse
+of behavioral economics.
+
+Basically, the idea here is not to question
+the notion of really anything we've done so far in terms
+of writing down utility functions,
+describing how utility functions work.
+It's not to question the notion of rationality, the notion
+that people make well-informed decisions
+based on utility function.
+The idea of the time inconsistency model
+is simply to question self control.
+The idea is to say not that the model we write down is wrong,
+but that people are unable to carry out the plans
+the model implies--
+that the model with self is correct,
+but that people cannot carry out what the model actually tells
+them to do because they face self control problems.
+So they could optimize utility functions,
+they can do all the math we've done,
+when the utility function tells them
+to do x that they have problems of actually carrying that out.
+And basically, this arises in many situations where--
+this sort of problem arises in many situations
+where there is basically short term costs and long run
+benefits.
+In any situation of this type, we've
+documented that individuals will face self control problems.
+So a classic example here that we spent a lot of time on
+is smoking.
+
+People want to quit smoking.
+Clearly, that has a long run benefit
+but also clearly has a short run cost,
+which you feel like shit for a week and for many years.
+The actual, physiological addiction to smoking
+is over in about two weeks, actually.
+The mental part takes much, much longer.
+But nonetheless, you wake up feeling awful
+when you're trying to withdraw.
+But the benefits accrue much later
+in the fact that you live longer, OK?
+How about savings?
+Something we spent two lectures talking about last week
+or the week before.
+Savings-- OK, once again, short--
+remember, savings is a bad.
+Savings is not a good.
+It's a bad.
+It's deferring today's consumption
+for tomorrow's consumption.
+What better example of something with short run
+costs and long run benefits is there than saving?
+The cost is you defer today's consumption.
+The benefit is you consume more tomorrow.
+There's also the classic example of diet or exercise, things
+with short run costs unless you're
+like a runner's high kind of person.
+Exercise is hard and annoying and you'd rather
+be doing something else.
+Dieting is awful.
+We can all agree on that.
+We'd all rather eat something that tastes great and has
+a lot of calories than something that tastes crappy and has
+no calories.
+These are all things with a short run cost
+but long run benefits.
+In this case, the long run benefit is better health.
+So , wide variety phenomenon that we are exposed to in life
+have this feature, OK?
+And it doesn't mean the model we've written down
+are wrong for these things.
+Like, our savings model is still correct.
+Our intertemporal consumption model is still correct.
+It's just that we assumed that I could choose
+a point in that budget constraint
+save x and consume y in period two.
+And maybe I can't.
+Maybe I'm unable to.
+Now, there's two types of evidence for these kinds
+of self control problems, OK?
+Two types of evidence.
+The first type of evidence we see it basically lab or field
+experiments--
+
+basically, experiments people have
+run to test whether individuals face
+these self-control problems.
+So here's a great example of an experiment that was run
+in Amsterdam, classic example.
+They took a bunch of employees.
+You don't need to know the details.
+This is just sort of to understand how this works.
+They took a bunch of individuals and they asked them.
+Here's a list of snacks that you can have in one week.
+Please choose which snack you'd like in one week.
+And there was a range.
+There was unhealthy and healthy.
+And at that point, about half the people
+chose to have a healthy snack in one week and about half
+chose an unhealthy snack in one week.
+They came back one week later and said, you know what?
+I got a surprise for you.
+You can change your mind today right now.
+If you want to change your mind, you can rechoose.
+And what happened was more than half
+of those who chose the healthy snack switched
+to the unhealthy snack when it right in front of them
+and only 15% stuck with the healthy snack while the 35%
+switched to unhealthy snack.
+Because then, the cost was right in front of them.
+It was no longer long run.
+There was a long run benefit to eating the healthy snack.
+But the cost is in front of you--
+you turning down the brownie right now instead of-- it's
+easy to turn down the brownie a week from now.
+It's hard to turn down the brownie right now.
+That's a self-control problem.
+OK, so individuals, there's sort of lots of evidence
+that individuals face these kinds of self-control problems.
+The other kind of evidence that people face
+is the demand for commitment devices.
+
+That is, if you have a self-control problem
+and you know it, what do you want?
+You want a device that will force you to commit
+to behave in the long run.
+You will have a demand for something
+which actually makes your life is less pleasant now in order
+to make it more pleasant later, which we never would do
+in our standard model so far.
+In the standard 14.01 model, you'd
+never choose something that makes you worse off.
+But actually, the idea here is you
+choose something that makes you worse off
+now for a benefit later.
+So for example, the classic example--
+joining a health club.
+Almost 90% of people who join health clubs,
+lose money relative to actually just paying every time they go.
+Why do they join?
+Because then they feel guilty about not going.
+It's a commitment to go to the health club.
+If you pay every time you go, then it's like,
+well, I don't want to pay today.
+I'm not gonna work out.
+But if you belong, you're like, oh, I feel guilty.
+I pay all this money every month.
+I better go work out.
+So, annual memberships to gyms are a commitment device.
+There are things banks one called Christmas clubs where
+they take money out of your savings every week
+and put it aside in a separate account
+so money is there for Christmas.
+That's another example.
+Perhaps the most extreme example is syrup of ipecac.
+Anyone hear of this?
+Syrup of ipecac is something you can take which having taken it,
+if you consume alcohol, you will vomit.
+Now, why in the hell would you ever
+take something which would make you throw up?
+And the answer is it's a commitment device to not drink.
+Alcohol-- once again, short term benefit,
+short term cost of drinking, short term
+cost to not drinking, long term benefit to not drinking.
+This is a way to enforce it.
+Now, there's nothing we've taught you
+so far which should tell you, make yourself
+unpleasant by throwing up.
+But commitment demand, the fact that that exists--
+indeed, if you look at any bad behavior, any bad behavior--
+smoking, drinking, eating--
+and you look at the recommended quitting methods,
+they are all commitment devices.
+Put a dollar away every time you smoke.
+Have a friend yell at you every time you have a drink.
+All this stuff-- it's all about stuff which doesn't make sense
+so far in our course but does make sense
+once you realize individuals have self control problems
+and they need these commitment devices, OK?
+Questions about that?
+And look, lastly, the last thing--
+we hesitate to do this in economics.
+But just think about introspection, OK?
+We all know how hard it is to control ourselves around things
+we wish we didn't.
+For me, it's biting my nails, OK?
+I know I should stop biting my nails.
+I'd like to stop biting my nails.
+But when it's the night before something is due
+and I'm stress out, I bite my nails.
+Or, when my team is losing on TV, I bite my nails.
+And I know I should stop but I'm like, I'll stop tomorrow.
+And I've tried the thing--
+I've tried a commitment device.
+I've tried painting this stuff on your nails
+to makes them taste bad.
+It just tastes bad when I bite my nails.
+It doesn't solve the problem.

@@ -1,0 +1,202 @@
+
+So what have companies done to try to deal with this problem?
+To try to do the separation of ownership and control?
+What has emerged over the last 20, 25 years
+to try to deal with this problem?
+Anyone know?
+Well, you're a set of owners.
+You own a company.
+You've got managers who you're worried
+aren't profit maximizing.
+What might you do?
+Yeah?
+You could give the managers a share of the company.
+You could get the managers invested in the profits.
+You could move to a world where managers own stock or stock
+options in the company.
+And in fact, that's grown enormously.
+If you look at the figure 12.1, this
+shows CEO compensation over time.
+In 1989 the typical CEO made about $2 and 1/2 million.
+And almost all of it was-- let's see.
+I think these labels are wrong.
+It should be mostly salary and bonus in '89
+and not stock gains.
+I think these labels are wrong.
+We'll have to go back and look at this.
+So actually, screw this figure.
+Put it away.
+I think it's wrong.
+So basically, a long time ago, most managers
+got paid mostly in salary and wages.
+But over time, there's been a huge growth
+in investing managers in the ownership of the company.
+And that's done in two ways.
+One way is by giving them stock.
+By literally giving them shares of the company.
+So you literally say to the managers look,
+your compensation will now be at least partly
+in the form of actual ownership of the company.
+Company does well, you benefit.
+Company does badly, you suffer.
+So you might not want to buy that jet
+because that's going to come out of profits that you
+have a share of.
+The other approach that has grown in popularity--
+it grew in popularity lot in the 1980s and 1990s
+was to move to stock options.
+
+Stock options.
+Now what's a stock option?
+A stock option is basically a certificate
+that says the holder has the right to buy shares of stock
+at today's price.
+So for example, let's say you are
+CEO of a company where the stock price is currently $100.
+And the company wants to incentivize you.
+They can give you a million shares
+of stock, which will cost them a hundred million dollars.
+Or they can give you a million options.
+And the way the option work is it says you, the CEO,
+always have the right to buy shares of this company at $100.
+Now why is that valuable?
+We'll it's valuable because what if the company is up to $150
+in value?
+You can then buy the shares at $100, and sell them $150,
+you've just made $50 million.
+So the right to buy stock at today's price
+is an option that is valuable if the stock goes up in value.
+Because if you can buy at today's price,
+and it ends up at a higher price,
+you can buy at today's price and sell at tomorrow's price
+and make money.
+And that's how stock options work.
+And that's called-- stock options
+you buy at what's called the strike price.
+They're issued with some kind of strike price.
+And that's essentially saying, look
+we're going to give you-- think of it this way.
+We're going to give you stock at this price.
+If it goes up, you're going to make money.
+If it goes down, you make nothing.
+Because if it goes down, you have to buy it at this price,
+you don't make any money.
+And that's how stock options work.
+Questions about that?
+
+Now what's the advantage of a stock option?
+Well, it's a lot cheaper.
+Because remember, if I'm going to give you-- you're
+the CEO-- if I'm going to give you a million shares of a stock
+worth $100, it's going to cost me $100 million.
+If I'm going to give you a million options,
+it's going to cost me much less because they only
+pay out if the stock goes up.
+Indeed, there's a mathematical formula
+for valuing those options developed here
+at MIT by a couple Nobel Prize winners.
+A famous option value formula.
+And on average, options are typically worth about half
+of what given the stock is.
+That's a very crude summary.
+But roughly speaking, it's about half
+as expensive to give someone an option
+as it is to actually give them the stock.
+So that's why firms went to stock options.
+They said, look, it's got all the benefits.
+It makes guys work to raise profits at half the cost.
+Why not?
+Why not go to stock options?
+But it turns out that stock options
+have two particular problems that were not well recognized
+at the time that they grew in popularity.
+And that ultimately led in many ways to the economic recession
+that we experienced in the late 2000s.
+The first problem with stock options
+is they lead to gambling.
+
+They lead companies to take risks which are not
+in the company's best interest.
+So let's say there's two workers in the company, Roman
+and David.
+And let's say Roman is given stock in the company.
+Roman gets stock and David gets options.
+
+Roman gets stock and David gets options.
+
+For simplicity, let's assume they're both
+going to be in this company.
+It's Gruber Co.
+It's my 14.01 company.
+They're going to be in this company for one year
+and then they're going to leave.
+So they only care about one year.
+It's going to be for one year and then
+they're going to leave.
+And let's say they're given a choice of a risky investment.
+
+The choice of the risky investment
+is there's a 10% chance that you make $100, a 90% chance
+that you lose $20.
+That's your investment option.
+Is that investment a good idea or not?
+Someone raise their hand and tell me.
+Why not?
+Not because?
+Because you've calculated in your head what
+we call the expected value.
+The expected value of this investment
+is there's a 10% chance, 0.1, that you
+make $100, plus a 90% chance, 0.9, that you lose $20.
+And if you add that up, that's less than 0.
+The expected value is less than 0.
+So this is a bad investment.
+On average, this investment will lose money.
+So the company should not do this investment.
+
+Now, let's think about Roman's decision.
+Roman will say look, all I care about is
+the profits of the company.
+This is going to, on average, lower
+the profits of the company.
+I'm not going to take this investment.
+Now let's think about David's decision.
+David says well, if this investment pays off,
+there's a 0.1% chance that there's
+$100 increase in the value of the company.
+What happens to me if the investment doesn't pay off?
+
+Nothing.
+Nothing happens to me.
+Because basically, the bottom line is I'm leaving in a year.
+This is the only investment the company is going to make.
+If it doesn't pay off, it loses money, I don't care.
+I only care if the company makes money.
+I have no downside.
+So it's 0.9 times 0.
+So for David, the expected value is greater than 0.
+He's going to take this investment.
+He's going to take the gamble.
+Because he doesn't bear the downside.
+He only gets the upside.
+So the problem with options-- the benefit of options is they
+are cheaper because they only pay on the upside.
+The problem is they encourage gambling
+for people who only value the upside like David,
+in this case.
+So this is what led to a lot of the excessive risk
+taking that only built up in the economy
+and led to the great recession, was
+this kind of risk taking by owners that
+were more and more invested.
+Actually, this stuff really came to a head more
+in the earlier recession.
+The 2001 recession is where we really
+saw more of this bursting.
+The Great Recession was about a different kind of risk taking.
+I'll come back to in a little bit.
+This was more about what's behind a recession when
+you were littler kids.
+The 2001 recession, which wasn't as severe, but was a recession.
+And that was largely driven by companies
+taking excessive risks.

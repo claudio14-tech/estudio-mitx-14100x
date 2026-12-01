@@ -1,0 +1,143 @@
+
+Let's get started.
+Today we are going to be talking about a new topic.
+Today we're going to be talking about how individuals make
+decisions over time and finally introducing
+some notion of savings into the models we've been using.
+Now we'll start by talking about capital and intertemporal
+choice.
+Intertemporal choice being the choice of consumption
+over time.
+So when we've talked about firm input so far,
+we talked about labor and capital.
+Labor is sort of easy to think about where that comes from.
+Labor is it comes from your effort.
+You go to work-- your labor.
+Capital is a bit harder partly because capital is
+a much more amorphous concept.
+Like I said, it's the buildings, it's the machines,
+it's all the other stuff besides labor.
+And where it comes from is sort of hard to see.
+And the key trick to making this work
+is to understand the common link for all forms of capital
+that are used in production.
+And the common link for all forms of capital
+is that it represents diversion of current consumption
+towards production and future consumption.
+So capital represents the diversion
+of current consumption towards production and therefore
+future consumption.
+
+So the classic concept of capital comes from farming.
+In farming, your seeds are your capital.
+So the way farming works is when you harvest,
+you don't eat everything you harvest.
+You set some aside to become seeds
+for the next year's harvest.
+So literally, you are taking away
+some food you could consume this year
+to have seeds that allow you to consume food next year.
+And that is the concept of capital.
+Now in today's market economy, the link is not that direct.
+We're not a agrarian economy anymore.
+Each of us aren't taking aside this part of our seed
+and setting it aside for the next year.
+But it's the same basic idea, which is,
+think of capital as money.
+The thing that links all the forms of capital is money.
+Capital is the money that we set aside today
+so that we can have consumption tomorrow.
+And what we do with that money when we set aside
+is we loan it to firms.
+So the way capital markets work in the US is individuals
+set aside money that they don't want to consume today,
+but might want to consume tomorrow.
+They loan that money to firms, firms
+turn that money into machines, and buildings, and all
+the stuff we're talking about.
+So we think about what is capital.
+It is all the stuff we talked about, machines and buildings.
+But fundamentally, what it is is the money that firms
+turn into those things.
+Just think of labor as a physical concept of work.
+Think of capital as a financial concept of the money
+that firms use to buy their machines
+and their buildings and things like that.
+Where do firms get this money?
+They get that money from the capital market.
+
+Think of the capital market as sort of a pool of money
+that firms dip into to buy their machines and they're buildings.
+Think of firms as saying, look I want a new machine.
+There's a big pool of money out there called a capital market.
+I'm going to go into that pool of money.
+I'm going to take money out of that to buy my machine.
+And where does this money come from?
+This money comes from individuals' decisions to save.
+It comes from savings.
+So what goes into the capital market, into this pool,
+is our savings.
+What comes out is firms' purchases of resources
+that it uses for production.
+So just like when we talk about what determines how much labor
+is in the market, it comes from our decision how hard to work.
+When we think about how much capital is in the market,
+it comes from our decisions on how much to save.
+So our savings decisions, basically, go into this pool.
+Firms take out of this pool to do their investment and that's
+capital.
+So really we think of a financial representation
+of the physical concept.
+The physical concept is the machines and the buildings
+and the stuff you use to make a widget.
+When we think about capital, since that's
+many different things, we're going to financially
+represent it by the dollars that firms
+take to buy those machines and those buildings and things
+like that.
+And just like there's a market for labor,
+there is, therefore, a market for capital.
+And we could see that in figure 20-1.
+
+We've talked about labor markets a lot this semester.
+We started right away in the first lecture
+talking about the minimum wage in the labor market,
+or the second lecture.
+Now let's talk about capital markets.
+Capital markets look like labor markets in the sense
+that the demanders are now the firms the suppliers are now
+individuals.
+So the demand curve comes from firms.
+That's a firm's demand for capital.
+And that's going to come out of the production decision
+that you know how to model now.
+The supply is individual savings,
+and we're going to talk about where
+that comes from in a minute.
+And the price in this market is the interest rate.
+The interest rate is what a firm has to pay to use your money.
+So if the interest rate is 10%, that means that if the firm
+wants to use $1 from you for one period,
+it has to pay you back $1.10 next period.
+So it's a little bit different with labor--
+so basically think of the money you're
+loaning a firm this period as like the labor
+you're giving the firm that period.
+When you work for a firm for a year, they pay you a wage.
+At the end of the year, what do you have?
+You have your self back plus the wage.
+When you loan firm money, they pay the interest rate.
+At the end of the year what do you have back?
+Your money plus the interest you earned.
+So it's just like working but instead
+of getting a wage as the return for effort,
+you get this interest payment as a return for your effort.
+And demand is downward sloping because as that interest
+rate gets higher, firms want less capital.
+Just like as the wage got higher,
+firms wanted to substitute away from workers towards machines.
+As the interest rate gets higher,
+firms want to substitute away from machines towards workers.
+It's all about weighing off those relative trade-offs.
+The supply is upward sloping because we'll
+see why right now.

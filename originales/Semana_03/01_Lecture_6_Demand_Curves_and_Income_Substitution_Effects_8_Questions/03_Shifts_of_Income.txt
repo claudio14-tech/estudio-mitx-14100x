@@ -1,0 +1,224 @@
+
+Now, we've just showed you how to derive a demand curve.
+Now let's go one step further and ask, OK,
+how does the demand curve shift as our income changes?
+Well, you remember, if you think back to the second lecture
+I gave, we showed you a demand curve shift in and out,
+depending on your underlying resource,
+depending on your income.
+OK.
+Ah.
+Here's Roman to the rescue.
+All right.
+Don't drop this.
+Give that back to Donghee.
+Thank you.
+Thank you, Donghee.
+OK.
+So we showed you last time how changing--
+oh, so environmentally conscious--
+double-sided printing.
+Did you guys hear about actually this cool thing?
+So the government did this very cool experiment
+to show you how little psychological things can
+matter.
+They ran an experiment for printing
+at the Veterans Administration.
+They print like 8 billion pages a year.
+And they ran a thing where, when you clicked Print,
+a little reminder came up and said,
+would you like to do this double-sided?
+And just nothing-- it didn't insist.
+You could say, no, screw you, and say, no, I
+want single-sided, whatever.
+They did that.
+It raised the percentage of papers printed double-sided
+by 10% and saved the government, like, $5 million,
+just that little reminder.
+So essentially, interesting feature
+that psychology does matter.
+And we're going to talk later in the semester about
+how we build those psychological insights into actually thinking
+about economics.
+Anyway, back to the lecture.
+So we talked earlier about how, when your income changes,
+the demand for a good changes.
+We can see how that is derived directly from underlying
+utility in figure 6.2.
+Now, we're going to have three panels.
+OK, we're going to have three panels.
+The first panel is going to show what
+happens to the optimal choice of movies as your income changes.
+So initially, my mom gave me $96,
+and I chose three pizzas and six movies.
+Now, let's say she gives me a raise to $128.
+Just did a good job teaching you all.
+And she gives me a raise to $128.
+Well $128, my new optimum is eight movies and four pizzas.
+OK?
+Now, let's say she doesn't think I did such a good job teaching,
+and she gives me a cut in income to $64.
+At $64, at point C, my optimal bundle
+is two pizzas and four movies.
+So now, we can take those and make a series of demand curves
+for movies.
+Now, we're not tracing out the demand curve for a movie,
+because we're not changing the price.
+A demand curve is a price-quantity relationship.
+We're changing the income.
+We can trace out a series of demand curves
+for movies, as my income changes.
+And then, dropping that down one further,
+we can actually graph the relationship between my income
+and the number of movies I see.
+So we can actually drop this down
+to make what we call an Engel curve-- the Engel curve.
+The Engel curve shows the relationship between my income
+and my demand for a good.
+OK?
+The direct relation between income and demand
+for a good, OK?
+And what we find here is that, for each $32 increase
+in income, I seem to want two more movies.
+That's what my Engel curve's telling us.
+So we're going to just define a key concept, which
+is the income elasticity of demand--
+the income elasticity the elasticity of demand, which
+we'll call gamma, which is the percentage change in quantity
+demanded for each percentage change in my income.
+OK?
+Now, once again, that will not be constant,
+unless this is a constant slope curve.
+You talked about that in section a couple of weeks ago.
+But the bottom line is this-- oh, by the way,
+the book uses some crazy Greek symbol I
+can't write on the board, so I'm using gamma.
+But in the book, it's a different symbol.
+But I can't write that one, so I'm using gamma, OK?
+So basically, remember, these elasticities are local.
+I'm giving you a local elasticity.
+But locally, what we're saying is
+that, for every $32 in income-- so in other words,
+let's look at a pictorial example.
+Let's take the income of $96, OK?
+So at $96, if I raise your income to $128,
+that's a 1/3 increase in your income, right?
+If we go from point A to B, that's
+a 1/3 increase in your income.
+OK?
+And the quantity of movies you buy also
+goes up by 1/3, from 6 to 8.
+So we say that's a local income elasticity of 1,
+of an increase in income of 1/3, from 96 to 128,
+led to an increase in your consumption of movies of 1/3.
+So it's an Engel elasticity or income elasticity of 1.
+Now, most goods will have an income elasticity
+that's positive.
+That means, as you get more income, you buy more of it.
+Makes sense, OK?
+In fact, it makes so much sense, we call these normal goods.
+A normal good is a good where, as you get more money,
+you buy more of it, OK?
+Now, in practice, it is possible to actually
+have an income elasticity which is less than zero.
+And that would be what we call an inferior good.
+Can anyone tell me how that would arise?
+Why would you want less of something as you got richer?
+Hey, you raised your hand.
+Go ahead.
+So there might be a better substitution for it
+that's higher quality.
+So you buy that one as you can afford it.
+Exactly.
+Exactly.
+So if you're spending your income on a bunch of terrible--
+you know, the classic example is potatoes.
+You know, if you're spending your income eating
+a bunch of potatoes-- not fries, that's good potatoes-- eating
+a bunch of potatoes, and that's crappy stuff, then,
+as you get more income, you might say, look,
+I am actually going to get rid of potatoes
+and starting eating steak.
+OK?
+So actually, you might say, I'm going
+to actually eat fewer potatoes as I get richer,
+because I'm going to take that and substitute
+to steak instead.
+OK?
+So an inferior good is one which you
+like so little that you're only eating it because you have to.
+And once your income goes up, you're
+going to substitute away from that.
+OK?
+So that's the example of an inferior good.
+Now, it's important to recognize inferior goods can exist.
+But by definition, all goods in a bundle cannot be inferior.
+And why is that?
+More is better.
+You didn't raise your hand.
+Someone else?
+He was quiet, fortunately.
+Someone else?
+You guys-- somebody who didn't hear him.
+Yeah?
+[INAUDIBLE] they always have to spend all their money
+in the goods in the bundle.
+So they're always in-- they're going to spend less on one
+good, they're going to spend more on another.
+Yeah.
+They have to spend their income, and more is better.
+If they want to spend their income and they have-- we
+assume no savings.
+And they want to get as much as they can,
+then they have to spend their income.
+So you cannot have all goods in a bundle being inferior.
+At least one good must be normal,
+because as your income goes up, you've got to spend it, OK?
+Now, we have a finer distinction as well
+within the normal goods.
+We have a distinction between goods
+for which gamma's greater than 1 and gamma's less than 1.
+Goods where gamma's greater than 1, we call luxuries.
+And goods which gamma's less than 1, we call necessities.
+OK?
+So greater than 1 means that, as your income goes up,
+both these goods, as room goes up, you buy more of them.
+The question is, do you buy proportionally more of them?
+So luxury is, as your income goes up,
+you spend a larger and larger share of your budget on it.
+So that'd be like jewelry, or vacations,
+or basically luxuries.
+OK?
+Necessities where, as your income goes up,
+you spend a smaller and smaller share of your budget on it.
+So rich people spend a much smaller share
+of their budget on food than do poor people.
+Rich people spend a much higher share
+of their budget on jewelry than do poor people, or vacations,
+or whatever.
+So basically, luxuries are ones which
+have an increasing share of your consumption bundle
+as you get richer.
+Yeah?
+Wouldn't housing also be one of those?
+Housing is a tricky one because, on the one hand,
+rich people buy nicer houses.
+On the other hand, poor people, by and large,
+need to have shelter.
+So poor people can end up spending quite a large share
+of their income on housing.
+So it's actually not quite as easy as you think,
+because there's a minimum level that you need.
+And that costs a lot of money for a poor person.
+It's a question.
+Other questions about that?
+OK.
+So basically now-- and you know, of course,
+it's a subtle distinction.
+Like if you take food, well, eating at home
+may be a necessity, but eating at a restaurant
+may be a luxury.
+So there's some subtle distinctions here.
+But basically, that's the kind of distinction
+you want to have in mind.
+OK, any questions about that?

@@ -1,0 +1,196 @@
+
+So welcome.
+Today we're going to be discussing cost minimization,
+which is the equivalent of the firm
+to the consumer choice of--
+the consumer we discussed in previous videos.
+So we're going to start with our production function, which
+tells you how much combining capital and labor you're
+going to get of output.
+So production function we're going to use
+has the increasing returns to scale.
+And it has this form which is known as Cobb-Douglas.
+It's going to be this cubic root of K times the cubic root of L.
+We're going to start with vector prices, which
+are going to be 1.
+So wages and the rental rate of capital are both going to be 1.
+And what we're interested is going
+to be what is the long run cost function of this firm.
+The long run cost function is when the firm
+can choose both inputs freely.
+So to compute the long run cost curve of the firm,
+we have to write the cost minimization problem.
+The cost minimization problem is the problem
+of minimizing total cost.
+
+So how much you're paying to it input
+if you're using L units of labor and each unit of labor
+costs W, which is the wage.
+Your total labor cost is going to be w times l.
+So your total cost is going to be the sum of how much you're
+spending of all of your inputs choosing capital and labor
+but subject to the constraint that how much we're producing
+choosing this capital and labor is equal to a given quantity.
+So what we're after is how much does it
+cost to produce a quantity q.
+In our case, we can re-write this problem
+to be L plus K since both prices are determined
+as 1, subject to the production function
+that we have in this exercise.
+So this is the problem that we're going to try to solve.
+And this is the cost minimization problem
+of the firm in the long run when it can choose both capital
+and labor.
+The way we're going to solve this problem
+is the way that we solved the consumer problem, which
+is by using two conditions.
+The first condition, which is the tangency condition,
+is going to be that the marginal rate of technical substitution
+is equal to the ratio of prices.
+So remember that when we're talking about the consumer,
+we had the marginal rate of substitution
+was equal to the ratio of the prices between two goods.
+And here we're talking about the firm.
+But we're still going to have that the marginal rate
+of technical substitution, how much the firm substitutes
+one input for the other, has to be equal to the ratio of prices
+of these two inputs.
+And in our case, because the stresses are the same,
+this is going to be minus 1.
+The second condition is going to be the constraint, which
+states that whatever levels of K and L we choose,
+we must be able to produce Q. So this
+is the definition of the cost function.
+So let's start by computing the marginal rate
+of technical substitution.
+The marginal rate of technical substitution
+will be given by the ratio of the marginal product of labor
+by the marginal product of capital.
+The marginal product of labor can
+be computed as the derivative of the production
+function with respect to L, which
+is going to be given by 1/3 the exponent is falling.
+K to the power of 1/3 is not changing.
+And L to the minus 2/3 over the marginal product
+of capital, which can be computed in the same way.
+So if you cancel out the 1/3's, you change the exponents,
+you're going to have that this will be equal to K over L.
+So what we're going to have now in this case is
+that the marginal product of labor,
+the marginal rate of technical substitution
+is going to be K over L. So in our equation
+that the marginal rate of technical substitution,
+it's equal to the ratio of prices.
+We're going to have that K is equal to L.
+So this is our first equation.
+Now we're going to replace this into our second equation to get
+that if K is equal to L, it must be the case that the cubic root
+of L times the cubic root of L is equal to q! .
+And thus, L is equal to Q to the power of 1/2.
+So this is how much labor will have
+to use to produce a quantity Q.
+And, as K is equal to L, we're going
+to have that this is the amount of capital we have
+to use to produce this quantity Q.
+So this is, if we are able to choose how much we're going
+to use of K and L to produce Q, this is the optimal one that
+is going to minimize the cost of producing K and L.
+The cost function, then, is going
+to be given by the sum of the total cost of the firm applied
+to those levels.
+And here, because W and L are equal to 1,
+this is going to be true 2Q to the power of 1/2.
+So this is the long run cost function of this firm.
+
+So we start off a minimization problem.
+We go through the optimal [INAUDIBLE] conditions.
+And then we solve it you get both L and Q and K.
+And then we replace it back to the cost
+to compute the long run cost function.
+So now the second thing we want to do
+is we want to explore what would be the short run cost
+function of this firm.
+
+In the short run, we're going to imagine
+that K is fixed at K-bar.
+So in the short run, we assume that firms are not
+able to choose the level of capital they're
+going to use in production.
+So K is going to be fixed at K-bar.
+And then we went to compute what is the short run cost
+function as a function of both Q and K-bar.
+So this is a different problem now.
+Because if in the short run, a firm cannot choose the level
+of K, then to produce Q units, it has to be the case that
+in the production function, we have that Q is equal to L
+to the 1/3, K to the 1/3.
+So it has to be the case that L that we use to produce Q units
+has to be equal to this.
+Because again, if you're fixing K to be K-bar in the short run,
+you're not able to choose K as we did before.
+And thus, you can always use one unique level of L
+to compute the output.
+What is the cost function now in this case?
+
+The function of both Q and K-bar,
+we're going to be summing up as we did before.
+So this is going to be L plus K-bar which
+will be given by this.
+
+So the short run cost function is different from the long run
+cost function.
+Because in the long run, we are able to choose K.
+While in the short run, we generally imagine that the firm
+cannot choose K and must be using a capital that is given
+at a level K-bar.
+And now the last question we're going to try to answer
+is, how do these cost function compare with each other.
+So it's going to be how is the short run related
+with the long run.
+So one thing you can ask is, well, we
+solved these two different problems, one of them which
+had a fixed K, one without a fixed K.
+But how do they compare with each other?
+
+And then we're going to think about this.
+It's going to be graphically.
+So what we're going to do is we're
+going to plot the long run cost function as a function of Q.
+And it will look something like this.
+So this is 2 times Q to the 1/2.
+So it's going to be this increasing and convex function.
+If we do plot the short run cost functions,
+they're going to look like this.
+
+We have various short run cost functions
+that have an infinite number of [INAUDIBLE] because we
+have one cost function for each level of K-bar.
+And the relation between them is going
+to be that one, the short run cost
+is always larger than the long run cost.
+Why is that?
+The firm in the long run can choose also capital.
+So if capital is too expensive, it can move away from capital.
+Or on the other hand, if labor is too expensive,
+you can replace labor with capital.
+And then you can reduce your total costs.
+The second property is that they are tangent in one point.
+
+Well, what does this mean?
+This means that there is this one level of capital, K-bar,
+which is exactly the level of capital we
+would have chosen anyway.
+So there is at least one point where the short run cost
+function must be equal to the long run cost function.
+Because of these two properties, people
+are generally going to call this that the long run cost
+function is a lower envelope of the short run cost functions.
+
+So the long run cost curve is going to be below
+and is going to be this envelope that brings together
+all of the short run cost functions
+by varying this level of K-bar.
+So this is it.
+We've solved the long run cost function
+of the firm, the short run cost function of the firm.
+And this is how they compare with each other.

@@ -1,0 +1,84 @@
+
+Now let's move on.
+That's consumer surplus, but of course to fill out the picture,
+we have to recognize there's producers in the market too.
+So let's talk about producer surplus.
+Now just like producer theory is applied consumer theory,
+producer surplus is gonna be the same concept as consumer
+surplus.
+It's gonna be very simple.
+Producer surplus is gonna be the marginal willingness
+to supply compared to the price at which you
+do supply the good.
+Well, what's the marginal willingness to supply a good?
+
+The supply curve.
+The marginal cost is the supply curve,
+or the marginal cost is my marginal willingness to supply.
+So producer surplus is gonna be the area
+between the price and the supply curve, as shown in figure 13.5.
+So let's go back to an example.
+Let's do the lecture example.
+Imagine that-- this is actually not true--
+but imagine that it's much easier for me
+to lecture one person.
+It's really low cost for me to lecture one person.
+It costs me 0.
+But to add a second person costs me a little bit,
+and by the time I'm lecturing 100 people,
+it costs me a lot of effort.
+I got to yell more or whatever.
+Now, I happen to like to yell, so it's not a big deal,
+but imagine that was the case.
+I would have an upward-sloping supply curve of lectures,
+that as every person came, I would
+need to be paid more and more.
+So if you're only paying me $10 for a lecture
+and the 11th person showed up, I'd say I'm not interested.
+I have to yell too loud.
+But if you're paying me $100 for a lecture,
+I'll keep lecturing till the 100th person shows up.
+So what that means is if I get $100,
+then I'm indifferent between the 100th person coming in the room
+or not, but I'm making surplus on the first 99.
+I am making money on the first 99
+because they're paying me $100 and my marginal cost
+of producing that lecture is well below $100.
+So I'm making producer surplus on the first 99 lectures, OK?
+Now, consumer surplus is an airy-fairy, amorphous concept.
+Producer surplus has a name.
+And what's that name?
+Anyone know?
+The name-- say it.
+I've heard you.
+Stop mumbling.
+Raise your hand and say it.
+I won't bite.
+I heard somebody mumble the right answer.
+Yeah?
+Profit.
+Profit, exactly.
+Now actually technically it's not true.
+In 140-- higher number, you'll learn about the difference
+between profit and surplus.
+But for now, roughly speaking, profit is producer surplus.
+In the long run that is definitionally true.
+In the short run it's not quite true because of shut
+down rules and fixed costs and stuff.
+So in the short run profit is not
+equivalent to producer surplus, but in the long run
+profit is equivalent to producer surplus.
+So in the long run producer surplus is profit.
+Think about what profit is.
+It's the difference between what you sell for
+and what it costs you to make something.
+That's your surplus, right?
+So it's an easy concept from the producer side.
+On the consumer side it's harder because willingness to pay
+is not a defined thing like cost.
+It doesn't have a written thing like what
+it costs to produce something.
+It's just your preferences.
+But it's the same idea.
+OK.
+Questions about that?

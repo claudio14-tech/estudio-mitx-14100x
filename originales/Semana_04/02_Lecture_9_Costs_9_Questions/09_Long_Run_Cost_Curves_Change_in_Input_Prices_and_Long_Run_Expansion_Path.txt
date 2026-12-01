@@ -1,0 +1,154 @@
+
+Now armed with this set of tools, let's move on and ask,
+what happens-- so we're still on long-run cost curves--
+topic B. What happens if there's a change in input prices?
+
+What happens if there's a change in input prices?
+OK.
+Suppose the price of labor rises from $5 an hour to $10 an hour.
+Let's look at figure 9.4.
+OK?
+Let's look at figure 9.4.
+And let's say you're still going to produce square root of 12.5.
+I haven't told you why.
+But just say you know you want to produce square root of 12.5.
+OK?
+You see that as the price of labor rises,
+that means that you're going to end up with a new isocost
+curve.
+OK?
+You're going to end up with a new isocost curve at w-- that's
+below our isocost curve with w equals 10.
+OK?
+As the price of labor rises, you have a new isocost curve.
+And you see that isocost curve is
+tangent to the isoquant at a point of less labor and more
+capital.
+So as you shift to a higher price of labor,
+you steepen the isocost.
+If you steepen the isocost, you need a T tangent
+as a steeper part of the isoquant.
+Steeper isoquant is going to mean substituting away
+from labor towards capital.
+Or sensibly, this is like a substitution effect.
+OK?
+But firms don't have income effects.
+Firms just have substitution effects.
+This is just like the substitution effect.
+Substitution effect is simply, I'm
+substituting away from the more expensive input--
+labor-- towards the now relatively cheaper input--
+wages.
+This shows you in underlying microeconomic detail
+why the minimum wage lowers employment in theory.
+We'll come in practice to why it might not, but in theory,
+why it does.
+Because the minimum wage raises the cost of labor,
+that means it's going to make you substitute away
+from workers towards machines.
+OK?
+So how big that effect's going to be
+we now see is going to depend on the slope of the isoquant.
+It's going to determine how big the substitution is away
+from workers and towards machines
+as you force the wage up.
+OK?
+And that is what happens with changes in input prices.
+Questions?
+
+Now we're going to take the next step towards ultimately solving
+our puzzle, which is to talk about a long-run expansion
+path-- the long-run expansion path, which is saying, well,
+now that we've decided what the optimum is for any given
+level of quantity, we can now graph the optimum
+as quantity changes.
+And that is in figure 9.5, is one example
+of a linear, long-run expansion path.
+The long-run expansion path is defined
+as the cost-minimizing combination
+of capital and labor for every output level.
+So it's the cost-minimizing-- see?
+I'm writing more on the board, guys,
+just like you asked-- cost-minimizing combo--
+the fact you can't read it is irrelevant-- of capital
+and labor as quantity changes.
+
+The cost-minimizing combination of capital and labor
+as quantity changes-- so what this shows is,
+at the square root of 12.5 isoquant,
+we want-- the cost-minimizing combination
+is 2 and 1/2 units of capital and 5 units of labor.
+At the square root 50 isoquant, the cost-minimizing combination
+is 10 and 20, and likewise thereafter.
+For this particular case, we have
+a linear long-run expansion path because-- I have it here.
+We have a linear long-run expansion path
+because we have a linear marginal rate
+of technical substitution.
+With a linear marginal rate of technical substitution,
+you're going to have a linear long-run expansion path.
+That is, you're always going to have the ratio be
+K to L. You're always going to have the ratio-- I'm sorry--
+be a half, be the price ratio.
+OK?
+You're always going to have the ratio of K to L
+be the price ratio in this case.
+That's not generally true.
+But in this case, it is.
+So long-run expansion path is telling you,
+for each combination, for each amount of output
+you want to produce, what combination of capital
+and labor you should use.
+OK?
+And essentially, we can say that we can rename
+the long-run expansion path.
+There's an easier name for this.
+This is just a long-run cost curve.
+
+This is what it costs us in the long-run
+to produce any given level of quantity,
+because what we say is, at any given level of quantity,
+we are going to choose the cost-minimizing point.
+So if you want to know what's it going
+to cost to produce square root of 50,
+well, it's going to be the isocost-- it's
+going to be that second isocost, and that's going
+to tell you the total cost.
+OK?
+Now of course, this is not the only possible cases.
+If you look at 9b-- 9.5b and 9.5c,
+you could see long-run expansion paths where capital becomes
+less productive or capital becomes more productive.
+Let's focus on 9.5b.
+
+OK?
+Let's focus on 9.5b.
+OK.
+Here is a long-run expansion path where capital
+becomes less productive.
+This is something maybe, say, like McDonald's, where
+as you add more and more frialators,
+it doesn't matter if you don't have the workers to use them.
+OK?
+So basically, capital becomes less
+and less productive over time.
+So long-run expansion path is bent in a way
+that as you get out towards high quantity,
+adding additional workers does a lot more good than adding
+additional machines.
+On the other hand, in figure 9.5c,
+you can see a long-run expansion path where labor becomes less
+productive-- some like mass mechanical production,
+where basically it's the rise of the machines and machines do
+better.
+OK?
+So the point is, this doesn't have to be linear.
+It's convenient when it is, but it doesn't have to be.
+But the bottom line is, in all three of these cases,
+what this curve represents is the key.
+It's the long-run cost curve.
+It's how you graph the cost of different combinations.
+And the way you know that is because you know at any output
+level, you're going to want to choose the combination
+that minimizes costs, and that's going
+to be the point in that line you choose.

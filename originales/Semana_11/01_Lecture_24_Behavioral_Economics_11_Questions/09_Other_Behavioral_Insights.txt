@@ -1,0 +1,163 @@
+
+Now this is all stuff which-- if we are a graduate class
+I could teach you how to incorporate into our models.
+Now we get in the realm of stuff which is actually
+starts to get a lot harder to incorporate into our models.
+
+So the next thing that's hard-- the next idea is we
+can actually see unstable preferences.
+
+Unstable preferences, OK?
+So for example, it's not just that people have preferences
+which are maybe odd they don't even
+have preferences of the kind we assume in this class.
+So great example of this was a teacher who used to be at MIT--
+did an experiment.
+He taught two class-- he went to one class and he
+said, how much will you pay me to hear me sing?
+And he drew-- and people volunteered
+and he drew a well-defined demand curve.
+He then went to his next class and said how much would you
+pay me not to sing?
+And he got prices and he drew a well-defined demand curve.
+Now it's not consistent that people
+could both want to pay him to sing and pay him not to sing,
+but it's just how we phrased the problem.
+This is what makes-- if I were teaching this to advertise,
+they'd be like duh.
+This is what makes advertising-- basically
+how you phrase the problem affects people's preferences.
+That is really deep from the effect of this course
+because we've assumed you have these stable preferences.
+If your preference are actually affected
+by how the problem's actually set up,
+then suddenly the models become very hard to solve.
+So this suggests that there's a huge role for what
+we call framing effects.
+
+A huge role for framing effects-- the way
+you set up the problem actually matters.
+
+Another problem we see is statistical biases.
+
+The classic example here is 80% of drivers report
+that they are an above average driver.
+People are over optimistic.
+The better example, of course, is
+the one I taught last time about smoking.
+The high school seniors-- remember
+I mentioned-- were vastly overly optimistic in their odds
+of being able to quit smoking.
+So there are statistical biases.
+There's also intrinsic versus extrinsic motivation.
+
+Intrinsic versus extrinsic motivation.
+For many decisions where the right thing to do
+is very clear, people don't do it,
+and yet small incentives can get them to do it.
+It's best taught with an example.
+Let's take people taking prescription drugs
+for a chronic disease like diabetes.
+These are drugs which if you don't take them,
+you will suffer enormously.
+You will get a limb amputated.
+You will die.
+You wouldn't think you'd need a whole lot more motivation
+than that to take them, and yet a large share of people
+do not maintain their prescription
+drugs for chronic illnesses and die as a result.
+If you take those people and you send them a text message saying
+you can win $5 if you remember to take your drugs,
+they'll take their drugs.
+These are people who would have died
+if they didn't take the drugs, and yet offering them $5
+gets them to take it.
+That's inconsistent with the models
+we've written down so far.
+If you're willing to do it for $5,
+why won't you do it to save your life?
+And the answer is people just aren't thinking
+about it the right way.
+And then related to this, the final point
+is that presentation matters.
+
+Presentation matters-- the way you present things matters.
+
+I don't know what my list of top 10 things
+I want you to take away from this course
+is, but certainly on that list is
+the fact that you should all max out your 401K when
+you get your jobs, right?
+
+But in fact, if you look at a typical large firm
+with a generous a 401K, probably a quarter of young workers
+take it, take it all, not to mention maxing it out.
+
+We think people are under saving,
+but we can't prove that.
+It could just be people are very impatient.
+I didn't have impatience in my model,
+but if that delta is high enough,
+maybe people are just impatient.
+Well, the random experiment at one company-- where the way
+it used to work is when you join the company,
+they asked you do you want to join the 401K and you
+check the box "yes."
+All they did was change one word.
+They said do you not want to join the 401K--
+and it's in parentheses because we're
+going to sign you up otherwise unless you check this box.
+So instead of checking "yes" to join,
+all people had to do was check "no" to not join.
+When they made that switch, the rate
+of young people joining 401K went from 25% to 80%.
+By simply changing the default-- simply changing
+what was the default, which was instead of the default being
+not to join, the default was to join,
+they massively increased participation in the 401K.
+
+Now why is this?
+Well, basically we think there's this fundamental problem
+of self-control/procrastination.
+
+All this stuff, all these examples-- you can look at them
+and you can draw one of two conclusions.
+The conclusion I do not want you to draw
+is everything we've learned so far is [MUTED].
+You could say, oh my god, but all this stuff
+means that, like, we don't know how to model consumer behavior.
+We haven't gotten into business behavior and all the problems
+there.
+That would be one conclusion.
+But that would be wrong.
+And the reason it'd be wrong is because these are--
+I've given you a series of interesting anomalies that
+cannot be explained by our standard model,
+but I've not said these anomalies actually add up
+to fundamentally alter the way the economy functions.
+And the model we have does very well
+represent the fundamental operation of the economy.
+So to give up on what we've done,
+which explains 80% of the puzzle because it
+does a shitty job on the other 20% would not be a good idea.
+Instead, the lesson you should draw
+is this is why you should all do economics because smart people
+like you can figure out clever ways to incorporate
+these things into the models.
+This is what excited me about economics
+when I sat in this class as a freshman at MIT--
+was that basically I was pretty good at math,
+but I didn't actually like it that much.
+I liked the real world and, like,
+solving-- helping people and stuff like that.
+I realized, wow, economic is a way to use math to help people.
+And the way you all can do it is by developing the models that
+allow us to incorporate these kinds of features
+into-- mathematically, into our more general models
+and allow us to eventually make it
+so that when the next generation teaches 1401,
+they're actually incorporating these factors into what
+they teach into a richer model.
+And that's the lesson I want you to draw here.
+OK?
+Questions about that.

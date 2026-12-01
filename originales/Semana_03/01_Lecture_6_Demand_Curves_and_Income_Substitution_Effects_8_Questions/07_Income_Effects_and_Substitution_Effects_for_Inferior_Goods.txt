@@ -1,0 +1,227 @@
+
+OK, now you might say, well why do I care about this?
+Look, at the end of the day, they
+both go the same direction.
+You're just dropping the amount consumed from 6 to 4.
+Why do I care-- and at the end of the day,
+you don't see these in the real world.
+You don't go out and observe substitution effects and income
+effects.
+So why do I care?
+Well, the reason you care is because they
+won't necessarily always go in the same direction.
+Can anyone tell me when an income effect-- substitution
+effect we know will always go in one direction--
+when would an income effect go the other direction?
+Involving a concept I taught you just a few minutes ago,
+when would the income effect go in the other direction?
+Yeah.
+An inferior good.
+For an inferior good, the income effect
+will go the other direction.
+Because now as you get poorer, you want more of the good.
+OK.
+With this good, pizza and movies, they were normal goods.
+So as you got poorer, you wanted less of them.
+So the income effect worked the same way
+as substitution effect.
+But with an inferior good, that is no longer true.
+OK?
+So for a normal good, the substitution and income effects
+work together.
+For an inferior good, they are opposed.
+So let's see that in figure 6-4.
+Now I'm in a different case, so I'm
+going to do steak and potatoes.
+OK?
+So imagine you're initially consuming
+between steak, which cost $5 a pound,
+and potatoes, which are $1 a pound.
+OK, so your original budget constraint, BC_1,
+has a slope of 1/5.
+
+Because steak costs $5 a pound, and potatoes are $1 a pound.
+OK?
+Now let's-- and you choose, initially, a point like A.
+You initially choose 7.5 potatoes and 3.0-- Yeah,
+let's say your income is-- what your income?
+Your income's 7 and 1/2 plus 3 and 1/2 times 5--
+whatever your income is-- whatever that comes out to be.
+I didn't really write it down.
+But the bottom line is given your income
+you're going to choose 3 and 1/2 steaks and 7 and 1/2 potatoes.
+OK?
+Point A.
+Now let's say there's a potato blight.
+And the price of potatoes rises to $3 a pound.
+OK?
+So now the budget constraint shifts into BC_2.
+What's the income and substitution effects?
+Well to get this substitution effect, what do we do?
+We draw this new, imaginary budget constraint--
+Ah, there's an inconsistency.
+Donghee, we should fix this.
+It used to be BC prime.
+Now it's BC star.
+But either way it's imaginary.
+OK.
+We have this new, imaginary budget constraint-- BC star,
+we call it here.
+And its feature is its slope is the new price ratio,
+but it's tangent to the old indifference curve.
+And that would lead you to consume-- the substitution
+effect would lead you to consume fewer potatoes and more steak.
+It has to.
+Because the price of potatoes has just
+gone up relative to steak.
+So to hold this constant, you've got
+to consume fewer potatoes and more steak.
+So the substitution effect leads you to drop from 7.5 potatoes
+to 4 potatoes.
+But the income effect now goes the opposite way.
+Because now you're poor.
+And when you're poor, you want more potatoes.
+Because they're an inferior good.
+So the income the effect goes the opposite way
+of the substitution effect.
+You end up with 5 potatoes.
+You end up with fewer potatoes.
+It doesn't fully cancel it out, but it goes the opposite way.
+So if there's an inferior good, the income effect
+offsets the substitution effect.
+Now once again you might say, so what?
+Look, at the end of the day, the price of potatoes went up.
+And you have fewer potatoes.
+The previous one, the price of movies went up.
+You have fewer movies.
+Why do I care about these?
+Well you care about them because it's possible
+that the income effect could be so large that when
+the price of potatoes went up, you could actually
+want more potatoes.
+That is, demand curve could slope up.
+OK, first time I've contradicted myself this course.
+I said early on, demand curves always slope down.
+Well actually that's not true.
+A demand curve could slope up.
+And it could slope up if the income effect is so large
+that when the price goes down, you're so much poorer that you
+want more of it.
+And we call this case the case of what
+we call the Giffen good.
+
+The Giffen good is one with an upward sloping demand
+curve-- where the price goes up, and you actually
+want more of a good.
+
+And that will only occur if the income effect--
+if it's an inferior good, A, and B,
+if the income effect is so large it offsets the substitution
+effect.
+Because substitution effect never budges.
+That's always going to lead to a downward sloping demand curve.
+It's the income effect that's going
+to go the other way with the case of an inferior good.
+OK?
+Questions about that?
+Now Giffen goods have achieved a sort of mythology
+among economists.
+One might even call them griffin goods for those so inclined.
+They've achieved a sort of mythology
+among economists, because they're not
+sure such a thing could exist.
+Can it really exist?
+Is it possible to have upward sloping demand curve?
+And for years people have searched for the elusive Giffen
+good.
+Now the classic example people used
+was the potato famine in Ireland.
+Classic example is there's a potato famine in Ireland.
+The price of potatoes went up, and yet people
+consumed more potatoes.
+Because they were so poor that that was all they could afford.
+They were so poor, that was all they could afford.
+The problem is that evidence turns out
+to be not so convincing.
+People look and say, oh look, the price of potatoes went up,
+and potato consumption went up, therefore it's a Giffen good.
+But it misses the fact that people were coming in and out
+of the country in Ireland.
+There was a huge migration into and out of Ireland
+over this period.
+So you can't really tell for a given person
+if it was a Giffen good.
+It could just be the aggregate movement,
+based on who was coming in and who
+was coming out of the country.
+So you can't really tell from that.
+So economists were stuck until a very clever experiment
+was run in 2008 in China.
+What these people did is that-- remember,
+we talked about running a real experiment
+as a way of trying to identify elasticities.
+These people ran a real experiment.
+Often you'll find that real experiments
+are run in developing countries, because they're a lot cheaper.
+Basically in the US you have to pay people a lot of money
+to do stuff.
+In developing countries you don't.
+So it's a lot cheaper to run experiments
+in developing countries.
+So they ran this in China.
+What they found-- they took a sample of very poor households.
+And those households-- what they did
+is they subsidized what's called the staple good.
+Staple good means a good that's sort
+of the basis of consumption.
+A poor household-- in many countries it's rice.
+In Ireland in the 1800s it was potatoes.
+It's sort of the crappy good you eat, because you grow it
+and it's cheap to get.
+That's the staple good.
+In China the good was typically rice.
+So they found the good the family typically consumes,
+and they gave them a coupon that's a discount on that good.
+They had randomly lowered the price of that good.
+So they ran the experiment.
+They went to these very poor families and said,
+we're going to randomly lower the price of the good you
+consume a lot of.
+And let's see what happens.
+What they found was quite interesting.
+For families that weren't very, very poor--
+for sort of normal and even slightly
+lower than normal income families--
+they found a downward sloping demand curve.
+When you gave them a discount on rice, they bought more rice.
+But for the poorest families, when
+you gave them a discount on rice, they bought less of it.
+It was a Giffen good.
+Because they were so damn sick of rice.
+These poor families-- they eat nothing but rice.
+So you have a discount on it.
+They said, well look, I can't eat any more.
+It's all I eat.
+Now I've got some more money, because it's
+cheaper-- I'll use it to buy something else.
+OK?
+So by definition, if 100% of your income
+is spent on one good, and I make it cheaper,
+that's going to be a case where it
+could be a Giffen good, right?
+Because you can't spend any more on it.
+You might as well spend some less.
+OK?
+So that case does exist, but it took a very unusual search
+to find it.
+OK?
+Questions about that?
+Are you measuring the absolute amount of money
+they spent on the good, or is it a proportion of their income?
+I was measuring here the absolute amount of money.
+The portion of income would be about luxury
+versus necessity goods.
+But this is the absolute amount of money
+that they spend on the good.
+Good question.
+Other questions like that-- about that?

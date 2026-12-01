@@ -1,0 +1,207 @@
+
+Now, the next thing I want to talk about-- just
+to encroach a little bit more on 14.12 and game theory
+and market structure-- is to talk about price competition.
+
+Indeed, the model we've talked about so
+far-- the Cournot model-- which we
+developed as sort of our working horse
+here-- is a little bit odd.
+Because we think about firms competing,
+we typically don't think about the competing
+over how much to produce.
+We think about the competing over how much to charge.
+When you think in your mind about firms competing,
+you think I'm gong to charge this much versus this much.
+But that's not the model we've written down so far, right?
+So far, they're competing over q and then
+p is read off the demand curve.
+In fact, we think in a lot of situations,
+firms actually engage in price competition,
+and they can actually compete directly on setting the price.
+So essentially, what firms do is they compete over what price
+they're going to set, and then provide whatever
+the market demands at that price, rather than competing
+over how much they can provide and then letting
+the market tell them the price.
+They compete over price and let the market tell them
+the quantity.
+In fact, what is an important lesson in economics
+is in a model of price competition,
+it's actually possible that two firms
+may be enough to deliver perfect competition.
+And this comes through what we call the Bertrand model.
+
+The Bertrand model of price competition
+is such that two firms may be enough to reduce market power
+if the firms are identical.
+Two identical firms may be enough to get us
+to essentially a perfectly competitive outcome
+in the Bertrand model.
+And the way to think about this is just really quite
+simple-- is to say, look.
+Imagine you have two identical firms,
+and one is charging 20% above marginal cost,
+while the other firm would say, I'm
+going to charge 19% above marginal cost,
+steal all the market, and make a ton of money.
+The first one says, fine, I'll charge 18% above marginal cost.
+And you can see where this leads.
+This leads to the price being driven down to marginal cost,
+because if any one firm charges above marginal cost,
+the next firm undercuts them.
+So if two firms compete on price in this simple example
+of two identical firms with a flat marginal cost,
+it seems natural, in fact, that price
+gets driven down to marginal cost,
+because if anyone tries to price above that,
+the other one comes in and undercuts them.
+Now, this is a very radically different prediction then what
+we got in the Cournot case.
+So the question we have to ask is, which model is right?
+Is the Cournot model right?
+We had this complicated thing where
+you find your best response curves, and set the quantity,
+and read the price off the demand curve?
+Or this much simpler Bertrand model
+where we just do this-- like the game where
+you put your hand on your friend's hand and they go
+like that-- we just come all the way down to marginal cost.
+And the answer is we don't really
+know when each model applies, but we
+know when they're more likely.
+And what we know is that quantity competition--
+a la Cournot-- so quantity competition
+is more likely when there's lags in the production process.
+
+And price competition -- a la Bertrand --
+is more likely when there's more instantaneous production.
+
+Because that idea is if you compete on price,
+you have to then provide whatever quantity the market
+demands at that price.
+So it's hard to compete on price over things like cars,
+because if I undercut the other car company by 5%
+and suddenly two times as many people want my cars,
+they aren't ready.
+It takes time to make a car.
+So it's hard, and you actually see
+things like when new car models are introduced.
+When we bought our Honda Odyssey in 1999,
+when you were just tiny kids.
+You were probably driving around in Honda Odysseys.
+You're driving around in a Honda Odyssey,
+and Honda came in with this new product.
+And basically there were like six months lags to get them,
+because basically they under-priced it
+compared to the demand for it.
+So the problem is if you've got a market
+where you can't produce things instantly,
+it's hard to compete on price because you might not
+meet the demand.
+On the other hand, if you look at breakfast cereals,
+where boom, I can instantly produce another million boxes
+of cereal for nothing, then it's not
+a problem to compete on price because if I undercut
+the other guy's cereal, and everyone wants my cereal, fine.
+The next day, I can have a million more boxes on the road.
+It's not a problem.
+So basically, when we think about which type
+of model-- which type of competition
+is likely to be in place-- it really
+is going to be about lags and production largely.
+Now that doesn't answer the question in a precise MIT way.
+And we are not going to ask you to tell us-- here's a market.
+Which type of competition prevails?
+We may ask you to think about which is more likely,
+but if you actually have to solve a problem,
+we'll make sure to be clear which type of competition
+we're thinking of here-- price versus quantity.
+It's more for you to understand that there
+are these different kinds of models
+among many kinds of models.
+In section you'll learn yet another type of model.
+There are many types of models and they can apply
+in different circumstances.
+
+OK.
+Great.
+OK.
+Everybody can hear me, I presume?
+I've never had a problem with that.
+All right.
+So basically, we don't really know.
+We just know that these-- [AUDIO OUT] Bertrand
+competition raises, is this is a pretty brutal form
+of competition.
+If you're in a market like cereal,
+that's pretty brutal, man.
+You're in a market where suddenly price
+can be driven to marginal cost.
+So what do firms do to deal with this?
+How do firms try to get out of Bertrand competition
+in reality?
+Think about cereal.
+What do cereal companies do to try to get out
+of Bertrand competition?
+Yeah?
+Differentiate.
+They product differentiate.
+Because remember, Bertrand said with identical products,
+price gets driven down to marginal cost.
+So the way to get out of Bertrand competition
+in your firm is to product differentiate.
+
+And thus was born Apple Cinnamon Cheerios.
+People were perfectly happy with Cheerios.
+I ate Cheerios when I was a kid.
+I was fine.
+I ate them with my lead paint chips, I guess or whatever.
+So I ate Cheerios as a kid.
+I was fine.
+But Cheerios weren't making any money
+because there were Oatios, and all these generic Cheerio
+things came in, and undercut Cheerios
+and sold at marginal cost.
+So Cheerios invented Apple Cinnamon Cheerios,
+where they had a patent on the apple cinnamon part.
+So suddenly now, they actually were differentiated
+from the other products.
+And now, they weren't Bertrand competition anymore.
+Now they could go back and charge a higher price.
+Now, what's quite striking about this is it's not clear
+if that's bad or good.
+And why not?
+Why is it not clear if it's bad or good?
+If firms get out of Bertrand competition,
+we like-- because price goes to marginal cost--
+we like competitive outcome.
+Why might product differentiation actually though
+be good?
+Yeah?
+It might raise the consumer's utility.
+For the same reason patents might be good,
+which is inventing this new product
+to try to get around Bertrand competition,
+this might actually promote the kind of innovation consumers
+value.
+Indeed, I have a colleague who's estimated the social welfare
+gains of Apple Cinnamon Cheerios.
+And what he found was that there was a gain of about $67 million
+per year.
+If you measure-- think about how you can do this.
+You measure the demand for Apple Cinnamon Cheerios.
+You measure the marginal cost.
+You can then estimate producer consumer surplus.
+And he did.
+There's no reason you can't do it.
+It's just taking a graph and actually putting
+empirical quantities on them.
+And he estimated society is better off by about $67 million
+a year for the existence of Apple Cinnamon Cheerios.
+So product differentiation could be good, could be bad.
+It's just like the patent example we did.
+It depends on how much value is going
+to be added by the new product.
+OK?
+Questions about that?

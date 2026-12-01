@@ -1,0 +1,184 @@
+
+Let me end with an example of how
+this all-- A very complicated example
+that you don't need to know.
+You don't need to take notes here-- just listen.
+And it's a very complicated example
+of how this plays out in the real world and a very
+relevant example to you all, which is ebook price fixing.
+So let's talk about ebooks.
+
+Let's go back and talk about cast your mind way
+back to when we read on paper.
+In that world, there were basically
+an oligopoly of publishers.
+There were like six big publishers--
+Hatchette, HarperCollins, Macmillan, Penguin, Simon
+and Schuster, Random House-- couple others.
+And the way it would work was those six publishers
+would sell their books to Amazon.
+You would go online and buy the book from Amazon.
+Or they would sell them to a brick-and-mortar bookstore,
+when those existed, and you'd walk in and buy it there.
+Now Amazon had great market power
+on both sides of the market.
+So when publishers came and said we want to do ebooks,
+the only place they could sell the books was Amazon,
+and the only place you go buy ebooks was Amazon.
+So Amazon sort of dominated the ebook market.
+And they operated under what we call a "wholesale model,"
+a wholesale model.
+The way they worked-- what they did
+is they say the publisher would set a retail price for a book,
+say $25.
+
+Publisher would set the retail price for the book, say $25.
+And the publisher would then sell this book to a retailer--
+be it Amazon or Barnes & Noble brick-and-mortar store--
+for like half of that, say $12.
+So the publisher would say, look,
+I'm selling this book for $12.
+You can then go ahead and sell it for $25.
+The difference is the retailer markup.
+So publisher got $12, of which the author got
+a couple bucks, the retailer got $13 more
+and sold to you for $25.
+Now Amazon wanted to really push ebooks.
+Amazon wanted to really push ebooks.
+And they cost less from the publisher
+because there wasn't all the printing, all the paper, all
+the tree killing and stuff.
+So let's say, for example, for an ebook that the publisher got
+$10 instead of $12.
+So instead of paying $12 for the paper copy,
+let's say Amazon had to pay $10 for the ebook.
+Now the publisher-- think about their trade-off.
+Their trade-off is, well, that's fine if I sell more.
+So essentially, think about a very simple world
+where there's paper book readers and ebook readers,
+and never the twain shall meet.
+In that case, adding ebooks is only a wonderful thing,
+as long it's $10 above marginal cost.
+I still sell to all those paperback readers
+a $12, plus I get now all these new ebook readers at $10.
+So as long as it's $10 above marginal cost, I'm happy.
+Now if these guys start stealing from these guys,
+then I might not be so happy.
+So that's the trade-off they have.
+Now Amazon actually, however, did a funky thing--
+instead of charging $25 for the ebook, they charged $9.
+That's right-- they bought it for $10
+and sold it for $9-- why?
+
+Why did Amazon sell these books, actually, at a loss.
+They wanted people to buy their Kindle.
+They wanted people to buy their Kindle at $149.
+So basically, Amazon essentially took a loss to push the Kindle.
+They actually undercut to make-- they
+made these, what we call in econ it's called a "loss leader."
+They actually took a loss on these books
+to sell their Kindle.
+However, the publishers were not happy.
+Now you might say, what do the publishers care?
+They get $10 for these ebooks no matter what Amazon charges.
+If Amazon charges $25, they get $10.
+Amazon charges $9, they get $10.
+Why are the publishers unhappy if Amazon starts charging $9?
+Yeah, in the back.
+It devalues their book.
+Well-- I don't think they have some moral value on the book.
+But more relevantly, it devalues a book.
+How might that affect their sales?
+What might happen if Amazon starts selling for $9?
+[INAUDIBLE]
+
+Yeah, it's going to be hard to get people
+to buy the paper copy for $25.
+And remember they make $12 on the paper copies.
+So when both sold for $25, they were fine.
+But now, if the ebook, which they only earn $10 on,
+sells for $9, and the paper book, which they earn $12 on,
+sells for $25, now people are going
+to start switching over to the ebook.
+So what Amazon wanted which is people switching to the ebook
+was not such a happy outcome for publishers
+because they made less money on the ebook.
+So basically, the publishers were upset.
+Enter Apple.
+Apple, in 2010, was about to introduce the e-reader for iPad
+to compete with the Kindle.
+I remember when iPads came out, I said
+why would anyone want that?
+It's just a big Kindle.
+I was wrong.
+So basically, they're going to enter the ebook market.
+So they offered publishers a different model.
+They said to publishers, look, we're
+going to offer you what we call the "agency model," the agency
+model.
+Here's how this is going to work-- you control
+your own prices in our ebook store-- set whatever price you
+want, we just take 30%.
+You set whatever you want, we just take 30%.
+Now that encourages publishers to set a higher price
+because they get 70% of whatever price they set.
+But the problem is that if they set too high a price,
+they lose out to Amazon.
+So Apple wanted to push this model,
+but publishers were like look, we
+can't set a price of more than $9
+or nobody will buy the books off your platform.
+So what Apple did was they introduced what's
+called "a most favored nation clause,"
+most favored nation clause, which
+said the following-- publishers could set prices
+in the Apple Bookstore, but it could not
+be more than the price Amazon sold the book for.
+So whatever price you got on Amazon,
+you could not ask for more from the Apple Store.
+What this did is publishers then went to Amazon and said, look,
+we got to raise our prices with you because we're not
+making enough money.
+If we keep the prices low everywhere,
+we're going to lose money.
+We've got to raise the prices with you.
+So essentially, the publishers cartelized.
+Essentially, the publishers said, well,
+gee, this most favored nation clause
+is acting as a cartelization device.
+Essentially it allowed us to get together and jointly
+go to Amazon and say we need higher prices.
+And they did that.
+They actually went to Amazon, and they actually
+demanded higher prices as a cartel.
+And prices went way up for ebooks on Amazon.
+Prices went way up for ebooks on Amazon.
+And basically, what you ended up with in this situation
+was much more expensive ebooks.
+Now in fact, the Department of Justice got wind of this
+and actually sued Apple and said this most favored nation
+clause is illegal cartelization, and you've
+got to get rid of it.
+The major publishers actually agreed to settle.
+The major publishers said, yeah, our bad.
+We screwed up.
+We'll pay you money.
+Apple said, no, we're not going to pay you.
+DOJ wanted $450 million from Apple.
+Apple said, no-- despite the fact
+that that's like a day's profits.
+Apple said, no, we're not going to pay you that money.
+We're going to appeal.
+The Court of Appeals ruled in favor of the fine.
+Apple appealed again and now it's on its way
+to the Supreme Court.
+So this case is still unresolved.
+And the question is, will this be
+found as an illegal cartelization or not?
+Now that's a super complicated story,
+but it gives you a sense of how these factors play out
+in the real world in very complicated ways.
+And once again, if you found that stuff at all interesting,
+I urge you to pursue courses like 14.12 or 14.20,
+which of course, is about game theory and industrial
+organization to help you learn through more about this.

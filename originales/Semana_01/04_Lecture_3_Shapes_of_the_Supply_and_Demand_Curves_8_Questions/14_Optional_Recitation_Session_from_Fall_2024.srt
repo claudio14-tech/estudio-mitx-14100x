@@ -1,0 +1,755 @@
+1
+00:00:00,000 --> 00:00:09,760
+going over some content related to the first week. And also I just want to give a quick disclaimer
+
+2
+00:00:09,760 --> 00:00:17,520
+that today we are going to be focusing on some foundational concepts in mathematics and how they
+
+3
+00:00:17,520 --> 00:00:25,920
+tie to microeconomics. So don't worry if you find it a bit straightforward, it's just that it's
+
+4
+00:00:25,920 --> 00:00:34,800
+important to clarify these foundations as we work up to the more advanced content in the coming weeks.
+
+5
+00:00:34,800 --> 00:00:41,760
+So let's begin. Now the first topic that we're going to start with are functions.
+
+6
+00:00:41,760 --> 00:00:52,560
+And functions are basically a mathematical equation that is describing the relationship between
+
+7
+00:00:52,560 --> 00:01:02,240
+one or two or more variables. So usually you would have a function conventionally of
+
+8
+00:01:02,240 --> 00:01:12,400
+the following form y equals f of x. And this f of x, what this tells us that the input of the function
+
+9
+00:01:12,400 --> 00:01:23,120
+here in parentheses or the argument is x. And inputs of the functions can be one or more than one,
+
+10
+00:01:23,120 --> 00:01:30,560
+as you'll see later in the course. So let's do a simple example of a function. Suppose
+
+11
+00:01:30,560 --> 00:01:41,280
+we have f of x is equal to x squared. So what this tells us is that for different values of x,
+
+12
+00:01:41,280 --> 00:01:52,240
+what are the different values that y takes on. So for x one, we would have y one, for x two, we would have y four.
+
+13
+00:01:52,240 --> 00:02:10,400
+So let's see, we change the input for this and we say f of when x is equal to two and you can also write f of two is equal to four.
+
+14
+00:02:10,400 --> 00:02:40,320
+So that gives us the value of y. Now another thing that you would want to do with functions and which would become relevant later on is to take the inverse of the function. So f inverse of x is how it would be stylized. And all you have to do basically is to reverse the roles of your independent and dependent variable in your equation. So in our case with y is equal to f of x,
+
+15
+00:02:40,320 --> 00:03:08,240
+is equal to x squared, we just have to express x in terms of y, rather than y being expressed in terms of x as it is here. So simply it's going to be, we start with x squared equals y and then we basically get x is equal to under root y.
+
+16
+00:03:08,240 --> 00:03:36,240
+So that is our inverse of the function. And that's it, simply. Okay, now moving on to our next topic. We make a lot of use of straight lines in this course. So some of you may recall the basic equation of a straight line, which is of this form, y equals mx plus b.
+
+17
+00:03:36,240 --> 00:04:04,240
+And y is our variable on the vertical axis, x is the variable on the horizontal axis and m is the slope of this line and b is the y intercept. So it is the value that this takes on when x is equal to zero or when it is cutting the y axis, your line. So hence the name
+
+18
+00:04:04,240 --> 00:04:29,240
+y intercept. So now, oftentimes in this course, we work a lot with demand and supply equations and demand and supply equations would be given to you or you would have to derive them in a linear form. You would also work with nonlinear equations in this course, but
+
+19
+00:04:29,240 --> 00:04:49,240
+right now we're going to focus on linear equations. So suppose that you have a demand equation q sub d so quantity demanded is equal to a minus b, b, and then you can compare these two and
+
+20
+00:04:49,240 --> 00:05:05,240
+see how they are analogous to each other. So your a would be your y intercept and minus b because the demand function slopes downward the demand curve. So that is your
+
+21
+00:05:05,240 --> 00:05:22,240
+m or the slope of the line and sometimes as needed. Now, you might think it's strange, you must have seen a lot of demand and supply curves by now that we tend to plot price on
+
+22
+00:05:22,240 --> 00:05:39,240
+the vertical axis and quantity on the horizontal axis, but here we in our equation it is, it seems to be the opposite and this is nothing to worry about. It's just an arbitrary convention.
+
+23
+00:05:39,240 --> 00:06:03,240
+So if needed, it doesn't have any substantive bearing on your derivations or anything like that, but if you are ever in a position where you need to, you can always take the inverse of the demand curve and so in this case, just as we took the inverse function, this would be
+
+24
+00:06:03,240 --> 00:06:26,240
+the quantity we would express. So here quantity demand is expressed in terms of price and to take the inverse we would express price in terms of quantity. So all that is going to be some simple algebraic manipulation and you will get this as follows.
+
+25
+00:06:26,240 --> 00:06:46,240
+Okay, so let's move on to our next sub topic in this which is about slope. Now slope again another thing very important and what we're going to study. So the slope. It's very simple.
+
+26
+00:06:46,240 --> 00:07:08,240
+So let's say for suppose you want to see the slope of a straight line between any two points on that line. So let's take a pair of coordinates, we have X1, Y1, and our
+
+27
+00:07:08,240 --> 00:07:20,240
+coordinate is going to be X2, Y2. So the slope between these two points is going to be simply
+
+28
+00:07:20,240 --> 00:07:41,240
+the ratio of the difference between the two y points, which is our rise, the rise of the line and the difference between the two horizontal points, which is the run. So rise upon run.
+
+29
+00:07:41,240 --> 00:08:06,240
+Once you calculate this, you have the slope of your line you have M or in case of demand and supply, you have B with the sine included, not in absolute terms. So now let's get on to something that's also relevant to your problem set for this week, which is about
+
+30
+00:08:06,240 --> 00:08:23,240
+Deriving Demand and Supply equations out of data. So what you see here is just a table of some fictitious data points about price per gallon of gasoline.
+
+31
+00:08:23,240 --> 00:08:41,240
+And the quantity demanded at that price and the quantity that producers are willing to supply at that price. So now I want you to cast your mind back to the slope formula that we just did.
+
+32
+00:08:41,240 --> 00:09:02,240
+And notice that on a straight line, two points. The two points have the same slope, so they are co linear to each other. You take a pair of two points and let me show you. So here's the line, you take
+
+33
+00:09:02,240 --> 00:09:15,240
+A pair of two points and you take another pair of two points and then the slope over here and the slope over here. They are going to be similar, right.
+
+34
+00:09:15,240 --> 00:09:36,240
+Because it's a straight line. So we are going to call them co linear points and the formula that we use for Deriving Demand and Supply equations out of data makes use of the fact that two pairs of the distance between two pairs of points on
+
+35
+00:09:36,240 --> 00:09:51,240
+a straight line are going to be co linear to each other. So let me show you what I mean. So the formula is, let's again say that we are taking the points X1,
+
+36
+00:09:51,240 --> 00:10:12,240
+Y1, X2, Y2. So our formula for the straight line. This is how we're going to derive it. We're going to take two slopes, two expressions for two slopes and set them equal to each other. So it's going to be Y minus
+
+37
+00:10:12,240 --> 00:10:26,240
+Y sub one over X minus X sub one. Now one thing that I want to point out is that you'll notice some values have no subscript, some do. So what
+
+38
+00:10:26,240 --> 00:10:47,240
+this means is that when we don't give a subscript to a term, that means that it is just in its general form. Whereas if you put a subscript to it, then that means that it is a particular value that you're referring to and you would have to plug it in, which
+
+39
+00:10:47,240 --> 00:11:04,240
+we're going to do in the example that we work out from this. So then you set this equal to Y, Y sub two minus Y sub one divided by
+
+40
+00:11:04,240 --> 00:11:23,240
+X sub two minus X sub one. And now what is going to be the demand and supply analog to this. So that would be
+
+41
+00:11:23,240 --> 00:11:44,240
+Q minus Q sub one divided by P minus P one is equal to Q sub two minus Q sub one divided by P sub two minus P sub one.
+
+42
+00:11:44,240 --> 00:11:55,240
+And now we're going to take any two points from,
+
+43
+00:11:55,240 --> 00:12:15,240
+let me just partition this so it's easier for me to work. So now we're going to take any two points from the data that we were given here and we're going to, let's do the demand equation first. So let's take this pair of points.
+
+44
+00:12:15,240 --> 00:12:35,240
+One, ten which is going to be our P sub one and Q sub one and let's take five, two, which is going to be P sub two and Q sub two.
+
+45
+00:12:35,240 --> 00:13:01,240
+Okay, now we substitute that into the formula that we derived earlier. And this is what we're going to get. So Q minus 10 divided by P minus one is equal to two minus 10 divided by five minus one.
+
+46
+00:13:01,240 --> 00:13:16,240
+And then we just basically simplify this from here until we get an equation that describes Q in terms of P.
+
+47
+00:13:16,240 --> 00:13:32,240
+So minus eight over four, then Q minus 10 P minus one is equal to minus two.
+
+48
+00:13:32,240 --> 00:13:49,240
+Then we have Q minus 10 is equal to minus two plus two. Q is equal to minus two plus 12.
+
+49
+00:13:49,240 --> 00:14:09,240
+And so this is our demand equation Q sub D minus two P plus 12. That's it. And now we're going to, and you'll also notice that this is a function in terms of P.
+
+50
+00:14:09,240 --> 00:14:15,240
+So P is our input in this function and that would be minus two P plus two.
+
+51
+00:14:15,240 --> 00:14:32,240
+Okay, now let's do the same thing to get the supply equation. Let's take any two points. So I'm taking two, four, which is going to be my P sub one and Q sub one.
+
+52
+00:14:32,240 --> 00:14:56,240
+And I'm also going to take four, eight, which is going to be my P sub two and Q sub two. Let's plug this in to the formula. So Q minus four divided by P minus two is equal to four over two.
+
+53
+00:14:56,240 --> 00:15:11,240
+And then we just simplify this to get an equation of the form that we want. Q minus four
+
+54
+00:15:11,240 --> 00:15:31,240
+is equal to two P minus four. Q equals two P. And so we have our supply equation as well. Q sub S is equal to two P. Now one thing that I want to point out is that this equation also has an intercept, which is just zero.
+
+55
+00:15:31,240 --> 00:15:47,240
+So it cuts the Y axis at the origin. And this is just a quirk particular to the data points that were given to you in this example. But I just want to point out that this is not always the case.
+
+56
+00:15:47,240 --> 00:16:02,240
+You will oftentimes you might be given a supply equation that has a non zero Y intercept or you might derive an equation that has a non zero Y intercept and that's perfectly fine.
+
+57
+00:16:02,240 --> 00:16:23,240
+Now let's take this a step further and find the equilibrium condition in this market. So let's clear this page and get, let's find the equilibrium price and quantity.
+
+58
+00:16:23,240 --> 00:16:40,240
+So we, because both of our equations are describing quantity. So to get the equilibrium, we have to set them equal to each other. So let's do that.
+
+59
+00:16:40,240 --> 00:16:50,240
+And this is what we get. So we will have two P is equal to minus two P plus 12.
+
+60
+00:16:50,240 --> 00:17:01,240
+And then it's just a matter of simplification after that. So we get our equilibrium price to be three.
+
+61
+00:17:01,240 --> 00:17:09,240
+Three dollars per gallon. Now let's see what is the equilibrium quantity at that price.
+
+62
+00:17:09,240 --> 00:17:21,240
+And so you can substitute this value of P into either equation to get your equilibrium quantity and it doesn't matter which equation you substitute this into.
+
+63
+00:17:21,240 --> 00:17:40,240
+So I'll do demand. So Q sub D that we're going to plug in our value for price and then we're going to get our quantity demanded is equal to six.
+
+64
+00:17:40,240 --> 00:17:59,240
+And you can even try this with supply and that is going to be six as well. And also, so this is where our equilibrium occurs, price three quantity demanded three, six gallons.
+
+65
+00:17:59,240 --> 00:18:19,240
+And let's also we can verify this by plotting the equations. So if you plot the equations, then you know you could use a graphing calculator or graphing tool and you would see that this is, in fact, where the equilibrium occurs as well.
+
+66
+00:18:19,240 --> 00:18:34,240
+So questions, any questions up to this point.
+
+67
+00:18:34,240 --> 00:18:37,240
+Then I'll take that as a no.
+
+68
+00:18:37,240 --> 00:18:48,240
+And let's move on. We can also discuss that. Yeah, if you don't have anything that you want to say either, you just feel free to leave it in the chat or the Q&A also.
+
+69
+00:18:48,240 --> 00:18:53,240
+Okay, so then let's move on to our next topic.
+
+70
+00:18:53,240 --> 00:19:08,240
+And this is just, I just basically wanted to go over, you know, how you in a very straightforward manner identify whether a factor is going to cause a shift in either demand or supply.
+
+71
+00:19:08,240 --> 00:19:21,240
+And so you'll see that we plot our curves for demand and supply on this plane, which is quantity and price. So it's based on quantity and price.
+
+72
+00:19:21,240 --> 00:19:33,240
+And a simple way to see in any scenario given to you in any of your questions is that does this situation.
+
+73
+00:19:33,240 --> 00:19:56,240
+If it's external to these two things, so it could be taxation, it could be natural disasters, changes in taste, changes in the price of substitutes, so anything that is exogenous or external to price and quantity is going to cause a shift in demand and supply.
+
+74
+00:19:56,240 --> 00:20:10,240
+And after that it's just a matter of intuition to decide whether it's going to constrict demand and supply, in which case they would shift inward or outward.
+
+75
+00:20:10,240 --> 00:20:25,240
+There would be an expansion in supply. So that is basically the most straightforward way of dealing with that. If you, if there are movements along the curve, that is just
+
+76
+00:20:25,240 --> 00:20:36,240
+the basic thing is that it would be related to the law of demand or the law of supply. So you would be describing your demand and supply schedules.
+
+77
+00:20:36,240 --> 00:20:49,240
+Let's take demand for example, if you say that on higher prices, demand would be lower. And if there is a higher, if there is a lower price than that, then demand is going to increase.
+
+78
+00:20:49,240 --> 00:21:00,240
+So it's just a movement along the same schedule, the same sort of data point. So that's your movement along the curve and shifts are distinct from that.
+
+79
+00:21:00,240 --> 00:21:12,240
+So that is something to keep in mind. Another thing that I want to point out, and you might have already done this, that we've provided a couple of handouts this week.
+
+80
+00:21:12,240 --> 00:21:21,240
+So handout one, section three has exercises with solutions. So they're really good for practicing and building intuition about shift.
+
+81
+00:21:21,240 --> 00:21:28,240
+So I highly recommend going over that if you haven't done that already.
+
+82
+00:21:28,240 --> 00:21:46,240
+Okay, now let's move on to our next topic, which is about types of taxes. So we did discuss specific tax, which are is per unit tax in the lecture, John explained that.
+
+83
+00:21:46,240 --> 00:22:12,240
+So let's discuss that here as well of how you can show that mathematically. And so, you know, it is intuitive that tax levied on producers is going to shift the supply curve inward or leftward and upward.
+
+84
+00:22:12,240 --> 00:22:27,240
+So it would be constricting supply. And let's see how we can mathematically show that. So how do we derive the new supply curve? Let's suppose that a producer.
+
+85
+00:22:27,240 --> 00:22:48,240
+So, I just want, sorry for not giving the operational definition of specific taxes. But it's basically a tax of a fixed amount that is levied on each unit of a good sold. So that is your specific tax.
+
+86
+00:22:48,240 --> 00:22:58,240
+So in this case, let's take an example that government imposes a tax of dollar, a dollar fifty.
+
+87
+00:22:58,240 --> 00:23:26,240
+And so your original demand curve, let's write it in a general form is Q sub S is equal to A plus B, P and your tax. How are you going to incorporate that into this equation is going to be Q sub S is equal to A plus B.
+
+88
+00:23:26,240 --> 00:23:42,240
+And then since producers have to give a dollar fifty to the government from every unit that they sell of that good. So we're also going to take, we're going to mathematically show that it's being taken away from their revenue.
+
+89
+00:23:42,240 --> 00:23:57,240
+So that is going to be a dollar fifty, minus a dollar fifty from over here. And so what you can notice about this is that this does affect the intercept.
+
+90
+00:23:57,240 --> 00:24:11,240
+You can see on the plot here that if it causes a parallel shift. So it doesn't change the slope of the supply curve, but it does change the intercept.
+
+91
+00:24:11,240 --> 00:24:20,240
+Okay, so that is something to keep in mind. Now let's move on to our second type of tax, which is an ad valorem tax or a percentage tax.
+
+92
+00:24:20,240 --> 00:24:47,240
+And that is levied on the percentage of the price that is charged for a good. So it's let's suppose that the government imposes a tax on producers of 20% So let's again start with our general original supply curve Q sub S.
+
+93
+00:24:47,240 --> 00:25:05,240
+And that is going to be A plus B plus B. And this is how we're going to show it mathematically so Q sub S is equal to A plus B.
+
+94
+00:25:05,240 --> 00:25:25,240
+And since there is a tax of 20%, so we're going to do 1 minus 0.2 and price, and that is going to give us A plus B.
+
+95
+00:25:25,240 --> 00:25:49,240
+And what you can notice here that's distinct from the previous case is that it has changed the slope, but not the intercept. So here is a plot of ad valorem of a hypothetical example of an ad valorem tax.
+
+96
+00:25:49,240 --> 00:26:04,240
+And as you can see it has caused more of a pivot of the original supply curve, but it hasn't affected the intercept. So, again, something useful to know.
+
+97
+00:26:04,240 --> 00:26:25,240
+Now, let's move on to our second last topic, which is about price controls, both binding and non binding. So price controls they occur in two forms as you already know, assuming that you've gone over all the material.
+
+98
+00:26:25,240 --> 00:26:53,240
+And these are price ceilings and price floors. So price ceilings are the maximum amount that can be charged for a good and it is imposed by the, it is a threshold that is imposed by the government so prices, as per legislation in case of a price ceiling is that they
+
+99
+00:26:53,240 --> 00:27:14,240
+cannot exceed that price they can either be equal to that price or they can be below it, but they cannot be higher than that. So let's think of a price ceiling, which is
+
+100
+00:27:14,240 --> 00:27:28,240
+So here in this diagram we have standard demand and supply curves. There is an equilibrium point in the market that is indicated by the red.
+
+101
+00:27:28,240 --> 00:27:52,240
+And so, we impose a price ceiling, which is above the equilibrium. So, because already the producers are charging a price, which is below this threshold, this price ceiling is not going to have any effect.
+
+102
+00:27:52,240 --> 00:28:09,240
+So it is non binding because both consumers and producers are perfectly happy at their equilibrium point conducting their trade at the equilibrium point they're also not violating the legislation.
+
+103
+00:28:09,240 --> 00:28:16,240
+So this price ceiling is not going to have any effect and it's not going to be binding.
+
+104
+00:28:16,240 --> 00:28:45,240
+Now, on the other hand, if the government were to impose a price ceiling, the maximum price that can be charged below the market equilibrium. So, what's going to result from that is that our consumers and producers can no longer function on the equilibrium price as before, because it is above the maximum
+
+105
+00:28:45,240 --> 00:29:04,240
+price that they can charge as per legislation. So they are violating the law. So they cannot do that. And if they do charge the maximum price, then the drawback of that then efficiency that results from that is there is going to be excess supply so
+
+106
+00:29:04,240 --> 00:29:21,240
+Consumers are, you know, happy, demanding more at the lower price but producers are not willing to supply as much. So you have a case of excess demand in that kind of economy and your price control of price ceilings is binding.
+
+107
+00:29:21,240 --> 00:29:42,240
+Now, the second price control is of price floors, which is the minimum price that can be charged for a good. So all prices as per legislation have to be either
+
+108
+00:29:42,240 --> 00:29:53,240
+They have to be equal to it or above it, but they cannot be below it. So let's suppose that we
+
+109
+00:29:53,240 --> 00:30:18,240
+So the government imposes a price floor, which is below. Sorry. So the government imposes a price floor that is below the equilibrium. And so this is the minimum price that they can charge. Now again, this is not going to have any effect because the market is perfectly happy operating at a price above that.
+
+110
+00:30:18,240 --> 00:30:29,240
+Crades are going on. They're also not violating the legislation. So this price floor is not going to have any effect on the market and is therefore non binding
+
+111
+00:30:29,240 --> 00:30:53,240
+Now, on the other hand, if the government were to impose a price floor above the equilibrium, then we are going to have a situation of excess supply. So producers are happy and willing to supply a higher quantity at the
+
+112
+00:30:53,240 --> 00:31:07,240
+Higher price floor, but consumers are not willing to purchase that at that price. So it does constrict their demand and we have a case of excess supply.
+
+113
+00:31:07,240 --> 00:31:15,240
+And so, your price control would then become binding the price control of the price floor would become binding.
+
+114
+00:31:15,240 --> 00:31:27,240
+Now, so this is our last topic and we have a couple of sub topics in this. So
+
+115
+00:31:27,240 --> 00:31:30,240
+Let's begin.
+
+116
+00:31:30,240 --> 00:31:51,240
+Okay, so let's go back to our what we've been discussing, which is a linear equation, and we're going to take a linear demand equation.
+
+117
+00:31:51,240 --> 00:32:12,240
+A minus b, b, and so the elasticity formula, the price elasticity of demand for this would be given by epsilon sub D equals
+
+118
+00:32:12,240 --> 00:32:21,240
+The derivative of quantity with respect to price multiplied by
+
+119
+00:32:21,240 --> 00:32:41,240
+P over Q. So, as you know, this is the slope of the demand curve. So if we substitute, and we know that the slope is minus b right. So if we were to substitute that here
+
+120
+00:32:41,240 --> 00:32:46,240
+Then we're going to have minus b multiplied by b and Q. So,
+
+121
+00:32:46,240 --> 00:32:54,240
+For us because we are bear in mind we are discussing a linear curve here.
+
+122
+00:32:54,240 --> 00:33:09,240
+So, is this a straight line, which means that the slope is going to be constant, it's going to be the same at every point of the curve. But elasticity is going to be different at different regions of the curve.
+
+123
+00:33:09,240 --> 00:33:22,240
+And we're going to see why. So, this is constant, and these two over here, they are variable. So they're subject to change. Now,
+
+124
+00:33:22,240 --> 00:33:31,240
+If in those regions of the curve in the leftwards uppermost part of the demand curve
+
+125
+00:33:31,240 --> 00:33:38,240
+Where prices are high and demand is low.
+
+126
+00:33:38,240 --> 00:33:58,240
+Your elasticity is going to be higher. So it's going to be more elastic in the upper most regions and as you move downwards and rightwards along the demand curve, it's going to become more and more inelastic. So,
+
+127
+00:33:58,240 --> 00:34:09,240
+This is to show you that it's good practice to take the formulas that you are given and when you have to solve a question.
+
+128
+00:34:09,240 --> 00:34:22,240
+You can express it in different terms and vary the value of different parameters to see how it would behave. So it would really help you answer your questions.
+
+129
+00:34:22,240 --> 00:34:43,240
+Now, let's move on to our next thing, which is quite relevant to the problem set, which is about the relationship between elasticity of demand and revenue. So,
+
+130
+00:34:43,240 --> 00:35:00,240
+You know, recall, okay, let's begin. So revenue mathematically, how do we express revenue? It's very straightforward. Revenue is equal to price multiplied by quantity.
+
+131
+00:35:00,240 --> 00:35:14,240
+And so remember that quantity is a function of price right so we can go ahead and write it like this. Q of P.
+
+132
+00:35:14,240 --> 00:35:35,240
+And so we want to basically take the derivative of revenue with respect to price and that would tell us the additional revenue from a unit change in the price.
+
+133
+00:35:35,240 --> 00:35:43,240
+And so we have to take the derivative of this expression with respect to price.
+
+134
+00:35:43,240 --> 00:35:47,240
+And so you'll see here that there are two.
+
+135
+00:35:47,240 --> 00:35:59,240
+In this expression, there are two functions of P, which are being multiplied by each other. So you have to apply the product rule of derivatives, which,
+
+136
+00:35:59,240 --> 00:36:14,240
+You know, it's worth practicing. It's in the sources that we've provided to you for this week additional sources and, you know, you can also, if you need a refresher, you can practice on your own.
+
+137
+00:36:14,240 --> 00:36:23,240
+So let's apply the product rule and see the what we're going to get. So,
+
+138
+00:36:23,240 --> 00:36:26,240
+We
+
+139
+00:36:26,240 --> 00:36:34,240
+Take the derivative of the first function for our first term we take the derivative of the first function, which is going to be
+
+140
+00:36:34,240 --> 00:36:46,240
+one, because it's with respect to P. And then we leave the second function as is, and then we're going to add this term by
+
+141
+00:36:46,240 --> 00:36:58,240
+doing the reverse. So we're going to leave the first function as is, and then we're going to take the derivative of the second
+
+142
+00:36:58,240 --> 00:37:10,240
+function. Okay, now let's algebraically manipulate this a little. And if you do that, then you'll be able to express this
+
+143
+00:37:10,240 --> 00:37:30,240
+Your marginal revenue with respect to price in terms of elasticity, the elasticity of demand. So it's very simple. We take quantity common, we are left with 1 P over Q.
+
+144
+00:37:30,240 --> 00:37:37,240
+And this, I just want to clarify that
+
+145
+00:37:37,240 --> 00:37:52,240
+Because you are taking Q common, so at an essential level what's going on is you're just multiplying P by Q divided by Q. So it, substantively, it has the same effect
+
+146
+00:37:52,240 --> 00:38:14,240
+As multiplying a term by one, so it doesn't do anything to the true value of the function. But in algebraic manipulation, it's a very useful trick that you will see John using as well. And it's good to practice it because it can be quite useful.
+
+147
+00:38:14,240 --> 00:38:42,240
+And then multiply by dQ over dP. Already, this is looking familiar to us. So we can just go ahead and say that it is Q1 plus epsilon sub d, which is our elasticity. And so if you now particular to the question that it's related to on the problem set, if you want to see
+
+148
+00:38:42,240 --> 00:39:08,240
+You know what effect is it going to have on elasticity as related to profits or anything like that. Then you just have to impose a condition on this and then see different parameters of elasticity. And that would help you build the intuition that you need to answer such questions. So it's, you know, good to practice this and
+
+149
+00:39:08,240 --> 00:39:32,240
+Wherever you can algebraically manipulate something, wherever you can play around with equations, pick them apart. It's always good practice to do so, especially in this course. So, yes, so that's all our topics for today. And I also have an appendix for some helpful information to, as you navigate this course.
+
+150
+00:39:32,240 --> 00:39:49,240
+But yeah, so we can go over that if we have time. But if anyone has any questions, we can take them now.
+
+151
+00:39:49,240 --> 00:39:57,240
+Yes, I have a question. I want to go back to the elasticity of demand.
+
+152
+00:39:57,240 --> 00:40:07,240
+From the formula you divide, it is the minus b multiplied. Not this one, this one.
+
+153
+00:40:07,240 --> 00:40:20,240
+Yeah, yeah, so that's always been that, you know, the thing of demand is always, always minus, always in the negative.
+
+154
+00:40:20,240 --> 00:40:45,240
+Yeah, so elasticity of demand is always for, it is going to be negative, unless otherwise stated. So it's safe to assume when you're given a question related to that, that it is going to be negative and that negativity comes from the slope, which is of the demand curve itself, which is going to be negative because
+
+155
+00:40:45,240 --> 00:41:00,240
+obviously, you know, price and quantity are this term, price and quantity over here. They're never going to be negative. Right. So that's where the negative comes from.
+
+156
+00:41:00,240 --> 00:41:07,240
+I see. Thank you.
+
+157
+00:41:07,240 --> 00:41:13,240
+Okay, and do we have any other questions?
+
+158
+00:41:13,240 --> 00:41:33,240
+Not exactly, but I want to elaborate more on the total revenue change at Coding to the Antarctic City. I mean, I want to have some intuition of them to think about when the Antarctic City changes and what happened with the total revenue.
+
+159
+00:41:33,240 --> 00:41:38,240
+Okay, right. So you want some intuition about what's going to happen?
+
+160
+00:41:38,240 --> 00:41:56,240
+Do this. Okay, so, you know, you can say it's the rate of change in revenue, right, that we're looking at. So, if the rate of change is zero, that doing anything to the price, you know, nothing happens.
+
+161
+00:41:56,240 --> 00:42:04,240
+You could set it equal to zero, then quantity would also be zero.
+
+162
+00:42:04,240 --> 00:42:11,240
+And then you're basically left with minus one, which means that it's inelastic.
+
+163
+00:42:11,240 --> 00:42:22,240
+Right. So in cases of inelastic demand, nothing is going to happen to revenue, it's not going to budge. And then similarly, you could impose other kinds of conditions on it.
+
+164
+00:42:22,240 --> 00:42:36,240
+So you could say that, well, what if it was negative? So what if it was actually reducing the price?
+
+165
+00:42:36,240 --> 00:42:46,240
+I think I might have the sign wrong. But what I mean to say over here is that what if this was negative? So what if it was less than zero?
+
+166
+00:42:46,240 --> 00:43:01,240
+Right. So you could play around with those conditions and then back out a range for epsilon sub d and see how it applies to your question. Does that help?
+
+167
+00:43:01,240 --> 00:43:04,240
+Yes, thank you.
+
+168
+00:43:04,240 --> 00:43:08,240
+You're very welcome.
+
+169
+00:43:08,240 --> 00:43:28,240
+And so does anyone else have any questions?
+
+170
+00:43:28,240 --> 00:43:33,240
+So, I think, no.
+
+171
+00:43:33,240 --> 00:43:46,240
+So, okay, so I'm going to go ahead, Davis, if it's alright with you to go over this appendix quickly and then we can see if there are any questions by then.
+
+172
+00:43:46,240 --> 00:43:48,240
+That sounds great.
+
+173
+00:43:48,240 --> 00:44:13,240
+Okay, so let's just quickly go over this. So these are just a couple of things that are a source of some ambiguity in the course. So I just wanted to take this opportunity to clarify it so that, you know, you're able to navigate the course with ease, at least in these couple of matters.
+
+174
+00:44:13,240 --> 00:44:34,240
+So, first is the distinction between multiple choice and multiple selection problems. So, over here first we have an example of a multiple choice question. And in such questions, there is only one correct answer.
+
+175
+00:44:34,240 --> 00:44:56,240
+And the telltale sign of a multiple choice question is that the checkboxes are round. So there is only one answer. Now, on the other hand, there are multiple selection questions, problems in this course in which there can be more than one correct answer.
+
+176
+00:44:56,240 --> 00:45:24,240
+And a telltale sign of a multiple selection problem is that the checkboxes are square for that. And so your entire selection has to be correct in order to get the point. Unfortunately, the course does not give partial marks for partially correct selections.
+
+177
+00:45:24,240 --> 00:45:53,240
+So your whole selection has to be correct for such questions when you hit submit to get the point. Another thing that, you know, some tips about the precision of numerical answers. So whenever you have an answer in numbers, which is a non-integer number, here are some best practices for going about entering that.
+
+178
+00:45:53,240 --> 00:46:16,240
+So first, if you have any, it's always best to put in exact fractions instead of rounding off. So this is a very simple example. If you have one over two, put one over two instead of doing 0.5. Not that, you know, in such a simple case.
+
+179
+00:46:16,240 --> 00:46:42,240
+It's going to be fine. But, you know, in more complicated cases, the safer bet is to put in the exact fraction. And also for if you have terminating decimals. So what terminating decimals means is that you have a number in decimals, which stop at a certain point.
+
+180
+00:46:42,240 --> 00:46:54,240
+So, you know, it has a finite number of decimal places. In those cases, it's best to put in all of your decimal places instead of rounding off.
+
+181
+00:46:54,240 --> 00:47:16,240
+So let me give you an example. You have three over 625, which is equal to 0.0048, right. So it's best to put in this whole thing in your answer box instead of rounding it off to 0.005.
+
+182
+00:47:16,240 --> 00:47:33,240
+Okay, and the third tip that I have is that for repeating decimals, you have to put in at least six decimal places. So what I mean, it's always good to put in to be safe. It's good to put in at least six.
+
+183
+00:47:33,240 --> 00:47:52,240
+So let's suppose that you have repeating decimals, by the way, they are where you have an infinite number of decimal places. So it goes on and on for infinity. So an example of that is 1 over 6,
+
+184
+00:47:52,240 --> 00:48:13,240
+which is 0.166666 and goes on forever. So if that is your answer, then what you should put in like it is recommended that you put in 1666.
+
+185
+00:48:13,240 --> 00:48:29,240
+I think that's six decimal places. Yes. So yeah, so you put in that and if you follow these tips, you should be good. So yeah, so that's all that I have for today.
+
+186
+00:48:29,240 --> 00:48:44,240
+And if anyone has any questions, again, by the end of this, let us know. If not, then you can always post them on the forum.
+
+187
+00:48:44,240 --> 00:49:00,240
+And you can also discuss them on the discord, the student run discord group, if you like. So, yeah.
+
+188
+00:49:00,240 --> 00:49:07,240
+Thanks, everyone for joining. Thank you, Aisha for the great presentation.
+
+189
+00:49:07,240 --> 00:49:09,740
+and like I should

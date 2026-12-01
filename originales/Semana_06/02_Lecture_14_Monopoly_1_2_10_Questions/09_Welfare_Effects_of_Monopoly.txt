@@ -1,0 +1,106 @@
+
+Now you might be asking yourself, Well, gee,
+I really liked that last lecture you gave, John, about
+taxi cabs and stuff, but why the hell did you give that lecture?
+We were doing perfect competition on a monopoly.
+Why'd you interrupt it?
+And the answer is that now we can talk about
+whether monopolies are good things or bad things
+in a way we couldn't before.
+So now we can talk about the welfare effects of monopoly.
+
+Using the tools from the last lecture,
+we can now talk about monopoly, and show that in fact monopoly
+causes a dead weight loss.
+We're going to show you that monopoly leads to a dead weight
+loss.
+So to do that let's go back to the same example we
+have in figure 14.4.
+Let's go to Figure 14.5, same curves.
+OK, actually no, different curves.
+We're going to have a constant marginal cost.
+So we're going to have-- in this example figure, 14.5,
+we're going to have a marginal cost-- no it's the same,
+same as before, marginal cost is going to be 2Q.
+Same as before.
+Marginal cost is 2Q and we're going to have our same demand
+curve as before.
+So marginal revenue is going to be 24 minus 2Q.
+OK, so same as before in figure 14.5.
+Now let's ask, I'm going to ask you to do a bit of a science
+fiction thought exercise.
+OK?
+Imagine for a second this wasn't a monopoly market.
+It was a perfectly competitive market.
+And we'll think about this as a market diagram.
+Now for a monopolist the market diagram is a firm diagram,
+but think about this as a market diagram
+for a second because we've got big Q on the x-axis.
+What would the competitive quantity
+be if this is a perfectly competitive market?
+How would we find that?
+Part of the competitive market, how
+would we find the equilibrium?
+
+We learned it in lecture one, guys.
+What do we do?
+
+Come on guys.
+I'm really not that mean.
+Someone take a guess.
+Yeah?
+Supply equals demand.
+Exactly.
+Supply equals demand.
+Supply equals demand.
+Supply is the marginal cost curve.
+Demand is defined there.
+So supply equals demand at a quantity of 8,
+QC equals 8, and a price of 16.
+So the competitive outcome is a quantity of 8 at a price of 16.
+In that competitive outcome, consumer surplus--
+so the competitive outcome, consumer surplus
+is equal to A plus B plus C. And producer surplus
+is equal to D plus E. OK?
+That's our perfectly competitive outcome.
+We discovered that last time.
+Now let's imagine it's a monopoly.
+What quantity does the monopolist produce?
+So we just solved for that-- he produces 6 and charged
+a price of 18.
+Producing 6 at a production of 6 and a price of 18.
+Now what's consumer surplus and producer surplus?
+Well consumer surplus is what now?
+What's consumer surplus now?
+A.
+A. Just area A. So B and C are gone.
+What's producer surplus?
+
+What?
+B plus D. So E is gone, but B is added here.
+OK?
+The total surplus has therefore dropped by C plus E.
+So what we've done is we've transferred the rectangle
+B from consumers to producers, but in the process
+we've lost the triangle C plus E. That's the dead weight loss.
+So the dead-weight loss of monopoly
+is because the monopolist is doing what?
+He's not making trades which are socially efficient.
+It's socially efficient if there's
+a trade where what I'm willing to pay
+is above what it cost you to make it.
+That trade should happen.
+That's how I make the pie as big as possible.
+That's why competition maximizes welfare,
+because any trade where the value to you
+of getting the good is greater than the cost
+to me of making the good happens.
+Here that's not true.
+There are trades where the value to you exceeds the cost to me,
+but those trades still don't get made because it's not
+profit maximizing for me.
+I'm going to hold units off the market to maximize my profits.
+And by holding those units off the market
+I create a dead-weight loss.
+OK?
+Questions about that?

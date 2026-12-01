@@ -1,0 +1,71 @@
+
+Today, we're going to talk about behavioral economics.
+So, what is behavioral economics?
+Why behavioral economics?
+Why do we think about why and what is behavioral economics?
+Well, really, this is going to come back
+to the fundamental trade-off of modeling
+we discussed in the very first lecture, which
+is the trade-off of the model is the simpler the model,
+the easier it is use.
+But the simpler the model, the less of the world
+it might actually explain.
+And so the goal of a good modeler
+is develop the simplest possible model
+that has explanatory power for the phenomenon
+that you're interested in.
+Now, I hope you agree that so far in the semester,
+we developed models which are not easy, but relatively simple
+compared to the standards you see in other classes.
+And yet I hope you'll agree they have
+wide varieties of predictive phenomenon for things
+we see in the real world.
+Nonetheless, as the economics has matured,
+we've recognized the limitations in our models.
+And a fundamental way to recognize
+that has been to incorporate psychology
+and what we know about human behavior
+from the field of psychology into our modeling.
+And that's what behavioral economics is.
+It's incorporating psychological insights
+in order to have a more realistic model of how
+people actually behave.
+Once again, I don't think it means
+diminishing marginal utility is wrong or not useful.
+I don't think it means that budget constraints are
+wrong or not useful.
+It's just that they are not rich enough
+to describe a lot of the behaviors that actually matter.
+This has become a hugely exciting field,
+behavioral economics.
+It's really exploded in the last 20 years in economics.
+But it's run into the problem that models can get
+very complicated very quickly.
+And when they get that complicated,
+they become sort of useless.
+I can't teach him in this class.
+And so basically, how has the field dealt with this?
+Well, it dealt with this in two ways.
+The first way the field has dealt with this
+is developing what you might call sort of minimum deviations
+from the standard model.
+How can we change the standard model in the smallest
+possible way to incorporate a wide range
+of psychological insights?
+So one approach is sort of trying
+to say, take the standard model, augment it, but augment it
+in the simplest possible way that is still broad enough
+to capture a wide range of psychological insights.
+The second is to say, well, look.
+Let's take particular areas where we don't even have models
+per se where we can say specifically
+interesting things, in particular for deriving policy
+responses.
+And that's what I'll cover today.
+I'm going to begin by focusing on the most famous example
+of sort of how you take the next step in economic modeling
+to incorporate psychology, which is a time to consistency model.
+Then, I'm going to talk about other behavioral insights
+and policy responses that are hard to model rigorously
+but which have a lot to say about generalizing
+what we do in economics.

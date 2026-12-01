@@ -1,0 +1,263 @@
+
+You can think about this in personal decisions.
+It could affect dating decisions.
+It could affect other things.
+You think about the investment in a date.
+Actually, I don't want to go there.
+But let's come to a more realistic example, a more
+forward example, which is your decision or a person's
+decision about how much human capital to invest in.
+We've talked so far about physical capital,
+about the capital that firms have,
+their machines, their buildings.
+But actually, there's capital embedded in you right now.
+It's called human capital [INAUDIBLE]
+and that's your human capital.
+All the stuff, all the education,
+all the hours your parents spent reading to you,
+all the time you spent on the internet learning stuff, that
+is your human capital-- except for the stuff
+you learn about sports, that's useless.
+But everything else-- that's your human capital.
+It's your human capital because what does physical capital do?
+Physical capital allows me to produce things.
+Your human capital is what makes you productive.
+It's basically your underlying productivity.
+What's been invested in you that allows you
+to turn it into productivity.
+If you think about it, it's the same idea as capital.
+What's the idea of capital?
+It's diverting current consumption
+towards future production and consumption.
+Human capital is-- at times when you could have been
+out playing, you were learning.
+You were diverting current happiness for future happiness.
+Now once again, we're a weird crowd,
+we might have liked the learning.
+But in reality, we shouldn't of.
+We should have preferred to be playing.
+So the fact that we learned instead of playing
+was an investment in our own human capital.
+So we have capital embodied and stuffed in us
+just like companies have capital embodied in them.
+It's called human capital.
+Well, now let's think about your decision
+to invest in college within a human capital framework.
+Think about the decision to investment in college
+within a human capital framework.
+So let's say-- and let's not think about you
+because you're an elite school-- let's
+think about someone who's not going to go to an elite school.
+Just going to go to a sort of regular lower down college.
+Let's just do an example.
+Imagine that if you don't go to college--
+it's like a game of Life.
+You guys ever play a game of Life?
+There's the two paths, go to college, don't go to college.
+So if you don't go to college, you work from ages 18 to 70.
+If you do go to college, you work from ages 22 to 70.
+So you get four extra years of work
+if you don't go to college.
+And let's say college costs $20,000 a year, obviously not
+MIT.
+But once again, most students in America go to public college.
+The majority of students who go to college in America
+go to public colleges.
+Public colleges are a lot cheaper than MIT.
+So $20,000 a year is not a terrible approximation
+for a lot of people of their cost of college.
+So $20,000 a year for four years.
+Let's say they take four years.
+So basically, if you think about it-- we can go to Figure 21-1,
+this sort of shows how we think about the decision
+to go to college.
+
+If you think about the first four years from 18 to 22,
+there's two negatives to going to college.
+One negative you knew, you have to pay tuition.
+But the other negative you may not have thought about,
+which is you could have been earning money.
+So in fact, for those first four years--
+oh, actually let me make one other assumption.
+One other assumption about earnings.
+
+Let's assume that if you go to college,
+you get higher earnings later in life.
+And basically that's reflected in this graph.
+
+Basically, so what we have here is
+the lighter line is what a high school graduate earns.
+So you start out earning about $18,000
+and it goes up slowly over time.
+The darker line is what a college graduate earns.
+It's actually negative the first four years.
+You pay, it's tuition negative $20,000.
+Then it jumps up to about $29,000
+and goes up more steeply from there.
+This is not an unfair representation
+of the benefits of the earnings effects.
+A typical high school graduate, at age 22, earns about $25,000.
+A typical college graduate age 22 earns about $30,000.
+By age 51, the typical high school graduate
+earns about $42,000, whereas a typical college
+graduate earns about $78,000.
+So what happens is you start off at a higher level at 22
+and that difference grows enormously over time.
+That's why you go to college, partly.
+So the bottom line is we can see the trade off.
+It's an upfront loss which is you
+lose the fact you could have earned roughly $20,000 a year
+for four years.
+And you have to pay tuition of $20,000 a year for four years.
+So you're way down to start.
+You're already a loser to start.
+But then you end up getting a future payment that's
+much higher and much, much higher but much further
+in the future.
+So you can see this is a classic net present value calculation.
+You've got the upfront negative and the future positive,
+and you have to weigh them.
+Well, how do you weigh them?
+That's shown in the table.
+Today, the dark area to the right
+is much larger than the dark area
+to the left of the intersection.
+The dark area, the benefits, are much larger than the cost.
+So if your interest rate is 0, then you just add up
+streams of money over time and clearly you
+should go to college.
+But if your interest rate is above 10.42%--
+if your interest rate is above 10.42%,
+you should not go to college.
+At that point, the future payments you get
+are worth less than you give up in the first four
+years of going to college.
+So the bottom line is whether you go to college
+or not is a function of what the opportunity
+cost of going to college is in terms of the interest rate.
+It's actually interesting.
+You probably did not think a lot about this when you think
+about your college decision.
+But in fact, if you were thinking about--
+and partly you didn't is because the curve for an MIT graduate
+is three or four times higher than the curve
+I'm showing here for the average college graduate.
+So for you, you'd need a discount rate of like 50%
+to not go to college.
+But for a typical person, these are not bad representations
+of the trade-off.
+And so for a typical person, this
+is actually a real decision here.
+What this says is-- what's interesting about this
+from public policy-- well, let me stop and say
+are there questions about this and how this works?
+Yeah.
+[INAUDIBLE]
+
+Well, that's a great question, which
+is-- in today's environment, 10% seems like an unbelievably high
+interest rate.
+Why would anyone have an interest rate that high?
+But here's the thing.
+Remember that what matters is your perception of the discount
+rate.
+At 18, you're super impatient.
+Impatient equals high discount rate.
+So basically when I tell an 18-year-old here's your choice,
+you can get essentially, on net, $40,000 more for four years
+and then less the rest of your life.
+They'd say, yeah, I'm doing it.
+I'm going to buy a car now.
+So the interest rate is not necessarily the interest rate
+the bank's offering, which is 1%.
+It's your personal discount rate.
+And if you're impatient that might be quite high.
+So what can the government do if it thinks not
+enough people go to college?
+One thing it could educate people about these returns.
+But let's say that education is enough that people will still
+make irrational decisions.
+What else can the government do?
+In fact, what does the government do?
+It offers lower interest rate loans.
+This is why we have student loans.
+This graph is why we have the student loan program.
+Because basically, essentially, what the government's
+saying to you is, we will subsidize your college
+going by essentially lowering the opportunity
+cost of going to college by lowering
+the cost of taking those loans in the first four years.
+So you think of student loan interest rates
+as essentially being a policy to raise the net present value
+of going to college.
+Lower student loan interest rates
+is the policy to raise the net present value
+of going to college.
+Questions about that?
+So the discount rate is different than the interest
+rate.
+But the interest rate is what we're using in all these--
+Great.
+Great question.
+
+So I'm using I, but for any decision that anyone makes,
+think of it as-- I'm being sloppy my language.
+It's always the discount rate.
+It's always what is your next best investment option.
+So when I write I, I'm assuming your next best investment
+option is the market interest rate,
+but that might not be true.
+So the right way to think about this,
+I is a shorthand when you're in a world where there's just
+one other alternative option, which
+is put your money in some bank account.
+In reality, there's many alternative options.
+And what you always want to think about
+is what's the next best alternative option for me.
+That's a good clarification.
+Other questions about that?
+Yeah.
+Does this model take into account
+at all that interest rates or discount rates
+might not always be constant?
+So even if you had a discount rate of 14 now,
+is it really realistic to assume that's that
+going to stay that way for the rest of your life?
+Awesome point.
+No, what you'd really want-- that's why this is a shortcut.
+You want a longer formula I wrote out last time.
+NPV of period 1 over 1 plus I in period 1, 1 plus I
+and-- so you'd want to allow actually interest rate to vary.
+You want to allow the discount rate to vary.
+You would actually want to allow that to happen.
+And so what you'd like to say to that 18-year-old who
+is going to buy a car instead of going to college
+is right now you're impatient, but in the future,
+you're going to wish you hadn't been.
+Right now your discount rate may be 100%
+because you're an idiotic 18-year-old.
+No offense to freshman.
+But in the future when you're a smart 25-year-old,
+you're going to be kicking yourself and saying I shouldn't
+have bought that car.
+I should have gone to college.
+Or maybe at 30-- 25 you can still go to college,
+but you know the point.
+So that's absolutely great point.
+
+So if like in period 1 and period 2
+there were different interest rates, then under period 2,
+would it be one over the interest
+rate in period 2 squared?
+Or would it be 1 plus the interest
+rate in period 1 times 1 plus the interest rate--
+Exactly.
+1 plus I1 times 1 plus I2.
+
+And we just use the shorthand of squared because I1 and I2
+we stayed equal.
+Great questions.
+Other comments or questions?
+So this sort of gives you an interesting insight
+into the student loan program and why we
+might have something like that.

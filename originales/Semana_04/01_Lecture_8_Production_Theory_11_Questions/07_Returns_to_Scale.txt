@@ -1,0 +1,172 @@
+
+Now I want to choose another concept which
+is going to come back and be important at a number of times
+we talk about firms and their production,
+which is to talk about returns to scale.
+[WRITING ON BOARD]
+
+Returns to scale.
+One question we're going to want to ask a lot in this course
+is what happens as you change inputs proportionally.
+So let's say I double the amount of capital and labor, I
+half the amount of capital and labor.
+What does that do to the amount I produce?
+OK.
+And so we're going to define returns
+to scale as asking what happens as you double
+the scale of the operation.
+So that's labor and capital.
+I suddenly made my firm twice as big.
+What happens?
+So for example, we're going to say a firm has constant returns
+to scale if when you double the inputs, you double the outputs.
+So we'll say a firm has constant returns
+to scale as we double the inputs, double the outputs.
+That is technically that F of 2L, 2K equals 2 times F of L,K.
+That if I double the inputs, I double the outputs.
+That's a constant return to scale utility function.
+Now, we can also talk about decreasing and increasing
+returns to scale.
+So for example, increasing returns to scale
+would be when you double the inputs,
+you get more than double the output.
+When you double the inputs, you get more than double
+the output.
+So how could that arise?
+How could you get increasing returns to scale?
+You double the size of the firm, and suddenly you're
+producing more than twice as much.
+How could that arise?
+Yeah?
+Technological improvements?
+Well, or technological improvements--
+I didn't change-- it's the same technology.
+It's the same box.
+OK, it's the same technology.
+I'm going come back to technological improvements
+later.
+It's the same box, but I just doubled the firm size.
+Yeah?
+If the initial firm size was [INAUDIBLE].
+
+Yeah.
+So clearly that's true in this case.
+But how could that arise?
+How could that arise?
+Well, a firm could specialize, right?
+You could say, look, when I've got one worker and one machine,
+the worker's got to do a bunch of different stuff.
+When I've got two workers and two machines,
+I can have each worker specialize in doing one thing,
+and they do better.
+So specialization could lead to increasing returns to scale.
+Technological change could.
+I'm going to put that in a different category.
+But for now, it's an important distinction.
+This is one technology, one box.
+Nothing's changed about the box.
+It's just that box operates better at twice the scale.
+Likewise, you could have decreasing returns to scale,
+where when you double the inputs,
+the firm is less productive.
+And that could happen through, for example,
+difficulty of coordination.
+Let's say I'm an entrepreneur and I've
+got two workers and two machines,
+and I go to four workers and four machines.
+I suddenly can't monitor them as well,
+and they all slack off a bit.
+That could be decreasing returns to scale.
+Or it could just be whatever my technology is, I just
+can't really ramp it up very effectively
+for various other reasons.
+Now, there is no hard and fast rule
+as to what is the right model of the world.
+But economists are very suspicious of increasing
+returns to scale.
+Just like people are suspicious of the IRS,
+economists are suspicious of the IRS.
+Because economists think there's really no free lunch.
+After all, if there was increasing returns to scale,
+then one firm should do everything.
+Now, maybe Google's discovering that.
+Maybe one firm will ultimately do everything.
+But ultimately, truly if there's increasing to scale,
+then firms just get bigger, and bigger, and bigger,
+and they'd be more and more efficient.
+And we think ultimately that breaks down.
+So while we think that basically our model of the firm
+generically is probably something
+like initially increasing returns to scale,
+followed by long-run decreasing returns to scale.
+We think that's probably the right way
+to think about a firm.
+You can see how that might matter.
+If you look at figure 8.4, we give some examples of isoquants
+with increasing and decreasing returns to scale.
+So for example, if we think about tobacco,
+that's something where basically you're
+sort of growing these plants.
+And you can have people out there picking them
+and machines chopping them, but ultimately, you've
+got to fix the amount of plants you're growing.
+There's ultimately going to be decreasing returns to scale.
+So here, every time you double, you get
+less than twice as much output.
+Whereas you might think about something like primary metals
+as something where, when you double,
+you might get more than as much output
+because you can specialize the production of those metals
+across different workers and different machines.
+So that's sort of examples.
+Not hard and fast examples, but examples of cases
+where you might see decreasing or increasing returns to scale.
+All right.
+Questions about that?
+
+So that's the working horse.
+Just as sort of the underlying utility function
+is the working horse of consumer theory,
+the production function is the working horse
+of producer theory.
+Now let me just highlight one thing
+that's going to come back to.
+We'll come back to this again and again--
+why producer theory is harder than consumer theory, why
+we do it second.
+Because at one level, it's more intuitive.
+So you might think, why not do it first?
+Here's why it's harder.
+Because once we had the utility function,
+and our parents gave us an amount of money, we were done.
+The problem is our parents don't give companies amount of money.
+Companies decide how much money they're going to make.
+So they have this other problem, which
+is there's not some fixed income going to a company they operate
+on to buy their inputs.
+They actually decide which Q to pick.
+Remember before we actually had a given income we had to hit.
+Now we've got this harder problem.
+And that's why producer theory is harder,
+because we're going to have to add a third step.
+The third step is going to be the market.
+So for producer theory, producers
+are going to decide how much they
+want to produce at each possible level of production.
+And then the market's going to help them figure out what
+level production to choose.
+So that's why producer theory is going to be one step harder
+than consumer theory.
+Consumer theory, we just add a budget constraint
+and we're done.
+Producer theory isn't that easy.
+And that's why we're going to spend a number of lectures,
+and it'll lead us to things like understanding
+why monopolists behave differently
+than competitive firms.
+Because that's going to essentially impose
+different budget constraints on them.
+But underlying it, just like utility function underlies
+consumer choice, is the producer function
+underlying the supply curve.
+Production function underlying supply curve.

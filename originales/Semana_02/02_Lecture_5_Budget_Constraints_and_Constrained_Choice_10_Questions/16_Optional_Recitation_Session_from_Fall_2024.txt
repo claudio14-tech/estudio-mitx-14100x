@@ -1,0 +1,251 @@
+We're going to be covering material that is relevant for the content of week two. So let's get started. So first, there is, we are going to start with talking about MRS, the marginal rate of substitution, but there is a foundational mathematical concept that I want to clarify.
+Before we get into it that is important to be mindful of as we go along and that is the concept of absolute value and operationally if we define absolute value, it is the non negative value of an expression.
+Irrespective of the sign that it has and usually it is stylized by, formally speaking, by modulus, these two bars and so the absolute or the modulus of X would be X.
+And the absolute of minus X would also be X, and if we were to do a specific example, then the modulus or absolute of two would be two and for minus two it would also be two. So this is something that we have to keep in mind as we
+move further along. So now let's discuss the slope of the indifference curves and so the slope of the indifference curve.
+As we know, is the marginal rate of substitution and it is given as the ratio of the marginal utilities of the two goods. Now each of the marginal utilities, they are strictly positive as per our assumption of non satiation and
+we are going to do a derivation that's going to show you why the slope of the indifference curve is the ratio of the marginal utilities, even though as
+you would have noticed, utility is not a variable that appears on our XY plane when we are plotting indifference curves.
+So how does it come to play? We're going to have a look at that. So let's consider a utility function. This is a general utility function of the following form, where our
+inputs are two goods, X sub one and X sub two. And so the marginal utility of X one would be the partial derivative of the utility function with respect to, sorry about that,
+with respect to X one and similarly for X two. We also have the partial derivative and
+so if we
+plug this in as the ratio
+as we have been taught for MRS, then that is going to give us the following,
+where we divide them by each other.
+And so
+what we get is when you take the reciprocal
+and then you simplify it, you get
+the derivative of X two with respect to X one, which is in fact the slope in that space where we have the two goods X two and X one. So
+this is to clarify that this is why the slope is in fact the ratio of the marginal utilities. Now,
+even though marginal utilities are non negative, we still include a negative sign as John discussed because
+the slope of the indifference curves is negative. And theoretically, why the MRS is negative is because as you move rightwards along your curves, so let's suppose that
+this is the space in which we are plotting them and this works if we have X two on the vertical axis and X one on the horizontal axis, so this is our indifference curve.
+And so as you move rightwards, you consume more of X one. So you are willing to substitute. So what the MRS is measuring is the rate at which the consumer is willing to substitute X two.
+For one unit of X one. And so when you are, the more an individual consumes X one as you're moving rightwards along the curve, the fewer X two they are willing
+to give up in exchange for an additional unit of X one. So that's why the slope. This is why, intuitively speaking, the slope declines in absolute value as you move along your indifference curve. And
+so when you're solving questions regarding MRS, when you do the derivations for the optimal bundle as we're going to see
+subsequently in this tutorial, it doesn't matter whether you retain that negative sign or not. So it's okay
+to ignore it. And if you are being asked questions regarding the MRS, it will always be specified to you, whether you have to enter the negative MRS or the inverse MRS or
+the absolute MRS, but the default is always going to be the absolute MRS. So that's something to keep in mind.
+Now let's move on to the next topic, which is related to the budget line. So the slope of the budget line is the price ratios, the ratio of the prices of our two goods.
+And that is the marginal rate of transformation. So it is the rate at which the market is able to transform one good into the other or exchange one good
+for the other. So let's do a general
+budget line. So we have, let's suppose that P sub X1 is the price of X1, X1 is the quantity,
+then P sub X2 similarly for X2 equals I. And so I is the total budget or the total income at the disposal of the consumer for whom we're solving this exercise.
+And if you look at this equation and you recast this into the format of the equation of a straight line, then you will be able to back out the slope of the indifference curve. So
+if we do some algebraic manipulation, we're going to get the following.
+I minus PX, X1, and so that finally, because X2 remember it's on the vertical axis. So it's our Y variable. So we are expressing
+the equation for it in terms of X1. So then it would be analogous to our straight line equation. So this is going to become I over
+PX2
+minus PX1 over PX2 into quantity of X1. So that shows you that the slope of the indifference curve is the ratio of the prices and it is negative as we expected. So yes, so this is how you get your marginal rate of transformation.
+Now,
+moving on to the next sub topic in this which are pivots of the budget line. So when the budget line pivots or any
+change occurs to it structurally that has a bearing on the opportunity set that is available to the individual. So in this example over here we
+are in the legend, you can see the equation that forms the particular
+budget line and it's color coded. So our original budget line that we're going to compare our two other cases relative to is red over here. So we are considering a case where the price for
+good X1 is four and sorry it's three and for X2 is four and
+the individual's income is $50. So that is the red line. Now suppose that the price of X1 increases to four from three. So then that is going to yield the new budget line, which is in blue and
+you'll notice that the change the good for which the change has occurred in price along that axis, the budget line has pivoted inwards. So
+that is the change that happens when the price of a good increases that it contracts along
+the axis of that good and then conversely if the price of it reduces, which we see with the green line, which is the third case. So let's suppose that from three, the price went to two, then that would cause it to expand. So it would pivot outward along X1. So that is
+how the budget line pivots and then
+on the other hand, the budget line barring any changes to price, a shift of the budget line occurs when the budget available to a consumer or their income changes. So that is when there's going to be a parallel shift as opposed to a pivot of the budget line so
+on the equations in the key, you can see that there are equations for the budget line and so the right hand side changes. So first
+is our red curve, which is the original curve against which we're considering it's the same as the one in the previous diagram.
+And if income were to reduce to 40 from 50, then the budget line would shift downwards. So that's depicted by the blue line. And if it were to increase to 60 from 50, then that's depicted by the blue line. So it would shift outwards and that would basically increase their opportunities that are what is available to them.
+So then
+let's talk about something that is relevant to our problem set for this week, which are our kinked budget lines and over here it's not super visible, but
+the colors, you're not able to distinguish over here. But for those who are not able to, let me just tell you that where the kink is that from then onwards, the curve is blue and above that it's red.
+Okay, so let's consider the case of a quantity discount. So
+we have good x1, which the price of which is $1 and suppose that actually instead of $1 it's let's say it's $2 and for good x2 it is
+$1. Now,
+suppose that the seller has imposed a discount that once you buy three units of x1, then from then onwards, a quantity discount comes into effect.
+Where fourth unit onwards it's going to cost only $1 per unit as opposed to $2 per unit so basically from a quantity three onwards your budget line changes, so there is a new budget line that gets into effect. So
+to understand this, if an individual were to buy four units of x1, then the cost of that to them is going to be three units at the price of two and then
+one unit at the price of one. So the total cost of that to them is going to be off $7. Now another thing that I want to specify about this diagram, the case that we're going to continue, is that there are
+this individual for whom we are drawing these budget lines, their budget or income at their disposal is $10. So let's see that
+if we were to calculate the area under this kinked budget line, then how would we go about that. So you can accomplish that by using simple geometric formulas.
+So over here we can see that the kink occurs when x is equal to three, so this
+shape A and shape B. Shape A is a trapezoid. You could even consider it as a triangle and a rectangle if breaking up it up is easier for you. And so the formula of a trapezoid is given by
+your two base lengths, so you add them up, in this case it would be four
+and the other base is 10. So you take the half of that and you multiply it by the height, which is three. So you get
+21 from that. So that's the area of the trapezoid. And then what we have left is the triangle B, so for that it's very simple, half into base into height, which is going to be half into four
+into four, and that gives us eight. So our total area under the curve for this case is going to be 29. And that is also, this is just to tell you that when you are working with
+lines, like here, the budget line is always going to be, you're dealing with straight lines so you don't have to do anything more complicated than just using simple geometric formulas that
+are already at your disposal. So that's all that you would need to be able to solve something like that.
+Now, are there any questions at this point?
+See, no one questions.
+All right, if no one has any questions, then I will proceed further.
+Okay, so now let's put it all together, what we have learned about budget lines and indifference curves and then see how we're going to derive optimal bundles. So when we have to derive consumers optimal bundles and these setups, we have to impose an optimality condition that the slope of the curve is going to be,
+the slope of their indifference curve is going to equal the slope of their budget line.
+Right? So,
+is the point, why is this the optimal point? Because this is the point where they cannot, there is no room to make any other trade off, which would yield a higher utility for this individual given their budget constraints. So any deviations from this optimal point of tangency between
+the two curves is going to yield less utility than they would have at this point. And so another way that we can have a look at this is to, so these are two negatives they would cancel out and we can express this in terms of
+their marginal utility per dollar of both goods.
+And so that further reinforces that point that the optimal occurs where the marginal utility per dollar of both goods is equated.
+So, and that's what this diagram shows as well that it occurs at the point of tangency where you have x1* and x2*. So let's work through an example of how to do this mathematically.
+And let's consider a utility function of this form. So let's suppose that there is an individual.
+Her name is Christine and her utility that she gets from goods x1 and x2 is described by this utility function. And now this utility function, we have to
+partially differentiate it. And for this one, we can apply the chain rule of differentiation. So, because it has an inner function and an outer function. So this is how we're going to go about it, that you can restate this as
+You take the function and then you raise it to the power half, because that's what it is. And then let's take the marginal utility of x1. So that is going to be
+So let's take the derivative first of the outer function, which is going to be half and then the function
+minus half, because that is one minus the power that it's raised to and then the derivative of the inner function. So that is going to be 2x1 and then
+this is going to yield
+x1
+over
+the original function. And similarly, when you basically algebraically manipulate it to simplify it, then this is what you're going to end up with. So similarly, for x2,
+you're going to get on the numerator, you will have x2 and then the function is going to be
+the same under root. And once you take the marginal rate of substitution, then you're going to see that these two denominators are going to cancel out, so then you will be left with x1
+over x2. Now here's something about this particular utility function that we just did.
+That you can also simplify it.
+So you can also simplify this particular utility function by squaring it, so that would just give you x1 square, x2 square.
+And using this, even if you were to calculate MRS, it would yield the same value. So it's a trick that you can use to give yourself a simpler differentiation exercise that would yield the same result.
+Because even with this, you know, as you can see clearly that the MRS is still going to be x1 over x2.
+But with this, the point of showing this to you is that this is an example of a monotonic transformation. So as John explained in the lectures that utility is a cardinal concept that
+the numbers are important for the numbers, the utils that you get from plugging in different values into the utility function. Those are to help you rank between different alternatives. So utility is ordinal in that way, and it is cardinal. The numbers themselves, they
+substantively don't mean anything. So if you were to transform a utility function in a way that preserved that order of values from different inputs, then that would be a monotonic transformation and
+there are times when you can transform your utility function prior to differentiating it when you're calculating the MRS that you can transform it to make it easier for yourself. But with this, I would just
+ask you to exercise caution because if you were to transform your function, maybe it might not always be amenable to differentiation or it might not always preserve the order of value. So it's something that's good to practice, but I would suggest not relying solely on it and that if you do know the chain rule of differentiation and the other rules of derivatives, then that's really going to serve you in the long term.
+So then let's go to, let's continue with this example. So we have our MRS now and with the individual with this utility function,
+let's suppose that her income is 50 and the price of X1 is 3 and the price of X2 is 4.
+So now we have one side of her optimality condition, which is her MRS. So now let's have a look at her budget line and her MRT. So her budget line is going to be 3X1 plus 4X2 equals 50.
+And then we are going to look at her optimal bundle where we set MRS and MRT equal to each other. So that is going to be we have X1 over X2 from before. And then we said that equal to 3 over 4, which is the ratio of prices. And
+Okay, so now we have an expression for X1, 3 over 4, X2. So we can take this and let's
+take our expression and substitute that into our budget equation. So we have two equations for our two unknowns. Our two unknowns are the optimal quantities of X1 and X2. Our first equation for that is
+our optimality condition. And then the second equation is the budget constraints. So we're going to take the expression for X1 plug that into the budget constraint. And this is what we're going to get. So we're going to have 3 into 9X2 over 4
+plus 4X2 equals 50. And then it's just a matter of algebraic manipulation from this point onwards. So we have
+50 over here and then that becomes 25X2.
+That is equal to 200.
+And then that gives us our optimal quantity of X2, X2 star, which is 8. Now we can take this and either substitute that into the optimality condition or the budget constraint.
+That's up to us. It's going to yield the same answer. So if we were to plug this into the budget constraint. This is what we're going to have. So we have 3X1 plus 4 into 8 equals 50. Then we just solve for X1,
+which gives us 3X1 equals 18, which is X1 star equals 6. So the bundle where this individual's utility is maximized given their budget constraint is where they are consuming 6 units of X1 and 8 units of X2.
+Okay. And so here we have solved a typical constraint optimization problem for the consumer. Now, this was an interior solution and mathematically we have seen examples of interior solutions where
+the consumer has in their optimal bundle, they have positive quantities of both goods, but there are cases, known as corner solutions, where the individual only
+ends up consuming one of the goods because they prefer it very strongly. So we have seen in the lectures how that looks graphically and we are going to see that
+later on as we work through this problem. But we're going to see what it mathematically looks like as well and what some of its implications are.
+So let's suppose that there are, we're continuing with our same convention. There are two goods X1 and X2 and we are plotting
+X2 on the vertical axis. So that's very important to remember, keep that in mind as we work through this. So
+let's suppose there is a consumer Nadia and her utility for X1 and X2 is expressed by the following equation. So that is X2 X1 plus 10
+X2 and her income is 10, the price of X1 is 2 and the price of X2 is 1. Now, her budget line is 2X1 plus X2 equals 10 and her marginal
+utilities for the two goods are, so for X1 it's the derivative of the, the partial derivative of the utility function is X2 and for X2, the good X2, her marginal utility is
+X1 plus 10. Okay, now the slope of her budget line, given that X2 is on the vertical axis, is going to be the price of X1 over the price of X2, which is 2.
+And once we set these equal to each other, then we are going to have our optimality condition, which is going to be X2 over X1. This is our MRS.
+Sorry for not writing that earlier. So this is just the ratio of the marginal utilities are MRS over here and that is going to be equal to 2. So that gives us the following equation, which is going to be X2 equals to X1 plus 20.
+And then we substitute this value of X2 into the budget line. So that is going to give us the following 2X1 plus here we're plugging in the value that is 2X1 plus 20 equals 10. And that is going to be 4X1 plus 20 equals 10.
+And simplifying it further, we have minus 10, then X1 over minus 5 over 2, which is minus 2.5. Now,
+what this tells us is that in Nadia's optimal consumption bundle, she is consuming a negative amount of good X1, but it is impossible to consume a negative amount of a good. So
+this is a telltale sign that we have a corner solution. So she prefers X2 to the extent that she is going to spend all of her income consuming it.
+And that is going to enable her to consume 10 units of X2, because remember it is priced at $1. So she can just get 10 units of X2 with the income that she has.
+So now there is something that I want to point out about this, that at the optimal bundle where she is consuming
+10 units of X2 and 0 units of X1, if you were to plug in the values into the MRS and compare that to the MRT, then let's see what that tells us. So let's plug those in. We have 10 over 0 plus 10. And so our price ratio is over here, which is 2. That's the MRT.
+And so we get 1 and compare it to 2. So 1 is less than 2, obviously, which tells us that our MRS is less than our MRT. So
+even when Nadia is consuming her preferred good only, even at that point, the rate at which the market can exchange X2 for X1, that rate is exceeded.
+That rate actually exceeds the rate at which she is willing to substitute X2 for X1. So X2 is more valuable to her than the value the market places on it. Right? So let's keep that in mind and
+discuss some generalizations about corner solutions. So over here, we have
+a couple of cases. The first one over here, this is when we plot the preferred good on the Y axis. So in this case, the preferred good is X2 and the point, the consumption point, it occurs over here,
+on the Y intercept over here. And so generally about cases such as this, as we saw with Nadia, is that our marginal rate of substitution in such cases is going to be exceeded by the marginal rate of transformation.
+And conversely in cases where the preferred good is plotted on the X axis, this is where the optimal bundle occurs, then this is flipped. So then your MRS actually exceeds the price ratio or the marginal rate of transformation. And this is just
+how the mathematics of it works out. But I just wanted to illustrate this to,
+you know, this is something to keep track of as you are solving questions like this, because the implications would then be different. So
+now you might have noticed that over here I've put in signs of that equal to or greater than. So the inequalities are not strict, they are weak inequalities. So what that means is that
+we have put these here to account for the possibility that our, even in the case of corner solutions, our MRT and MRS might equal each other.
+That happens very rarely. But since there is a non-zero chance of that happening, that's why we cannot say that there is a strict inequality between the slopes of our two curves.
+Okay, so yes. So that is all that I had for today, and you are welcome to ask any questions. And yeah.
+[PAUSE]
+>> Hi.
+>> Hi.
+>> Hi. I'm Jay. Can I ask you to like review the other topic, other topics, and then we'll
+look at other topics in this presentation? >> Of course, yes.
+>> Okay. Actually, I have to be confused on the topic of the food stamp.
+>> I'm sorry. Can you repeat that? >> The food stamp.
+>> Oh, the food stamps. Right. Okay. Yes. >> Yes.
+>> Yes. So what is your question, Jay? >> Okay. I have to go back to review the problem
+set because in the problem set I get confused. >> No worries, Jay. Just while you're thinking
+about to take your time, let me just ask everyone else if they have any questions and then we'll
+come back to you. Okay? Sound good? >> Yeah.
+>> Okay. Okay. Yes. So other learners, do you have any questions about what we just studied?
+>> Hi. Hi, Aisha. >> Hi.
+>> I hope you're okay and well doing. >> Yeah.
+>> In the example, you mentioned the derivative to be 0.5, and I don't have a background in
+mathematics and statistics. I was just wondering where you got that from? Is there an idea?
+>> Okay. So what we're going to do is that what I applied in that was the chain rule
+of differentiation. Because we've also prepared notes for this recitation that we're going
+to upload with the recording right after this. So that really explains what the rule is and
+everything, and also we have if you notice the discussion for this week's problem set
+over there, I've also made a post about different rules of differentiation that we use for the
+functions that appear in section three of the problem set. So if you practice those,
+then you're going to be absolutely fine with this. And if you have any further questions,
+then you can always post in the forum. And me or our learners are very helpful, someone
+will help you. So yeah, so that will become clear once you have a look at the notes.
+>> Okay. Thank you so much. >> You're very welcome. Do you have any other
+questions? >> No, not at the moment. Thank you.
+>> Okay. And does anyone else have any questions? No? Okay. Well, just to reiterate to everybody
+that if you have any questions later on, you're welcome to post them in the forum or discuss
+them on the student run Discord group. So anything that you need, just let us know about that,
+okay? And so we have 15 minutes left. And if a question occurs to anybody, you're welcome
+to jump in and ask. Okay. So Jay, we can discuss your question now if you're ready?
+>> Yes. I think I'm ready. Okay. I have to say I asked in the forum before about the question
+regarding the cash transfer things. In my understanding, there are mostly like roughly
+in two cases. The first case is when the budget, the cash transfer is greater than the spending
+that they usually spend. And the second case is where the cash transfer is less than they
+usually spend, right? This is two cases that can possibly happen. So yeah, I want like
+can you like dive into these two cases and like explicitly like display how everything
+would happen regarding the IC curve and also the budget constraints?
+>> Okay. Right. So that's a really good question. And so the thing is that when we're asking
+your questions, you know, related to comparing cash transfers and food stamps, then that
+is more to think of it as a thought exercise relative to their beginning positions as you
+said, and also relative to each other. So there is when we talk about things such as
+this, there is a big level of ambiguity because we don't have a lot of information about the
+consumers. We don't know for one thing what their preferences are exactly. We can just
+observe a snapshot of what they were consuming before as opposed to what they're consuming
+after, given the intervention or even that you are asked to predict what they're going
+to do. So with food stamps and cash transfers, it's, the discussion is about comparing them
+to each other and what effect they're going to have. So with, if the government is, you
+know, implementing some kind of paternalistic policy, so legal paternalism, if they think
+that students should absolutely be spending on school supplies, then they're going to
+impose that either in the form of a food stamp or they're going to give a cash transfer under
+the guise of this being for school supplies, but it could be an unconditional cash transfer
+in the cases that we have observed. So when you have an individual who is consuming already
+an amount higher than what the cash transfer slash food stamp gives them, of that good
+that the government deems so important that they are introducing a legislation regarding
+it, then if they are already consuming more than what that gives them, then, you know,
+it's safe to say that they are, the effect of these two policies as opposed to each other
+is going to be the same because they, with that they are already going to be consuming
+$300, whatever the policy gives them with the food, with the stamp or, you know, with or
+voucher or the cash transfer. And so it would have the same effect that the cash transfer
+does because their beginning level is like that in their specific scenario, but if they
+are consuming less than that, then it becomes ambiguous. And so the reason why we call it
+ambiguous is that we don't have enough information about their utility and everything to make
+an assumption of how these two policies, their manifestations are going to vary from each
+other if they are going to vary at all, because it could be that the outcome is the same or
+it could be that the outcome is not the same. So it is like that situation where we discussed
+food and shelter between individuals X and Y. And because their preferences were so different
+from each other, that's why we saw that the effects of the policies were also different
+for them where it didn't affect one, but it affected the other quite a lot. So yeah, so
+I hope that, you know, that long essay answered your question. But yeah, so it's just a matter
+of, you know, treat it as a thought exercise where there is some, there's a lot of ambiguity
+and given what you know, which is, you know, these limited bits of information, these snapshots,
+then what are the things that you can definitely say? And then what are the things that, you
+know, you really cannot comment on because you don't have enough information to answer.
+But at least can we, like, if let's say that in the two cases, that there is ambiguity,
+but if we know that, for example, if the person, let's say, assume there is a person A, person
+A usually consumes like $100 on food, and then the government gives the money, like,
+cash transfer for $1,000. So can we say that at least they must spend on food $100? Yeah.
+Yeah. Okay. Then I got it right. Okay. Yeah. Okay. Yes.
+And everything for me is, Kriya, thank you. Okay. Great. Thank you, Jay. Okay. So if no
+one else has any questions, then I think that we can conclude the recitation. So thank you,
+everyone, for being here. And as usual, if you have any questions, please feel free to
+let us know about that. And best of luck to everyone. Also, next week, your first midterm
+is also going to be for with week three's assignments, your next midterm for the first
+midterm, that's also going to be due. So yeah, bear that in mind. And best of luck to everyone.
+Yes. Thank you, everyone. Like Aisha said, and, you know, we hope to see you all around.
+Thank you. See you around. Bye, everyone. Bye. Thanks. Bye. Thank you so much. Of course.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+[ Silence ]

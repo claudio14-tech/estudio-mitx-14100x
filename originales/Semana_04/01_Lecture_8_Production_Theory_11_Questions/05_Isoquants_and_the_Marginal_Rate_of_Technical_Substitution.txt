@@ -1,0 +1,176 @@
+
+Having learned about indifference curves consumer
+theory, and knowing it as well as you all know right now,
+or by tomorrow night, you'll know
+that there's a set of properties about indifference curves
+that apply to isoquants as well.
+More is better means further out isoquants
+are preferred by the firm.
+They produce more quantity.
+Isoquants can't cross, and they don't slope downwards.
+So isoquants look a lot like utility curves-- indifference
+curves.
+Indeed, what determines the slope of the isoquant
+is very similar to what determines the slope
+of the indifference curve.
+What determines-- don't give the math answer.
+Give me the intuitive answer.
+What determines whether indifference curves
+are steep or shallow?
+What fundamental underlying concept determines that?
+The shape of the indifference curve.
+
+Your preferences determine it, but what
+about your preferences?
+Someone raise their hand and tell me.
+What determines-- if you got pizza-- yeah?
+Is it the diminishing marginal product for labor?
+Well, but now we're back to utility curves.
+I'm going back to consumers.
+So let's go back to consumers.
+What determines whether it's steep or shallow?
+What's the key sort of underlying feeling about pizza
+versus movies that determines the shape of your indifference
+curves.
+Yeah?
+How much you care about one over the other.
+How substitutable they are to you.
+How much you care about one or the other.
+How substitutable they are is going to determine the shape.
+Remember, it's the marginal rate of substitution
+is our label for the slope of the indifference curve.
+So the shape of that indifference curve
+is going to be determined by how substitutable they are.
+Similarly, the shape of these isoquants
+are going to be determined by how substitutable in production
+is capital and labor.
+The other one is this vague thing
+with your preferences, how you compare pizza and movies.
+This is the technological answer.
+We like this at MIT.
+It's literally, given the black box
+that is this technology, how substitutable
+are capital and labor?
+Let's do a couple extreme examples.
+In Figure 8-2A we talk about inputs
+that are perfectly substitutable,
+inputs where you're indifferent between one and the other.
+We could label the x-axis Harvard graduates
+and the y-axis Beanie Babies.
+Basically, we can say these inputs are perfectly
+substitutable for each other.
+And that means we have a linear isoquant.
+All you care about is the sum of Harvard graduates and Beanie
+Babies.
+You don't care about one versus the other.
+You just care about the sum.
+That would be the case of perfectly substitutable inputs.
+And that would be a linear isoquant of the type
+we've done here.
+Likewise, you could think about a case of completely
+nonsubstitutable inputs.
+The classic example that's used is sort
+of cereal and a cereal box.
+Given that you have one cereal box,
+there's a certain amount of cereal that fits into it.
+You can produce 10 times as much cereal,
+but there's nothing to do with it.
+You only got one box.
+Likewise, given amount of cereal--
+if you've got enough cereal to fill one box,
+you use up one box.
+A second and third and fourth box don't do you any good,
+because you only have enough cereal for one box.
+These are perfect complements or nonsubstitutable inputs.
+This is often called the Leontief production function,
+for those who care about such intellectual history.
+A Leontief production function is of the form in 8-2B,
+which is that basically you cannot substitute.
+And therefore the production function
+is the minimum of the two inputs.
+So the bottom line is, you have this substitutability
+between capital and labor to determine the slope.
+And so we are going to define something
+we call the marginal rate of technical substitution,
+which is going to be the slope of these isoquants,
+is going to be the marginal rate of technical substitution.
+
+This is the marginal rate of substitution.
+It's the slope of the indifference curves.
+The marginal rate of technical substitution
+is going to be the slope of the isoquants.
+So we can see that in Figure 8-3.
+
+Here we have the isoquants from this production function.
+They should look familiar.
+They should look like the indifference curves
+from that same utility function.
+What we're saying, in that case, is
+if we have one unit of capital-- I'm sorry,
+four units of capital and one unit of labor at point A,
+then I've got a lot of machines, only one guy running
+around running them.
+I can produce the same level of output
+by giving up two machines and adding one worker.
+Now I have two machines and two workers.
+That's pretty much the same as having
+four machines and one worker.
+However, if I'm going to give up two more machines so I have
+four workers-- if I'm going to give up another machine--
+I'm sorry-- I'm going to need four workers to remain equally
+productive.
+So the third point in that isoquant
+is point C, with four workers and one machine.
+And you can see the MRTSs are diminishing.
+Just as the marginal rate of substitution
+diminishes along an indifference curve,
+the MRTS diminishes along an isoquant.
+Because each additional worker does less and less,
+given the amount of machines.
+So you've got a diminishing marginal rate
+of technical substitution, just like we
+had a diminishing marginal rate of substitution
+across consumers.
+
+Questions about that?
+
+So indeed we can relate, just as the marginal rate
+of substitution is the ratio of the marginal utilities,
+the marginal rate of technical substitution
+is going to be the rate of marginal products.
+So the marginal rate of technical substitution
+is minus the marginal product of labor over the marginal product
+of capital.
+That's our definition of the marginal
+of technical substitution.
+Just as, as you know well, the marginal rate of substitution
+is the ratio of the marginal utility
+of the good in the x-axis to the marginal utility of the good
+in the y-axis, the marginal rate of technical substitution
+is the marginal product of the good on the x-axis
+is the ratio of the marginal product
+of the good in the x-axis to the marginal product
+of the good in the y-axis.
+Let's think, once again, intuitively what this means.
+As you replace capital with labor, so as you move down
+this isoquant, what happens?
+As you replace capital with labor,
+what happens to the marginal product of labor?
+As you replace capital with labor,
+what happens to marginal product of labor?
+It decreases because of diminishing margin.
+What happens to marginal product of capital?
+It increases because there's fewer machines.
+So the marginal product of technical substitution
+is falling as you go down the isoquant, because you
+are getting more workers, which makes workers less productive,
+and less capital, which makes capital more productive.
+So that's why that marginal rate of technical substitution
+is diminishing as you move down the isoquant, as we
+show in Figure 8-3.
+Same intuition as marginal utilities.
+I've gone fast here because we took our time
+to develop this in the context of consumers,
+but it's the same basic idea.
+
+So that is long run and short run production.

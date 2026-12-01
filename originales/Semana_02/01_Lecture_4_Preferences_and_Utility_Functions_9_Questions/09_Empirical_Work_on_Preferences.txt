@@ -1,0 +1,234 @@
+
+So that's utility functions.
+Well, we're going to come back next time
+and say, how can you take this concept,
+put together the budget constraint,
+and actually, voila, will come out the choices you make.
+But before we do that, I want to talk
+about another aspect of utility, which
+is, how do we do empirical work in economics on utility?
+So utility is this vague concept that doesn't even
+mean anything cardinally.
+How do we actually test this?
+How do we actually test whether people are behaving the way
+our models say they are?
+Well basically, we can ask people.
+We can say, what's your preference
+for the third movie, the second movie, the first pizza,
+the second pizza?
+But you know, it's sort of hard to trust people's answers.
+And it's hard to know, once again, we
+haven't given people any constraints in terms of money.
+How do we even know what they're going to answer
+and how they're going to feel about it?
+OK.
+The second is, we can use the revealed preference
+test we talked about last time or the time
+before where we looked at how much
+people are willing to pay for an air bag
+or how much they're willing have to pay to take a risky job.
+But those turned out to be kind of hard to figure out
+in this context.
+How do you figure out if people really
+maximize utility function to reveal preference turns out
+to be hard.
+That's why, in this context, we turn
+to the third kind of empirical work
+that's often done in economics, which is real laboratory
+testing.
+So economics does not eschew the laboratory entirely.
+In fact, increasingly, there's a reliance
+on laboratory testing in economics where typically,
+they'll take-- professors will take university students
+and run them through experiments.
+How many of you guys have been the science museum?
+Science museum?
+You played the cookie game?
+You guys play the-- how many of you played the cookie game?
+OK.
+It's a game at the science museum
+which is basically a representation
+of a kind of laboratory experiment
+that economists run all the time to test whether people's
+preferences meet the assumptions of our basic preference theory.
+OK.
+So for example, what you do is you offer people bundles
+and see if they chose transitivity,
+transitively, transitively.
+So basically they will say, you'll offer bundles and make
+sure if they revealed they prefer A to B and B to C,
+that they still revealed they prefer A to C, et cetera.
+So essentially what you do is, you
+run experiments in the laboratory
+where you have people undertake decisions and make
+sure the decisions meet our axioms.
+OK.
+And for adults, these experiments
+work very, very well.
+For adults, you typically find that people's decisions
+meet the preference assumptions we laid out
+on this board that's invisible here.
+Will meet the preference assumptions
+that we laid out here.
+They'll meet these assumptions and they'll
+generate the kind of well-behaved utility function
+difference curves that we showed.
+But for kids, not so much.
+Kids however, the younger they are,
+the less they behave according these assumptions.
+The less they actually seem to be maximizing
+a well-defined utility function as opposed
+to just doing crazy stuff.
+OK.
+So what this means is, this has profound implications
+for economics.
+Because the fundamental thing we like to say in this course is,
+and we're going to show you in this course,
+is if people behave according these assumptions,
+then by and large, the decisions they make
+will be in both their own best self-interest and society's
+best self-interest.
+We'll be proving that.
+That if you live-- if people's behavior follows
+these assumptions, and you leave them alone, by a large,
+they'll do the right thing.
+But with kids, clearly they don't meet those assumptions
+so we can't assume they can do the right thing.
+So what do we do?
+Well, the easy answer is, we say, well, their parents will
+make the choices for them.
+And we don't have to worry if kids
+are making the right choices, as long as their parents are.
+OK.
+So the easy answer is to say, as long as parents
+are making the right choices for kids,
+it doesn't matter that kids are idiots, OK,
+because parents make the right choices for them.
+But that raises an important question.
+Do parents make the right choices for their children?
+OK.
+That's a really critically important question.
+If we want to think, for example,
+is there a role for government intervention
+to help children, to mandate how much education they
+get, to have laws that say they can't smoke, et cetera?
+We have a lot of regulation in our society
+that are designed to shape the behavior of children,
+which means we don't apply-- we don't trust parents to do it.
+Right?
+We clearly regulate kids a lot more than we regulate parents.
+So is that appropriate?
+Well, that all comes down to, do parents
+make the right decisions for their children,
+which we restate in economics as,
+do parents maximize the family utility?
+
+That is, when parents make decisions,
+do they incorporate the kid's well-being
+into those decisions?
+Do they incorporate the kid's well-being
+into those decisions?
+Now that's incredibly hard to figure out.
+Incredibly-- you can imagine the,
+like, the judgmentalism involved in your research on that.
+That's incredibly hard.
+But, what we do in economics is kinda we say look,
+if we can't answer a question directly,
+we test for implications that different answers might have.
+So we can't test directly, does my utility function include
+appropriately my kid's utility function, but we can ask,
+is my behavior such that it implies that it does?
+So here's an example used in economics.
+If there's really a family utility function,
+if parents really care about making the kids
+as well off as possible, then if you give $1 to a dad and $1
+to a mom, it should get spent in the same way.
+Right?
+$1 to dad and $1 mom, they should
+both-- if they are maximizing the family utility function,
+then if that means they have the same,
+that means they have the same caring for the family,
+then basically it shouldn't matter who controls
+the money in the family.
+Kids should be equally well off either way.
+If it matters who controls the money,
+then someone's not maximizing family utility.
+OK.
+Someone's-- or at least they have different views of family
+utility or something.
+But clearly, they're not necessarily operating
+in the best interests of the kid,
+if the money gets different outcomes.
+So there's a number of really interesting tests where
+they essentially randomly vary how much money goes
+to moms and dads, and looks at what effect it has on the kids.
+So one great example, there's a lot
+of examples in developing countries,
+but a great example from a developed country
+is a tax reform in the UK.
+So in the UK, they had a child tax credit.
+For every kid you have, you got sent a certain amount of money
+to help you raise the kids.
+We have a similar thing in the US.
+And the way this works for a long time, in the 70s,
+was the government would send a check home to the family,
+based on how many kids they had.
+Now in the 70s in England, pretty much most families
+followed a traditional, sexist, 20th century model of the man
+worked and the wife was at home.
+So what that meant-- what that meant
+was to the wife sort of ran the family budget.
+So if a check came into the house,
+it was largely under the control of the wife.
+OK.
+In the late 1970s, UK switched their policy.
+They said instead of sending the check
+home at the end of the year, we're
+instead going to reduce the taxes the man pays
+on his-- people pay but generally the man, pays
+on their earnings during the year.
+So essentially, no more checks are going to go home.
+Instead, each week the pay check will be somewhat bigger
+if you have kids.
+OK.
+Well, the paycheck went to the man.
+The man collected the paycheck at work every week.
+So essentially, the money didn't change.
+They still got the same number of pounds per kid.
+It's just it went from a form controlled by the wife
+to a form controlled by the husband.
+So family utility maximization would say,
+well the family will get together,
+say this is our resource, let's do
+what makes our family best off.
+And that nothing would change.
+But, as I think you can guess, things changed.
+What they found was, when the men controlled the money, more
+money was spent on alcohol, more money was spent on cigarettes,
+and less money was spent on kid's clothes.
+Basically, men drank and smoked the money away
+and cared less about the kids that did the women.
+Now, I'm not here to judge whether women
+care for their kids too much or men too little.
+OK, probably men too little.
+But I'm not going to judge that.
+I'm not here to judge that.
+OK.
+What I'm here to say is, clearly that violates the family
+utility function.
+Because of the family utility function,
+they would have agreed on how much money to spend
+on clothes for the kids.
+OK.
+So this suggests a role for the government
+in actually helping to protect kids.
+Now this isn't, remember, this isn't paternalism.
+This isn't saying, I know better than you do.
+I know what the kids want more than they do.
+This is saying, the kids can't get what they want,
+because the parents aren't providing it.
+So the government has a role to come in and help the kids serve
+their utility function until they're
+old enough to have their own preference maximization.
+OK.
+Questions about that.

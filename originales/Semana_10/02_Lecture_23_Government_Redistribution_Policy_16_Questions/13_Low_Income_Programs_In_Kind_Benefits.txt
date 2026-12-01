@@ -1,0 +1,72 @@
+
+So that's one way we can try to make our welfare system more
+efficient is by targeting those who really need it.
+The other way is a little more subtle, but a little more
+economically interesting, which is using in-kind benefits.
+
+In-kind benefits are benefits which
+are not cash but rather goods-- so health insurance, housing--
+And something that we talked about before-- food stamps.
+
+Let's go back to our-- long way, cast your mind way back--
+it was like the fifth lecture.
+We talked about food stamps, and we interest budget constraints.
+And we talked about the trade-off with food stamps.
+On the one hand, they were inefficient
+because people's utility is higher with cash.
+On the other hand, we're worried people
+use the cash for wrong things, for bad things, so we gave them
+food stamps.
+There's actually another reason we give food
+stamps that goes beyond that, which is that basically,
+if you give people something that basically they
+don't value that much, they're less likely to fake to get it.
+So if I say to you, if you're poor, you get cash.
+You might say, OK, fine, I'll be poor.
+And I can watch more TV.
+If I say to you, if you're poor, you
+get a crappy public apartment.
+You'd say, I'm not going to watch TV,
+and I can't even get good reception
+in that crappy public apartment.
+I'm not going to watch TV.
+I'm not going to pretend to be poor anymore.
+But if you're really poor and can't help it, then you'll say,
+fine, it's better than nothing.
+Basically, the idea of giving in-kind benefits
+is to get individuals to self-select
+into those who are really poor or really need it,
+versus those who are just faking it and really don't need it.
+If you have cash-- everyone likes cash.
+So everyone wants that cash.
+So the lazy guy and the unskilled guy claim the cash.
+If you say, no, you don't get cash,
+you get a crappy public apartment,
+then the lazy guy says, forget it.
+I'm going to go to work.
+The unskilled guy says, I have no choice.
+I'll take the apartment.
+So it's a way to target but without knowing anything
+about people to get them to self-select into targeting.
+
+To get them to tell us if they really need the money or not.
+Because basically, the only people
+who will take up this welfare were
+the people who really need it, because it's really not
+that great.
+If you think about this argument,
+it's actually pretty profound.
+This says that, in some sense, we
+should make these kind of benefits a little bit crappier.
+Why?
+Because if you make them nice, then everyone wants them,
+and you run out of money.
+If you make them a little bit crappy,
+then only the people who really need them want them,
+and you have enough money to support people.
+It's a pretty bizarre argument.
+But it's kind of like a "make people better off by making
+them worse off" argument.
+Because by making the benefits worse, you target better.
+And that allows you to spend your money more efficiently.
+Questions about that?

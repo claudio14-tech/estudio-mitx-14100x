@@ -1,0 +1,192 @@
+
+So let's continue this section of the course, which
+we call the topic section.
+So last time, we talked about international trade
+and how we apply some of the tools.
+We learned to think about international trade.
+Today, we're going to be talking about uncertainty.
+
+Today, we're going to focus on uncertainty.
+Now, this is obviously a critical factor
+in all our lives.
+And yet, we've ignored this so far in the course.
+That's how we proceed in economics.
+We start simple and expand.
+One thing we've ignored is we've assumed, in all the models,
+that everything's certain.
+We've assumed that you know the price.
+You know the wage rate, the labor rate.
+You understand all these various things.
+But in fact, in life, pretty much everything's
+uncertain, actually.
+And so there's a substantial amount of uncertainty.
+So let's think about a simple decision that you'll face soon,
+which is your decision to study for the final for this course.
+Talk about uncertainty, right?
+You've got to make an estimate of what material
+is going to be on the final, how much to study which thing,
+how much to spend doing problems versus looking over lecture
+notes, versus watching the videos, versus getting help
+from the TAs.
+That's a decision you're going to make,
+under enormous uncertainty, that we all make.
+That's why I'm glad I don't have to take tests anymore.
+It's a hard decision you'll make.
+It's a decision you'll make under uncertainty.
+So basically, that kind of uncertainty, you
+face in lots of aspects in your life.
+And I hate to say this, but it's only going to get worse.
+As you grow up, there's more and more
+significant decisions that are uncertain,
+from whether to buy a house or rent
+a house, to whether to marry or not to marry,
+to whether have kids or not have kids, to what school
+to put the kids in.
+Don't get me started.
+That's where the gray hair comes from.
+So basically, uncertainty is a fundamental aspect
+in our lives, now and increasingly as we get older.
+So what we're going to talk about today is
+how do economists bring the tools of basic economics
+to thinking about uncertain decisions and some very
+useful information we can derive from still some fairly
+straightforward models.
+And the way we're going to do that
+is by focusing on what we call expected utility theory.
+
+We're going to learn today about expected utility theory.
+So I'm going to ask you a question now,
+and I want you guys to give me an honest answer.
+This is not strategic.
+I'm not looking to see who's smart and who's not smart.
+I want an honest answer.
+Let's say, I offer you a choice now of a coin flip.
+And I say I'm going to flip a coin.
+If it comes up heads, you get $125.
+If it comes up tails, you pay me $100.
+If it comes up heads, you get $125.
+If it comes up tails, you pay me $100.
+Now, I'm not strategic, I'm just asking honestly, viscerally,
+how many of you take that?
+How many of you would take that coin flip?
+So I'm seeing about a quarter.
+That's about a typical answer when I ask this question.
+So let's now think about how would economists
+think about this gamble?
+Well, whenever we think about a gamble, a useful point to start
+is what we call the expected value of the gamble.
+The expected value of the gamble is
+the probability that you win times the amount you win,
+plus the probability that you lose times the losings.
+So the expected value of this gamble
+is there's a 50% chance you win.
+Unless you guys think I had a weighted coin.
+I should have prefaced with I'm an honest guy.
+But I presume you guys knew that.
+50% chance you win.
+And if you win, you get $125.
+And there was a 50% chance that you lose.
+And if you lose, you get negative $100.
+So the expected value this gamble was $12.50.
+That was the expected value of this gamble.
+We call this an example or a more than fair bet.
+A fair bet is one that has a 0 expected value.
+
+A fair bet has expected value of 0.
+So we call this a more than fair bet.
+Yet, when I offered this, this class,
+like every class I've ever asked this question to,
+had a majority of people not choosing to take this gamble,
+not choosing to take this more than fair bet.
+Why is that?
+And the answer is because individuals
+don't maximize expected value.
+Individuals maximize expected utility.
+And expected utility incorporates the fact
+that most humans are risk averse.
+
+Most humans are risk averse, which
+means they will not take gambles even
+with small positive expected value.
+
+The very fact that they are taking a gamble,
+itself, deters them from engaging in the activity.
+
+So the way economists capture this is through expected
+utility theory.
+We say people don't consider expected value.
+What people consider is expected utility,
+which is the probability that you win times your utility
+if you win, plus the probability that you lose times the utility
+if you lose.
+
+And that turns out to be different.
+Now you say that function looks the same.
+It's just we replaced winnings with the utility
+of winning and losing with the utility of losing.
+It looks pretty much the same.
+The reason it's not the same is because utility functions
+are not linear.
+Utility functions are concave.
+They exhibit diminishing marginal utility.
+As a result, winning makes you less happy
+than losing makes you sad.
+Winning makes you less happy than losing
+makes you sad, because of diminishing marginal utility.
+From any point you start at, getting $100
+makes you less happy than losing $100 makes you sad.
+Why is that?
+Because the extra $100 has a diminishing effect
+relative to where you are today.
+Losing $100, you're back where your margin utility was higher.
+So because of diminishing marginal utility,
+you value winning money less, in the negative sense,
+than you value losing money.
+So let's consider, as an example, a typical utility
+function, the type we've used before, square utility
+function.
+Let's say utility equals the square root of consumption.
+Simple utility function, one consumption good, even easier
+than we're doing earlier.
+One consumption good and utility is the square root
+of consumption.
+Super easy.
+And as before, we're going to assume that you
+consume all your income.
+So let's say you start with consumption.
+Your initial consumption is $100.
+You start with $100 of consumption.
+So your initial utility-- so u0 equals 10.
+That's your initial situation.
+Now, let's think about the gamble I offered you.
+The gamble I offered you, your utility
+would be the probability of the expected
+utility of that gamble.
+It's the probability you win, which
+is 0.5, times your utility if you win.
+Well, if you win, what's your utility?
+Well, you have the $100 you started with plus $125.
+You have the $100 you're consuming before.
+Remember, you consume all your income.
+So now you get to consume another $125.
+That's your utility if you win.
+What's your utility if you lose?
+Square root of 100 minus 100 or square to 0.
+So it's 0.5 times the square root of 2.5,
+plus 0.5 times the square root of 0, which equals 7.5.
+So your expected utility is 7.5.
+The square root of 225 is 15.
+1/2 of that is 7 1/2.
+This term is 0.
+So your expected utility 7.5, which
+is lower than your initial utility.
+So you don't take this gamble as most of you didn't.
+This is pretty mind-blowing because, basically, look,
+this is a positive expected value gamble, something that,
+on average, will make money.
+If you did this a million times, you'd end up a millionaire.
+And yet, people won't do it.
+People end up worse, with this very typical
+looking utility function.
+You're worse doing it than if you don't.
+So to understand why, let's look at figure 19.1.

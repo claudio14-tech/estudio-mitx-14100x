@@ -1,0 +1,160 @@
+
+So the classic example of thinking
+about this, many of you know, many of you have read about,
+which is the prisoner's dilemma.
+The classic example is the prisoner's dilemma.
+
+For the few of you that aren't familiar with this concept,
+this is the kind of thing you always see in a movie
+where they bring the two prisoners-- two guys commit
+a crime together potentially-- they bring them to a police
+station, they separate them into separate rooms,
+and they basically try to negotiate separately with each.
+And what they do is, for example,
+let's say they say to each guy in a separate room,
+they say, look, we know you did it.
+Once one of you admits it, you guys
+are going to be in trouble, so here's
+how this is going to work.
+If neither of you say anything, you guys
+are going to jail for two years each
+because we have enough evidence to put you away for two years.
+But I've got a deal for you, prisoner A-- and the same thing
+is being told to prisoner B-- the deal is,
+if you rat on your buddy, you walk
+and your buddy goes for five years.
+
+If you rat on-- I'm sorry, let me back up-- if neither of you
+say anything, you go to jail for a year-- I said two years,
+I meant a year.
+If neither of you say anything, you go to jail for a year
+because we've got enough evidence to put you away
+for a year.
+But if you rat, you walk and your buddy goes for five years.
+Now if your buddy rats, he walks,
+and you go for five years.
+If you both rat at each other, then you both go for two years.
+So if nobody talks, you only go for a year each,
+if you both rat on each other, you
+go for two years each, if not, the person
+who rats walks away free and the other one goes for five years.
+And we want to ask, in this situation,
+what is the optimal strategy for each prisoner to follow?
+And the way we're going to solve problems like this
+is by writing down what we're going to call a payoff matrix.
+So you've got the payoff matrix here,
+you've got prisoner A and prisoner
+B. Prisoner A has a choice.
+They can be silent or they can talk.
+Prisoner B likewise has a choice.
+They can be silent or they can talk.
+And the payoff matrix is such that if neither prisoner says
+anything, A gets one year in prison
+and B gets one year in prison.
+
+If A rats out on B but B is a good doobie
+and doesn't rat out on A, then A walks free
+and his erstwhile friend, B, gets five years in prison.
+Likewise, if A is a good buddy and doesn't
+talk but B does talk, then A gets five years in prison
+and B walks free.
+But if both rat on each other, then A
+gets two years and B gets two years.
+
+That's our payoff matrix.
+Questions about just this set up?
+About the setup?
+Now we want to figure out, to solve, to think about any game,
+we want to ask the following question.
+Is there a dominant strategy?
+Is their dominant strategy?
+That is, is there something a player should
+do that would be the best choice no matter what
+the other player does?
+So dominant strategy is the best thing
+to do no matter what the other guy does.
+Now it turns out, in this example,
+there is going to be a dominant cooperative strategy
+and a dominant non-cooperative strategy.
+
+If these guys were in the same room,
+if we had like stupid cops and they said,
+we're going to do this but we're going to leave you alone
+to discuss it among yourselves.
+If these guys were in the same room and were good friends
+and could commit, the dominant cooperative strategy
+would be to both be silent.
+But what if they couldn't commit?
+What if they were in separate rooms
+and they weren't sure what the other guy was going to do?
+What's the dominant non-cooperative strategy?
+Well the dominant non-cooperative strategy
+is both to talk.
+
+And to see this, just work through the example.
+Imagine you're prisoner A and you're
+thinking, should I be silent or should I talk.
+Well that's going to depend on what prisoner B does.
+Let's say, should I be silent.
+
+Let's say, I'm not sure what prisoner B's going to do.
+Let's say prisoner B doesn't talk, what should I do.
+What should I do.
+I should talk because if prisoner B is not
+going to talk, I'm better off talking.
+Let's say prisoner B is going to talk, what should I do.
+I should talk.
+So my dominant non-cooperative strategy
+is to talk because no matter what prisoner B does,
+prisoner A wants to rat on him.
+So that's the dominant strategy because no matter what
+the other person does, it's the best strategy for you.
+And likewise, for prisoner B, no matter what prisoner A does,
+the dominant strategy is to talk.
+That is the best thing.
+The dominant non-cooperative strategy is to talk.
+And you end up with both prisoners talking.
+And this was sort of the fundamental insight of Nash.
+You did it with the bar example with the dating thing.
+But the fundamental insight of Nash
+was, economics to that point had all said people
+competing and acting in their best interest
+will lead to the best possible outcome.
+Nash said that's not true.
+Here you have people competing and acting
+in their best interest and you get a worse outcome
+because the dominant outcome is for them both to talk,
+so you end up with this sort of bad outcome
+where they both end up going to jail for two years.
+So the dominant non-cooperative strategy
+is for them both to talk and they both go to jail
+for two years.
+And that's the prisoner's dilemma.
+The prisoner's dilemma is that the end up
+doing what ends up worse for both of them
+that they just being both quiet.
+And that's what I mean by the prisoner's dilemma.
+And basically, while it's a fun example,
+really what we care more about is
+for you to understand how we solve this example.
+To understand how to solve this kind of--
+turns out relatively simple compared
+to what you can do in this field-- game theory problem.
+Which is to, step one is to find the dominant strategy
+for each player, and step two is find the outcome
+where they intersect.
+
+And the point at which the two dominant strategies intersect
+is going to be the equilibrium.
+And we're going to call this a Nash equilibrium.
+The Nash equilibrium is going to be the point-- if you have
+a dominant strategy, which is the best
+thing to do no matter what, and I have a dominant strategy,
+which is the best thing to do no matter what,
+and we're at a point where both of us
+are achieving our dominant strategy, then by definition
+that's a Nash equilibrium.
+Because I don't want to change what I'm doing,
+you don't want to change what you're doing,
+so we're at a Nash equilibrium.
+So that's how we solve for the Nash equilibrium.

@@ -1,0 +1,98 @@
+
+Now let's come to where this gets interesting,
+which is talking about constrained choice.
+
+Constrained choice, which is the fact.
+Now we're going to put together your desired mix of pizza
+and movies with with the budget constraint, which tells you
+what you can really afford in terms of pizza and movies.
+And how are we going to do that?
+OK.
+Well, let's go back to last lecture.
+What is the graphical representation
+of your preferences called?
+Indifference curve.
+OK, the graphical representation of preferences
+is your indifference curve.
+It measures all sets of bundles among which you're indifferent
+And the graphical representation of your constraint
+is the budget constraint.
+So we're going to ask simply, how
+do you make yourself as well off as possible?
+The answer is to find the highest possible indifference
+curve that you can achieve, given your opportunity set.
+You're going to be as well off as possible at the highest
+possible indifference curve you can achieve,
+given your opportunity set.
+OK?
+And that's going to turn out to be what?
+The indifference curve that is tangent to the budget
+constraint.
+So if you look at figure 5-4, in figure 5-4
+we have the same utility function as before,
+U equals square root of P times M, same one
+we worked with last time.
+And we have the initial budget constraint
+that I just talked about, which is that Y equals P times 16
+plus M times 8.
+So this is our constraint maximization problem now.
+I'm going to talk about how to solve it graphically.
+Then we'll talk about how to solve it mathematically.
+OK?
+So let's first talk about how to solve it graphically.
+So what you have here is, you have a series of indifference
+curves that arise from that utility function,
+U equals square of P times M, a series of indifference curves.
+Now, you will choose the point that
+is the furthest that indifference
+curve that you can afford.
+And that will be point D. So the optimal choice,
+given your budget constraint and this utility function,
+is point D, 6 movies and 3 pizzas.
+And you'll choose that point because that's
+the furthest out indifference curve you can reach,
+and that'll be utility of square root of 18.
+Once again square root of 18 doesn't mean anything.
+It's just a marker for comparison.
+So at that point, you get a utility square root of 18.
+Now let's consider some alternative points,
+and why you wouldn't choose them.
+So for example point E. Someone raise a hand and tell me
+why wouldn't you choose point E. Yeah.
+You can't afford it.
+Your utility gives you utility square root
+of 32, which is greater than square root of 18.
+So you'd like point E, but you can't afford it, OK?
+Likewise, why wouldn't you choose
+point A. You can afford point A. Why wouldn't you
+choose point A?
+Someone raise your hand and tell me.
+Yeah.
+Gives you less utility.
+It's on a lower indifference curve,
+so you're less happy with point A. Likewise,
+you would do the same with point B. Both of those
+are on the budget constraint.
+You can afford both of them.
+But at point D your utility is square root of 18.
+At point A and B your utility is square root of 10.
+So you're sadder.
+What about point C?
+This has the same, point C has a marginal rate of substitution
+of negative half.
+You're at the same, you're equivalent to point D, why
+wouldn't you choose point D?
+You're not using your whole budget.
+More is better.
+Raise hands.
+OK.
+Appreciate the answer.
+But that's right.
+You're not using your whole budget here at point C.
+This is dominated because you can afford more.
+So the optimal point is achieved at that tangency.
+And we can see graphically that any other point
+either is unaffordable or gives a lower utility.
+So you want to choose the point where
+the slope of the indifference curve
+equals the slope of the budget constraint.

@@ -1,0 +1,197 @@
+
+Now, this has all been-- so far, this section
+has all been sort of defensive.
+We've got this big problem of leakage.
+How did we stop it?
+We can stop it by finding those who are really needy
+and identifying those.
+We can stop by getting people to tell us whether they really
+need the benefits.
+But I actually want to end on a success story.
+I want to end on a success story.
+And the success story I want to end on
+is the Earned Income Tax Credit, which is actually
+an example of filling up the bucket
+rather than a leak in the bucket.
+The Earned Income Tax Credit-- what the Earned Income Tax
+Credit is it's a conditional wage subsidy.
+
+OK, you know what wage is.
+I don't have to define that for you.
+A subsidy is the opposite of a tax.
+Basically, it says, the more you earn,
+the more you get, not the less you get.
+With a tax, for every dollar you earn, we take money away.
+With a subsidy, for every dollar you earn,
+we give you more money.
+Conditional means you only get it if you're poor.
+So here's how the EITC works.
+Let's look at figure 23.4.
+Here's how the Earned Income Tax Credit works.
+On the x-axis is earned income and on the y-axis is how much
+you get under the Earned Income Tax Credit.
+What this says is for your first $13,870 of earnings,
+for every dollar you earn, the government also is going
+to send you another $0.40.
+So it's the opposite of-- it's the opposite of a tax.
+It's a subsidy.
+For every dollar you earn, you take home $1.40 until you reach
+a check of $5,548.
+You reach that when you've earned 13,870.
+That's the max.
+That's the biggest check you can get.
+And for the next few thousand dollars, you get that check.
+But then they start to take it away
+because they want this to be conditional.
+They want this to only go to low income people.
+So they start to take it away.
+And they take it away at $0.21 on the dollar
+so that by the time you're earning 44,454,
+a level most of you will be over,
+the EITC is irrelevant to you.
+So it's really targeted for these low income people.
+And the way they target it is by-- so that you
+can keep the subsidy to low income families.
+So the idea here is to basically say, can we get people to work?
+Can we give people money that also encourages work?
+And how do we encourage work?
+By making the subsidy something you
+get more of the harder you work-- basically saying, here's
+the subsidy you get.
+Welfare-- think about it.
+The harder you work, the less you get.
+Here, what it's saying-- by going to work, you get money.
+It's the opposite, but not always.
+It's actually kind of complicated
+because look at this again.
+What this says is, if you start from zero,
+then yeah, definitely by going to work, you get money.
+But if you start, say, at $18,000,
+then actually, the more you work, you lose money, right?
+So if someone's starting at zero,
+this is going to be an encouragement to work.
+Every dollar I earn, I'm going to get more all the way
+until I get 44,454.
+On that, I'll still make money by working.
+But if start at 18,110, I'm losing money.
+So think about it.
+Consider a guy who's at 18,110 and thinking
+about earning $100 more.
+So he starts at 18,110.
+So at 18,110, his total income is the 18,110 plus the 5,548
+he gets in benefits.
+So his total income at that point is 23,658.
+That's his income.
+OK, now let's say he says-- my boss comes.
+He says, would you like to work another few hours to earn
+$100 more?
+Well, let me think about that.
+If I earn $100 more, than what do I get?
+Well, I'm going to get 18,210 in wages.
+But my EITC is going to fall, OK?
+It's going to followed by $21 because for every dollar
+you earn, you lose $0.21.
+So my EITC is going to fall to 5,127.
+So yeah, I earn more, but my EITC falls.
+So my total has only gone up to 22,737.
+That is, I've earned $100, but I'm only taking home $79
+because I'm losing some of the EITC I gained.
+This is what we call an implicit tax.
+
+It's not-- we don't literally on the tax code say, you know,
+you're paying tax on this.
+We just say, you're getting less of this benefit
+the more you work.
+Well, this is like the opportunity cost concept.
+Getting less of something is the same
+as being taxed on that thing.
+So if you're getting less EITC, then that's
+essentially like a tax on your labor supply.
+So actually, it's a bit tricky.
+If you're a very low earner, this is a good deal
+to encourage you to work.
+If you're a higher earner, this could actually
+have the same problems the other welfare
+system had because it's discouraging work
+by taxing your earnings.
+For every dollar you earn, you only take home $0.79.
+So for some people, it's going to encourage work.
+For other people, it's going to discourage work.
+What's the bottom line?
+Do people understand the incentives,
+why this both encourage and discourages work?
+OK, what's the bottom line?
+The bottom line empirically is that it on net
+massively encourages people to go to work
+but doesn't seem to lower how hard they work.
+In other words, the EITC empirically
+seems to take a lot of people from zero to positive
+but doesn't seem to cause people at positive
+to work any less hard.
+So the EITC has caused a huge increase in labor supply
+among especially single mothers who
+weren't working before have jumped-- there's been something
+like a 20% increase in labor supply of single mothers
+through the EITC, a huge effect.
+But at the same time, we haven't seen single mothers and others
+who are earning something cut back.
+So what's going on here?
+Well there's two possibilities.
+Possibility one is that there's different elasticities
+of these decisions-- that the elasticity of deciding
+whether to work or not is pretty high but the elasticity
+of deciding how hard to work is not very high.
+And that might make sense.
+After all, whether you decide to work or not,
+that's just up to you and whether someone
+wants to hire you.
+Your hours aren't up to you.
+My kid's working at a Bath and Body Works now
+and he's subject to the whim of the boss, you know?
+The boss says you're working this many hours
+and he can ask for more, but it's up to the boss.
+So basically, that might be one explanation.
+The other explanation is that this is pretty frickin' hard
+to understand.
+And maybe people understand, gee, I go to work, I get more.
+But they don't understand, well this an implicit $0.21 tax
+on my additional labor supply so I should cut back.
+Because that's pretty complicated.
+So that's the other possibility.
+Whatever the reason, the EITC has been a huge win.
+Think about what it's done.
+We have transferred money to people
+while increasing the size of the pie, right?
+The equity efficiency trade off is gone.
+We have given money to poor people and increased labor
+supply.
+We've put a patch in the bucket.
+We've actually filled up the bucket.
+So this is an enormous, despite all the sort of-- I
+talked last time and sort of focused
+these two lectures on this equity efficiently trade-off
+and how you shrink the pie when you try to distribute money.
+Well, here's a case where you don't shrink the pie when
+you distribute money.
+You actually grow the pie.
+And that suggests that this would
+be a program we'd like to make-- we should really make bigger
+because this is a way to redistribute money.
+Now, it's not the only program we need because it doesn't
+help people who can't work.
+If you're someone who's disabled,
+then we can't replace-- you might say, this is great.
+Let's get rid of all this other stuff and just have the EITC.
+Would that be awesome?
+Well, the reason it's not awesome
+is because some people can't work.
+They're disabled or they have no skills or things like that.
+So this can't be the only program
+we have, but it's certainly sort of the best case program
+we have in the sense of getting rid of that equity efficiently
+trade-off which has been haunting us
+for these two lectures,
+OK questions about that.
+All right, let's stop there.
+We'll come back Monday and talk about behavioral economics
+and what's wrong with everything I've taught you so far.

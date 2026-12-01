@@ -1,0 +1,117 @@
+
+Now this doesn't just apply to firms.
+It also applies to people.
+And it actually applied to me and my family,
+which is a number of years ago-- this
+is about 10 or 12 years ago-- I decided
+whether to insulate my incredibly-- 110-year-old,
+drafty, beat-up house.
+I decided whether to insulate it.
+Our heating bills were exorbitant,
+and I was told insulation would help.
+So I had a guy come in and he said, well,
+here's how to insulate it, and here's what it would cost.
+So let's say, for example, as an example, which
+is the numbers are a little dated, because this
+is as of about 12 years ago, but let's say my heating
+bills were about $2,000 a year.
+Let's say that I was paying-- that's what
+I was paying in heating bills.
+And let's say that the best engineering estimates
+are that a good job of insulation
+would lower that by 25% a year.
+There'd be about a 25% reduction if I insulated my house.
+
+But let's say the cost of the insulation was $4,000.
+Should I make this investment?
+Now, you have everything here you
+need to answer that question except for one thing.
+What are we missing?
+What fact have I not given you yet that you
+need to solve this problem?
+What?
+[INAUDIBLE]
+Well-- I'm sorry, you're right.
+There's two facts.
+My bad.
+There's two things.
+You need the interest rate.
+You need my opportunity cost.
+What else do you need?
+[INAUDIBLE], what else do you need to write this out
+mathematically?
+
+[INAUDIBLE]
+Yeah.
+How long I'm gonna live in the house
+If I'm going to sell-- if I live in a house for one year--
+or do you?
+Technically you need how long I'm gonna live in the house.
+In fact, why might you not need to know how long you're
+gonna live in the house?
+[INAUDIBLE]
+Because it raised the value of the house.
+So even if I'm gonna sell the house next year,
+it could raise what I'm going to sell it for.
+So either way, we should treat this
+as an infinitely lived investment.
+Either way, I'm doing this forever.
+Either it's accruing to me or it's accruing to someone else,
+and someone else should value it too.
+Now, it's a bit tricky, because someone else
+may have a different discount rate than me.
+That's what makes it harder.
+So technically it matters if I'm gonna
+keep it or sell it, because discount rates may vary.
+But assuming everyone has the same discount rate,
+then it doesn't matter if I'm gonna
+keep the house forever or sell it, because either way,
+this is an investment in the house.
+So we can treat this as something
+which pays off forever.
+So now we can write down the problem,
+which is my choice is negative 4,000 in year one
+plus whatever savings I get in year one,
+which is-- so negative 4,000 in the investment.
+That's the investment.
+Plus I get savings of $500 a year forever, which
+is 500 over i-- remember the perpetuity formula.
+And that's my decision.
+[INAUDIBLE]
+I'm sorry, what?
+Oh, because it's a perpetuity formula, I get it forever.
+Remember, it's a short cut.
+The shortcut is if you get a stream of payments forever,
+it's the payment over the interest rate.
+That's the infinite sum of our present value formula.
+So if I treat this as an infinite perpetuity [INAUDIBLE]
+from last time, it's 500 over the interest rate.
+So for example, if I think-- so the bottom line is,
+I should make this investment if the interest
+rate is less than 12.5%.
+I should make the investment.
+Why does a lower-- someone tell me intuitively,
+why does a lower interest rate make
+me want to make the investment, a higher interest rate
+make me not want to make the investment?
+Yeah.
+[INAUDIBLE] higher interest rate,
+you could make more money by investing your money.
+Exactly.
+Instead, I could take the $4,000--
+it seems sort of crazy environmentally,
+but mathematically I could take the $4,000, put it in the bank,
+yield enough to pay the extra heating bills every year
+and some.
+So the bottom line is if the interest rate is low,
+I should make the investment.
+Either it'll benefit me or benefit the next person
+I sell the house to.
+But if it's high, I might not to want to make the investment.
+Now, the interest rate at that time
+was low, so I made the investment.
+
+But this is an example of how you
+can use the decision tools of net present value
+to think not just about businesses,
+but think about your own decisions you make.

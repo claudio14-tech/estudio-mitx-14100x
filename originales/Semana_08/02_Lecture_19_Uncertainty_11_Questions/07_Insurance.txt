@@ -1,0 +1,229 @@
+
+So now, armed with this tool, let's talk about two
+of the most interesting applications of uncertainty
+in our economy.
+Let's start by talking about insurance.
+
+Insurance is big business in America.
+If you add up private and publicly provided
+insurance in America--
+private and publicly provided insurance in America--
+it's more than 15% of GDP, close to 20%.
+That's huge.
+There's a huge amount of money spent
+on insurance in our society.
+Way more than lots of things which
+we think of more as consumption goods like food.
+Way more spent on insurance than food.
+
+We could now understand why, which is risk aversion.
+The reason people want insurance is that they're risk averse.
+And this gives you a sense of how powerful risk aversion is
+in our society that insurance is such a huge sector.
+So for example, let's take, for example, this 25-year-old male.
+I don't want to be sexist, but 25-year-old male
+has no risk of pregnancy.
+Basically, the only thing that can go wrong
+with a 25-year-old guy is getting hit by a car,
+quite frankly.
+So let's take a healthy 25-year-old guy who,
+basically--
+let's just assume their only risk is getting hit by a car.
+Let's just assume that.
+Let's say that their income is $40,000 a year.
+And we'll assume they consume all their income, like always.
+No savings.
+We'll start talking about savings next week.
+But for now, no savings.
+And let's say there's a 1% chance
+that they get hit by a car.
+If they get hit by a car, it doesn't affect their income.
+They can still go to work, but they
+have to pay medical bills of $30,000.
+They have to pay medical bills of $30,000.
+So what is the expected cost to an individual
+of getting hit by a car?
+Your expected cost is $300.
+There's an expectation if a million 25-year-olds
+go through a year, on average, they will spend $300 million
+on medical costs.
+By the law of large numbers, that's
+going to be your expected cost of the situation.
+So the question is, how much will you pay
+to have insurance against this?
+So let's actually solve that--
+what is your income?
+$40,000, which is also your consumption.
+Let's ask, how much would you pay for insurance?
+Well, how do we solve that?
+The way we solve it is we solve for utility without insurance,
+your utility with insurance, and then ask
+how much better off are you with the insurance.
+So what is the utility if you have no insurance?
+Well, if you have no insurance, there's a 0.99--
+99% chance-- oh, and let's say utility function
+is square root of C again.
+Utility equals square root of C, just like before.
+And C equals Y. There's no savings.
+If you have no insurance, there's a 99% chance
+that you end up with the square root of $40,000 and a 1% chance
+that you end up with the square root of $10,000.
+Why 10,000?
+Because you get hit by a car, you got your $40,000 income,
+but you've got to pay your $30,000 bill.
+So there's a 99% chance you have your $40,000
+income and nothing.
+And a 10% chance you have to pay that huge bill,
+so you'll only end up with $10,000.
+Please stop me if this is unclear at any point.
+Now if you have insurance that amounts to $199.
+That's your utility with no insurance.
+So now I want to ask how much am I willing to pay for insurance?
+Well, we'll set this up by saying, how can I set--
+I'm sorry.
+Is the unit for utility dollars?
+Oh, it shouldn't be dollars--
+it should be utils; you're right.
+Utility is 199.
+So now let's say, how much are you
+willing to pay for insurance?
+Well, the way we solve that is we
+ask, at what price of insurance would I be indifferent?
+At what price of insurance would I
+be indifferent in having insurance and not.
+So we can say with insurance, what's the utility function?
+0.99 times-- if there's no accident,
+you get $40,000 in income minus some insurance premium
+because you're going to have to pay insurance.
+So if I buy insurance, my utility if I get hit by the car
+is $40,000 minus the insurance premium I pay.
+If I don't get hit by the car.
+If I do get hit by the car, my income remains at $40,000,
+I don't pay my medical bill, the insurance company pays it,
+but I still to pay my premium, P. I
+assume you pay your premium either way.
+Just like you earn your income either way,
+you pay your premium either way.
+So notice the key difference between these two equations.
+In this equation, I am in very different situations
+depending on whether I get hit.
+What about this equation?
+It's identical whether or not I get hit.
+Indeed, the utility with insurance
+is simply square root of $40,000 minus P.
+To be indifferent in buying insurance and not--
+I set that equal to what?
+$199 and I solve for P. I set that equal to $199
+and I solve for P. Doing so, I get that P star equals $399.
+I'm indifferent between having insurance
+and not at a cost of insurance of $399.
+Note that the expected cost to me of getting hit by car
+is $300.
+If I play this scenario over and over again on average,
+I'll spend $300.
+And yet I would pay $399 to insure against that.
+That difference that $399 minus $300 equals $99.
+We call this the "risk premium."
+
+That you are willing to pay $99 to avoid the situation where
+your consumption ends up low.
+
+So basically, just like I said, you would pay me.
+Remember, I offered you the chance
+to pay me to avoid being forced into that gamble?
+That's what insurance is.
+I was offering you insurance.
+You're forced into having to cross the street.
+So you're paying me to protect you
+against the implications of crossing the street.
+That's what insurance is.
+And this is why insurance is profitable.
+It's profitable because people will pay insurers
+a risk premium.
+Think about the insurer now.
+The insurer is a giant entity that insures tons
+of people crossing the street.
+So every year they pay out on average $300 and collect $399.
+So that's why insurance is profitable
+because the insurer can afford to be risk
+neutral because they're big.
+Just like Bill Gates would be happy to take the coin
+flip case, the insurer is happy to take this-- they're big.
+They can afford to be risk neutral with respect to this.
+It's a small gamble for them.
+What do they care about $10,000, $30,000?
+But for you it's a big gamble.
+So it's a profitable trade between you and your insurer.
+You get the safety of mind of the fact
+that $30,000 is big to you.
+They get to exploit the fact that $30,000 isn't
+very big to them.
+So they can take advantage of you
+by charging the risk premium.
+Now whether they will or not, of course,
+depends on how competitive the insurance industry is.
+Let's go back to our producer theory.
+Will the insurer necessarily earn the entire $99?
+That depends.
+In a perfectly competitive insurance industry,
+they wouldn't.
+In a competitive insurance industry,
+they would compete for your business
+and you'd end up with the insurer making no money.
+And you'd just be better off.
+So in a world with perfectly competitive insurance that's
+fairly priced, the consumer wins.
+The insurers compete away that profit
+and you just end up being better off with the risk protection.
+In the world of a monopoly insurer,
+they would take the whole $99.
+With oligopoly, depends on the nature of competition,
+Bertrand, Cournot, all the stuff we covered.
+But the bottom line is there are surplus here that exists.
+There is magical surplus created by the fact
+that I'm willing to pay to be protected from risk.
+
+Questions about that?
+
+That's why people want insurance.
+People want insurance because they want to be--
+it's essentially they're paying to be
+protected from risk that's large relative to their income.
+So if I came to you and said I'm going to sell you insurance
+against whether or not--
+let's think about something small.
+Let's say your parents send you $100 a week.
+And sometimes there's a risk they might send you $95.
+And I said I'm going to sell you insurance
+against them sending you $95.
+You could say well, look, I don't really care about $100
+versus $95 that much.
+I'm not going buy that insurance.
+But if I said I'm going to sell you
+insurance against your parents sending you nothing this week,
+then you'd be very interested.
+Indeed, you should show yourself with this very example
+that this risk premium will rise as the size of the loss rises.
+You should demonstrate to yourself as that $30,000 number
+rises, the risk premium rises.
+And you should show yourself that that risk premium
+will fall as your initial income is higher.
+As the $40,000 rises, the risk premium falls.
+So as the $30,000 rises, the risk premium goes up.
+As the $40,000 rises, the risk premium falls.
+Because it's all about the size of the risk
+relative to your initial resources.
+That's what matters.
+Questions about that?
+That is why we have one of the biggest industries in America
+is simply this.
+Once again, the enormous power of relatively simple model.
+It's a new model.
+You have to think about it a little bit,
+but it's still not incredibly complicated compared to stuff
+you do in 801 and stuff or whatever
+course you guys are in.
+It's not that complicated.
+And yet it has enormous explanatory power
+for explaining why we have this sector that's
+15% plus of our economy.

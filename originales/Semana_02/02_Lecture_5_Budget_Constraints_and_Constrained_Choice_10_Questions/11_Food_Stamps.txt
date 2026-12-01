@@ -1,0 +1,206 @@
+
+So that is how we think about people
+making constrained choice.
+People making constrained choices
+are going to set the benefits equal to the costs.
+They're going to choose at the point
+where the marginal rate of substitution, which
+is how much they want the next good,
+equals the marginal rate of transformation, which
+is what the market's demanding.
+OK, so now we're going to do an example which illustrates this
+in reality, OK, which is the example of food stamps.
+
+The example of food stamps.
+OK, now what are food stamps?
+Food stamps aren't actually stamps.
+They used to be.
+That's why it's called food stamps.
+It's actually a debit card.
+It goes-- we call it food stamps,
+but actually the proper name of the program
+is the SNAP program, and I don't know what it stands for.
+I think that's "nutrition," but that's about all I got.
+OK, so basically, the SNAP program
+is what we think of as we used to call food stamps.
+It's a program where if individuals are low-income,
+they can get a debit card, and that debit card can
+be used to purchase foodstuffs at qualified retailers.
+So it used to be you got literally stamps,
+like you have to go like a coupon,
+and you go, and you'd have to hand them over.
+That was viewed as pretty embarrassing for poor people
+to have to show-- hand over these stamps.
+And so instead, they've moved to a debit card, where
+it looks like a debit card, but it's actually
+being billed to the government, not to you.
+So you get a certain amount per month.
+You get a certain amount per month on the debit card.
+And you can use it at certified retailers to buy food.
+OK, now the big question we want to ask
+is, let's say we're government policy makers now.
+We want to ask is, why give them debit card?
+Why not just give them cash?
+Why not just give them a debit card that can buy anything?
+Why give them one that can just buy food?
+And is that a good idea?
+And so to answer that question, we're
+going to use the same type of analysis we've just used.
+So let's look at figure 5-6.
+5-6a.
+
+Imagine we have an individual who's very poor,
+so all they can buy is food or shelter.
+All they can buy is food or shelter.
+That's all.
+They don't have money for movies and pizza.
+Well, pizza, I guess, but no movies.
+It's just food and shelter.
+And let's say originally an income of $5,000.
+OK, so their original budget line
+is such they can spend $5,000 on food and nothing on movies,
+or $5,000 on-- and nothing on shelter,
+or $5,000 on shelter and nothing on food,
+or some combination in between.
+OK, now let's say the government says, look,
+we think you're too poor.
+We think you need more money than that.
+We're going to give you a $500 cash transfer.
+OK, well, that, as we talked about with the example
+of your parents, simply shifts their budget constraint out.
+Shifts their budget constraint out to the new budget
+constraint at $5,500, which is parallel to the old one.
+OK, so let's see how that affects people's choices.
+So person X, they're someone who likes shelter a lot,
+didn't care much about food.
+Person X was consuming $4,800 in shelter, only $200 in food.
+If you give them that $500, they love shelter,
+so they'll take $400 of it and convert it to shelter,
+moving their shelter up to $5,200, and only $100
+and convert it to food, moving their food only to $300.
+OK, now let's take person Y. Person Y is someone--
+obviously this figure isn't to scale, but, you know,
+it's for illustration purposes.
+You can see the little slash marks in the axis to show you
+this isn't to scale.
+OK, person Y is someone who loves food and doesn't
+like shelter.
+They live in San Diego.
+They're happy to sleep on the beach.
+OK, so they-- if you give them five-- they're take their
+$5,000, they only spend $100 on shelter and $4,900 on food.
+OK, if you give them-- and if you give them the $500,
+they'll take $300 and spend it on shelter, and $200
+and spend it on food.
+OK, so these different individuals
+start at different points, and will do different things
+with the money you give them.
+OK, are there questions about this basic set-up,
+why this looks the way it does?
+They start at different points, and do different things
+with the money you give them.
+Now, imagine instead of money, I said, you know what?
+We're going to give you a debit card for $500 you can only
+use on food.
+What effect-- let me ask, before you turn the page, if you will,
+bear with me.
+Before you turn the page, can anyone raise their hand
+and tell me what will happen to person Y if we say,
+we're going to give you $500 on a debit card
+that you can use for food?
+How will that affect person Y compared
+to giving them $500 in cash?
+Yeah?
+It won't affect them at all.
+Why not?
+Because they're just going to spend less of their actual cash
+on food and spend more on shelter, and just
+use the debit card to make up the difference.
+Exactly.
+The key thing that we're going to talk about
+and we talked about-- remember the minimum wage?
+Why did minimum wage not matter if it was lower
+than the equilibrium wage?
+Because if people can undo a policy, they will.
+Well, person Y can undo the policy.
+If you said, I'm going to give you debit card instead of cash,
+person Y says, I don't care.
+I'll just take $500 cash I was spending on food,
+and use the debit card instead.
+To me it's the same.
+So person Y can undo the policy.
+OK, so for person Y, if you flip ahead to figure 5-7a,
+for person Y there is no difference
+in what happens to them.
+OK, but for person X, there's going
+to be a difference, because the new budget
+constraint is different than if it was just cash.
+If it was just cash, we'd shift out by the $100.
+But the new budget constraint is different.
+It's now kinked.
+It now says for the first $500, you can only spend it on food,
+and then we go back to the new, further-out budget constraint.
+So the dashed segment is no longer available to you.
+So if you flip back-- if you look at figure 5-6b,
+that dashed segment is what you could have gotten with cash,
+but you can't get with a debit card.
+With a debit card, the first $500 has to be spent on food.
+So in other words, in the new world of debit card,
+you consume as much shelter as before.
+Let's say you're someone who only consumed shelter.
+$5,000.
+You could still consume $5,000 plus $500 free food.
+So it's a flat segment to $500, and then it
+joins the cash budget constraint at that point.
+OK, so let's look at person X. Person X,
+if you gave them cash, they wanted
+to only spend $100 of that cash on food,
+taking their food purchase up to $300,
+and spend $400 on shelter.
+But you're not letting them.
+You're constraining them.
+Now, they have to spend at least $500 on food.
+Well, they spend at least $500 on food,
+they'll go all the way to $5,000 on shelter,
+and they'll move to a point like I_3 prime.
+What do we notice about their outcome in this case,
+versus the case where we give them cash?
+Someone raise their hand and tell me.
+Yeah.
+They spend $200 more on food.
+Yeah.
+And what else?
+What interests us about their happiness, their utility?
+It's lower.
+They are worse off.
+So we have taken a policy, we have made people worse off.
+Person Y doesn't care.
+We haven't affected them.
+But by replacing cash with food, we have made party X worse off.
+This is a bad government policy.
+Except, what if we change this diagram?
+What if we changed the label on axis X-- Y, instead of shelter,
+we made it cocaine?
+OK, then we might not feel so bad
+about this government policy.
+OK, what if we think person X isn't spending $200 on food
+and $4,800 on shelter?
+They're also living on the beach.
+They're spending $200 on food and $4,800 on cocaine.
+Well, then we think, why do we want to give this guy cash?
+If we give him $500 in cash, he's
+just going to spend $400 of it on cocaine and $100 on food.
+By giving him food, we force him to use the money-- his money
+the way we want him to.
+So yes, according to his utility function, he's worse off.
+But according to society's utility function,
+which doesn't value cocaine, he's
+better off, because society values food and not cocaine.
+So this is an argument for why we have paternalistic policies
+like food stamps, or SNAP, because we think that people
+won't spend the money in the way that we
+think makes them best off.
+They may spend-- people will always spend the money the way
+that makes them best off.
+OK, that's definitional.
+But it might not be what society thinks is making them best off.

@@ -1,0 +1,283 @@
+
+All right.
+So now I want to now build on this third point
+and talk more generally about factor
+demand in competitive markets.
+
+So we talked about firms needing l and k to produce.
+But we haven't really talked about--
+and we've talked about what determines
+the supply of factors.
+We talked about how you derive labor supply.
+Remember?
+That was back in our seventh lecture
+talking about income, substitution effects,
+and how hard you work, and how you choose your hours of work.
+But we haven't talked about demand for inputs.
+I just drew a demand curve back in figure 11.5.
+I drew a demand curve in the labor market.
+But we haven't talked about where that comes from.
+So now I want to talk about where does demand
+come from in the input market.
+What determines firm's demand for inputs?
+I'm going to start with the easiest
+case, which is a perfectly competitive input market.
+What does that mean?
+Perfectly competitive input means exactly
+just like we talked about the perfectly good output market.
+Goods are homogeneous.
+That is all the workers are the same.
+There's perfect information.
+That is, firms know exactly what every worker's wage is.
+And there's going to be perfect entry and exit.
+Workers can come in and out of the market
+as there's money to be made or not to be made.
+So in a perfectly competitive labor market,
+just like we have a perfectly competitive goods market.
+
+So now let's ask where does labor demand curve come from.
+Well, we know that as with anything else in economic trade
+offs, labor demand curve is going
+to come from the firm equating the marginal benefit of hiring
+the next worker to the marginal cost of hiring the next worker.
+
+Well, what is the marginal cost of hiring the next worker?
+
+The wage.
+So the marginal cost is the wage.
+In a perfectly competitive labor market,
+firms are price takers on the input side.
+Firms are price takers on the input side.
+What do I mean by that?
+Just like-- remember, in a perfectly competitive output
+market, firms are price takers on the output side.
+Dell didn't get to decide what it charged for its PC.
+The market told it what to charge for its PC.
+Likewise, here I don't get decide what I pay my workers.
+The market wage is what I paid my workers.
+It's not up to me.
+I'm a price taker on the input side.
+I take the price of my inputs from the market.
+I don't get to control it.
+
+So that's the marginal cost.
+What's the marginal benefit of another worker?
+Anyone know?
+How do I measure the marginal benefit
+of another unit of labor?
+
+It's actually got two pieces.
+Yeah?
+Go ahead.
+I was thinking maybe it has to do
+with marginal product of labor.
+It does have to do with the marginal product of labor.
+Exactly.
+But the marginal product of labor
+is the productivity delivered by the next unit of labor.
+You're going to pay double for that unit of labor.
+You're going to get a marginal product.
+But this is a weird comparison.
+This is a quantity term.
+This is a dollar term.
+What do we do to make these comparable?
+What's the marginal value of the next unit of labor?
+How do I take that marginal product and turn it to dollars?
+What do I care about?
+Yeah?
+The price.
+Times the price, because remember, I'm a price taker.
+What the next unit of labor is worth to me
+is what the next unit of labor produces times the price
+I sell that for.
+I don't actually inherently care about how productive
+a worker is.
+I just care about the money I can make off them.
+I'm a capitalist.
+So what I care about is what we call the marginal revenue
+product of labor.
+The marginal revenue product of labor
+is the revenues on the margin that the next unit of labor
+determines, which is the marginal product
+times the wage, times the price.
+Because remember, so once again, here the price is given to me.
+I can't affect that.
+I'm perfectly competitive.
+The wage is given to me.
+I can't affect that.
+I'm perfectly competitive.
+All I can do is just make the decision of hiring workers
+until price times marginal product equals wage.
+And that's what will determine my hiring decision.
+
+So basically, go to figure 11.7.
+If we go to figure 11.7, let's imagine.
+So what we have, we have a labor demand curve
+that is the marginal revenue product, which is
+price times marginal product.
+Why is it downward sloping?
+Why is the labor demand curve downward sloping?
+Someone raise their hand and tell me.
+Why is-- yeah?
+Diminishing marginal product of--
+Diminishing marginal product of labor.
+The labor demand curve is downward
+sloping because price is a constant.
+Marginal product of labor diminishes.
+So therefore, you've got a downward sloping demand
+curve for labor.
+You've got a diminishing marginal product of labor leads
+to this downward sloping demand curve.
+Now, we're talking about a firm, a particular firm.
+So a particular firm, we're going to assume the supply
+curve is flat.
+This is what we mean by the firm being a wage taker, a price
+taker.
+It faces a flat supply curve to itself.
+This doesn't mean the labor supply overall
+is perfectly elastic.
+This just means labor supply to a given firm
+is perfectly elastic.
+So when people come to me, they'll accept one way.
+So if I'm McDonald's and Burger King is paying $9 an hour,
+I got to pay $9 an hour.
+I don't have a choice.
+If I pay $9.01, I get too many workers.
+If I pay $8.99, I don't get any.
+So the wage is given to me.
+That's perceived to me as a firm as a flat labor supply curve
+to the firm.
+
+If we think about a firm, that is going to be the equilibrium,
+is going to be where they intersect.
+That firm's the flat labor supply
+curve to the firm and the downward sloping demand curve.
+And that's how they will choose how many workers to hire.
+Questions about that?
+
+Now, that's in the short run.
+What will be different in the long run?
+What will be different in the long run?
+What will be different about the demand for labor
+in the long run compared to the short run?
+How fundamentally?
+I don't want a number, numerical answer.
+I want a conceptual answer.
+Conceptually, how will my demand for labor
+differ in the long run than the short run?
+What's different about the long run?
+How would that affect my demand for labor, the shape
+of this demand for labor?
+
+Let's start with what's different in the long run?
+Yeah?
+You can replace labor for capital.
+That's right.
+You can replace labor with capital.
+So build on that.
+So what do you think that's going to do to my labor demand?
+
+Someone else want to tell me?
+What's going to be my labor demand?
+As I can replace labor with capital,
+what does that do to the demand for labor?
+
+Yeah?
+You have lower demand for labor.
+Not necessarily lower demand.
+But because in some sense, I still have to build stuff.
+But what about my demand?
+It's not lower, but what is true?
+[INAUDIBLE]
+No.
+No.
+What else?
+What else?
+What's the key determinant of the slope of the demand curve?
+The elasticity.
+I've got more elastic demand for labor in the long run.
+Because elasticity is about substitutability.
+The more I can substitute away from something
+the more elastic demand for it will be.
+Well, in the short run, I can't substitute away from workers
+because I only have the one shovel.
+I got two workers, one shovel.
+I can't replace the worker with another shovel.
+In the long run, I can.
+So in the long run, I'm more elastic in terms
+of how many workers I want.
+You can see that in figure 11.8.
+This figure shows two short run demand curves
+at different levels of capital.
+So in other words, when capital's low,
+I have a short run demand curve that's lower.
+As capital goes up, I have a demand curve that's higher.
+Now, it could go the other way.
+Someone answered, gee, we'll have less demand for workers
+as there's more capital.
+Could be either way, could go either way,
+could be this could shift up, it could shift down.
+That doesn't affect the argument.
+I have a case here where what we call capital and labor
+are complimentary, that I want more labor
+as I have more capital.
+So that demand for labor shifts out.
+So you've got two short-run labor demand curves.
+Look at the long run labor demand curve.
+What that is, is that's going to say-- the short run
+demand curves is going to be those two curves.
+The long one will be the curve that runs through AC.
+It will connect them.
+The long run curve will say, gee,
+if I only got 32 units of capital,
+I'm going to want this many workers as I go to
+with 160 units of capital.
+I'm sorry.
+If the price of labor is $15 an hour,
+I'm going to want to produce with a lot of machines
+and few workers.
+As the price of labor goes down, I'm
+going to want to be on the curve where
+I've got-- one mistake here.
+One second.
+Short run labor demand.
+What's confusing me is the short run labor demand, that's
+a lower level of capital.
+So as the price of labor goes down-- yeah.
+The bottom line is the price of labor goes down,
+I'm going to want to be basically on a curve
+where I'm producing a lot more.
+That's the further out short run demand curve.
+So the price of labor falls, I'm going
+to want to be a higher production level.
+That's a short run demand curve that's the higher out.
+So my new long run demand curve runs through AC.
+It's much flatter than either of the short run demand curves.
+That long run demand curve is much flatter
+than I have the short run demand curves.
+So the bottom line is I'm going to have much flatter and more
+elastic long run demand for labor than my short run demand
+because this same fundamental rule I talked
+about last lecture, the lecture before-- essentially,
+think of it this way.
+The more margins you can adjust, the more elastic
+you are in any margin.
+If I'm stuck where all I can change is labor,
+then I've got a tough decision about whether to hire
+more or fewer workers.
+Once I could change labor and machines,
+then I could freely adjust workers and just use
+machines to offset my adjustment in workers.
+So the more margins I have to adjust
+the more elastic or flatter is that demand curve
+in the long run.
+OK?
+Questions about that?
+All right.
+So we're going to stop there.
+That's tells us about-- we've now covered,
+basically, long run competition.
+We'll come back on Wednesday, and we'll
+talk about why firms ignore all the stuff
+and just pay their CEOs a gazillion dollars.
+And that's what we'll talk about on Wednesday.

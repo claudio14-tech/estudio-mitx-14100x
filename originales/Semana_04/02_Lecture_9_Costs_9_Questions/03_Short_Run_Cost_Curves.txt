@@ -1,0 +1,118 @@
+
+All right.
+So let's move on now, and armed with those definitions,
+let's ask where firm cost curves come from in the short run.
+Short run cost curves, where do they come from?
+
+OK.
+So how do we produce a short run cost curve?
+Well, we're going to start as always with the primitive.
+When we talked about consumer theory,
+the primitive was the utility function.
+Here the primitive is the production function.
+So we're going to go back to our production function,
+Q equals f of L and K. And remember,
+K's fixed in the short run.
+That's our short run production function.
+So what we can say is that the cost of producing any given
+quantity is going to be the cost of the capital
+that you need for that quantity-- which
+is going to be the amount of capital you use
+times its price, which we'll call R--
+plus the cost of the labor, which is going
+to be the amount of labor used times its price, which
+is the wage.
+OK, so that's our basic cost equation.
+This part is pretty easy to understand.
+It's the number of workers times what you pay every worker.
+So your cost of labor is number of workers times the wage
+you pay every worker.
+This part's a little bit trickier
+because capital is basically an amorphous concept
+in this class.
+Capital is basically everything the firm does that's not labor.
+And that's buildings, that's machines.
+Those are things which costs varying prices.
+So what we're going to do is we're
+going to think of the firm as buying nothing and renting
+everything.
+So think of the firm as renting the machine,
+renting the building, renting all the capital resources
+that you use.
+Later in the course we'll talk about firms
+buying versus renting and how firms think about that.
+We'll come back to that.
+But for now, think about everything being rent--
+and the advantage of that is you can think of the rental rate
+as the per period cost of using a unit of capital.
+The rental rate R is the per period cost
+of using a unit of capital.
+
+So just like the wage, we naturally--
+you can think of it as the per period
+cost of using a unit of labor.
+I have to pay you a wage per year.
+That's the per year cost of using your labor for a year.
+Likewise, the rental rate is the per unit cost
+of using a unit of capital for a year.
+So don't think of buying machines,
+think of renting machines.
+And the price you pay to rent them, R, is-- think of workers.
+Don't think of buying workers.
+You rent workers.
+And you pay them a wage W to rent them for a year.
+
+So that's our total cost.
+That's the total cost in the short run.
+That's our total cost in the short run.
+That implies that marginal costs are the derivative of this
+with respect to quantity or the delta
+if it's discrete, which is-- now this, of course, is zero.
+If you differentiate that with respect to quantity
+its zero because K is fixed.
+So marginal costs are W times delta L
+over delta Q. Marginal cost is the wage
+times delta L over delta Q.
+However, this term looks a little bit
+familiar from last time.
+Remember, from last time we defined-- just up here
+all right-- we defined the marginal product of labor
+as the change in the amount of quantity
+produced per increment to labor.
+Remember that from last time.
+Cast your mind back to before the exam.
+We had that definition.
+Therefore, we can rewrite this as the marginal cost equals
+the wage times 1 over the marginal product of labor.
+
+So the marginal cost of production
+always moves in the opposite direction
+of the marginal product of labor.
+And think about that.
+It makes sense.
+The idea is the more productive is labor,
+the cheaper it is to produce the next unit.
+So if labor's really productive, to produce one more unit
+is cheap.
+If here's someone who produces hundreds of units an hour,
+then one more unit's cheap.
+If you're someone who takes 100 hours to produce one unit,
+one more unit's really expensive.
+And how much depends on how much I pay you.
+So let's take the W term out for a second.
+Imagine always paying people $20 an hour.
+So I've got graduate student research assistants.
+I always pay $20 an hour.
+Some are more productive.
+Some are less productive.
+I won't give any names.
+OK?
+The ones that are more productive,
+the ones that are more productive,
+that means for that $20 I give them, I get more output.
+So the marginal cost of hiring them for an hour is lower.
+The ones that are less productive,
+I get less output for that $20.
+So the marginal cost of hiring them is higher.
+So marginal cost moves inversely with marginal product.
+Questions about that?

@@ -1,0 +1,98 @@
+
+Now what will I do?
+Clearly, I will choose not to consume it
+all this year or all next year.
+I'll choose some middle point like point A.
+And how will I choose that?
+Well, I will basically have a utility function.
+I'll have a utility function.
+It's a function of what I consume today
+and what I consume tomorrow.
+
+I'll have a utility function-- it's
+a function of what I consume today
+and what I consume tomorrow.
+
+And I will maximize that utility function subject to the fact
+that my consumption today plus consumption tomorrow
+equals my income.
+But that's not quite right because my consumption today
+is actually more expensive.
+There's a price of consumption today.
+So it's my consumption today over 1
+plus I because there's a price of consuming today, which
+is I don't get to save it.
+So my consumption today over 1 plus I plus my consumption
+tomorrow equals my income.
+So in other words, I can consume--
+I think I want to do it-- I think
+I defined it somewhat wrong.
+One second.
+Got $80,000-- No, I think it's-- it's my bad.
+C2 over 1 plus I. C2 is cheaper.
+C2 is cheaper-- that's my bad.
+C2 is cheaper.
+So the relative price of consumption today
+to consumption tomorrow is 1 over 1 plus I. C2
+is cheaper if I consume it tomorrow.
+So my $80,000-- I can either have $80,000 today or $88,000
+tomorrow.
+My consumption tomorrow is effectively cheaper.
+and I'm going to solve that problem,
+and that problem is going to give me some C1 star.
+I'm going to solve for my optimal level of consumption
+in period 1.
+And that is what we illustrate in figure 20-2,
+is some optimal point of consumption.
+Now, here's the trick.
+Remember, when I talked about labor supply--
+I said don't solve for labor, solve for leisure.
+And then make labor 24 hours minus leisure.
+It's the same thing here.
+You don't want to solve for C2.
+You want to solve for C1.
+
+You don't want to solve for savings.
+Just like labor is a bad, savings is a bad.
+Remember labor was a bad, so we didn't solve for labor.
+So now we're going to solve for bads.
+Savings is a bad.
+Now that might seem weird to you.
+You might think, no, my parents always told me I should save.
+But actually think about it-- savings is terrible.
+I mean savings is useless.
+All it does is take money you can't consume
+and putting it away.
+What you really care about is the stuff the savings buys,
+which is your future consumption.
+The savings itself gives you no utility--
+unless you're Scrooge McDuck.
+The savings itself gives you no utility-- any of you
+guys know Scrooge McDuck-- the guy who, like,
+swims in his money?
+The savings itself gives you no utility.
+The utility you get is from taking that savings
+and buying stuff tomorrow.
+So just like labor gives you no utility.
+The utility of labor is the money
+you make so you can buy stuff.
+Savings gives you no utility.
+Savings is the money you set aside so you can buy stuff.
+What gives you utility is C1.
+So you optimize with respect to C1,
+and then define savings as the residuals,
+as shown in this graph.
+So we solve for C1 and then define savings
+as the residual $80,000 minus C1.
+You define savings as a residual.
+So you don't solve-- when I give you a problem on, say,
+a problem set and say tell me what you're saving,
+you don't solve for savings.
+You solve for C1 and then take savings
+as a residual of income minus C1.
+So savings-- so you solve for C1 star.
+And you define S star as Y minus C1 star.
+That's how you solve for savings,
+and that's going to be a much easier way to think about it.
+And understand this, let's think about what
+happened when the interest rate changes-- in figure 20-3.

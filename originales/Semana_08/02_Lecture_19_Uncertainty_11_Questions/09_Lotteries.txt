@@ -1,0 +1,251 @@
+
+That's a very important example.
+Let's now come to a less important but more fun example,
+which is the lottery.
+
+The lottery in the US is a total rip-off.
+Every dollar that you spend at the lottery has an expected
+return of $0.50.
+Every dollar of gambling at the lottery,
+you literally are just trading them $1 for $0.50, on average.
+The expected return of $0.50-- just to be clear,
+when you go to Vegas and gamble on a slot machine,
+it's like $0.98 for $1.
+The lottery is a terrible deal relative to most things
+you'd play in Vegas, for example.
+Yet, they're wildly popular.
+Lotteries are wildly popular.
+So how can this be?
+How can it be that the lottery is
+wildly popular despite the fact that it's
+a horrible investment?
+And there's really four theories.
+One theory is maybe people are just risk-loving.
+Maybe economists have it wrong, this whole risk aversion thing
+is an assumption.
+Maybe people are risk-loving.
+Well, how can you prove-- using evidence
+you've learned very recently-- that people are not
+risk-loving?
+
+If I said, why are people in America risk-loving?
+What facts would you give me?
+Buying-- buying insurance?
+Why is insurance almost a fifth of our economy
+if people are risk-loving?
+So that's an easy one to rule out.
+People are clearly are not risk-loving,
+Or they would not be buying insurance.
+Now a more sophisticated version of this
+is that people are both risk-averse and risk-loving,
+but over different ranges.
+So to see this, let's look at figure 19-4.
+
+Pretty complicated figure-- so let's go through this slowly.
+
+Imagine there's two different kinds
+of gambles-- small gambles and big gambles.
+And imagine utility function looks
+like this sort of cubic curve that we show there
+with U of wealth.
+So it's such that if you're gamble--
+let's say I offer you a small gamble between W1 and W3.
+Small gamble between W1 and W3.
+
+Then basically, if we do small gamble with W1 and W3,
+and it's fair on average.
+So on average, you start at W1 plus W3 over 2.
+On average, that's where you are.
+So I offer you a gamble between W1 and W3.
+On average, you're at that point.
+And by the same kind of logic we had
+before, you'll be sadder being at that point then you
+would be without actually taking the gamble.
+If you take that gamble, you're at B.
+If you don't take the gamble, you're at B star.
+
+So B star makes you happier, so you don't take the gamble.
+Now let's say, instead, I offer you a gamble between W1 and W5.
+
+So that your point with no gamble is F Star,
+and your point with the gamble is F. Now
+you're happier with the gamble because if you
+look at the entire-- if you look at the utility
+function over the short range from W1 to W3, it's concave.
+But over the long range from W1 to W5 it's convex.
+
+That basically, you have this very long curve
+over the W and W5.
+You connect them by a cord, you're actually risk-loving.
+So you're risk-averse over that short range,
+but given the funky way that we've drawn this,
+you're risk-loving over the longer range.
+We can see that because the cord from W1 to W3
+lies below the utility function.
+But the cord from W1 to W5 lies above the utility function
+at the average.
+Lies above the utility function at the average,
+you're risk-loving, below, you're risk-averse.
+So maybe what's happening is people
+are risk-averse for some things, that's why they buy insurance,
+but risk-loving for big gambles.
+That would be one explanation.
+Why do we know that explanation is wrong?
+Anyone who knows about the lottery?
+Probably we don't have a lot of lottery players here,
+but people who know about the lottery
+or friends who played the lottery or family who
+played the lottery.
+How do we know that this is not the truth in terms
+of explaining why people play the lottery?
+Let me ask a question differently.
+If this was the explanation for the lottery,
+what kinds of lotteries would be most popular
+and what kinds would be least popular?
+The big lottery tickets would be more popular
+and the little scratch offs--
+Exactly.
+We'd all play to play Mega Bucks,
+but no one would play scratch off.
+Because scratch-off, that's the bet $1 to win $10 or $20,
+that's this little one.
+Mega Bucks is the big one.
+Yet scratch-off is much more popular.
+The majority of dollars spent at the lottery
+are scratch-off tickets not Mega Bucks tickets.
+Mega Bucks the one's you see advertised on the highway.
+That's actually not where the lottery makes its money.
+The lottery makes it's money in little scratch-off tickets.
+That doesn't make sense.
+Moreover, if this was really it, then people
+would buy insurance against little things
+and not against big things.
+Once again, that's the opposite of what we see.
+People don't buy insurance over little things,
+they buy insurance against their house burning down.
+Not against, like, their house paint discoloring or something
+small.
+So this is clearly not a proper explanation either.
+
+Third story-- gambling as entertainment.
+
+Gambling as entertainment.
+Maybe we've written the utility function wrong.
+Utility function isn't just square root of C.
+But actually let's say, in my utility function,
+I value the entertainment of having
+the thrill separate from my risk-aversion about the thrill.
+There's a separate factor which is the thrill
+of playing the lottery.
+
+Now in this world, it's not that the person's risk-loving,
+it's that they get separate utility
+from the joy of scratching-off the ticket.
+And that we can't rule out.
+That's certainly possible.
+I've gambled.
+I've been to Vegas-- it's a lot of fun.
+There's some entertainment value there and maybe
+that's what's going on.
+Unfortunately, we can't distinguish this
+from the last story, which is mistakes.
+
+People are either uninformed about the true returns
+of the lottery or they just don't think it through.
+
+So to explain the lottery, either it's
+the entertainment story or the mistake's story.
+The problem is we don't know which one,
+and it has enormous implications for public policy.
+
+So for example, if the answer is three,
+we should support gambling.
+Basically, think of it this way-- if the answer is three,
+this is like a win-win.
+The state gets a bunch of tax revenue,
+and people get to do something they like legally.
+This is a fantastic deal.
+If the answer is three, it's a fantastic deal.
+Now part of the reason the return is only $0.50 on the $1
+is because the states take a lot of that in tax revenue,
+a lot of that, and they use it to support schools and things.
+You could think of the lottery as a voluntary tax.
+I'm happy to pay-- essentially, the state
+is selling me a service.
+What it's selling is entertainment.
+In that sense, state lotteries are a great thing,
+and we should support them.
+
+However, if the answer is four, we maybe
+aren't such big fans of the lottery.
+Because we have people who are actually
+misinformed or making mistakes and hurting themselves
+in the process.
+This is particularly important given
+that the vast majority of lottery playing
+is by the poorest members of our society.
+Indeed, there are some communities,
+some low-income, particularly, minority communities
+where individuals are spending up to 20% of their income
+in the lottery-- 20%.
+
+That's a pretty big-- if they're doing it--
+now if that's their main source of entertainment,
+god bless them.
+We can't question that.
+But if they have a mistaken belief that they're
+going to actually make money on this,
+then that's a big problem.
+And we're certainly not doing anything to dispel that myth.
+We're certainly not running ads saying, the lottery--
+it's a terrible deal.
+We're saying, the lottery-- it's wonderful.
+So we're not doing anything in society to dispel that myth.
+If anything, we're promoting it.
+So the bottom line is which of these stories
+is right has very dramatic implications for what
+we should do and we don't know.
+That's what makes economics exciting.
+There's more work to be done.
+I predict that at some point, someone
+will write a very clever paper figuring out
+a way to distinguish these.
+I predict it will not be me because I've
+thought pretty hard about it and I haven't figured out how.
+But someone else.
+And that will be very important an interesting for policy.
+We just haven't figured it out yet.
+Questions about that?
+Yeah.
+Why couldn't it be convex to start and then concave?
+It was convex to start and then concave.
+Why couldn't it be the opposite--
+That's a great question.
+So basically, I'm risk-loving over small gambles
+and then risk-averse over big gambles.
+That's very interesting.
+
+That would be more consistent with
+the scratch-off phenomenon.
+Nonetheless, there is a big Mega Bucks market
+and there is insurance for small things.
+
+One thing that fascinates economists
+is, for example, insurance for the elderly called Medicare.
+It's universal insurance for the elderly.
+It features a small amount elders have to pay,
+which is typically small relative to their income.
+Yet most elders will buy extra insurance
+to get rid of that small amount they have to pay,
+which is sort of nuts.
+And that is inconsistent with that.
+So unfortunately, I think it's a great question,
+but it's hard to really rationalize the full pattern
+with any shape.
+But good question.
+Other questions, comments?
+Why don't we stop there.
+We're going to come back next week.
+We'll have two lectures on savings.
+And finally, sort of recognizing that people do
+save some of their money.

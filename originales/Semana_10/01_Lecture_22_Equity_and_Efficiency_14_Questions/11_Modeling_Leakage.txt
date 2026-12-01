@@ -1,0 +1,194 @@
+
+OK, so this is sort of our framework for how
+we think about redistribution.
+Now what I want to do is come back to the leaky bucket
+and ask, well, how do we actually do redistribution
+and how do we contemplate the equity efficiency trade-off?
+So what I want to do now is come to talking
+about modeling the equity efficiency trade-off
+or modeling the leakages.
+
+The equity efficiency trade off is represented
+by the leakages in the bucket.
+So modeling those leakages is about modeling the equity
+efficiency trade-off, OK?
+How do we do that?
+Well, if you think about what causes leakage in the bucket--
+so you put the-- Bill Gates puts the money in the bucket.
+It gets carried along and dumped out of a homeless guy
+and it's less than he put in the bucket.
+What causes the leakage?
+Well, one minor source of leakage--
+you've got to pay someone to carry the bucket.
+That's what we call the administrative costs
+of redistributing money.
+Those are pretty small.
+Those are like less than a nickel on the dollar.
+I don't think the administrative costs alone are really
+going to affect our view.
+Really, what caused the big leakage is
+what we call behavioral responses of the type
+we've actually modeled in this class.
+For example, putting the money in the bucket--
+how do we do that?
+How do we get rich people to put the money in the bucket?
+What do we do?
+We tax them, OK?
+Taxes cause people to work less hard if substitution effects
+dominate.
+If they work less hard, the pie shrinks.
+That's a leakage.
+What about we dump the money out in front of the poor people?
+How do we do that?
+Well, we first decide who is poor.
+Deciding who's poor means saying if you're poor,
+we're going to give you money.
+If we say we're going to give you money for being poor,
+that might induce people to pretend they're poor
+in order to get that money.
+The way you pretend you're poor is by working less hard.
+That's another source of leakage.
+So the leakage comes from rich people working less hard
+because they're taxed and poor people working less hard
+because by working less hard, they get
+more money from the government.
+And that's a source of leakage.
+So let's actually see us an example.
+Let's imagine that everyone in society earns $20 an hour.
+I'm not going to have any different skill in society.
+There's no talented or untalented people.
+Everybody earns $20 an hour, OK?
+Everybody earns $20 an hour.
+And let's say we want to guarantee
+that everyone in society has an income of $10,000.
+That is-- we want our guarantee to be 10K.
+We have a commodity egalitarianism view
+of the world.
+We just want to make sure everyone has $10,000.
+Beyond that, we don't care.
+But our goal is to just make sure everyone has $10,000.
+And the way we're going to do this is we're
+going to set up a transfer program of the form
+that you get a transfer from the government of the form
+the maximum of zero and 10, comma, 10K minus your income.
+So if your income is zero, you get 10K.
+If your income's 5K, you get 5K.
+If your income's 9,999, get $1.
+If your income's 10,001, you get nothing, OK?
+So we're basically saying we're going
+to take whatever income you have and top it up
+to $10,000-- whatever you have and top it up to $10,000.
+And that will be our welfare program.
+And that's going to be what we're going to give the poor.
+But we've got to pay for this.
+That's what's dumping out of the bucket.
+How are we going to put the money in the bucket?
+The way we're going to put the money in the bucket
+is there's going to be a 20% tax, 20% tax,
+on incomes of greater than 20,000 a year.
+So for every dollar you earn above 20,000,
+this is going to be what we call a marginal tax.
+That is, when you get to $20,000--
+we don't start taxing you on the first $20,000.
+We say, for every dollar above $20,000 you earn,
+we're going to take $0.20.
+So for every dollar above 20,000-- it's a marginal tax.
+On the margin, we'll take $0.20 for every dollar above $20,000.
+And I'm going to assume-- let's just
+assume magically that that raised
+enough money to pay for this.
+Let's just assume in our example that this is a budget
+neutral transfer program.
+By taking 20% of each dollar above 20,000,
+we make enough to pay for this transfer program.
+Are there any questions about the set-up?
+
+OK, well, let's go to figure 22.8,
+which actually shows how this program affects our budget
+constraint.
+The initial budget constraint in this diagram
+before this program is the line running
+from 2,000 hours of leisure to $40,000 for consumption.
+So let me back up.
+How are we going to model the efficiency cost?
+We're going to model the efficiency cost
+by asking how much less hard do people work
+because this program exists.
+And the way to do that, of course, is to model labor.
+But we don't model labor.
+We model leisure.
+So the way to answer how less hard to people work
+because this program exists is to model the leisure
+impacts of the program and therefore
+to flip that around and make it labor supply.
+So we go to our standard consumption leisure
+trade-off of the type we've worked with before.
+You have a choice between 2,000 hours of leisure
+and no consumption or $40,000 of consumption and no leisure
+or combinations in-between-- linear combinations in between.
+That's the original budget constraint.
+Now we've done two things to this budget constraint
+with our program.
+The first thing is for those earning above $20,000 a year.
+We're taxing them at 20%.
+Well, how do we represent that in the budget constraint?
+What that is is it says if you take-- remember,
+the wage is $20 for everyone.
+If you take less than 1,000 of leisure,
+then you're earning more than $20,000 a year, right?
+Because that means you're working more than 1,000 hours.
+So for anyone taking less than 1,000 hours of leisure,
+the slope falls.
+You no longer earn $20 an hour.
+What do you take home now?
+What do you take home now instead of $20 an hour?
+16.
+What?
+$16 an hour because we're taking 20% tax of your earnings.
+So that new segment has a slope not of 20, but of 16, OK?
+That new segment has a slope not of 20, but of 16.
+So basically, your budget constraint
+is the same until you take less than $1,000 of leisure.
+And then it shifts inward.
+So in other words, the max consumption
+you can now no longer have is no longer 40,000.
+It's 32,000.
+Question about that-- that's how you'd model this marginal tax.
+Now let's talk about how you'd model the welfare program.
+What the welfare program says is no matter
+what you earn below 10,000, we guarantee you 10,000.
+What does that mean?
+That means essentially, there's a 100% tax rate
+on any earnings below 10,000 because for every dollar
+you earn, you just lose a dollar of transfer.
+For every dollar you earn, you just
+get a dollar less from the government.
+So it's like a 100% tax free.
+In other words, what we see is for anyone
+who works who takes more than 1,500 hours of leisure,
+they all get 10,000.
+If you take 1,500 hours of leisure
+or 2,000 hours of leisure, whatever
+combination you take in there, you always get 10,000.
+So what that does, it means the budget constraint now
+has a kink at it.
+It flattens out at 10,000.
+So the new budget constraint runs all the way--
+it runs down to 10,000 on the old budget constraint
+but then has a flat segment that runs over
+to point B. That's the new budget constraint.
+So the new budget constraint runs
+from-- the new budget constraint runs
+from 32,000 to the first kink.
+Then, it goes along the old budget constraint
+until-- runs from 32,000 until it hits the old budget
+constraint at 1,000 hours of leisure.
+It then runs along the old budget constraint
+from 1,000 to 1,500 hours of leisure.
+And then it's flat from 1,500 to 2,000 hours of leisure
+to point D.
+That's your new budget constraint.
+The top inward pivot represents taxation.
+The bottom new kink represents the transfer program.
+Questions about that?
+That's your new budget constraint.

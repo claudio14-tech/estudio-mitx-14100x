@@ -1,0 +1,510 @@
+In this one, we will be discussing content that is relevant to the material of week five.
+So we're basically going to be talking, we are starting the discussion on competitive
+firm structures, and we're going to be focusing on perfectly competitive firms over here.
+So our first topic is a bit more general, but on the, you know, that kind of monetary side
+of evaluating different options.
+So let's get into it.
+So our first topic is about expected value.
+And in economics, we tend to compare different options by their expected value of the payout
+that's going to result from different options.
+And so with expected value, it can be thought of as a weighted average, because with every
+option, there are different outcomes that could manifest and you want to weigh them
+by the probability of those occurring.
+So we're going to work through an applied example and see how that pans out.
+So here we have an example.
+So there's a game with real stakes, and Misha is asked to roll a fair six sided die.
+If it lands on six, she runs $300.
+If it lands on any other number, she loses $30.
+So should she play this game?
+Well, being an economist, we're going to consider her expected value and then we're going to
+be able to make a judgment whether she should be playing this game or not.
+So with a fair six sided die, it has six faces, each with a number on it.
+And each of those faces, the probability of the die landing on any of those faces is one
+sixth.
+So this is true for each of the sides.
+So for it to land, let's say that this event of it landing on one of the sides is X. So
+we're going to say that the probability X is equal to six, that it lands on six, is
+one over six.
+And for the rest of the numbers, which is the other outcome for Misha that is relevant
+to her in this game, we want to look at the inverse probability of this, or this is the
+probability of getting any other number, which would be one minus one over six, and that
+would give us six minus one over six equals five over six.
+So this is the probability of Misha losing $30, right?
+So then let's do her expected value of playing this game and we can give that by E. It would
+be one over six, that she wins $300 and five over six, that she loses $30.
+So that would be minus 30, and we cancel these.
+This gives us 20.
+Sorry, this whole thing is going to give us five.
+So this is going to be five and then we get 50 minus 25, which is going to be 25.
+So that is her expected payout for playing this game.
+So from the economic standpoint, the recommendation is going to be that she should play this game,
+because the payout is non-zero and it's positive.
+So she should play.
+Okay, now our next topic is about distinguishing between accounting and economic profit.
+So accounting profits are expressed monetarily and it's basically the difference between
+your explicit revenues and explicit costs.
+And it's pretty straightforward, but economic profits, on the other hand, are different
+in the sense that they incorporate an implicit cost, which is the opportunity cost of the
+benefit foregone from choosing one venture over others.
+So let's do an applied example.
+We're here, we have Amelia, who decides to quit her job as a Sotheby's sales associate,
+and she starts her own interior decoration business.
+So for her business, she incurs a startup cost of $150,000 and earns a revenue of $350,000.
+So we know that her accounting profit is going to be from this, it is 350 minus 150.
+So that gives us $200,000.
+That's her accounting profit.
+Now on the other hand, her old job that she quit, it paid her a salary of $100,000.
+So when we look at her economic profit of this move of quitting her job and starting
+her own business, so then we have to look at it this way that, yes, we subtract from
+our explicit revenues, our explicit costs.
+But from that, we are also going to subtract her opportunity cost, which is the salary
+that she is foregoing by choosing this venture over keeping her old job.
+So that is going to be minus 100, and so that gives us $100,000.
+So that is her economic profit.
+Now we can move on to our next topic if there are any questions at this point, otherwise
+we can move on.
+If no one has any questions, then we can go to our next topic, which is about economies
+of scale and scope.
+So in last week's recitation, we discussed returns to scale, which was basically the
+response of productivity when the scale of production is increased.
+So by increasing the scale of production, what we meant in that situation was to increase
+the number of inputs, the number of all the inputs involved in the production of any good
+by a certain factor, and then to see if productivity responded by the same factor or not.
+And then we would be able to comment on what the returns to scale are.
+So with economies of scale, we focus on another aspect of this thing, which are costs.
+Costs are also a function of quantity and also input prices.
+So it can be thought of as another way of looking at it.
+But with economies of scale, we are considering costs and our logic for that is a bit different
+as we're going to see.
+And usually you do this when you're considering out production with multiple, when you're
+thinking of production over multiple goods.
+So when multiple goods are being produced.
+In this case, we're going to think of two goods.
+So with economies of scale, let's think that our firm is producing two goods or is considering
+producing two goods, which is good one and good two.
+So now the cost function generally is given in this case by C of Q1, which is the quantity
+of good one that the firm is producing and Q2, which is the quantity of the second good
+that the firm is producing.
+And if suppose we were to double the production of both of these goods.
+So that would be C of 2 into Q1 and 2 into Q2.
+So now if we examine this, we can comment on what the economies of scale this cost function
+is exhibiting.
+So if we have our cost function over here where we are doubling our production of both goods,
+then let's take this to this side.
+And then we are on the other hand, thinking of doubling our costs.
+So these two things are a bit distinct from each other.
+So that would be 2 into C of Q1 and Q2.
+Okay.
+Now let's compare these two things in response to doubling our production of both goods.
+If these two things are equal to each other, then we're going to say that we have neither
+economies nor diseconomies of scale.
+If this is less than, then we are going to say that we have economies of scale.
+And if it is less than, then we're going to, if it is greater than, then we're going to
+say that we have diseconomies of scale.
+So economies of scale are distinct from returns to scale because we are examining the cost
+structure side of things, and economies of scale are, is in terms of quantity rather
+than your inputs.
+So that is the distinction with this one compared to what we did before.
+Now our second subtopic is economies of scope.
+And this is basically your costs.
+Costure is going to tell you when you examine it a bit, that if you are producing more than
+one good is there going to be a profitable synergy from that for you or any cost saving
+synergy and that is also examined in the context of costs.
+So continuing with our cost function that we had for two goods, one and two, that would
+be C of Q1 and C of Q2.
+And now we're going to see if we were to produce these goods jointly.
+And then if we were to produce them separately.
+So if producing them jointly results in a cost reducing synergy, then we're going to
+conclude that we have economies of scope.
+So generally what that is going to be that your cost of producing these two together,
+if it is equal to the cost of producing them separately, then you have neither economies
+nor diseconomies of scope.
+And if this is greater, then you have diseconomies of scope.
+And if it is less than, then you have economies of scope.
+So we are going to do a worked example to see how we are able to comment in an applied
+sense on whether a cost function is exhibiting economies of scale, whether it's exhibiting
+economies of scope or not.
+So in this example, we have a haircare business that manufactures shampoo and conditioner
+using the same factory and stuff.
+So they're using the same inputs for doing both and their cost function for producing
+S bottles of shampoo and N bottles of conditioner is given by this, which is C of SN equals
+alpha S plus beta N minus gamma SN and the coefficients for SN and their multiplied term.
+So that would be alpha beta and gamma.
+They are all greater than zero.
+So this is very important.
+They are all non-zero and they are positive.
+So that is something to keep in mind.
+Now let's check this first for economies of scale or lack thereof.
+So we are going to double our production of both shampoo and conditioner and see what
+happens with this cost function.
+So let's see, we are going to have alpha into 2S plus beta into 2N minus gamma into 2S 2N
+and this is going to be alpha 2S plus beta 2N minus gamma 4SN and now we can factor out
+2.
+So once we factor out 2, then we can compare this to, we can see how it compares to a
+doubling of the cost, a doubling of the production of both goods.
+How does that compare to a doubling of the cost?
+That's what factoring out the 2 is going to let us see.
+So let's do that.
+So then we are left with alpha S plus beta N minus gamma 2S N. Okay?
+So clearly if we were to compare this with just 2 into alpha S plus beta N minus gamma
+S N, this is a doubling of the cost.
+So compared to that, when we doubled our production, we actually see that this results in a lower
+cost than double.
+It's lower than double because of this term, right?
+Because the term that is reducing it is actually double of what the term is over here.
+Right?
+The term that is getting minused out.
+So we have a lower cost from increasing the production of both shampoo and conditioner.
+So therefore we can conclude that this cost function is exhibiting economies of scale.
+We can conclude that.
+Now, on the other hand, let's examine it for economies of scope.
+So on one hand, we have the cost of producing both goods together.
+If we were to produce them jointly as this business is doing right now, then we have
+alpha S plus beta N minus gamma S N. Right?
+Now let's see if we were to only produce shampoo.
+So that would be shampoo and zero N. So that is just going to give us alpha S. And similarly,
+if we did not produce shampoo and only conditioner, so zero shampoo and only conditioner, then
+we're going to have beta N.
+So now let's compare jointly producing them.
+We have alpha S plus beta N minus gamma S N. And on the other hand, the added cost of
+producing them separately is alpha S plus beta N. So because of this term, this producing
+them jointly results in a lower cost than producing both separately.
+So then we can conclude that this cost function is exhibiting economies of scope.
+So any questions at this point? Okay.
+Then let's move on to our next topic, which is about profit maximization.
+And bear in mind that right now we are talking about perfectly competitive firms.
+So we have discussed this, that when price is equal to marginal cost, that is the profit
+maximizing point for the firm.
+So we're going to do a little derivation to see why that is.
+So profit, usually the Greek letter that we use for denoting profit is pi.
+And so profit pi is equal to our total revenue minus our total cost.
+And if we remember, we discussed this last time as well, which is using first order conditions.
+So if you want to see the maximum or minimum of something, then you derive its first order
+condition, which is differentiating that function with respect to the key input that we're interested
+in.
+In this case, it's going to be quantity.
+So you differentiate it with respect to quantity and set it equal to zero.
+And then that is going to give you the maximum or the minimum point.
+And this is not always true, but mostly this works.
+So that's what we're going to be doing over here as well.
+That's what we're going to be assuming.
+So profit is equal to total revenue minus total cost.
+Now we want to see what the profit maximizing point is going to be.
+So we're going to take the derivative of profit with respect to quantity.
+And that is going to give us the derivative of total revenue with respect to quantity
+minus the derivative of total cost with respect to quantity.
+So our profit maximizing point is going to be when the derivative of profit with respect
+to quantity is set to zero.
+So let's set this to zero.
+And that gives us this term over here, which is our derivative of revenue, derivative of
+total cost.
+And so we are left with this condition, which is the derivative of total revenue and the
+derivative of total cost.
+Now this term over here is operationally defined as our marginal cost, so we can replace it
+over here.
+And this is our marginal revenue.
+So we can replace that over here.
+And now in a perfect competition situation, the price that is charged for a good is the
+marginal revenue that is earned on an additional unit of the good.
+And the price is fixed.
+It comes from the market.
+So the firm is a price taker.
+So given that, we can replace MR with price.
+And then that gives us our price equals marginal cost condition.
+So that is our profit maximizing condition, and that is where it comes.
+Any questions about this?
+So let's move on to our next topic, which are the effect of taxes on output.
+So this would be the effect of taxes on the output of a perfectly competitive firm.
+So let's suppose that a tax of amount t is imposed on every unit of a good that a firm
+sells, right?
+So and the total quantity that the firm is producing initially before tax, the pre-tax
+quantity is Q. And the after-tax quantity is Q prime.
+So when you're given questions like this, this is also an indication that when something
+extraneous changes, like there is a tax on the units produced by a firm and you're working
+with perfectly competitive firms, then a quantity is subject to change after that.
+So that is something to bear in mind here because the firm is a price taker.
+So it cannot pass on that tax to the consumers in any way.
+So then it has to incur that itself, and we're going to see how the effect of it manifests
+in their cost structure.
+So the new quantity, the post-tax quantity is going to be Q prime.
+So now we have our total cost function, which has now changed.
+So our new total cost function is going to be TC sub-new, which is going to be C of Q
+plus the amount of tax multiplied by the quantity, which it would be the new quantity.
+So we can put that here.
+So that is our new total cost, and from this we can first derive our average variable cost.
+So average variable cost, as we can see, that there isn't any term in this, which is fixed.
+So there are no fixed costs, at least in what we're assuming over here there can be, but
+with this particular example, we have not assumed them.
+So our average cost is going to be our average variable cost.
+And that will be, so our AVC sub-new, if we divide TC through by Q, then that gives us
+our average variable cost.
+So that is going to be C of Q prime over Q prime plus TQ prime over Q prime.
+Right, that is going to be our average variable cost, the new one.
+And so these two are going to cancel out.
+So we have our, over here we have our average variable cost and our tax, the amount of the
+tax.
+So what that tells you is that your average variable cost curve is going to shift, right?
+It's going to shift upward what is happening because the firm is experiencing a higher
+cost at the same quantities because of this extraneous thing that has changed where a
+tax is being levied on them.
+So the marginal cost on the other hand is going to become our MC sub-new, is going to
+be the derivative of the new cost function with respect to quantity.
+So that is going to be the derivative of C of Q prime with respect to Q prime plus the
+derivative of the tax, the amount of tax and with respect to Q prime as well.
+So when we do that, when we differentiate the whole function, then we basically have
+our marginal cost for Q prime plus our amount of the tax.
+So what this tells us is that because these two things over here, these are the things
+that differentiate the variable cost from the marginal cost curve.
+So apart from that, you can see that they're both shifting upward by the same amount, which
+is the tax.
+This is a per unit tax by the way.
+So we're going to have a vertical parallel shift and the slope of the curves is not going
+to change because of this particular tax, because it's a unit tax.
+So now once that tax has been imposed, then what is the firm going to do?
+Well, before the tax, it was producing where the price equaled the marginal cost.
+So the price would be given to it by the market since it's a price taker and then where that
+price intersects its marginal cost curve, that quantity the firm would produce.
+So assuming that the firm is still in operation, now once the tax is imposed, then the firm's
+production decision changes.
+So it has to instead choose that quantity to produce, which is going to be price equals
+marginal cost plus tax.
+So the marginal cost has shifted upward by the amount of the tax and where on that curve
+does the price intersect is the quantity that the firm is going to produce.
+Now note that since the firm's marginal cost has shifted upwards, there is going to be
+a lower quantity that it's going to produce because we're assuming that the price hasn't
+changed.
+So we are further assuming that the tax is not going to affect the price.
+So we're holding everything else constant except for the tax and its implications on
+the firm's own costs.
+So it's not affecting the market for the good itself in any way.
+That is an assumption we're making.
+So once it shifts, then where the price intersects this new marginal cost curve is going to result
+in a lower quantity being produced because the firm is facing a, effectively it's facing
+a higher cost of doing so.
+So the firm is only going to produce if its price is greater, the price that it's receiving
+is greater than the minimum of the average cost curve plus the amount of the tax.
+If it's not greater than that, if it is less than the firm is going to choose to shut down
+and exit the market.
+So any questions about this?
+Okay.
+Let's go to our next topic, which is about the derived demand for factors.
+So factors are the factors of production or the inputs that are used in production.
+And in this case, in the examples that we're going to work through, we are considering
+the demand for the factor of labor.
+So this is the demand by firms in a perfectly competitive setting for the input of labor.
+And one thing that I want to point out here that we have studied in the lectures as well,
+is that perfectly competitive firms are also price takers in terms of input prices as
+well.
+So not only can they not influence the price that they charge for their product, but they
+can also not influence the cost that they pay for their input.
+So they also have to take those rates that are prevailing in the respective markets for
+those inputs.
+So we're going to see that in the case of labor.
+So with labor, the demand for any input, and in this case, labor is tied to its marginal
+product.
+So the change in our productivity from hiring an additional unit of labor, that's the marginal
+product.
+And then the marginal revenue is the price as we just discussed.
+So price multiplied by our marginal product gives us the marginal revenue product.
+So we are thinking of the marginal revenue product of labor, sub l.
+And marginal revenue product of labor is actually also can be considered as the demand for labor
+by the firm.
+So we can think of it in that way.
+And when you plot that as we've done over in this graph over here.
+So you have costs on the vertical axis.
+And on the vertical axis, when you're plotting costs, you can also plot price as well that
+is prevailing in the market, because as we've seen, that price is connected to marginal
+cost prices related to revenue.
+So we can also plot prices in the same space.
+So that's just something that I wanted to point out.
+So in this graph, we can see that we've plotted the marginal revenue product for labor, which
+equates as the demand for labor by the firm.
+And this is downward sloping.
+And the reason why it's downward sloping is, you know, a couple of things.
+There is the diminishing marginal returns to labor.
+And then there is also the fact that, and this is something we discussed last time in
+recitation as well, that the marginal revenue product of labor or the marginal product of
+labor is so the way that it manifests, it's inversely related to the wage.
+So that's why this is downward sloping.
+And so, I mean, marginal costs are inversely related to your marginal product.
+So then as labor becomes more productive, marginal costs declines and vice versa.
+So if you apply that logic, then you can see how it costs over here in this way.
+So now, let's think of how the demand for factors is derived from the processes that
+are going on in a perfectly competitive firm.
+So now, the wage that prevails in the market for labor is the wage.
+So in this case over here, it's W*.
+And that is the wage that the firm is also bound to pay to workers as well.
+And so we carry that wage rate from the labor market to the firm's decisions of hiring input.
+And we see where it intersects the marginal revenue or product of labor and where it intersects,
+that is the amount of labor that the firm is going to hire.
+So that's going to be L*, as it is in this case.
+That is a decision being made by the firm.
+So let's look at a couple of examples of changes that occur for either party.
+So first, we have if labor supply changes.
+So over in the labor market, let's suppose that supply of labor contracts to SL*, which
+is over here.
+So first, we had a wage rate of W. But once the labor supply decreased or it contracted,
+then that resulted in a higher wage rate in the labor.
+The new equilibrium wage rate is higher than the old one.
+And that would be W*.
+So first, the firm was hiring at the old wage rate, the firm was hiring over here where
+W intersects the marginal revenue product labor curve.
+And that was L. And then we can see that once the wage rate
+increased to W', then the demand for labor also decreased by the firm.
+So this is a situation where something external changed and the price basically for input
+that the firm has to take changed.
+So that has implications for the amount of input that the firm is going to end up hiring.
+And in that way, it affects their derived demand for that factor.
+Now, another situation that we can consider is if the firm's demand for labor, which is
+the marginal revenue product of labor, if that changed, so how can that happen?
+Well, one of the ways that it can happen is that labor suddenly becomes more productive,
+holding everything else constant.
+Maybe if we were to think of an applied example, maybe workers received a really high quality
+training that made them more productive.
+So their marginal product holding everything else constant increased.
+And once that happens, since it's one of the parameters determining our MRPL, so the curve
+is going to shift outwards as it has overhead.
+Everything else is the same.
+The wage rate is the same from the labor market.
+So at that wage rate, then the firm decides to hire a larger number of workers.
+So the demand for labor increases from L to L prime.
+So these are a couple of illustrations of how factor demands are derived from the respective
+markets of the inputs themselves to the firms which have to take the prices as determined
+by those forces.
+Does anyone have any questions about this?
+None.
+All right.
+Then let's move on to our last topic for today, which are the supply curves for perfectly
+competitive firms.
+So we have in the lectures, we've seen discussion regarding the shutdown rule.
+So in the short run, the firm's shutdown rule, it is going to shut down if price is less
+than average variable cost.
+Right.
+And so as we have seen that firms are going to produce at the point, perfectly competitive
+firms are going to produce at the point if they are in operation and they haven't shut
+down at the point where price equals marginal cost.
+So by that logic, if we carry that over, then we can also say that in the short run, a firm
+is going to produce as long as its price exceeds the minimum average variable cost.
+So then we can also restate the shutdown rule in this way, that price is if the firm is
+going to shut down if price is less than the minimum of the average variable cost, which
+we as discussed last time, the minimum occurs where marginal cost intersects average variable
+cost.
+Okay.
+So let's examine this in a bit more detail then how is this going to help us derive the
+supply curve for a perfectly competitive firm in the short run.
+So here we have an applied example.
+So suppose that in a market for a good, so first we're just going to discuss the market
+conditions themselves.
+Then we're going to narrow into a particular firm.
+But right now we're considering the market at large, the market as a whole.
+So our quantity demanded for a good is given by 7500 minus 300p.
+And our quantity supplied is given by 1500p.
+So now at the firm level, what do we know?
+So we already have a cost function in this example.
+You might not be given a cost function if you do certain questions.
+And in those scenarios, you will be given enough information to be able to derive a
+cost function as we've done.
+You start with the production function with different imports and the prices of the imports,
+and then you impose optimality conditions, get your input mix and are able to derive
+the cost function.
+So let's assume someone has done all of that for us and saved us the trouble.
+So we have a cost function, which is C of Q, this is an individual firm's cost function.
+So it is C of Q, which is 750 plus Q squared divided by 300.
+And now, because this is, let's start with thinking about the short run.
+So since this term does not vary with Q, it's a constant.
+So this is a fixed cost.
+So we're not, we're just going to ignore that for now.
+And we're going to deal with this part of our cost function.
+So our variable cost, then V C of Q is given by Q squared over 300.
+And this is our, this is V C. So in order to get average variable cost, we have A V C
+of Q divided this through by Q, and that gives us Q over 300.
+Then we are going to also look at our marginal cost.
+So marginal cost is going to be the derivative of our cost function, C of Q, with respect
+to quantity.
+So that is going to be derivative of C of Q with respect to Q, and that is going to
+be 2 into Q into 1 over 300, which is going to be U over 150.
+Right?
+So this is our marginal cost.
+Now let's think of the profit maximizing condition, which is price equals marginal cost.
+So we have our marginal cost over here.
+And since the firm is a price taker, there is going to be a price for the good, which
+is going to be determined by our market conditions over here.
+So whatever the equilibrium in this market is going to be, there's going to be an equilibrium
+quantity, there is going to be an equilibrium price.
+And so that price over here is what we're going to use.
+So this is the condition price equals marginal cost.
+This is our profit maximizing condition.
+Okay.
+So now let's plug in what we have.
+So we have price equals marginal cost, and our marginal cost is Q over 150.
+Right?
+So if we algebraically manipulate this, then we can get an expression for Q in terms of
+P.
+Once we do that, that is going to give us an equation for part of the supply curve.
+So let's do that.
+And that is going to be basically Q is equal to 150 P. And so this is the part of the firm's
+supply curve, so Q sub S equals 150 P. Okay.
+Now we have to incorporate the shutdown condition into this because the shutdown condition has
+implications for whether the firm is even producing or not.
+So this supply curve does not hold for every price.
+So we have to impose certain conditions on it.
+So first for that now, recall that we discussed that our shutdown condition is when the price
+is less than the minimum of our average variable cost.
+So how do we find our average variable cost?
+We can take the first order condition on the average variable cost, or we could find the
+point of intersection between average variable cost and marginal cost.
+So let's do that.
+Let's set them equal to each other.
+And that gives us Q over 300 equals Q over...
+So wait, sorry about that.
+So that is going to be marginal cost Q over 150.
+And let's do some manipulation.
+Minus Q over 150 equals zero.
+And if we... let's simplify this even further.
+So that is going to be Q minus 2Q over 300 equals zero minus Q over 300 equals zero.
+Okay.
+Now we factor out Q from here.
+So that's going to be...
+So we have minus Q over 300 equals zero.
+So let's factor out Q. And that leaves us with minus 1 over 300 equals zero.
+So if you're familiar with doing factorization, then you will know that this tells us that
+the intersection of average variable cost and marginal cost occurs at two points.
+One where quantity is equal to zero and one where quantity is equal to 1 over 300.
+So now zero, that makes sense that when you're not producing anything then average variable
+cost and marginal costs are of course going to be zero.
+So let's focus on this one.
+And this gives us an indication of what the shutdown condition is going to be.
+So now we set this value of Q into the supply function for the form that we derived earlier.
+So we're going to set that instead of our quantity form.
+We're going to plug this in, in place of Q. So that is going to give us 150 P equals 1
+over 300.
+And that basically gives you P equals 1 over 300 multiplied by 150, which is going to be
+1 over 45,000.
+So this is your shutdown condition for the short run that if price is less than 1 over
+45,000, so it has to be very low, then the form is going to shut down.
+And on any prices higher than this, the firm is going to be producing a positive non-zero
+amounts of the good.
+So that is basically the point till which you have a short run supply curve for the
+market and below that there is no supply because the firm would shut down.
+So now that the perfectly competitive firm is a price taker, so given the market conditions
+that we discussed at the beginning of this example, we just set QS equals QD.
+We set both those equations equal to each other.
+So that gives us our equilibrium price, which is going, I'm just omitting the steps because
+we're almost out of time.
+So that would give us an equilibrium price of 5.
+So since this is higher than 1 over 45,000, then the firm is going to remain in operation
+and produce non-zero positive amounts of the good.
+And now in the long run, what is going to be the supply curve of the firm?
+It is, so once we have the long run cost function, we can get our margin, a long run marginal
+cost function from differentiating it with respect to quantity.
+And that is also going to be applicable in certain conditions.
+So as we know, the long run market shutdown condition is if price is less than average
+cost.
+So as long as price is greater than minimum average cost, then in the long run, the firm
+is going to produce.
+So it is going to be from the point beyond minimum average cost, the long run marginal
+cost will be the firm's long run supply curve in a perfectly competitive market.
+Okay, so that's all that I had for today.
+And if anyone has any questions, please ask.
+So I guess there are no questions.
+[BLANK_AUDIO]

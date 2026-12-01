@@ -1,0 +1,151 @@
+
+Now, this is the very tip of the fascinating iceberg
+that is game theory.
+And we're not going to do a whole lot of it
+in this class-- there's actually a whole course, a very
+popular course, 14.12, on game theory, which is a lot of fun,
+and I really recommend you take that to learn more.
+But what I do want to do is talk to you
+about a couple of the interesting insights of game
+theory that go beyond the simple prisoner's dilemma example,
+to illustrate how rich this field is.
+So one example is that one thing economic theorists have figured
+out is that actually the problem of prisoner's dilemma
+can be organically resolved through repeated games.
+What we just did was a one-shot game.
+But in fact, many times, games--
+interactions like whether to advertise--
+the prisoner's thing, that's a one-shot thing.
+That's not repeated, unless you're
+like serial prisoners who do crimes together.
+But the advertising thing, that's a repeated game--
+that every period, Coke and Pepsi
+have to decide once again, how much should I advertise?
+And what economists realize is that when there's a repeated
+game, you could potentially solve the prisoner's dilemma.
+You could potentially solve the prisoner's dilemma.
+And the way you can do it is by basically using threats
+to enforce a cooperative equilibrium.
+With the one-period game, you're going to end up with
+an uncooperative equilibrium--
+there's just no way around it.
+With a repeated game, you can use threats to enforce
+the cooperative equilibrium.
+So let's take the Coke and Pepsi example.
+And let's imagine that Coke proposes the following rule--
+Coke says to Pepsi, look, I won't advertise
+as long as you don't advertise.
+I won't advertise as long as you don't advertise.
+But if you ever advertise once, I will advertise forever.
+I won't advertise as long as you don't advertise,
+but if you ever advertise once, I will advertise forever.
+
+Now, think about Pepsi's choice.
+Coke has said that's no ads this year--
+2017, no ads.
+Now think about Pepsi's choice, given that Coke
+has made that commitment.
+Pepsi can say, awesome--
+I can own 2017.
+I could do advertising, and in 2017--
+so let's say Pepsi's strategy.
+Choice one, is Pepsi advertise.
+Then they're going to get 13 in 2017.
+And thereafter, they're going to advertise--
+Coke is going to advertise, because Coke
+said look, you screwed me once, I'm going to advertise forever.
+So thereafter, they're going to get three for every period
+thereafter.
+Now imagine Pepsi doesn't advertise.
+
+Well then, since it doesn't advertise,
+it's going to get 8 in 2017.
+And then it's going to keep getting 8 forever.
+So if Coke can really credibly commit to this statement,
+then Pepsi is better off not advertising.
+We'll talk later about how you weight money
+over different time periods, but believe me, a stream of 8
+forever is way better than 13 plus a stream of 3 forever.
+So if Coke can commit not to advertise,
+then actually it can enforce the cooperative equilibrium.
+The dominant strategy for Pepsi is, then, not to advertise.
+So actually a repeated game can organically
+enforce the cooperative equilibrium.
+Colas, they don't have to like each other.
+
+Pepsi just has to view Coke's commitment as credible.
+Once it does, then the repeated game can enforce it.
+
+Questions about that?
+Now, there's only one slight problem with this--
+which is, if actually you can't commit forever,
+then the whole thing breaks down.
+So imagine, for example, we know that 10 years
+from now, president whoever it will be--
+Ivana Trump, whoever's going to president 10 years from now--
+is going to--
+I guess she wasn't born in America, probably, whoever--
+is going to ban soft drinks.
+10 years from now, there will be no soft drinks for sale.
+Now, what that means is that when
+you get to year 10, what is Coke's incentive now?
+What does Coke want to do, when you get to year 10?
+
+Break its promise.
+Because in year 10, there's no benefit
+to keeping my promise anymore.
+And now I can screw Pepsi in year 10
+before we both go out of business.
+So in year 10, Coke's going to break its promise
+and advertise.
+Because in year 10, that's the dominant strategy--
+because if it does, it gets 13 instead of 8.
+And then, 0 thereafter, so who cares?
+Well, Pepsi is not dumb--
+Pepsi knows Coke's going to cheat in year 10.
+So Pepsi is going to, then, advertise in year 10,
+rather than get taken to the cleaners in year 10.
+So they're both going to get three in year 10.
+But now let's think about year 9.
+Coke says, well, gee, I know we're both
+going to advertise in year 10.
+So there's no benefit to me in not advertising in year 9--
+I might as well advertise in year 9.
+And Pepsi says, well, then I'm advertising in year 9--
+all the way back to the advertising year 1.
+This is the principle backward deduction,
+so it's how we solve a lot of these game theory problems.
+Which is given that you know the repeated game runs out--
+you've destroyed the repeated game.
+Once again, given that Coke knows
+that there's no benefit that the market ends after year 10,
+then it's going to advertise in year 10.
+So Pepsi's going to advertise in year 10.
+Well, they're both advertising in year 10,
+then the decision is not interesting in 10--
+we'll go back to year 9.
+Well, think about their year 9 decision.
+In year 9--
+Coke says, gee, I might as well advertise,
+because I know we're both going to advertise in year 10.
+So in year 9, then I can make 13 instead of 8.
+Pepsi says, well, I know Coke's going to do that,
+so they're going to advertise, and they both
+advertise in year 9, and so on.
+And so the repeated game doesn't work.
+So this repeated game solution mechanism
+is fine as long as it goes on forever.
+But if forever ends, it breaks apart.
+And this is what makes game theory kind of interesting--
+which is that basically, it can be very complicated
+about which kind of equilibria are going to survive.
+And what we're going to do now for the rest of this lecture
+and next lecture, is develop some mathematical very general
+models--
+well, not very general, back up--
+mathematical, actually very specific models
+of how firms behave in a game theory set-up.
+But we should know that these are just
+some of a multitude of models you can learn about in 14.12.
+So before I get to the math, any question
+about the general principles?

@@ -1,0 +1,224 @@
+
+Welcome.
+Today we're going to be discussing a model of oligopoly
+which is known as Cournot.
+So the way that it is going to work
+is we're going to start with the demand function, which
+is going to be given by p to the power of minus sigma.
+And we're going to get to the meaning of the minus
+sigma in one instant.
+We're going to have n firms with a constant
+and the same marginal cost for every firm, which
+is going to be given by c.
+And what we want you to compute in this economy
+is what economists call the Lerner index, which
+I'm going to call by l, which is essentially
+a measure of profitability.
+So how much can you price above your marginal cost
+over the level of prices?
+So if you have a Lerner index of 0.2,
+this means that you're able to price above your marginal cost
+20% of your price.
+So 20% of your price is actually going to you
+because this is what you're able to price above your cost.
+So Lerner index is essentially a measure
+of profitability in a market.
+And then the important thing we're
+going to try to explore in here is this trick
+that is very common to use in economics, which is sometimes
+you compute some properties of an equilibrium we don't
+actually have to solve for the equilibrium.
+And this is what we're going to do in this video.
+So instead of actually solving the equilibrium
+and computing the Lerner index after we know the equilibrium,
+we're going to bypass the step of solving for the equilibrium.
+We're just going to directly compute
+the Lerner index using a trick.
+But at the start, we want to get to the meaning of sigma,
+so we're going to start by computing what
+is the elasticity of demand.
+So what is the shape of this demand?
+The elasticity of demand is defined
+to be the derivative of the quantity demanded
+with respect to prices times prices over the quantity.
+So if you compare the derivative,
+it's going to come out to be minus sigma p to the minus
+sigma minus 1 times prices over quantities,
+which is prices minus sigma.
+So you see that the minus 1 is going
+to cancel out with this p.
+Minus sigma is going to cancel out
+with this, which means we're going
+to have that the elasticity of demand is equal to minus sigma.
+So the demand we're using for simplification
+is a demand which has a constant elasticity.
+And the elasticity of demand is exactly
+the minus sigma, the exponent that shows up in here.
+Right?
+And now the second thing we want to do in this economy, which
+is our objective, is we want to show
+that the Lerner index in a Cournot equilibrium
+has got to be equal to 1 over n times the elasticity of demand.
+
+So this is our objective.
+So the way we're going to do this is we're
+going to start with a firm maximization problem.
+
+So each firm is choosing a quantity qy
+to maximize their objective function, which
+is prices that are going to be prevailing
+in the market minus the marginal cost times qy
+where qm is the sum of all the quantities the firms are
+producing and pqm is equal to qm 1 minus 1
+over sigma, which is the inverse demand equation.
+Right?
+So given a level of quantity each firm is producing
+in the market, we can compute the market quantity,
+which is going to be the sum of the quantities each firm is
+producing.
+To figure out what the price that's
+going to be prevailing in this market, we'd just replace--
+in the demand equation, we're just
+writing this such as the price is actually inverted.
+So you're writing price as a function of quantities
+multiplied by the quantity.
+So you have the price that is going
+to be prevailing given how much a firm is
+doing minus the marginal cost.
+This is the profits per unit that this firm
+is having times the quantity.
+Right?
+So if you take the first order condition,
+the derivative with respect to qy for this firm, what
+we're going to have is that--
+first we're going to have qqm minus c, which
+is just the derivative of this term times
+the derivative of the other term, which
+is the derivative of prices with respect to qy times qy
+is equal to 0.
+
+We can transform this equation.
+And I'm going to simplify the notation a little bit
+to look like this.
+So we can divide everything by p to get that--
+
+so I put the c, the marginal cost to the other side.
+I divided everything by p.
+And I left this space in here because we're
+going to do this trick, this [INAUDIBLE] transformation,
+which we're going to at the same time multiply
+and divide by the quantity in the market.
+So note that we're not changing anything.
+We're just multiplying and dividing by the same term
+such that some stuff that we want
+is going to appear out of this.
+Right?
+So I'm going to call this term number 2,
+and I'm going to call this term number 1.
+And we're going to now evaluate each of these terms separately.
+So what is term number 1?
+Term number 1 is the quantity that one firm
+is producing over the quantity that is
+being produced in the market.
+But now because all of the firms are the same,
+this is going to imply that each firm has
+to produce the same quantity in a Cournot equilibrium.
+Each firm produces the same quantity.
+This means that the quantity that that firm is producing
+over the quantity that the market is producing
+has to be equal to 1 over the number of firms.
+Right?
+Now let's evaluate number 2.
+So number 2 is the derivative of prices
+with respect to individual quantities
+times the quantity of the market over prices.
+Right?
+So to evaluate this term, you have
+to think-- you have to remember two things.
+
+The first of them is that the derivative
+of the quantity in the market over the quantity each firm is
+producing is equal to 1 since this is simply
+the sum of how much each firm is producing.
+Right?
+So we can replace this.
+This derivative is equal to this derivative
+because the derivative of the quantity in the market
+is exactly equal to-- the quantity each firm is producing
+is exactly equal to 1.
+The second thing you have to remember
+is that the inverse of the derivative
+is the derivative of the inverse.
+Right?
+So we can invert the derivative.
+
+So this is the inverse demand function, which
+we're taking the derivative.
+So the inverse of this is exactly
+the inverse of this derivative.
+So if we put these two things together,
+we're going to get this term that is popping up in here
+can be written as this.
+
+And this is exactly 1 over the elasticity of demand.
+So remember, the elasticity of demand
+is the q over dp times p times q.
+Know that in here, we have exactly the inverse, where
+because of the second rule--
+the derivative of the inverse function
+is the inverse of the derivative--
+we know that we can invert it in this way.
+Right?
+So if we replace back these two terms that we have,
+we're going to have that 1 can be written as 1 over 1
+over the elasticity of demand times 1 over n
+is equal to c over p.
+But we know what the elasticity of demand is from the item
+1 in this question, so this can be written as 1 minus 1
+over sigma n is equal to c over p, and then 1 minus c over p
+is equal to 1 over sigma n, to which we can then
+conclude the exercise, which is l is equal to 1 over sigma n.
+So now let's interpret this.
+So prices in a market can be large for two reasons.
+The first reason is the usual one.
+If you don't have a lot of competitors in a market,
+it can be that this market is going
+to be very profitable, which means
+that prices are going to be very large compared
+to the marginal cost.
+So one thing that can reduce prices in a market
+is the introduction of more competitors.
+But the other thing which is not trivial
+before you solve for a model like this
+is that prices are also determined
+by the elasticity of demand.
+So if demand is very inelastic, which
+means that the value of sigma is very small,
+what we're going to have is that the quantity demanded
+doesn't react much to prices.
+So firms can really increase prices
+without seeing an effect on demand.
+So if firms can increase prices without seeing
+an effect on demand, this is what they're going to do.
+So if a market has a very inelastic demand,
+this is also going to drive up the prices.
+So an example of a market that has a very inelastic demand
+is health.
+This is one of the reasons why even though you
+can have a lot of health providers,
+the prices for health are going to be
+very high unless the government regulates it.
+So note that we started from a Cournot model,
+and we don't want really to compute everything
+in the equilibrium.
+We just want you compute the Lerner index
+as a measure of profitability.
+We start with just computing the elasticity of demand,
+and then we come back to the problem with one firm.
+From the problem of one firm, we can already
+figure out what's going to happen
+with the Lerner index in equilibrium
+since all firms are symmetric.
+So note that when we do this, we do not
+have to solve for the equilibrium itself
+to compute what the Lerner index is going to be in equilibrium.

@@ -1,0 +1,1039 @@
+1
+00:00:00,500 --> 00:00:04,710
+We're going to begin today's lecture
+
+2
+00:00:04,710 --> 00:00:13,450
+by talking about preferences, talking
+
+3
+00:00:13,450 --> 00:00:15,700
+about how we model preferences.
+
+4
+00:00:15,700 --> 00:00:18,660
+Now to model preferences, we're going
+
+5
+00:00:18,660 --> 00:00:20,210
+to need to make some assumptions.
+
+6
+00:00:20,210 --> 00:00:22,590
+Remember, we talked about this in the first lecture.
+
+7
+00:00:22,590 --> 00:00:25,430
+Assumptions help us simplify the problem,
+
+8
+00:00:25,430 --> 00:00:27,320
+give us the power of our analysis.
+
+9
+00:00:27,320 --> 00:00:30,050
+And we hope they don't do too much violence to the real world
+
+10
+00:00:30,050 --> 00:00:31,485
+in getting there.
+
+11
+00:00:31,485 --> 00:00:33,026
+So what are going to be-- we're going
+
+12
+00:00:33,026 --> 00:00:37,643
+to make three key preference assumptions that are
+
+13
+00:00:37,643 --> 00:00:38,810
+going to underlie our model.
+
+14
+00:00:38,810 --> 00:00:40,476
+And these, I think, are all you're going
+
+15
+00:00:40,476 --> 00:00:42,196
+to find pretty reasonable.
+
+16
+00:00:42,196 --> 00:00:44,196
+The first assumption we'll make is completeness.
+
+17
+00:00:48,210 --> 00:00:50,910
+The first assumption is completeness.
+
+18
+00:00:50,910 --> 00:00:54,847
+That is, if you're comparing two bundles of goods--
+
+19
+00:00:54,847 --> 00:00:57,430
+we'll talk later about different amounts of pizza and movies--
+
+20
+00:00:57,430 --> 00:00:59,680
+if you're going to make two different bundles of pizza
+
+21
+00:00:59,680 --> 00:01:03,970
+and movies, you prefer one or you prefer the other
+
+22
+00:01:03,970 --> 00:01:05,630
+or you're indifferent.
+
+23
+00:01:05,630 --> 00:01:08,950
+But you can't say, I don't know how I feel.
+
+24
+00:01:08,950 --> 00:01:10,696
+You have some feelings about it.
+
+25
+00:01:10,696 --> 00:01:13,070
+You prefer one, you prefer the other, you're indifferent,
+
+26
+00:01:13,070 --> 00:01:16,820
+but you can't just, I don't know, I don't care.
+
+27
+00:01:16,820 --> 00:01:21,210
+You can say I'm indifferent, you don't care between the choices.
+
+28
+00:01:21,210 --> 00:01:24,460
+But you can't say I just choose not to form preferences
+
+29
+00:01:24,460 --> 00:01:25,210
+over these things.
+
+30
+00:01:25,210 --> 00:01:26,190
+That's not a choice.
+
+31
+00:01:26,190 --> 00:01:28,750
+You have to have preferences.
+
+32
+00:01:28,750 --> 00:01:32,450
+I'm not sure is not an option.
+
+33
+00:01:32,450 --> 00:01:37,080
+Second is our old favorite from kindergarten, transitivity.
+
+34
+00:01:37,080 --> 00:01:40,700
+We've been working with this one for as long as we can remember.
+
+35
+00:01:40,700 --> 00:01:42,730
+If a is preferred to b and b is preferred to c,
+
+36
+00:01:42,730 --> 00:01:45,060
+a is preferred to c.
+
+37
+00:01:45,060 --> 00:01:47,250
+I can't imagine this is a brand new concept
+
+38
+00:01:47,250 --> 00:01:50,750
+to anyone who's a freshman at MIT or beyond MIT.
+
+39
+00:01:50,750 --> 00:01:52,810
+It's transitivity.
+
+40
+00:01:52,810 --> 00:01:56,300
+And the third-- and this is the most unique
+
+41
+00:01:56,300 --> 00:01:58,712
+to this problem compared to other mathematical settings.
+
+42
+00:01:58,712 --> 00:02:00,420
+You've seen completeness and transitivity
+
+43
+00:02:00,420 --> 00:02:02,750
+whenever you've done proofs.
+
+44
+00:02:02,750 --> 00:02:05,250
+The third is sort of a new one, which is non-satiation.
+
+45
+00:02:10,169 --> 00:02:12,910
+This is the more-is-better assumption.
+
+46
+00:02:12,910 --> 00:02:16,350
+We assume you always want more of something.
+
+47
+00:02:16,350 --> 00:02:19,700
+You always want more something.
+
+48
+00:02:19,700 --> 00:02:22,910
+In given the choice between more and less,
+
+49
+00:02:22,910 --> 00:02:25,200
+you'll always prefer more.
+
+50
+00:02:25,200 --> 00:02:26,930
+Now, as we'll talk about in a little bit,
+
+51
+00:02:26,930 --> 00:02:31,190
+you might prefer it only incrementally, barely.
+
+52
+00:02:31,190 --> 00:02:34,440
+But you'll never say, I would rather I have less of something
+
+53
+00:02:34,440 --> 00:02:35,850
+than more of something.
+
+54
+00:02:35,850 --> 00:02:37,677
+That would never happen.
+
+55
+00:02:37,677 --> 00:02:39,010
+And that's our third assumption.
+
+56
+00:02:39,010 --> 00:02:40,335
+And that's the assumption which gives us
+
+57
+00:02:40,335 --> 00:02:42,880
+a lot of power and also which is sort of the most unique to
+
+58
+00:02:42,880 --> 00:02:45,280
+economics and maybe raises the most questions.
+
+59
+00:02:45,280 --> 00:02:48,080
+But bare with me for now, that's, in most contexts, I
+
+60
+00:02:48,080 --> 00:02:50,640
+think we think that's a pretty reasonable assumption.
+
+61
+00:02:50,640 --> 00:02:53,485
+The idea being underlying it is there's always free disposal.
+
+62
+00:02:53,485 --> 00:02:55,110
+You could always take more of something
+
+63
+00:02:55,110 --> 00:02:57,540
+than just not use it if you want.
+
+64
+00:02:57,540 --> 00:03:02,020
+But you always can prefer more of something to less of it.
+
+65
+00:03:02,020 --> 00:03:05,160
+Now, armed with these assumptions,
+
+66
+00:03:05,160 --> 00:03:09,270
+we're going to develop the key graphical tool that
+
+67
+00:03:09,270 --> 00:03:12,880
+helps us think about consumer decision-making, which
+
+68
+00:03:12,880 --> 00:03:14,125
+is indifference curves.
+
+69
+00:03:17,380 --> 00:03:23,105
+Indifference curves are going to be mappings of preferences.
+
+70
+00:03:23,105 --> 00:03:24,480
+Indifference curves are basically
+
+71
+00:03:24,480 --> 00:03:28,750
+preference maps, which are going to allow us to understand
+
+72
+00:03:28,750 --> 00:03:31,489
+how individuals make choices.
+
+73
+00:03:31,489 --> 00:03:33,530
+So to think about how we do these preference maps
+
+74
+00:03:33,530 --> 00:03:38,059
+or indifference curves, let's imagine a simplified world
+
+75
+00:03:38,059 --> 00:03:40,350
+where your parents give you some money at the beginning
+
+76
+00:03:40,350 --> 00:03:40,960
+of this semester.
+
+77
+00:03:40,960 --> 00:03:42,210
+You've no money of your own.
+
+78
+00:03:42,210 --> 00:03:44,280
+Your parents give you some at the beginning of this semester,
+
+79
+00:03:44,280 --> 00:03:46,410
+and the only two things you have to spend it on
+
+80
+00:03:46,410 --> 00:03:47,640
+are pizza and movies.
+
+81
+00:03:47,640 --> 00:03:48,250
+That's it.
+
+82
+00:03:48,250 --> 00:03:50,460
+That's your two potential things you can spend it on.
+
+83
+00:03:50,460 --> 00:03:51,710
+Your parents are paying for your textbooks.
+
+84
+00:03:51,710 --> 00:03:53,330
+They provide your clothes, et cetera.
+
+85
+00:03:53,330 --> 00:03:55,280
+All you have left is pizza and movies.
+
+86
+00:03:55,280 --> 00:03:56,905
+Your parents give you a certain amount,
+
+87
+00:03:56,905 --> 00:03:59,380
+and you have to decide between them.
+
+88
+00:03:59,380 --> 00:04:01,020
+Now to make life even simpler, imagine
+
+89
+00:04:01,020 --> 00:04:04,140
+you're considering three possible bundles of pizza
+
+90
+00:04:04,140 --> 00:04:05,880
+and movies.
+
+91
+00:04:05,880 --> 00:04:11,550
+Bundle A is two pizzas, one movie.
+
+92
+00:04:11,550 --> 00:04:17,380
+Bundle B is one pizza, two movies.
+
+93
+00:04:17,380 --> 00:04:22,127
+And bundle C is two pizzas and two movies.
+
+94
+00:04:22,127 --> 00:04:24,210
+So those are the three bundles you're considering.
+
+95
+00:04:26,810 --> 00:04:29,970
+And let's further-- and we can see those three bundles mapped
+
+96
+00:04:29,970 --> 00:04:32,310
+in figure 4-1a.
+
+97
+00:04:32,310 --> 00:04:35,120
+This highly technical figure 4-1a
+
+98
+00:04:35,120 --> 00:04:36,990
+is mapping these three bundles.
+
+99
+00:04:36,990 --> 00:04:39,690
+You have movies on the x-axis, pizzas on the y-axis.
+
+100
+00:04:39,690 --> 00:04:42,250
+And there's the three bundles.
+
+101
+00:04:42,250 --> 00:04:44,210
+Now, I want to make the assumption.
+
+102
+00:04:44,210 --> 00:04:48,180
+I'm going to assume that your preferences are such that you
+
+103
+00:04:48,180 --> 00:04:51,450
+are indifferent between A and B, and you
+
+104
+00:04:51,450 --> 00:04:56,980
+prefer C. I'm going to assume that's your preferences.
+
+105
+00:04:56,980 --> 00:05:02,080
+So I am going to graph that in figure 4-1b.
+
+106
+00:05:02,080 --> 00:05:04,830
+I'm going to graph your indifference curves.
+
+107
+00:05:04,830 --> 00:05:08,180
+Indifference curves are representations
+
+108
+00:05:08,180 --> 00:05:11,930
+where every point on a given indifference curve
+
+109
+00:05:11,930 --> 00:05:13,710
+is of equal value to you.
+
+110
+00:05:13,710 --> 00:05:16,080
+You are indifferent between every point on any given
+
+111
+00:05:16,080 --> 00:05:17,850
+indifference curve.
+
+112
+00:05:17,850 --> 00:05:24,640
+So you're indifferent between A and B.
+
+113
+00:05:24,640 --> 00:05:28,980
+We'll talk about how that works, and it'll have that effect.
+
+114
+00:05:28,980 --> 00:05:31,490
+So basically, an indifference curve
+
+115
+00:05:31,490 --> 00:05:34,580
+is defined as the curve that shows all the consumption
+
+116
+00:05:34,580 --> 00:05:38,920
+bundles among which the consumer is indifferent.
+
+117
+00:05:38,920 --> 00:05:41,310
+So it shows all the consumption bundles among which
+
+118
+00:05:41,310 --> 00:05:44,034
+the consumer is indifferent.
+
+119
+00:05:44,034 --> 00:05:45,450
+Now, indifference curves are going
+
+120
+00:05:45,450 --> 00:05:47,310
+to have four properties that we're
+
+121
+00:05:47,310 --> 00:05:51,059
+going to explore and sort of heuristically prove.
+
+122
+00:05:51,059 --> 00:05:52,850
+The first property of indifference curves--
+
+123
+00:05:52,850 --> 00:05:55,080
+so the properties of indifference
+
+124
+00:05:55,080 --> 00:05:57,860
+curves-- the first property is higher is better.
+
+125
+00:06:01,570 --> 00:06:03,940
+Indifference curves that are further from the origin
+
+126
+00:06:03,940 --> 00:06:05,530
+make you happier.
+
+127
+00:06:05,530 --> 00:06:07,410
+You're at higher utility the further
+
+128
+00:06:07,410 --> 00:06:09,570
+you are from the origin.
+
+129
+00:06:09,570 --> 00:06:11,740
+The second assumption is indifference curves
+
+130
+00:06:11,740 --> 00:06:12,730
+are downward sloping.
+
+131
+00:06:17,820 --> 00:06:20,810
+The third assumption is that indifference curves never
+
+132
+00:06:20,810 --> 00:06:21,310
+cross.
+
+133
+00:06:24,979 --> 00:06:26,020
+These aren't assumptions.
+
+134
+00:06:26,020 --> 00:06:26,894
+These are properties.
+
+135
+00:06:26,894 --> 00:06:28,220
+I'm sorry, I said assumptions.
+
+136
+00:06:28,220 --> 00:06:30,040
+I misspoke-- properties.
+
+137
+00:06:30,040 --> 00:06:32,200
+The third property is indifference curves never
+
+138
+00:06:32,200 --> 00:06:32,797
+cross.
+
+139
+00:06:32,797 --> 00:06:34,630
+These are the only assumptions we're making.
+
+140
+00:06:34,630 --> 00:06:36,970
+These are all features of indifference curves.
+
+141
+00:06:36,970 --> 00:06:38,460
+These are properties.
+
+142
+00:06:38,460 --> 00:06:41,860
+And the fourth property is that there's only one indifference
+
+143
+00:06:41,860 --> 00:06:50,220
+curve through any given bundle.
+
+144
+00:06:55,280 --> 00:06:57,900
+There's only one indifference curve through any given bundle.
+
+145
+00:07:00,500 --> 00:07:02,670
+Now, we can quickly go through these
+
+146
+00:07:02,670 --> 00:07:05,450
+and see how these properties follow directly
+
+147
+00:07:05,450 --> 00:07:09,070
+from the assumptions we made.
+
+148
+00:07:09,070 --> 00:07:10,560
+Higher is better.
+
+149
+00:07:10,560 --> 00:07:12,830
+Indifference curves that are further out
+
+150
+00:07:12,830 --> 00:07:17,184
+are more valuable to you simply falls from non-satiation.
+
+151
+00:07:17,184 --> 00:07:18,850
+Indifference curves that are further out
+
+152
+00:07:18,850 --> 00:07:21,790
+feature more of everything.
+
+153
+00:07:21,790 --> 00:07:24,079
+So you're better off on those indifference curves.
+
+154
+00:07:24,079 --> 00:07:25,870
+So an indifference curve that's further out
+
+155
+00:07:25,870 --> 00:07:27,120
+makes you better off.
+
+156
+00:07:27,120 --> 00:07:30,820
+That's just follows from non-satiation.
+
+157
+00:07:30,820 --> 00:07:33,200
+Similarly, the fact that indifference curves
+
+158
+00:07:33,200 --> 00:07:36,720
+are downward sloping also follows from non-satiation,
+
+159
+00:07:36,720 --> 00:07:38,640
+as we can prove graphically in figure 4-2.
+
+160
+00:07:41,550 --> 00:07:44,930
+Here's an upward sloping indifference curve.
+
+161
+00:07:44,930 --> 00:07:46,860
+An upward sloping indifference curve
+
+162
+00:07:46,860 --> 00:07:50,160
+would say that you're indifferent between one
+
+163
+00:07:50,160 --> 00:07:55,680
+pizza and one movie and two pizzas and two movies.
+
+164
+00:07:55,680 --> 00:07:58,230
+And you can't be by non-satiation,
+
+165
+00:07:58,230 --> 00:07:59,840
+because you have more of both.
+
+166
+00:07:59,840 --> 00:08:03,250
+More of both must make you happier.
+
+167
+00:08:03,250 --> 00:08:06,170
+Therefore, indifference curves must slope down.
+
+168
+00:08:06,170 --> 00:08:08,740
+Indifference curves can't slope up, because more of both
+
+169
+00:08:08,740 --> 00:08:10,471
+must make you happier.
+
+170
+00:08:10,471 --> 00:08:12,095
+So an upward sloping indifference curve
+
+171
+00:08:12,095 --> 00:08:15,890
+would violate the more is better.
+
+172
+00:08:15,890 --> 00:08:17,440
+That's the second property.
+
+173
+00:08:17,440 --> 00:08:19,065
+The third property, indifference curves
+
+174
+00:08:19,065 --> 00:08:22,237
+never cross, well, we can prove that graphically, once again,
+
+175
+00:08:22,237 --> 00:08:22,820
+in figure 4-3.
+
+176
+00:08:25,350 --> 00:08:28,820
+Here, we have an example, which can't exist of an indifference
+
+177
+00:08:28,820 --> 00:08:29,880
+curve crossing.
+
+178
+00:08:29,880 --> 00:08:31,971
+How can we prove that this doesn't work?
+
+179
+00:08:31,971 --> 00:08:33,429
+Well, we can prove it doesn't work,
+
+180
+00:08:33,429 --> 00:08:37,539
+because we know that this says-- if you look at this graph, what
+
+181
+00:08:37,539 --> 00:08:40,700
+it's saying is that point bundle people are
+
+182
+00:08:40,700 --> 00:08:43,460
+indifferent to bundle A and bundle B.
+
+183
+00:08:43,460 --> 00:08:46,830
+And people are indifferent between bundle A and bundle C.
+
+184
+00:08:46,830 --> 00:08:49,400
+But they prefer bundle B to bundle C.
+
+185
+00:08:49,400 --> 00:08:51,760
+And that violates transitivity.
+
+186
+00:08:51,760 --> 00:08:53,880
+You can't be indifferent between A and B
+
+187
+00:08:53,880 --> 00:08:56,962
+and indifferent between A and C and prefer B to C.
+
+188
+00:08:56,962 --> 00:08:57,920
+That doesn't work that.
+
+189
+00:08:57,920 --> 00:08:59,710
+That violates transitivity.
+
+190
+00:08:59,710 --> 00:09:02,360
+So indifference curves can't cross
+
+191
+00:09:02,360 --> 00:09:04,850
+by their transitivity property.
+
+192
+00:09:04,850 --> 00:09:06,970
+They can never cross.
+
+193
+00:09:06,970 --> 00:09:08,190
+OK
+
+194
+00:09:08,190 --> 00:09:09,980
+And then finally, the last assumption
+
+195
+00:09:09,980 --> 00:09:13,125
+is simply a restatement of the completeness assumption.
+
+196
+00:09:13,125 --> 00:09:14,800
+The completeness assumption simply
+
+197
+00:09:14,800 --> 00:09:17,249
+says that you can't have multiple indifference
+
+198
+00:09:17,249 --> 00:09:19,540
+curves going through one point, or you wouldn't be sure
+
+199
+00:09:19,540 --> 00:09:21,520
+how you felt about the good.
+
+200
+00:09:21,520 --> 00:09:23,100
+If two different indifference curves went through one point,
+
+201
+00:09:23,100 --> 00:09:24,380
+then it wouldn't be complete.
+
+202
+00:09:24,380 --> 00:09:27,440
+You could say, I'm not sure of how I feel about the good,
+
+203
+00:09:27,440 --> 00:09:29,439
+because two different indifference curves passed
+
+204
+00:09:29,439 --> 00:09:30,330
+through that point.
+
+205
+00:09:30,330 --> 00:09:33,313
+So fourth's property is a restatement
+
+206
+00:09:33,313 --> 00:09:36,390
+of the completeness assumption.
+
+207
+00:09:36,390 --> 00:09:39,950
+So with these properties, we are now going to, for the rest
+
+208
+00:09:39,950 --> 00:09:42,960
+of the course, use these indifference curves' incredibly
+
+209
+00:09:42,960 --> 00:09:48,520
+powerful tools to graphically represent your preferences.
+
+210
+00:09:48,520 --> 00:09:52,400
+I found this, as a student here back in the Pleistocene age,
+
+211
+00:09:52,400 --> 00:09:56,560
+or wherever it was, I found this kind of hard to understand,
+
+212
+00:09:56,560 --> 00:10:01,070
+until I had a year off working with a graduate student, who
+
+213
+00:10:01,070 --> 00:10:03,480
+showed me how he was applying these in real life.
+
+214
+00:10:03,480 --> 00:10:05,510
+This graduate student was deciding on where
+
+215
+00:10:05,510 --> 00:10:07,540
+to go for his first job.
+
+216
+00:10:07,540 --> 00:10:10,009
+And he needed a number of options.
+
+217
+00:10:10,009 --> 00:10:11,550
+And he said, well, look, all I really
+
+218
+00:10:11,550 --> 00:10:16,100
+care about is I care about job quality-- that
+
+219
+00:10:16,100 --> 00:10:20,550
+is, how sort of high ranked is the department, what's
+
+220
+00:10:20,550 --> 00:10:24,180
+the prestige, what's the quality of my colleagues--
+
+221
+00:10:24,180 --> 00:10:29,810
+and location, which is how nice a place is it in.
+
+222
+00:10:29,810 --> 00:10:33,030
+So he had three offers.
+
+223
+00:10:33,030 --> 00:10:37,214
+One was Princeton-- high in quality, low on location.
+
+224
+00:10:37,214 --> 00:10:39,255
+I don't know how many folks we know at Princeton,
+
+225
+00:10:39,255 --> 00:10:44,240
+New Jersey-- fine if you're like 40, not so good if you're 25.
+
+226
+00:10:44,240 --> 00:10:49,440
+The second was Santa Cruz-- low on quality, high on location,
+
+227
+00:10:49,440 --> 00:10:49,940
+beautiful.
+
+228
+00:10:49,940 --> 00:10:52,273
+If you've never been there, it's unbelievably beautiful.
+
+229
+00:10:52,273 --> 00:10:54,360
+Fine school, but it's no Princeton.
+
+230
+00:10:54,360 --> 00:10:57,390
+And he said, basically, he was indifferent between these.
+
+231
+00:10:57,390 --> 00:11:01,094
+His view was, look, Princeton is so much better on quality
+
+232
+00:11:01,094 --> 00:11:03,010
+but so much worse on location than Santa Cruz,
+
+233
+00:11:03,010 --> 00:11:05,010
+that basically, I'm indifferent between the two.
+
+234
+00:11:05,010 --> 00:11:06,920
+I could be equally happy at both.
+
+235
+00:11:06,920 --> 00:11:08,770
+But I have a third option, which is
+
+236
+00:11:08,770 --> 00:11:11,230
+I can work at the International Monetary Fund, which
+
+237
+00:11:11,230 --> 00:11:13,580
+is in Washington, DC.
+
+238
+00:11:13,580 --> 00:11:16,992
+And the IMF in Washington, DC, is not as good--
+
+239
+00:11:16,992 --> 00:11:19,450
+the quality of my colleagues won't be as good as Princeton,
+
+240
+00:11:19,450 --> 00:11:20,950
+but it'd be better than Santa Cruz.
+
+241
+00:11:20,950 --> 00:11:22,991
+But DC is a lot nicer than Princeton, New Jersey,
+
+242
+00:11:22,991 --> 00:11:24,700
+and not that much worse than Santa Cruz.
+
+243
+00:11:24,700 --> 00:11:26,820
+So he chose the IMF.
+
+244
+00:11:26,820 --> 00:11:29,680
+So that's how he used indifference curves
+
+245
+00:11:29,680 --> 00:11:31,724
+in decision-making analysis.
+
+246
+00:11:31,724 --> 00:11:33,640
+And that was, to me, sort of the first example
+
+247
+00:11:33,640 --> 00:11:36,180
+I saw of a real world application of these things,
+
+248
+00:11:36,180 --> 00:11:39,460
+which was not implausible.
+
+249
+00:11:39,460 --> 00:11:42,306
+So that's how these indifference maps work.
+
+250
+00:11:42,306 --> 00:11:43,680
+Now, obviously, in reality, we're
+
+251
+00:11:43,680 --> 00:11:45,580
+often choosing over more than two dimensions
+
+252
+00:11:45,580 --> 00:11:47,700
+or between more than two goods.
+
+253
+00:11:47,700 --> 00:11:49,902
+But for the purposes-- and there's no reason
+
+254
+00:11:49,902 --> 00:11:52,110
+you can't use indifference curves in that situation--
+
+255
+00:11:52,110 --> 00:11:54,540
+that you can use them for multi-dimensional choice.
+
+256
+00:11:54,540 --> 00:11:56,140
+But for the purpose of this course,
+
+257
+00:11:56,140 --> 00:11:58,570
+we're going to usually be using a two-dimensional choice
+
+258
+00:11:58,570 --> 00:12:02,314
+to help us understand them in an easily graph space.
+
+259
+00:12:02,314 --> 00:12:03,980
+Let me stop and see if there's questions
+
+260
+00:12:03,980 --> 00:12:06,480
+about indifference curves or how we model preferences.

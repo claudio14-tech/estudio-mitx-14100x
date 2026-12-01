@@ -1,0 +1,165 @@
+
+Let's get started.
+I hope you guys all remember this was
+Bring Your Mom to Lecture Day.
+Did you guys remember?
+You guys forgot?
+OK.
+Well, I brought my mom.
+She'll have to do for all of you.
+Next time, remember when it's Bring Your Mom to Lecture Day.
+I was so nervous my mom is here, I actually printed out
+the wrong lecture notes.
+So fortunately, I've got Donghee's computer,
+and I'm going to work from this for now.
+And Roman will bring me the lecture notes in a few minutes.
+So today, we're going to continue
+our discussion of consumer demand
+and talk about where demand curves come from.
+Remember the first few lectures, we
+worked with the demand and supply curve.
+And I just told you what they meant,
+but I didn't really tell you where they came from.
+And so the point of this set of lectures on consumer theory
+is to help you understand where the demand curve comes from.
+So let's actually get there today.
+Let's take what we've done the last two lectures, which
+is talk about constrained choice of consumers, and let's
+talk about how we use that and turn that
+into the actual derivation of a demand curve.
+So let's go back to our example before.
+You remember the example before with the utility curve.
+So we're talking about deriving demand.
+
+We're talking about driving demand.
+And remember, our base utility functionally
+was u equals the square root of P times M.
+So base utility function, u equals the square root
+of pizza and movies.
+Our parents-- in this case, my mom--
+gives us $96 as our budget to spend on pizza and movies.
+And we can send-- we have movies that we
+can buy at a price at $8 each or pizzas
+that we can buy at a price of $16 each.
+That was our budget constraint.
+So here's the setup we were working with last time.
+Utility function, square root of P times M. We get a $96
+budget we can spend on movies at $8 each or pizzas at $16 each.
+That's graphed.
+In figure 6-1, if you look at the middle case--
+the indifference curve with the A on it-- that is the case
+we analyzed last time.
+Remember, we found the optimum by finding
+the tangency of the indifference curve, the highest
+possible indifference curve, with the budget constraint.
+So we said point A would be the optimum.
+We solved that last time.
+We discussed why other points wouldn't work.
+And we said people optimally choose 6 movies and 3 pizzas.
+So now we can ask-- well, we talked last time
+about what happens as the price changes.
+So for example, imagine what happens if the price of movies
+rises to $12.
+If the price of movies rises to $12,
+the budget constraint is going to pivot inwards.
+The y-intercept will not change, because the price of pizzas
+hadn't changed.
+If you wanted to spend all your budget
+and buy six pizzas before, you can still do so.
+But now you can buy fewer movies.
+So the budget constraint pivots inwards
+to what I've labeled BC_2.
+And now the highest indifference curve you can reach
+is tangent with that budget constraint
+at a point of four movies and three pizzas.
+So the optimization is the same as before.
+We're still finding the tangency, the highest
+possible tangency of the indifference curve
+or the budget constraint.
+But it's a new budget constraint that
+happens at point B. Point B is where that tangency occurs.
+Likewise, let's imagine that instead, there is
+a drop in the price of movies.
+Let's say that the price of movies falls to $6.
+Once again now, we get a pivot in the budget constraint.
+Now the budget constraint pivots outwards.
+Once again, you could always still get six pizzas.
+But now you could buy 16 movies if you want.
+So now the budget constraint pivots outwards to BC_3.
+So you can see that as-- once again, we're
+coming back to last time-- as the price of movies changes,
+our opportunity set restriction expands.
+Our income hasn't changed.
+We still have the $96 from my mom.
+But the opportunity set size has changed,
+because the amount of movies you can buy with that money
+has changed.
+So that's just reviewing what we did last time.
+What we do now is we simply say, wow, we actually
+derived the demand curve last time.
+We didn't know it.
+How do we see?
+Well, go to the bottom panel.
+In the bottom panel, I graph for each price
+of movies how many movies you optimally buy.
+Well, when the price of movies is $8,
+you buy when the price of movies-- I'm sorry.
+When the price of movies is $8, you buy six movies.
+That's point A. When the price of movies rises to $12,
+you buy four movies.
+That's point B. When the price of movies falls to $6,
+you buy eight movies.
+That's point C.
+That's a demand curve.
+What did we say a demand curve was?
+It was your desired amount of movies at each price of movies.
+We just said where that came from.
+So we've just shown you how to derive a demand curve.
+You derive a demand curve by simply, for each price,
+finding the optimal bundle at that price.
+And then you graph the optimal amount of movies
+at each price of movies.
+And you can see why that leads to a downward-- you
+can see why now we get a downward-sloping demand curve.
+Because the indifference curves-- because you're always
+choosing the highest-out indifference
+curve, as that price rises, you're
+going to be choosing a lower quantity.
+And so that's why that demand curve slopes downward.
+Questions about that?
+Now, one thing you'll notice in this example
+is that regardless of what happens to the price of movies,
+the quantity of pizzas didn't change.
+Whatever the price of movies was,
+people were still buying three pizzas.
+So I just took this-- I used this
+to vary the price of movies to trace out the demand
+curve for movies, and yet we also
+have the quantity of pizzas that never changed.
+Now, that turns out to be a special case.
+That turns out not to be general.
+It's a feature of this type of utility function.
+It's a nice feature of why we work with this type utility
+function, is it leads to what we call no cross-price elasticity.
+There is no cross-price elasticity.
+That is, this utility function has the feature
+that when the price of one good changes,
+it doesn't affect the demand for the other good.
+That is not a general feature.
+You will deal with utility functions this semester which
+will not have that feature.
+It just happens to be true in this case.
+And in this case, you get what we call a flat price
+consumption curve.
+You get this flat cross-price consumption curve,
+where basically, when the price of one good changes,
+the consumption of the other good doesn't change.
+That's that flat line there at three pizzas.
+But that's not general.
+That's specific to this case.
+Questions about that?
+So cross-price elasticity is an important concept
+that we'll return to.
+In many cases we work with we'll make
+life easy by having it be zero, but in other cases,
+we will not.

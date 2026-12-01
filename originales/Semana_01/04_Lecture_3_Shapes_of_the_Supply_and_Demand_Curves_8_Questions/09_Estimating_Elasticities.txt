@@ -1,0 +1,219 @@
+
+OK, well, now we've just said, look, we tax a lot in the US.
+Basically taxes amount to about 20% of our economy.
+That's a big share of our economy.
+So it matters who bears them.
+It's actually a pretty important topic.
+If we've just learned that, god, we have no idea.
+We have 20% of economy's taxes, and we actually
+don't know who bears them unless we have these elasticities.
+That makes elasticities pretty important numbers
+Basically, think about, if you think about, in the real world,
+a tax on gasoline.
+We tax hundreds of billions of dollars
+of gas taxes every year.
+We'd like to know who bears those taxes.
+That means we'd like to know the elasticities.
+So the last thing I want to talk about
+is how do economists go about getting these elasticities?
+How do we estimate elasticities?
+Estimating elasticities.
+
+Estimating elasticities.
+
+OK, so let's get to estimating elasticities.
+So these elasticities are really, really important
+for government policy for thinking about the fairness
+of tax policy.
+But estimating them turns out to be very hard.
+Which is great because that's how come I have a job.
+If it was easy I wouldn't have a job.
+Most of what I do is estimate elasticities.
+It's more exciting than it sounds.
+And the reason it's more exciting than it sounds
+is because estimating elasticities
+means struggling with the fundamental issue
+of statistics.
+Which is separating correlation from causality.
+
+If you want to estimate an elasticity,
+you have to be able to separate correlation from causality.
+Correlation as we know, is when two variables move together.
+Causality is when one causes the other to move.
+If something's correlated, there's not necessarily
+a causal relationship.
+And yet that's not understood by most people.
+Some classic examples.
+My favorite example comes from a famous econometrics textbook
+about a cholera epidemic in Russia in the Middle Ages.
+There's a cholera epidemic and people
+are dying all over the place.
+So the government in its wisdom said, look, its cholera
+because having different effects in different areas.
+We have a certain number of doctors.
+Let's send the doctors to the area
+where the cholera epidemic is the worst so they can treat it.
+So they did.
+And the people sat around and said you know what?
+Did you notice that wherever there's more doctors
+there's more cholera?
+So they started killing the doctors.
+True story.
+Something happened here recently with Ebola too.
+Really?
+Yes.
+The aid workers were attacked repeatedly.
+Wow.
+If you could send me a link to something on that.
+I'd love to use that, a little more modern example.
+So basically that's a problem with correlation causality.
+Now this isn't actually just an ancient problem,
+or third world problem.
+One of my favorite things I like to do
+is pick on our lesser institution up the street.
+In 1988-- oh, that's right we have some Harvard students
+here.
+I'll talk slower.
+
+In 1988, a Harvard University dean conducted a series
+of interviews with students and found that those who take
+an SAT preparation courses, which wasn't-- now everybody
+takes SAT preparation courses.
+Back then it was not a very widespread phenomena.
+Not as widespread.
+Those who take SAT courses scored an average of 63
+points lower out of the 1600 points that
+were available at that time.
+The dean concluded that people should not
+take SAT preparation courses.
+They were bad for you.
+Because people who took them scored lower.
+This is another excellent example
+of confusing correlation with causality.
+Because what the dean did not consider is
+who decides to take the SAT courses?
+Maybe kids who need more help on their SATs.
+So the fact they scored lower might not
+mean the SAT courses hurt them.
+It might mean they were just guys
+who are going to score lower anyway
+and maybe the SAT course helped them.
+Maybe they would have scored 200 points lower
+because taking the course they only scored 63 points lower.
+So what the dean did was confuse correlation and causality.
+The course did not choose students-- cause students
+to do worse on their SATs.
+It was just a correlation between those
+taking the course and those who did worse on their SATs.
+This turns out to be a critical issue when we try to estimate
+elasticities in the real world.
+So to see that let's look at figure 3.7.
+And let's imagine that we need to understand--
+we want to tax pork, and we need to understand
+who's going to bear that tax.
+We need to know elasticities.
+If we're going to tax pork, we want
+to know who's going to bear that.
+The pork producers or pork consumers?
+So we want the elasticity of demand, or the elasticity
+of supply, for pork.
+
+So let's imagine that what we said is, Gee.
+What we said is we're going to look at what happens
+when the price of beef rises.
+Remember when the price of beef rises it
+shifts the demand for pork out.
+So people want more pork, and they'll pay a higher price.
+They move from point e_1 to point e_2 prime.
+So what does that imply the elasticity is?
+Positive.
+It implies that a higher price leads to higher quantity.
+So you looked at that experiment and say, holy [MUTED] I
+invalidated the rules of 14.01.
+We have a positive elasticity of demand for pork.
+The price rose and the quantity rose.
+Well, you'd be wrong.
+You'd be wrong because you'd be looking at a correlation
+not a causality.
+The price increase did not cause that demand increase.
+The price increase was because demand increased.
+However, on the other hand-- On the other hand,
+if you looked at, say a rise in the price of hogs.
+Then you'd say, Gee, the price rose, the quantity fell.
+That would give you a correct sign to elasticity.
+Basically the key with estimating elasticity
+is we have to ask ourselves, Is this
+a shift of the demand curve or a shift along the demand curve?
+The elasticity measures the slope along the demand curve.
+A shift of the demand curve is the elasticity.
+
+And that is what's measured when we go from e_1 to e_2.
+But when we go from e_1 to e_2 prime,
+we're measuring a shift of the demand curve.
+We're not measuring anything about the elasticity of demand.
+Now what are we getting?
+Going from e_1 to e_2 prime?
+What are we measuring?
+If you take delta Q. If you take the percentage change in Q,
+a percent change in price, going from e_1 to e_2 prime
+what are you measuring?
+Somebody raise their hand and tell me.
+Elasticity of supply.
+Elasticity of supply.
+Because you're moving along the supply curve.
+We need to know both slopes.
+So that's why it's positive.
+The elasticity of supply will be non-negative.
+Because a higher price will call forth a higher quantity.
+You're measuring that.
+So the key thing is that we need to isolate shifts
+in supply curves.
+So let's focus on estimating elasticity of demand
+for a moment.
+If you want estimate the elasticity of demand,
+you have to isolate a shift in the supply curve.
+However, that is sometimes harder than it seems.
+And let's talk about why.
+Let's think again about the example
+I keep using about a drought that raises the price of hogs.
+And therefore causes a supply shift in.
+Now according to everything I've told you so far,
+that'd be a great way to estimate
+the elasticity of demand.
+Can anyone tell me why that might not be such a great way?
+Yeah.
+Just the drought is also going to affect the price of beef.
+Exactly.
+Because the drought doesn't just affect the market for pork.
+It affects the market for beef too.
+And if the drought raised the price of beef,
+what's going to happen?
+
+The demand for pork will increase.
+So we can see that in figure 3.8.
+Now the drought caused the supply curve for pork
+to shift in.
+But it also caused the demand curve for pork to shift out.
+Because suddenly beef got more expensive too.
+So if we estimated the elasticity,
+we would estimate delta-- we'd have to make the percentage
+change from Q1 to Q2 over the sudden change in price.
+But that's not the right elasticity.
+That's not the slope of the demand curve.
+That's slope of the demand curve plus an extra bit.
+Or minus an extra bit.
+I'm sorry.
+You get it too low in elasticity.
+Because it'd be offset.
+Indeed, you can imagine a world where you could actually
+get a zero elasticity.
+If there was a big enough shift in demand,
+you could end up with the quantity of pork unchanged.
+Imagine that the drought caused a rise
+in the price of pork and a rise in the price of beef.
+And imagine beef and pork were very good substitutes.
+You could end up in a situation where you stayed at Q_1.
+And if you would then estimate-- say Wow, the price of hogs
+just went up, and pork demand didn't change.
+Therefore pork demand is inelastic.
+And you'd be wrong.

@@ -1,0 +1,139 @@
+
+Now let me cover one last topic before we go,
+which is to talk about a very relevant current policy
+topic which is water shortages.
+How many Californians we have here?
+All right, you guys know about water shortages.
+Big drought in California.
+What do we do about water shortages?
+Well, typically, what governments
+like California's have done has said, when there's not
+enough water, we're going to limit
+how much water you can use.
+You can only-- you know, you can only shower this many times.
+You only basically this many gallons per household per day.
+We do limit how much water you can use, OK?
+That has several problems.
+Californians, what problem does that have?
+Let me hear it from a Californian on this one.
+What problem does that have?
+Come on, you're not shy people.
+Yeah?
+Yellow grass.
+Yellow-- well, if you has the problem
+that basically people's lawns don't look nice.
+Now, so there's a sort of social trade off of on the one hand,
+yeah.
+There's also people painting their grass now.
+Painting their grass, oh, green.
+That's honestly good for the environment.
+What else?
+What else?
+Yeah?
+Towns that have more money will use more water.
+Well, no, exactly the opposite because we're
+limiting the quantity.
+So we're basically saying that essentially you can only
+use a certain amount of water.
+So we're, in some sense, in some sense,
+you've just jumped to what I think we should do.
+What should we do?
+We should have a system where when there's a drought,
+the price of water goes up.
+So the market essentially works to allow that unpriced resource
+to have a price.
+The problem with that is then rich people get more water.
+So with the current system, if you just limit it,
+everybody gets the same water.
+But the problem is, the problem with that
+is, let's say I'm a dirty, single guy.
+I'm like a programmer in Silicon Valley.
+I just live in my house and I just program.
+And I never shower and stuff like that.
+And you've given me enough gallons.
+I don't use my gallons.
+I don't have a lawn.
+I don't shower, OK?
+I don't use my gallons.
+Whereas let's say you're this family that's got a lawn
+you care about and a big family.
+You're not getting enough.
+That's an inefficient allocation, OK?
+We should let the family have more
+and the programmer have less.
+Well, how do we do that?
+We do that by letting a price mechanism work.
+The family should have to pay more to the programmer
+so they can-- the family should have to pay more
+and the programmer gets to pay less, depending
+on how much water they use.
+So essentially we could say is when water is plentiful,
+we don't have to do this.
+When water gets short, we could have a price-based mechanism
+with the cost that was raised here.
+But that means that the poor guy is going to have a harder time
+affording water in a drought.
+And maybe that's unfair.
+So that's, once again, the equity efficiency trade off.
+The one solution, which is to simply say, look.
+Everybody gets the same.
+That's inefficient because some people don't want it
+and some people want more.
+OK?
+So that's inefficient.
+The other solution, which is let the price adjust,
+is unfair because rich people get more water
+than poor people.
+And we have to figure out how to resolve that trade off.
+That's the trade off.
+Now another interesting, actually California example,
+comes up in the case of parking in San Francisco.
+How many San Franciscans we have here?
+Smaller number, just one.
+All right.
+Parking in San Francisco, OK?
+They have introduced what's called smart parking meters.
+Now, as the San Franciscan will know,
+any resident of any major city will know, parking in a city
+is a pain in the ass, OK?
+There's never enough spots, OK?
+The reason for the number of spots
+is because they're too cheap.
+OK, basically you've got lots, which cost a fortune.
+It's 40 bucks to park for two hours in downtown Boston.
+Or if you find a spot, you can pay like a buck for an hour.
+It's crazy.
+OK?
+There's not enough spots.
+So what San Francisco introduced was smart metering.
+How does this work?
+They actually measure the occupancy rate
+of the spots on the block.
+And as the block gets more full, the price of the spots goes up.
+So if you've got a block which is empty,
+it's like a buck an hour.
+But if you're the last spot on the block,
+it's like 10 bucks for an hour.
+OK?
+So they actually make it so only the people who really, really
+need to park get to park there.
+They have an allocation mechanism,
+which essentially says, look.
+This is now a scarce resource.
+So its price is going to be higher.
+So by doing so, they fairly allocate the spots
+who will need them the most and make sure
+that if you've got, like, delivering a baby,
+you need a spot in front of the hospital.
+That's there for you because they--
+you're going to pay a lot, but you don't care, OK?
+So basically, once again, that's another way of doing it.
+Once again, there's equity concerns.
+The rich guys get to park in downtown San Francisco
+and the poor guys don't.
+But it's a way to make sure that the market clears
+in an efficient way.
+OK?
+Why don't we stop there.
+And we will come back on Wednesday
+and talk more about supply and demand.

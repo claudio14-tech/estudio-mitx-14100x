@@ -1,0 +1,631 @@
+1
+00:00:00,500 --> 00:00:03,310
+OK, so today we're going to continue our discussion.
+
+2
+00:00:03,310 --> 00:00:07,180
+On Friday you learned from the wonderful TAs about demand
+
+3
+00:00:07,180 --> 00:00:08,742
+and supply and what they mean.
+
+4
+00:00:08,742 --> 00:00:11,200
+Today we're going to talk about what happens when you shock
+
+5
+00:00:11,200 --> 00:00:12,525
+the demand and supply curves.
+
+6
+00:00:12,525 --> 00:00:14,150
+And then we're going to talk about what
+
+7
+00:00:14,150 --> 00:00:17,990
+happens when you intervene in markets, when you interfere
+
+8
+00:00:17,990 --> 00:00:21,050
+with these wonderful markets that we're working with so far.
+
+9
+00:00:21,050 --> 00:00:26,130
+So let's start with topic one, which is shocks.
+
+10
+00:00:26,130 --> 00:00:28,300
+So one way to understand demand and supply
+
+11
+00:00:28,300 --> 00:00:31,460
+is to ask what happens when there are shocks to a market.
+
+12
+00:00:31,460 --> 00:00:33,360
+So let's review what you learned on Friday.
+
+13
+00:00:33,360 --> 00:00:34,715
+We'll start with Figure 2.1.
+
+14
+00:00:34,715 --> 00:00:37,340
+By the way, whenever you come in for the rest of the semester--
+
+15
+00:00:37,340 --> 00:00:39,000
+I think except one lecture at the end--
+
+16
+00:00:39,000 --> 00:00:40,350
+there will always be a handout.
+
+17
+00:00:40,350 --> 00:00:42,550
+So make sure you pick that up on your way in.
+
+18
+00:00:42,550 --> 00:00:44,341
+There's always going to handout on your way
+
+19
+00:00:44,341 --> 00:00:46,300
+in and make sure you get a copy of that.
+
+20
+00:00:46,300 --> 00:00:47,970
+We'll be working through this.
+
+21
+00:00:47,970 --> 00:00:54,472
+So Figure 2.1 shows demand and supply in the boring market
+
+22
+00:00:54,472 --> 00:00:56,180
+that Perloff uses that-- I should come up
+
+23
+00:00:56,180 --> 00:00:58,110
+with a more interesting market to use,
+
+24
+00:00:58,110 --> 00:01:02,020
+but we're just going to use the market for pork.
+
+25
+00:01:02,020 --> 00:01:04,610
+What you have here is the standard market diagram
+
+26
+00:01:04,610 --> 00:01:06,190
+you learned about on Friday.
+
+27
+00:01:06,190 --> 00:01:08,620
+There's the demand curve for pork,
+
+28
+00:01:08,620 --> 00:01:13,720
+which represents people's willingness to pay for pork.
+
+29
+00:01:13,720 --> 00:01:17,660
+Remember, that slopes down, because as the price goes up
+
+30
+00:01:17,660 --> 00:01:20,270
+people want less of it.
+
+31
+00:01:20,270 --> 00:01:22,370
+Likewise, you have the supply curve,
+
+32
+00:01:22,370 --> 00:01:24,200
+which represents the firm's willingness
+
+33
+00:01:24,200 --> 00:01:26,650
+to supply pork products.
+
+34
+00:01:26,650 --> 00:01:31,310
+And that slopes up because as the price of pork rises,
+
+35
+00:01:31,310 --> 00:01:34,120
+firms are more willing to supply that.
+
+36
+00:01:34,120 --> 00:01:36,990
+Now we will get into-- the rest of the semester
+
+37
+00:01:36,990 --> 00:01:38,930
+after-- starting next week-- we'll
+
+38
+00:01:38,930 --> 00:01:40,906
+start getting underneath these curves.
+
+39
+00:01:40,906 --> 00:01:43,280
+I just want you take my word for it now about the sloping
+
+40
+00:01:43,280 --> 00:01:44,312
+up and sloping down.
+
+41
+00:01:44,312 --> 00:01:46,770
+As the semester goes on, we'll prove where this comes from.
+
+42
+00:01:46,770 --> 00:01:48,660
+But right now just go with the intuition
+
+43
+00:01:48,660 --> 00:01:51,410
+that consumers, as prices go up, they want less of stuff.
+
+44
+00:01:51,410 --> 00:01:54,244
+So the demand curve slopes down; producers-- that stuff they
+
+45
+00:01:54,244 --> 00:01:56,410
+can sell for more, they want to produce more of it--
+
+46
+00:01:56,410 --> 00:01:58,007
+so the supply curve slopes up.
+
+47
+00:01:58,007 --> 00:01:59,590
+So that's sort of our basic intuition.
+
+48
+00:01:59,590 --> 00:02:01,930
+We'll come back to what's underneath that.
+
+49
+00:02:01,930 --> 00:02:05,240
+And equilibrium is where supply equals demand.
+
+50
+00:02:05,240 --> 00:02:08,970
+This is the point-- this is the price at which suppliers
+
+51
+00:02:08,970 --> 00:02:11,210
+are happy to supply that quantity,
+
+52
+00:02:11,210 --> 00:02:13,850
+and demanders are happy to demand that quantity.
+
+53
+00:02:13,850 --> 00:02:15,060
+So it's an equilibrium.
+
+54
+00:02:15,060 --> 00:02:18,780
+It's a point where both parties are happy-- at the point E,
+
+55
+00:02:18,780 --> 00:02:22,830
+at the price P-star-- suppliers want to supply Q-star,
+
+56
+00:02:22,830 --> 00:02:25,210
+and demanders want to buy Q-star.
+
+57
+00:02:25,210 --> 00:02:27,380
+OK, so that's our initial equilibrium.
+
+58
+00:02:27,380 --> 00:02:30,690
+Both parties are happy in that equilibrium, OK?
+
+59
+00:02:30,690 --> 00:02:34,490
+So that's sort of reviewing what you learned on Friday.
+
+60
+00:02:34,490 --> 00:02:37,940
+Now let's make it interesting, or somewhat more interesting.
+
+61
+00:02:37,940 --> 00:02:44,150
+Imagine that the price of beef suddenly rises.
+
+62
+00:02:44,150 --> 00:02:46,630
+There is some disaster in the beef market.
+
+63
+00:02:46,630 --> 00:02:51,140
+OK, and the price of beef suddenly rises.
+
+64
+00:02:51,140 --> 00:02:54,290
+What does that do to the pork market?
+
+65
+00:02:54,290 --> 00:02:55,450
+Well, let's think.
+
+66
+00:02:55,450 --> 00:02:58,630
+What is the relation between beef and pork?
+
+67
+00:02:58,630 --> 00:02:59,516
+Can anyone tell me?
+
+68
+00:02:59,516 --> 00:03:01,140
+How should that affect the pork market?
+
+69
+00:03:01,140 --> 00:03:03,470
+What's the relation between those two products, yeah?
+
+70
+00:03:03,470 --> 00:03:04,630
+They're substitutes.
+
+71
+00:03:04,630 --> 00:03:07,257
+Key word that we're going to come back to is substitutes.
+
+72
+00:03:07,257 --> 00:03:08,090
+They're substitutes.
+
+73
+00:03:08,090 --> 00:03:11,390
+What that means is the price of beef goes up.
+
+74
+00:03:11,390 --> 00:03:13,464
+People are going to want to shift towards pork.
+
+75
+00:03:13,464 --> 00:03:15,130
+Because beef is suddenly more expensive,
+
+76
+00:03:15,130 --> 00:03:16,420
+they're going to eat more pork.
+
+77
+00:03:16,420 --> 00:03:17,794
+So that's going to be represented
+
+78
+00:03:17,794 --> 00:03:23,100
+as an outward demand shift for pork, as you see in Figure 2.2.
+
+79
+00:03:23,100 --> 00:03:27,070
+So we start initially with equilibrium point E1.
+
+80
+00:03:27,070 --> 00:03:30,440
+We start initially in equilibrium at 220 million
+
+81
+00:03:30,440 --> 00:03:36,740
+kilograms of pork sold a year at a price of $3.30 a kilogram.
+
+82
+00:03:36,740 --> 00:03:40,040
+Then suddenly people want more pork.
+
+83
+00:03:40,040 --> 00:03:44,470
+We represent that as a shift out of the entire demand curve.
+
+84
+00:03:44,470 --> 00:03:46,380
+Now let's focus on what this means.
+
+85
+00:03:46,380 --> 00:03:49,760
+What this means is that for any price of pork,
+
+86
+00:03:49,760 --> 00:03:51,150
+people want more.
+
+87
+00:03:51,150 --> 00:03:54,590
+That is, for example, if the price stayed at $3.30--
+
+88
+00:03:54,590 --> 00:03:56,410
+if the price stayed at $3.30 a pound--
+
+89
+00:03:56,410 --> 00:03:59,110
+people would no longer want 220 million kilograms,
+
+90
+00:03:59,110 --> 00:04:00,520
+$3.30 a kilogram.
+
+91
+00:04:00,520 --> 00:04:03,670
+People would no longer want 220 million kilograms.
+
+92
+00:04:03,670 --> 00:04:06,300
+They'd want 232 million kilograms.
+
+93
+00:04:06,300 --> 00:04:06,800
+Why?
+
+94
+00:04:06,800 --> 00:04:08,216
+Because now beef's more expensive.
+
+95
+00:04:08,216 --> 00:04:10,560
+So they want more pork.
+
+96
+00:04:10,560 --> 00:04:15,840
+So likewise at every price-- at every price--
+
+97
+00:04:15,840 --> 00:04:17,149
+people now want more.
+
+98
+00:04:17,149 --> 00:04:19,350
+At every price of pork people now want more.
+
+99
+00:04:19,350 --> 00:04:23,600
+So it's a shift out in the demand curve.
+
+100
+00:04:23,600 --> 00:04:31,140
+So what would happen if the price of pork stayed at $3.30
+
+101
+00:04:31,140 --> 00:04:32,180
+a kilogram?
+
+102
+00:04:32,180 --> 00:04:34,110
+Well, in that case you would have
+
+103
+00:04:34,110 --> 00:04:38,570
+a demand of 232 million kilograms,
+
+104
+00:04:38,570 --> 00:04:41,199
+but a supply of only 220 million.
+
+105
+00:04:41,199 --> 00:04:43,740
+Because remember, the firm just supplies on the supply curve.
+
+106
+00:04:43,740 --> 00:04:45,190
+They don't leave that curve.
+
+107
+00:04:45,190 --> 00:04:46,600
+That's their decision.
+
+108
+00:04:46,600 --> 00:04:50,770
+So you have a situation of excess demand.
+
+109
+00:04:50,770 --> 00:04:54,710
+There's 12 million kilograms excess demand.
+
+110
+00:04:54,710 --> 00:04:58,837
+That is, consumers want 12 million kilograms more
+
+111
+00:04:58,837 --> 00:05:00,420
+than producers are willing to produce.
+
+112
+00:05:00,420 --> 00:05:02,420
+That consumer who's going to purchase say, look.
+
+113
+00:05:02,420 --> 00:05:03,684
+$3.30-- we love that price.
+
+114
+00:05:03,684 --> 00:05:05,100
+Give us 12 million kilograms more.
+
+115
+00:05:05,100 --> 00:05:06,240
+Producers say, no.
+
+116
+00:05:06,240 --> 00:05:08,560
+We are perfectly happy at 220.
+
+117
+00:05:08,560 --> 00:05:11,164
+If you want more, what are we going to have to do?
+
+118
+00:05:11,164 --> 00:05:12,830
+What's the producer going to have to do?
+
+119
+00:05:12,830 --> 00:05:16,210
+If the consumers want to drag forth more from the producer,
+
+120
+00:05:16,210 --> 00:05:17,780
+what's going to have to happen?
+
+121
+00:05:17,780 --> 00:05:19,640
+The price is going to have to go up.
+
+122
+00:05:19,640 --> 00:05:22,395
+So if consumers want to say, producers, we want more pork.
+
+123
+00:05:22,395 --> 00:05:24,520
+Producers are going to say, well, if you want more,
+
+124
+00:05:24,520 --> 00:05:26,270
+you're going to pay a higher price for it.
+
+125
+00:05:26,270 --> 00:05:27,160
+So prices go up.
+
+126
+00:05:27,160 --> 00:05:31,820
+So we're going to move along the supply curve from point E1
+
+127
+00:05:31,820 --> 00:05:34,512
+to point E2.
+
+128
+00:05:34,512 --> 00:05:36,720
+What's going to happen is producers are going to say,
+
+129
+00:05:36,720 --> 00:05:37,620
+fine.
+
+130
+00:05:37,620 --> 00:05:39,610
+You want more, we're going to raise the price.
+
+131
+00:05:39,610 --> 00:05:41,270
+But as producers raise the price,
+
+132
+00:05:41,270 --> 00:05:44,180
+consumers say, well, I don't want that much more.
+
+133
+00:05:44,180 --> 00:05:47,430
+If you raise the price up to $3.35,
+
+134
+00:05:47,430 --> 00:05:50,110
+I'm going to want less than 232 because the demand curve slopes
+
+135
+00:05:50,110 --> 00:05:50,609
+down.
+
+136
+00:05:50,609 --> 00:05:54,130
+Now I might only want 230 million kilograms.
+
+137
+00:05:54,130 --> 00:05:55,570
+And that's going to keep happening
+
+138
+00:05:55,570 --> 00:05:57,940
+until you reach point E2.
+
+139
+00:05:57,940 --> 00:06:01,180
+At point E2, you've reached a new equilibrium,
+
+140
+00:06:01,180 --> 00:06:04,140
+where producers are charging a higher price,
+
+141
+00:06:04,140 --> 00:06:05,710
+consumers are paying a higher price,
+
+142
+00:06:05,710 --> 00:06:07,168
+but they're willing to because they
+
+143
+00:06:07,168 --> 00:06:09,150
+want to get away from beef.
+
+144
+00:06:09,150 --> 00:06:11,060
+And there's no more excess demand.
+
+145
+00:06:11,060 --> 00:06:12,654
+So dynamics thus happens in real time.
+
+146
+00:06:12,654 --> 00:06:15,320
+And as the course goes on, we're going to talk about this story.
+
+147
+00:06:15,320 --> 00:06:17,180
+We're just going to move from E1 to E2.
+
+148
+00:06:17,180 --> 00:06:19,530
+But if you think about a move from E1 to E2,
+
+149
+00:06:19,530 --> 00:06:20,910
+think about it in two steps.
+
+150
+00:06:20,910 --> 00:06:23,250
+One is the price stays constant, and there
+
+151
+00:06:23,250 --> 00:06:24,950
+becomes excess demand.
+
+152
+00:06:24,950 --> 00:06:27,882
+Two is suppliers respond to the excess demand by raising price.
+
+153
+00:06:27,882 --> 00:06:29,590
+Consumers say, well, at that higher price
+
+154
+00:06:29,590 --> 00:06:30,740
+I don't want quite as much.
+
+155
+00:06:30,740 --> 00:06:33,806
+And you wiggle and waggle until you get to point E2.
+
+156
+00:06:33,806 --> 00:06:39,550
+It's a technical explanation until you get to point E2.
+
+157
+00:06:39,550 --> 00:06:41,290
+And that's the new equilibrium.
+
+158
+00:06:41,290 --> 00:06:43,790
+Questions about that?

@@ -1,0 +1,112 @@
+
+OK.
+So now let's talk about a specific example
+of taking these general principles
+and actually applying them to an economic model.
+And the example we're going to talk about
+is the Cournot model.
+[WRITING ON BOARD]
+
+Cournot model of non-cooperative oligopoly.
+The Cournot model of non-cooperative oligopoly.
+
+So let's do the basic setup.
+Let's start with our basic setup.
+
+We're going to go back to our basic prisoner's dilemma
+problem.
+But to make it more interesting and more realistic,
+we're not going to let you have two choices,
+but a whole continuum of choices.
+So basically what the Cournot model does
+is it extends the prisoner's dilemma example.
+Prisoner's dilemma, there's no real math
+I can give you on a test.
+You can just draw matrices and you can solve.
+You can just draw those payoff matrices.
+To make it interesting, and more realistic, and more
+tractable to actually solutions, we move to a case
+where it's not just two choices, but a multitude of choices.
+So for example-- let's do the example
+of airlines choosing how much to charge
+and how much to fly between two locations.
+So let's imagine that there's two airlines, United
+and American, that fly from New York to Chicago.
+And let's make life easy.
+Let's imagine they're the only two.
+Remember I told you about the hub problem last time.
+Let's say this is their hub and they're
+the only two guys to fly from New York to Chicago.
+
+And they have to decide how many flights to run from New York
+to Chicago and how much to charge for each.
+Remember they're not in a competitive market,
+so they're price makers.
+They get to decide the price.
+
+So what we're going to do is say they
+decide-- they're going to play a game each against each other
+and find the Nash equilibrium.
+And in this particular case, we're
+going to call it our Cournot equilibrium.
+And the Cournot equilibrium is going
+to be defined as the set of quantities.
+So the set of quantities for each firm.
+[WRITING ON BOARD]
+
+Holding the other firm's quantity constant.
+No firm could obtain a higher profit
+by choosing a different quantity.
+[WRITING ON BOARD]
+
+Can obtain a higher profit by choosing a different quantity.
+[WRITING ON BOARD]
+
+The set of quantities for each firm,
+such that holding the other firm's quantities constant,
+no firm can attain a higher profit
+by choosing a different quantity.
+This is just a fancy restatement of the Nash equilibrium
+for this particular case.
+It's the idea of my strategy is the best strategy given what
+the other guy's going to do.
+Here we're actually parameterizing that
+by actually calling a strategy a quantity.
+Your strategy is no longer talk, no talk.
+Your strategy's a quantity.
+And the Cournot equilibrium is when
+you've chosen your quantity that's the best given
+what the other guy does.
+How are we going to do this?
+We're going to do this as follows.
+So let's consider-- just to lay it out,
+we're going to do this in five steps.
+First, the first step is we're going
+to solve for what we call residual demand.
+That is, what is the demand for your good,
+given what the other guy's selling.
+
+The second is we're going to develop a marginal revenue
+function of the other guy's quantity.
+So your marginal revenue is a function
+of what that other guy's selling.
+
+The third step is we're going to set
+marginal revenue equal to marginal cost, which we always
+do for profit maximization.
+
+The fourth step is we're going to do this for all firms.
+[WRITING ON BOARD]
+
+And then the fifth step is we're going to solve
+N equations in N unknowns.
+
+Because we're going to have N equations
+from each firm setting marginal revenue equal to marginal cost.
+And each firm is set marginal revenue to marginal cost.
+We're doing that for all firms.
+And that's going to leave us to N equation and N unknowns.
+I'm going to walk you through this.
+But just to sort of give you a sense of where we're going,
+that's how this is going to work.
+So let's actually do this.

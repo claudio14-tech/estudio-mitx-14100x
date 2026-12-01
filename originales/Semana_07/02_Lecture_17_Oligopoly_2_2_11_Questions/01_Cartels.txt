@@ -1,0 +1,146 @@
+
+All right, why don't we get started?
+Today, we're going to continue our discussion-- actually,
+finish our discussion of oligopoly.
+Having done that, we will then move onto the next section
+of the course, which is applying all the various things
+that we've done in the first 2/3 of the course
+to some interesting economics questions.
+But today, I want to finish up our discussion of oligopoly
+with a number of interesting questions
+that the analysis from last time raises.
+And the first question is, why don't we
+see more cooperative behavior among oligopolisitc markets?
+That is, why don't we see more cartels?
+A cartel is essentially what what
+is made when oligopolisitc actors get together and behave
+cooperatively rather than non-cooperatively.
+And what we can see is that when that happens,
+it makes every producer in the market better off.
+So let's consider our example from last time,
+we'll have United and American.
+Remember that our demand curve was of the form p equals
+339 minus q.
+And the marginal cost was $147.
+That was our example from last time.
+They faced the same market demand curve.
+And American and United had the same flat marginal cost.
+Now suppose American and United got together and said, look,
+let's together form a monopoly.
+Now we'll call them two different companies,
+but we're going to essentially coordinate our activities
+so we act as a monopoly.
+Well, we solved that last time.
+And we said that if there was a monopoly in this market,
+you would get a quantity of 96 flights with a price of $243.
+That was the monopoly solution we
+got last time in this market.
+Well, if they said, look, let's form that monopoly,
+and let's just split the difference.
+We'll each do 48 flights at a price $243.
+Well, the profits of each firm would
+be 48 flights-- they'd each do 48,000
+flights-- times the price of $243 minus 147 marginal cost.
+So each firm would make 4,608.
+Each firm would make 4,608 in profits.
+I just said, I solved the monopoly case.
+I said, as a cartel, we'll just split it in half.
+We'll agree to just split it in half.
+And that means we each are going to make profits of 4,608.
+Now, compare that to what their competitive profits would be.
+Remember, competitively-- so this is the profit cartel.
+The profit from competition was, remember,
+each firm did 64 flights-- we solved
+for the competitive outcome-- at a price of 211
+with the same marginal cost.
+So their profits in the competitive outcome was 4,096.
+So in the competitive outcome, they each did 64 flights
+at a price of 211 with a marginal cost of 147.
+So their profits were 12 and 1/2% lower.
+
+So basically, by cartelizing, by cooperating and saying, look,
+we're churning profits of a little more than 4,000.
+If we get together, act as a monopoly, and split the market,
+we can raise our profits by 12 and 1/2%.
+
+So they have every incentive to cooperate.
+Just like the two prisoners had incentive
+to cooperate and not rat on each other,
+the same incentive exists here.
+They have every incentive to cooperate.
+So the question is, why don't we see more cartels?
+Why don't we see more cartels?
+And there's two answers to that question.
+The first answer to the question is
+that cartels are unstable in that in any cartel situation,
+each participant has an incentive to cheat.
+Remember, the dominant non-cooperative strategy
+was to rat on your partner.
+And it turns out that starting from a cartel,
+each participant has an incentive to cheat.
+And that's because essentially by cheating, they're
+essentially going to get the benefits, all the benefits
+of additional production, but only half the cost of a lower
+price.
+So the firm that cheats gets all the benefits
+of additional sales but only half the costs
+of driving the price down.
+Let's see what I mean by that.
+So imagine we start in this cooperative outcome, where
+they each have 48 flights.
+And now suppose American cheats.
+Without telling United it's going to do so,
+it cranks up and adds two more flights.
+It goes to 50.
+Well, so now, the total quantity in the market rises to 98.
+Because instead of being the 96th cooperative equilibrium
+it rises to 98 because American's cheated
+and added two more flights.
+That means the price is going to fall to 241.
+To sell those two extra flights, the price
+has to be driven down to $241.
+We have to respect the demand curve.
+So if we're going to have 98 flights in this market
+rather than 96, the price is going to fall.
+The price is going to fall.
+Well, now, what are American's profits?
+American's profits are it sells 50 flights
+at a price of $241 minus the 147 marginal cost.
+So its profits are 4,700, which are
+higher than its cartel profits.
+
+American's profits have gone up.
+What's happened to United's profits?
+Well, United is still selling 48 flights
+because they didn't get the memo about cheating.
+They're selling 48 flights at $241 minus 147 marginal cost.
+So their profits have fallen to 4,512.
+So what's happened is by cheating,
+American has raised its profits at the expense
+of United's profits.
+Intuitively, what's happened is that American-- remember
+to think about a monopolist, why a monopolist doesn't
+want to sell more.
+Because it drives the prices down.
+It has this poisoning effect.
+Well, in this cartel, the one guy that sells more
+gets all the extra units but shares
+the burden of the lower price with the other market
+participant.
+So the poisoning effect is only half
+as big because the poisoning effect is shared
+with other market participants.
+But the sales effect is 100% as big.
+So they get all the benefits of extra units
+but only half the cost of the poisoning effect.
+So there's every incentive to cheat,
+every incentive to cheat here.
+As a result, knowing that, cartels break down,
+because United knows American's going to cheat.
+So United says, I'm not going to cooperate with you because I
+know you're going to cheat.
+And so the cartel breaks down.
+So cartels are fundamentally unstable
+because any individual partner has an incentive to cheat.
+OK?
+Questions about that?

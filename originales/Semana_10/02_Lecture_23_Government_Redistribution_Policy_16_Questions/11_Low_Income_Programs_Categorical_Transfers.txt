@@ -1,0 +1,149 @@
+
+OK, let me turn now to talking about low income programs.
+
+So we talked about the leak in the bucket
+from taxing rich people.
+Now let's talk about the leak in the bucket
+from poor people lowering their labor supply to qualify
+for welfare programs.
+So in theory, we have exactly did last time in the diagram.
+We know that in theory, if you set up a welfare program,
+people work less hard to take advantage of it.
+And that's a leak in the bucket.
+So what we're going to talk about now
+is how does the government, in practice,
+try to combat that leak in the bucket.
+How do we plug the leaks?
+How do we plug the leak or try to plug the leak?
+How do we reduce the distortion caused
+by distributing to poor people?
+
+One way we do that is through categorical transfers.
+
+Categorical transfers-- that is, we transfer money
+to people based not just on the income,
+but other characteristics which indicate that they may need
+the money-- not just in their income,
+but other categories of characteristics.
+So, let me give you a simple example.
+Imagine that there are two types of people
+in the world-- lazy and unskilled.
+And imagine we were all born with
+and irremovable tattoo on our head
+which said L or U-- which said U, which would be unskilled
+are not.
+Then, if we set up the welfare system I described last time,
+remember person X who went from working
+some to not working at all.
+They could have quit.
+They could be down there not earning much
+because they are lazy or because they are unskilled.
+If it's because they're lazy, we don't want to give them welfare
+because that's just causing deadweight loss.
+Because they're unskilled, we may want to give them welfare
+because they suffer otherwise.
+Well, if you had U stamped on your head,
+then I could set up a non-distortionary welfare
+system, I'd just give money to people with U on their head.
+And then people wouldn't get rewarded for being lazy,
+which is what we're worried about.
+That's what caused the leak in the bucket.
+So if we knew for sure who was really
+destined to be poor regardless of their effort,
+then we could have an efficient welfare system.
+The problem is, we don't.
+As a result, we distribute to people
+regardless of whether they're lazy or not, which
+encourages people to be lazy.
+What categorical welfare does is say,
+well, are there indicators that are correlated
+with being unskilled?
+So we want sort of correlates of need, correlates of true need,
+correlates of true need.
+What are things which are correlated
+with being truly needy and how can we
+best target our welfare payments to those individuals who
+are truly needy?
+How can we best target?
+OK, so basically, let's talk about a classic example
+of how we do this, which is single motherhood.
+Traditionally, the way we target cash transfers in the US
+is to single moms and their kids.
+So our largest welfare program in the US
+is called-- one of our largest welfare programs in the US
+is called TANF, Temporary Assistance to Needy Families.
+And TANF is a benefit that goes to low income single headed
+families mostly.
+Sometimes married families get it, but almost never.
+97% of the beneficiaries are single headed
+families and almost all those are women, OK?
+Women who've either been divorced
+or had kids out of wedlock.
+
+Now, can someone tell me why targeting single moms might
+be a good idea or a bad idea?
+What's the pro and con of using this
+as a target to try to restrict our resources?
+
+What's the pro and con of this approach compared to, say, just
+giving it to poor people?
+What's the advantage of categorically targeting
+single moms?
+And what's the disadvantage?
+
+Well, the advantage would be, what?
+It would be if they're particularly poor,
+if single moms have a particularly difficult time
+in the labor market.
+And the answer is, they do.
+Single moms tend to be unskilled.
+Moreover, they have to find childcare for their kids.
+So it's pretty hard for single moms to make a living.
+So the benefit is, you are targeting people in need.
+But what's the problem with restricting welfare payments
+to single mothers?
+
+Yeah.
+I think it was tried it some point in the past
+and [INAUDIBLE] like this.
+And it turned out it was disrupting people's marriage
+patterns.
+So basically, we're worried that people might become
+single mothers to qualify.
+So the problem with targeting-- the benefit of targeting
+is that you restrict the money to those who really need it.
+The disadvantage is you create a bunch
+of people who want to make themselves look like they
+need it in order to qualify.
+So really, it's an empirical question
+of if you target welfare to single mothers,
+does that create more single mothers?
+If the answer is it creates a lot more,
+this might not be a good way to target it.
+The answer, in fact, is that it doesn't have any effect at all.
+Actually, that's not what happened.
+Actually, when we target welfare to single mothers,
+there's no effect at all on marriage rates or child birth
+rates.
+Just, basically, people get married
+or have kids for reasons other than welfare.
+Now, maybe if welfare was big enough,
+but the typical payment under this program-- remember,
+we talked about the poverty line last time.
+The typical payment under this program
+is about half the poverty line.
+So these aren't big enough dollars
+that apparently people are making their marriage
+and childbearing decisions because of it.
+Maybe it was 10 times the poverty line, they would.
+But the bottom line is there's no evidence that this targeting
+device actually causes people to change their behavior.
+
+So basically, targeting is one way,
+but only if you choose categories
+which are both correlated with being needy
+and which people can't try to fake their way into.
+And that seems to be-- single motherhood seems
+to be a pretty good one to use there
+despite the political rhetoric around it, OK?
+Questions about that.

@@ -1,0 +1,187 @@
+
+So the other topic I want to cover today
+is-- I'm always unsure about which board to use.
+I'll use this one.
+If I ever put a board up before you've got everything
+written down, let me know.
+The other topic I want to cover today is does micro matter?
+Hint-- the answer is yes.
+
+Does microeconomics matter?
+Now I'm going to argue that microeconomics is basically
+the stuff of life.
+It's basically-- everything we do
+in our life is fundamentally, in many ways,
+about microeconomics.
+We're going to talk about how microeconomics explains what
+goods you buy, who you decide to date, how hard you work,
+how long you sleep.
+All these decisions are explained by microeconomics.
+And this semester, you'll have a tool
+that you can use to explain all those decisions.
+Never perfectly, but always pretty damn well.
+OK, now let's give one example.
+And the example is the question you've all probably asked,
+especially given textbook prices today.
+Should I buy the new, seventh edition of Perloff,
+or should I buy-- so what's the price of the sixth edition?
+What can you get the sixth edition for?
+Somebody must have bought the sixth edition
+on Amazon or something.
+$15-$20.
+What?
+$15-$20.
+Like 20 bucks?
+OK, what about the seventh edition?
+$200, whatever?
+$150, $200.
+OK.
+So you're asking yourself, should I
+buy the seventh edition?
+And you want me to give you the answer.
+And like many things this semester,
+I'll not give you the answer, but I'll
+explain how you can figure out the answer for yourself
+using microeconomics.
+How do you figure out the answer?
+Well the first thing you do is you consider your preferences.
+You consider your preferences.
+And that's what we'll start talking
+about in a couple lectures is modeling people's preferences.
+And in particular, you want to ask yourself,
+how do you feel about risk?
+You want to ask yourself that because there
+may be stuff in the seventh edition that is
+better than the sixth edition.
+There may be a better example-- I have a textbook,
+I just finished the fifth edition.
+I truly believe I improve it every edition.
+I truly believe that.
+OK?
+Perloff, I'm sure, really believes that.
+OK?
+So there may be stuff-- there may
+be mistakes that get caught.
+Even in the sixth, seventh edition,
+still mistakes get caught.
+There may be more up-to-date examples,
+there may be better ways of explaining things.
+There may be.
+There may not be.
+OK?
+I mean, there certainly are.
+They're certainly better the seventh edition
+than the sixth edition.
+But is it better in a way that is
+going to substantively matter for your learning the material?
+I don't know, and that's a risky decision.
+And what we're going to learn about later this semester--
+unfortunately later in the semester--
+but how you deal with uncertainty.
+How humans deal with uncertainty.
+How you resolve risk.
+And we'll talk about whether people are risk averse.
+They're afraid of risk, which would say,
+gee, maybe want to buy the seventh edition to be careful.
+Or risk loving, which is like, hey, I love taking a gamble.
+I'm going to save money and buy the sixth edition.
+And what the heck.
+OK?
+So we'll talk about preferences and decision
+making under uncertainty.
+That's the first thing you're going to want to consider.
+The second thing you're going to want to consider
+is your constraints.
+How much money do you have?
+Now if you're buying the book, that's
+quite different than if your parents are buying the book.
+OK?
+If your parents are buying the book--
+as I well know for my children, the sky's the limit.
+Why the hell not?
+If you're buying the book, you might
+want to consider that a little bit more.
+So that's your constraint, how much money you have.
+And that's to be a function of your underlying resources.
+We'll talk about that as well.
+The third thing you want to consider is the market.
+What is the market asking for the different editions?
+And we just talked about that.
+It's asking approximately 10 times as much,
+8 to 10 times as much for the seventh to the sixth edition.
+So we're going to learn-- what you're
+going to learn how to do in this course
+is to write down mathematically how you make that decision.
+We're going to write down a mathematical representation
+of how you make that decision.
+And a graphical representation, an intuitive representation,
+which is you are going to maximize your utility, which
+is going to include your taste for risk subject
+to your budget constraint.
+And the budget constraint is going
+to be determined by two things-- your resources, and prices.
+OK?
+So you're going to maximize your utility, which is determined
+from your preferences.
+Subject to your budget constraint, which will
+be about resources and prices.
+And once again, I can't tell you whether to buy
+the seventh edition of Perloff or not.
+OK?
+I know you want me to tell you to do so, but I cannot tell
+you.
+What I can tell you is this is a framework
+for thinking about that decision.
+And by the end of the semester, you'll be a lot more informed.
+In fact, you'll be a lot more informed
+about-- you'll be surprised at how much the thought process
+you already had is actually explained by relatively
+straightforward models.
+Now this is obviously not the only place
+these models can be applied.
+As I said, there's everywhere.
+It's everything from-- just think about any decision
+you make with uncertainty.
+Should you bring your umbrella to class?
+It might rain.
+It's about your preference for risk.
+It's about the odds you'll lose the umbrella, which
+could be about your resources and what a new umbrella costs.
+OK?
+All these sorts of things are going
+to be functions of the kind of models
+we're going to write down.
+So what we're going to do in this course
+is write down the models that help you make these decisions,
+and explain how firms make decisions,
+how people make these decisions.
+We're going to explain empirically
+how these models fit the real world.
+And then what we'll do in the last third of the course--
+so the first third will be about consumers, the second third
+about producers.
+And the last third of the course, we'll
+talk about how you apply all these to things like decision
+making under uncertainty.
+How much should I save?
+You're all going to get jobs.
+You'll all get jobs.
+Many of you will be offered 401ks.
+How much should I put in my 401k?
+How much should I save?
+Decisions like how high should taxes be?
+How much more should the rich pay than the poor?
+Decisions like how do we think about whether or not
+people should have health insurance, a topic near
+and dear to my heart.
+OK?
+Decisions like how do we think about integrating psychology
+into economics?
+These are all topics we'll cover in the last third
+of the semester to bring it all together.
+OK?
+Any other questions about that, or about the course in general?
+All right, well thank you very much.
+And Friday, remember, section is mandatory.
+So find a section on Friday, and I'll
+see you back here next Monday.

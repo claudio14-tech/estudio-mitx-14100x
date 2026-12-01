@@ -1,0 +1,219 @@
+
+Welcome, my name is Gustavo, and today we're
+going to be talking about supply and demand.
+And I'm going to show you an application,
+and guide you through an exercise,
+just like the homework exercises.
+We're going to explore the effects of a government
+shutdown.
+So the setting that we're going to explore in this government
+shutdown exercise is going to be as follows.
+We'll have a supply, that will be given by this equation--
+10,000 plus 10,000p.
+So the quantity supplied is going
+to be increasing on prices, with the 10,000 slope.
+And now the key thing about the exercise
+is that the demand is going to come from workers.
+Workers can be of two types.
+They can either work in the private sector--
+
+and if they do work in the private sector,
+their individual demand is going to be given by 7 minus 30p.
+Or they can work in the public sector.
+In which case, their demand is going
+to be given by 70 minus 30p--
+the same thing as a private sector without a shut down.
+
+Or 40 minus 30p, a lower demand if there is a shutdown.
+And we're going to discuss why the demand is
+going to be lower if there's the potential of a shutdown.
+Overall in this economy, there is going to be 1,000 workers.
+They are going to be divided in public and private sector.
+So this is the basic setting that we're
+going to be exploring.
+So the first thing that we have to do
+is we have to find the aggregate demand
+in the absence of a shutdown.
+And this is the first thing that we'll be doing.
+So the first item of this exercise
+is, how do we find total demand in the absence of a shutdown?
+So for that we'll be using the concept
+that is called horizontal sum.
+Why is it called horizontal sum?
+Because we will be summing the demand
+for each worker in terms of the quantities,
+and not of the prices.
+So in the usual supply-and-demand framework,
+we set up the quantities on the horizontal axis and the prices
+on the vertical axis.
+And then if you have the demands of two workers at a given
+level of price, the demand of the market
+will be the sum of the demands of these two workers.
+So this is an important concept that you have,
+is that to generate aggregate demands and aggregate supplies
+from individual demands, you have
+to sum on the horizontal axis-- which is the quantity.
+So for a given price we're going to sum the quantities
+that each work is demanding.
+So what is the total demand in the absence of a shutdown?
+The total demand in this market, which
+I'm going to call Qg market, will be given by 1,000--
+which is the number of workers times the demand
+of each individual worker.
+So we're summing the demand of each individual worker.
+Public and private sector workers
+alike have the 70 minus 30p demand,
+which is the demand in the absence of a shutdown--
+which we can write us 70,000 minus 30,000p.
+So this is our demand in this market computed from the demand
+of each individual worker.
+Right now, though, we have the demand.
+The second item of the exercise is,
+how do we find the market equilibrium
+in the absence of a shutdown?
+
+And the market equilibrium is going
+to be given once you have the aggregate demand, as you
+compute it in the item 1--
+the same as in the usual supply-and-demand framework.
+So the market equilibrium is going
+to be given by the point where the supply meets the demand.
+So we're going to have the supply,
+which is 10,000 plus 10,000p.
+And the demand, which is 70,000 minus 30,000p,
+must be such that the following equation--
+which is the quantity demanded on the market must be equal
+to the quantity supplied on the market.
+
+This side is the quantity demanded,
+and this side is the quantity supplied.
+
+So if we solve this equation, we're going to get 60,000 is
+equal to 40,000p--
+which implies that p will be equal to 1.5 in equilibrium.
+So this point in here that we found is 1.5.
+How do we find the quantities?
+Well, in the equilibrium, it must be the case
+that the quantities are the same in supply and demand.
+So we can just replace the prices
+in either supply and demand.
+If we replace the prices in the supply, for instance,
+we'll get that the quantity in equilibrium
+will be 10,000 plus 10,000 times the price that we found--
+which is 1.5-- which is the quantity in equilibrium
+is 25,000.
+So the equilibrium we find in here is the price is 1.5,
+and the quantities are 25,000.
+But now I told you that this question
+is going to be about the effects of the government shutdown.
+And this is what we're going to be doing in item 3.
+So in item three we're going to be
+understanding why the demand is actually
+smaller during a shutdown.
+So why would the demand of the public sector
+be smaller during a shutdown?
+And this is what we're trying to solve in item 3--
+why the demand is different during a shutdown.
+
+And the idea is the demand equation
+that you see is a function of prices,
+so generally the demand is going to be decreasing in prices.
+Then we're going to call movement
+in prices movements along the demand curve.
+But at the same time there are other factors
+that affect the demand, that are not in the price quantities
+diagram.
+So for instance, one of these factors is income.
+So income is what is called a demand shifter.
+
+For the same level of prices, if workers have more income,
+demand is going to be larger.
+For the same level of prices, if workers have less income,
+demand is going to be lower.
+And the idea is during a shutdown
+workers from the public sector have no income, so their demand
+is going to be lower.
+So it's going to fall from 70 minus 3p to 40 minus 30p.
+So it's going to be a shift in the demand
+for any level of prices.
+So why the demand is different during a shut down--
+because workers from the public sector
+are going to lose their income.
+
+If we look at this, roughly you can
+think that our original demand curve looks like this.
+And then our shutdown demand curve will move to the left,
+because the workers that work in the public sector
+are going to lose their income--
+which is a demand shifter.
+So now if 1/3 of the workers work in the public sector,
+what is the new price and quantities in equilibrium
+during a shutdown?
+
+So to find this, we have to essentially redo the steps
+that we've done so far.
+So we have to go back to item 1 and re-compute
+the total demand, assuming that 1/3 of the workers
+are in the public sector now.
+And as we're in the shutdown, they're
+going to have the different demand.
+Not 70 minus 30p, but rather, 40 minus 30p.
+So the first step is that we have
+to compute total demand again, which is going
+to be the quantity demanded--
+I'm going to call q shut for the shutdown.
+It's going to be 1,000 I'm sending over to workers.
+1/3 of those are going to be in the public sector.
+So we're going to get 40 minus 30p.
+
+Plus 2/3 of those are still in the private sector,
+so they will still have their income.
+So they'll have the original demand.
+
+So the demand now is going to be summing up
+all of the workers, who are going to multiply by 1,000.
+1/3 of those is going to be from the public sector,
+and then 2/3 of those is going to be from the private sector.
+All right, we can solve this equation.
+In here we have 1/3 and 2/3 of minus 30p.
+So we're going to have minus 30,000p, as we had before.
+The difference is going to be that we're
+going to have 1,000 times 1/3 over 40 plus 2/3 over 70.
+And this is going to be 60,000 minus 30,000p.
+So now, because some workers worked in the public sector,
+the total demand is going to be lower than it was before.
+So the shift in individual demand
+is going to cause a shift in the market demand.
+So the new equilibrium is going to be given now,
+by where the new demand meets the prices.
+So we're going to do the same thing as we did before.
+So the equilibrium with a shutdown
+is going to be the point where the demand meets
+the supply in the shutdown--
+which is going to be where 10,000 plus 10,000p--
+the supply-- is equal to 60,000 minus 30,000p.
+So if we solve this equation, we're
+going to get that p is equal to 1.2--
+
+which is going to imply that the quantities are going
+to be equal to 22,000, if you substituted,
+again, either in the supply or in the demand.
+So once we figure out that the shutdown is
+going to lead to a shift in the demand
+of the individual workers in item 3, we know from item 4
+that this is also going to lead to a shift
+in the aggregate demand in this region--
+which is going to look like this.
+And the new equilibrium, as expected,
+is going to be with a lower price and a lower quantity
+than before.
+
+So now instead of 25,000 as a quantity,
+we're going to have 22,000 as a quantity.
+And instead of 1.5 as the price, we're
+going to have 1.2 as a price.
+So the idea of this question is to guide you through an example
+where we can compute aggregate demand from individual demands.
+And then we see that the effects of individual demands
+can spread out to the aggregate demands, which can then
+affect the market equilibrium.

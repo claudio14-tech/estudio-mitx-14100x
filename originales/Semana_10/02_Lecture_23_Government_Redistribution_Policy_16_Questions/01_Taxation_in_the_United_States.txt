@@ -1,0 +1,131 @@
+
+All right, let's get started.
+Today, we're going to do our second lecture on equity
+by talking about policies in the US
+to actually redistribute income.
+This is a very shortened version of what
+is taught in the field of public finance
+and in my course 1441 sort of compressed
+into-- a lot of what I teach compressed into one lecture.
+OK, so let's start by talking about-- when
+we talked about a leaky bucket, we
+talked about two sorts of leakage.
+We talk about the leakage that comes
+from taxing people and the leakage that comes from dumping
+it out in front of poor people.
+So let's start with the taxation part
+and let's talk about how taxation works.
+It's going to be a very US focused lecture
+although the principles are really international.
+So if you look at figure 23.1, this
+shows how we raise our revenues in the United States.
+This is over all types of governments--
+federal government, states governments, local governments.
+About a third of revenues come from the income tax.
+Somewhat more than a quarter come from contributions
+we make to the social security program.
+There's a corporate income tax.
+That's on profits of corporations.
+
+There's a consumption tax and a property tax.
+So let's go through these.
+The income tax-- let's go through each
+of these sources of taxation.
+The income tax works-- these income tax schedule [INAUDIBLE]
+figure 23.2.
+So the way the income tax works in the US
+and pretty much everywhere is it's
+what's called a progressive tax system.
+We have our income tax is what's called a progressive.
+And that means that as you get richer,
+you pay more of your income in taxes.
+So the taxes you pay over your income--
+so the percent of your income you pay in taxes--
+rises with income.
+That's what we call a progressive tax system--
+that as you get richer, you pay a larger share
+of your income in taxation.
+And we can see that from figure 23.2.
+Figure 23.2 grasps the marginal tax rates
+under the US tax system.
+That is, for your first $18,450 of taxable income,
+you pay $0.10 per dollar.
+Then, from $18,450 to $74,900, you
+pay $0.15 per dollar, but just on that flat segment.
+You still only pay $0.10-- Bill Gates only pays $0.10
+on the first $18,450 he earns in about a second.
+But on that one second of earnings, he pays 10%.
+Then you pay 15% in the next chunk, then 25%, 28%,
+all the way to now the richest Americans pay
+taxes of about-- income tax of about 40%
+on income above $465,000.
+So that's the way the income tax works.
+It's a progress of tax system where the tax rate
+you pay rises with your income.
+Now, the second biggest source of tax revenues
+are payroll taxes.
+This is called social security contributions
+on your pie chart.
+But it's payroll taxes.
+Payroll taxes, if you guys-- how many of you
+guys have ever had a pay stub and seen
+the line that says FICA taxes?
+You guys ever look your pay-- that's what payroll taxes are.
+They're FICA taxes.
+They pay-- that's the Federal Insurance Contribution amount--
+assessment.
+They pay for programs like Social Security, which
+I discussed before-- programs which
+provide insurance to disabled people
+and elderly people or other things.
+Those are payroll taxes.
+That is a flat tax.
+That's not progressive.
+Everyone pays the same payroll tax
+rate currently of-- everybody pays the same payroll tax rate.
+The third type of taxation is consumption taxation.
+
+This comes in two forms.
+One is the sales tax.
+We all know the sales tax-- 6 and 1/4% in Massachusetts.
+We all know the sales tax is a percentage of what you buy.
+There's also what we call excise taxes, which
+are good specific taxes like the tax on gas
+or the tax on alcohol or the tax on cigarettes.
+So when you-- unlike income taxes and payroll taxes, which
+tax you when you earn money, consumption taxes
+tax you when you spend money, either through the percentage
+form of sales tax or an excise tax on certain goods.
+We also have the property tax, which difference, again,
+because that's a tax not on your income or consumption,
+but on your wealth, primarily your housing.
+So we tax various things.
+We tax your income.
+We tax your consumption.
+We also tax your wealth in the form
+of taxes on the value of homes.
+So every year, I pay about 1 and 1/2%
+of the value of my home in taxes.
+And then finally, we also have corporate taxes,
+which are taxes on the income earned by corporations.
+So, individual income tax on the income earned by you.
+Corporate taxes are the profits earned by corporations.
+All together, if you add all these up,
+they amount to about 20% of the US economy.
+So we collect about 20% of GDP in the form of taxes.
+So one in every $5 you spend is taxes.
+At the same time, the government spends currently
+around 22% of GDP.
+So right now, we have a deficit.
+We actually spend more than we take in.
+And that's been pretty much our steady state for the past 30
+plus years.
+It's gotten bigger.
+The deficit's gotten as big as close to 10% of GDP.
+But it's now down to about 2% to 3% of GDP.
+We spend about 2% to 3% more than we raise in taxes.
+But that's basically a different way we raise money
+through taxation.
+Some forms are more progressive than others.
+It's a progressive tax, it's a flat tax, et cetera.
+There's various forms of taxation.

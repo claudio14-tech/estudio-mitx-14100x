@@ -1,0 +1,90 @@
+
+Now, last point I want to cover on taxation.
+We talked about what should we tax.
+The next question I want to ask is-- how high should taxes be?
+When you hear tax debates-- when the presidential candidates
+debate taxation, they don't really
+talk about consumption versus income taxation,
+they talk about tax rates.
+They say cut the tax rate.
+Well, how high should taxes be?
+Are taxes high enough or should they be higher?
+Well, a great way to think about it
+is to turn to what we call the Laffer Curve.
+Let's go to figure 23-3-- the famous Laffer Curve.
+Anecdotal history goes that Arthur Laffer
+is an economist who drew this on a napkin
+and convinced Ronald Reagan to cut taxation.
+Well, the Laffer Curve-- I'm going
+to make three points, which are all undisputedly true.
+Point one, if tax rates were zero, we'd raise zero revenues.
+So this graph shows the tax rate on the x-axis,
+the tax revenues on the y-axis.
+Point one, if taxes were zero, we'd raise zero revenues.
+Point two, if tax rates are 100, we also raise 0 revenues.
+Why is that?
+With 100% tax rate, why do we raise no money?
+
+The economy just stops.
+The economy shuts down.
+Nobody does anything with 100% tax rate.
+So the economy shuts down.
+Point three is that at some rate in between 0 and 100,
+we do raise money.
+We know that empirically.
+Given that, we know there must be some curve that looks-- not
+necessarily like figure 23-3, but has a portion where raising
+taxes raises revenue but also a portion where
+raising taxes lowers revenue.
+Given that a rate of tax at 100% would lead to zero revenue.
+And even to raise taxes to 1% would raise revenue.
+It must be, there is some point in between which
+is a peak beyond which where we call the wrong side
+the Laffer Curve.
+There must be some point where actually raising taxes
+lowers revenue.
+And in fact, this is a major motivation
+for what we call supply-side economics, which is the idea
+that taxes distort behavior.
+And that we could actually raise tax revenues by cutting taxes.
+
+Now theoretically, that is absolutely true.
+It's just an empirical question of what's T star?
+What is the tax rate beyond which raising taxes
+would actually lower revenues?
+And we don't know for sure, but we
+know it's well above where we are today.
+The best estimates of T star are maybe
+something in the range of 70%.
+The best estimate of T star is in the range of 70%.
+That is, if you raise taxes up to 70%,
+you'll still raise money.
+Beyond that you might start to lose money.
+We're currently set our top tax rates about 40%.
+So we're nowhere near the prospect
+that, actually, we're taxing inefficiently,
+that actually we are losing money by raising taxes.
+Nonetheless, there have been systems-- the US in the 1950s
+had a top rate of 90%.
+Literally, every dollar you earned, you kept a dime.
+That made no sense.
+OK that's certainly going to be a money loser.
+So there's sort of a natural limit.
+We think about sort of soak the rich.
+There's a natural limit.
+So we have the equity efficiency trade
+that's going to say you want to tax people to the point
+where the value of the redistributing across the pie
+exceeds the shrinkage of the pie.
+Any tax shrinks the pie, but you'd never
+want to tax where actually raising it raises no money.
+Then you would shrink the pie and not
+be able to redistribute.
+So that sort of puts a limit on us,
+we're just right now nowhere near it.
+Questions about that?
+Throwing a lot of stuff at you, but this is just sort of
+to give you an overview of how to think about these issues.
+And then that gives you some tools
+that you can use to think about public policy.
+You can learn more by taking more classes.

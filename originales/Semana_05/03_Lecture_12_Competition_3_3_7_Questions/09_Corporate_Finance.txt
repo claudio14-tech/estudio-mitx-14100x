@@ -1,0 +1,83 @@
+
+So how do we solve this?
+We've got a tension.
+On the one hand, we have the agency problem.
+If we don't compensate executives in relation
+to firm performance, they will not
+do what's in the interest of profit maximization.
+If we do, there can be gaming and outright cheating.
+So what do we do?
+How can we solve this problem?
+What are some solutions?
+There's no great solution.
+Any thoughts about how we could address this problem?
+Yeah?
+It's a mix of both.
+You try and control as much of the cheating as you can.
+Well clearly you'd want a mix of both.
+Clearly with this, you'd never want a compensation scheme
+that's all stock or all stock options.
+But what else could you do about the stock or stock options
+to try to fight these kind of incentives?
+Let's see if we can get someone else involved.
+Yeah?
+You could make the [INAUDIBLE].
+You could make them longer run.
+You could say, look, you're going
+to become compensated based on how this company does
+over a long enough period that we're sure that it's real.
+You could try to make these stock options less
+about making quick buck and getting out
+before the thing collapses and more
+about improving the long run performance of the company.
+You could also have provisions which state, legally,
+that if it turns out that the bonuses that were given
+were derived on fraudulent claims,
+that you have to pay the bonuses back.
+You just put that in the contracts.
+It's not in any contracts right now,
+they just get away with it.
+You can put that in contracts.
+You'd have claw back provisions which
+say that the bonuses will be clawed back if they're not
+paid appropriately.
+So the bottom line is there needs
+to be some kind of mixed solution
+which was suggested here, between cash compensation
+and equity compensation.
+But there are some difficult issues
+in how you set up that equity compensation.
+And this is really the purview of the entire field of what
+we call corporate finance.
+
+And if this interests you, I strongly
+suggest you consider take some courses in course 15.
+Not as good as course 14, but they got some fun courses.
+And I strongly suggest you take some courses
+on corporate finance in course 15
+because you can learn about the more rigorous underpinnings
+of these kind of agency problems and the important best thinking
+about how we ultimately solve them.
+So that's sort of what the big-- how
+we think about these issues in the context
+of the corporate sector.
+OK, questions about that?
+
+Now this was all well and good.
+We're now going to ignore all this
+for the rest of the course.
+It's a little fun little diversion
+to get you introduced in corporate finance.
+But we're going to go back to assuming
+firms are black boxes which are sole proprietorships
+for the rest of the course.
+So we're going to continue to assume firms profit maximize
+for everything we do.
+But this was just to sort of help
+you understand that economics has interesting things
+to say about the real world as well,
+not just the theoretical world of 14.01.
+And it's an interesting chance to think
+about how you might apply some of the stuff we learn here
+to the real world and to business
+dealings in the real world.

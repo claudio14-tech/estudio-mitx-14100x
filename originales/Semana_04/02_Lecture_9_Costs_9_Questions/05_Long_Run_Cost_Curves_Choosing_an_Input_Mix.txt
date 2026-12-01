@@ -1,0 +1,199 @@
+
+So that's the short run.
+That's short run cost curves.
+Now let's move over here and talk about long run cost
+curves.
+
+In the long run, the big difference being that capital
+is variable.
+So now capital is variable.
+And that means we're now going to have
+to think about, how does the firm choose the input mix?
+
+The fundamental production decision made by a firm
+because it's given a technology.
+Remember, it's given a black box.
+Think of firms having one fixed black box.
+So the fundamental production decision
+is, how do they choose the input mix given
+the black box they're handed?
+And basically, this comes back to last time.
+Because last time we had all these isoquants.
+We talked about for any given quantity,
+there were various combinations of labor and capital
+that could be used to produce that quantity.
+The question is, which one should the firm choose?
+So you think of various combinations
+of labor and capital can be used to produce
+any unit of quantity.
+Which one should they choose?
+Well, think about that.
+That sounds a lot like the consumer decision.
+Various units of pizza and movies
+could be used to produce any level of happiness.
+How do we decide which combination of pizza and movies
+to choose with consumer theory?
+What was the key that allowed us to decide which combination
+of pizza and movies to choose?
+Someone raise their hand and tell me.
+The indifference curve just gave us various combinations
+that kept us equally happy.
+How do we decide which combination to choose?
+Come on, guys.
+You know this.
+You just took a test on it.
+Don't be shy.
+Maximize the utility function.
+Well, no, but-- and how do we do that?
+Graphically, what do we do?
+Yeah.
+[INAUDIBLE]
+What?
+Using the budget constraint.
+Using the budget constraint, exactly.
+So maximize utility function using the budget constrain.
+Find that tangency between the indifference curve
+and the budget constraint.
+Find the tangency in the indifference curve
+and the budget constraint.
+We're going to do the same thing here.
+We're going to find the tangency between the isoquant, which
+is our parallel to the indifference curve,
+and the isocost, which is the-- the isocost, which we defined
+as the combinations of labor and capital
+that yield the same total cost.
+So the combinations of labor and capital
+that yield the same total cost.
+
+That's going to be the isocost curve.
+So just as we optimize for consumers,
+find that tangency between the indifference
+curve and the budget constraint, here we're
+going to optimize input mix, find
+that tangency between the isoquant and the isocost.
+So the isocost curves are going to be a series of lines which
+have the relationship that the isocost is
+C of R times K plus W times L.
+That's going to be a series of isocost curves.
+So for example, to make a simple example,
+imagine that R is $5 an hour.
+Imagine that R is $5 an hour.
+I'm sorry-- my bad.
+Back that up.
+Wage is $5 an hour.
+You don't do per hour.
+And R is $10 per unit.
+We'll just have some units of capital.
+Armed with that, we can graph the isocost curves.
+We see that in figure 9-2.
+
+Remember, each budget constraint before
+was related to the total amount of budget you have.
+Now each isocost is going to be related
+to the total amount of money you're
+going to spend in production.
+So the $50 isocost is for $50, how much can you get?
+Well, for $50 you can get 5 units of capital
+or 10 units of labor, or some combination in between.
+For $100, you get 10 units of capital
+or 20 units of labor or some combination
+in between, and so on.
+So each of those isocost curves for a total budget,
+how much of each can you have?
+Just like a budget constraint is for a total budget,
+how much of each of pizza and movies can you have.
+And just as we optimize for-- and let me just say there.
+What is the slope of this isocost line?
+What is the slope?
+The slope is minus W over R. The price
+of the good on the x-axis-- in this case
+labor-- over the price on the y-axis--
+in this case, the rental rate.
+So basically, that's saying that for every-- if you think
+about how this works, that's saying
+that for every unit of capital you
+want to get, how many units of labor
+do you have to give up to keep your budget fixed?
+It's the trade-off between labor and capital.
+Remember, the budget constraint was the trade-off
+between pizza and movies.
+And remember, we're not trading labor for capital,
+just like we weren't trading pizza for movies.
+We're saying with a fixed budget,
+if we have one less pizza, how many more movies can we have?
+Here we're saying at a fixed cost of production,
+if we have one fewer worker, how many more machines can we have?
+So this is the same idea.
+So basically what the firm's going to do
+is say, OK, now I understand the trade-off
+between machines and workers.
+I understand for any budget what my trade-off is.
+Now I can say well, gee, what is the best way
+to choose workers and machines to efficiently produce
+my output?
+And we do that by, in figure 9-3m
+finding the tangency between the isocost and the isoquant.
+Once again, very parallel to consumer theory.
+The point that made you happiest-- it
+was utility maximization-- the point
+that maximized utility, the point that makes you happiest,
+is the tangency between your indifference curve
+and your budget constraint.
+
+The point that minimizes your cost as a firm
+is the tangency between your isoquant and your isocost.
+So finding that tangency is how we
+find the minimum cost for the firm,
+just like finding that tangency was
+how we found the maximum utility for the individual.
+Now, some of you are saying, but wait a second.
+Cost isn't like utility.
+Utility was what the consumer is maximizing.
+The firm isn't minimizing cost.
+The firm is maximizing profits.
+And you'd be absolutely right.
+That's why producer theory is harder than consumer theory
+because there's another step we're still
+going to have to do.
+This isn't the end.
+With consumers, this was the end.
+You found the bundle that made you happiest.
+You solved the problem.
+You get an A on your test.
+That's not the case here.
+This can be the minimized cost, but we still
+haven't determined minimized cost for what level of Q.
+Here we've done it for one particular level of Q.
+We've said, imagine a production function is--
+we've said it here.
+Imagine a production function of Q
+equals square root of K times L. That's
+the production function I'm graphing here.
+And I've said, let's take some particular output level,
+let's say square root of 12.5.
+And I've said, if the firm wants to produce square root of 12.5,
+what is the cost minimizing way to do it?
+And the answer is the cost minimizing way
+to produce square root of 12.5 is with 2.5 units of capital
+and 5 units of labor.
+That is the cost minimizing way to produce that level.
+But I haven't yet told you whether that's the right level
+to produce to maximize profits.
+That's the extra step we need for producer theory.
+We haven't gotten there yet.
+So there's parallels and non-parallels
+to consumer theory.
+The parallel's the same sort of math and exercise here.
+The lack of parallels we're not done yet.
+We're going to need another couple lectures
+until we're done.
+But I'm going to tell you that when we're done,
+we're going to be done at a point where
+costs are minimized.
+That is ultimately-- you could think of a series of isoquants
+and isocosts being tangent.
+Think of a series of them.
+Last time with consumers, we didn't
+have to worry about that series because we gave you the budget.
+This time we're going to help you pick out
+which of those series you want to choose.

@@ -1,0 +1,141 @@
+
+Welcome.
+Today we're going to be talking about choice under uncertainty
+in the context of insurance.
+So we're going to start with two different agents, John
+and Jane.
+John has an initial wealth of $25
+and Jane has an initial wealth of $28.
+They both are playing this illness lottery,
+which is they're not ill and with a probability of 50%
+they're going to fall ill and lose $24 with medications
+and hospital bills, et cetera.
+Or with 50%, they don't get ill and they don't
+lose any amount of dollars.
+The utility is going to be 2 times the log of x.
+And what we're trying to get is what
+is John's and Jane's willingness to pay for insurance.
+So we're going to start with John.
+So our first question is, what is John's willingness
+to pay for insurance.
+Well, to compute his willingness to pay for insurance,
+we have to think what is his expected
+utility with no insurance.
+
+What is John's expected utility without any type of insurance?
+So he has a probability of 50% of falling ill.
+In which case, his utility is going
+to be given by $25 which is his initial wealth minus $24, which
+is how much he loses if he does get ill.
+With 50% probability, he just keeps the $25.
+So if we replace our function, we're
+going to have is 0.5 times 2 times log of 1.
+Since this is our utility function, plus 0.5 times
+2 times the log of 25.
+Therefore, John's utility without any insurance
+is going to be equal to the log of 25 since the log of 1
+is equal to 0.
+
+So let me just warn you.
+What we don't want you doing here--
+I'm going to write a don't in front.
+What we don't want you doing here is as follows.
+We don't want to compute the utility of the expected value.
+So we don't want to do the utility of 0.5 times 25
+minus 24 plus 0.5 times the 25.
+
+Why we don't want to do this, what
+we are doing when we do this, and this
+is a very common mistake, is computing the utility
+of the expected value.
+And what we want, remember, is the expected value of utility.
+So we want to be multiplying the utility
+by the probability of being in each scenario and not
+the utility over the expected value of wealth
+when you sum up all of the different scenarios.
+So this is just a reminder of what you don't do.
+Because this is the expected utility of the expected value.
+And we're after the expected utility.
+So now, we know expected utility without any insurance.
+So we're going to define this x-star, which
+is going to be a certain amount of wealth which
+is equivalent for him to get an insurance.
+So it's a wealth that is equivalent to getting
+insurance.
+
+This one, as well, is [? secondly ?] [? called ?]
+the certainty equivalent.
+The way we're going to compute this
+is that the utility at this level of wealth
+must be equal to the expected utility.
+And the insurance, because of the rules of the log,
+we can solve this by putting this 2 on top
+in here of the x-star.
+We're going to have that x-star squared is equal to 25.
+So x-star is equal to 5.
+
+So for John, having $5 for sure is
+equivalent to buying the insurance.
+Therefore, his willingness to pay
+for insurance, which is what we're after,
+is his initial wealth minus x-star, which is equal to 20.
+For John, having $5 is equivalent to having insurance.
+He has $25 to begin with.
+So he is willing to pay $20 to get rid of the illness risk.
+So now let's solve the same problem but for Jane.
+So what is Jane's willingness to pay for insurance?
+
+Know that she has exactly the same risk of falling ill
+and the same expenses as John.
+But her problem is going to be different because she
+has a different initial wealth.
+In particular, Jane's expected utility without any insurance
+is going to be equal to the log of 28 minus 24
+plus the log of 28.
+Noting here that I already multiplied the 2 in the utility
+function by the 0.5 of the probabilities, which
+is the log of 4 plus the log of 28.
+The sum of the logs is the log of the product of those two
+terms.
+So this is the log of 112.
+So Jane's expected utility without any insurance
+is the log of 112.
+So now let's do the same thing for Jane
+and compute her certainty equivalent.
+So for Jane, x-star is going to be such
+that 2 times the log of x-star is equal to the log of 112.
+So if you solve this equation, what you're going to have
+is that x-star squared is equal to 112.
+And you can guess that x-star is 4 the square root of 7.
+
+Again, we can compute the willingness
+to pay as we did for John, which is
+going to be the initial wealth minus x-star.
+And if you do the math, you can put just in a calculator,
+you're going to get that Jane's willingness
+to pay for insurance is around $17.
+So our third question is why are they different.
+
+So why are the willingness to pay of these two agents
+different?
+And this is a key and important idea [INAUDIBLE]
+going to appear in a lot of different contexts.
+So the idea is as follows.
+Both of them are playing the same lottery.
+They have the same probability and they lose the same amount
+if becoming ill.
+But because John has a smaller initial wealth,
+he is more risk averse.
+So if you have less wealth, you're more risk averse.
+And the idea is because you have less wealth
+in the bad draw of the lottery, in the case that you
+do become ill, your utility is going to be very small.
+Because it's going to be the 25 minus 24.
+So it's going to be very close to 1.
+And because of the way we denote expected utility,
+because the utility function is generally concave,
+this very bad draw that you have of the lottery
+is going to turn out to be in a very bad number for this agent.
+So this is a principle that says that if you have less wealth,
+you're going to be generally more risk averse because you
+cannot take the bad draw of the lottery.

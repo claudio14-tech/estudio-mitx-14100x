@@ -1,0 +1,166 @@
+OK, every lecture I'll try to do a little outline on the board
+of where I'm going.
+So now we're going to go to point two, which
+is what is microeconomics.
+So how many of you guys took economic in high school
+or something like that?
+OK so a lot of you.
+So you guys know the basics.
+How many have read Freakonomics?
+OK good, excellent.
+You know the basics.
+Well let me just review the basics
+of what is microeconomics.
+Microeconomics, so what is micro?
+Microeconomics is really the study of scarcity.
+Microeconomics is the study of scarcity.
+It's basically how individuals and firms
+make themselves as well off as possible
+in a world of scarcity.
+And scarcity is key, because really microeconomics
+is about something that should be near and dear
+to the heart of this engineering school.
+It's about constrained optimization.
+Microeconomics is about constrained optimization.
+It's about how individuals and firms assess
+the trade offs they face in making themselves as well
+off as possible, subject to the constraints
+that they have in terms of their resources.
+That is, economics is all about trade offs.
+It's all about how can I get the most of my resources,
+given the limits those resources place on me?
+Now this is why economics is called,
+in popular parlance, the dismal science,
+because we're always negative.
+We're always about the trade offs.
+We're always about well, yeah you want that.
+But you can't have that.
+Have you thought about this, et cetera?
+So that's why we're called the dismal science.
+So basically the role of economists in society
+is to recognize those trade offs.
+Now but at MIT, we understand that's not dismal.
+That's fun, because we are institution devoted
+to constrained optimization.
+I mean, is there a better example
+of that than the 2.007 contest, where you're given pieces
+and have to build a robot, with a limited set of pieces,
+that does something?
+That's constrained optimization.
+So I want you to think about microeconomics as just
+like engineering.
+But where instead of building robots,
+we're running people's lives.
+So instead of doing something boring
+like building a robot that moves ping pong balls,
+we're doing something interesting,
+which is telling you why you do the things you do.
+And why do people do the things they do?
+And how you can make the most money,
+and how other people try to make money off you,
+all within the same framework of constrained optimization.
+And this is why modern microeconomics,
+the field I will teach and the field
+you will learn at any university in America, was invented here.
+Maybe not in this room, maybe it was in 10-250.
+But in one of these rooms by Paul Samuelson, who
+invented the modern microeconomics course here
+at MIT in the 1950s.
+He's really the most important economist of the 20th century,
+taught here and developed the modern microeconomic approach
+that we'll talk about today.
+And it's a MIT-based approach.
+So it should hopefully appeal to you.
+Now what we're going to do in this course
+is we're going to be building a series of models.
+We're going to be modeling individual and firm behavior.
+Now technically, as you know, a model
+is any description of the relationship between two
+or more economic variables.
+But the difference from your other courses-- and I'm
+telling you right now, it's going to be frustrating.
+I'm warning you in advance, is unlike the relationship
+between energy and mass, there is no law that tells you
+exactly how things relate.
+We're going to build a series of models
+that is going to help us try to understand
+the way things relate.
+But this is not a real science.
+As much as we wish we were, we are not.
+We're not a real science.
+We are a quasi-science, social science.
+What we're trying to do with our models
+is make assumptions that negotiate the tension between,
+on the one hand, explaining real world phenomena,
+and on the other hand, being mathematically tractable.
+And that tension is going to reveal itself
+throughout the semester.
+Typically it'll reveal itself, on the one hand,
+in the fact that some of the math will get hard.
+But more generally, what's it's going to reveal itself--
+because the math won't be too hard for you guys--
+more generally it's going to reveal
+itself is in a lot of shortcuts we're going to take.
+We're going to make a lot of assumptions.
+And you're going to say, why are you assuming that?
+And it's going to turn out that with assumptions that typically
+aren't that strange, we can explain
+a huge variety of phenomena.
+So what I'm going to ask you to do
+is bear with me on two fronts.
+One is bear with me while I make some assumptions.
+And understand that those assumptions aren't necessarily
+doing that much violence to reality but add a lot of power
+to our modeling.
+And bear with me when I explain that even with that,
+my models are simplified.
+So I can't explain everything.
+They're simplified.
+So they're not a precise mathematical description
+of the real world.
+Now we're going to focus, in our modeling,
+on two groups-- consumers and producers.
+We're going to spend the first third of the course talking
+about consumers.
+That's you all now.
+We're going to spend the second third of the course talking
+about producers.
+That's firms.
+That's the folks selling to you, all the folks will eventually
+work for or own, which is producers.
+Now in both sides, they're trying to do the same thing.
+They're trying to make themselves as well off
+as possible subject to the constraints.
+So for consumers, what they're trying to do
+is to maximize their utility.
+We are going to have a mathematical representation
+of happiness.
+You no longer have to worry about defining happiness
+anymore.
+We're going to tell you what it is.
+We're going to mathematically write it down for you,
+a mathematical representation of happiness called utility.
+And consumers are trying to maximize this utility,
+subject to a budget constraint.
+That's the constraint maximization, or trade off.
+They want to make themselves as well off as possible,
+subject to the resources that they have,
+which we call a budget constraint.
+Firms are going to maximize their measure of happiness,
+which we call profits.
+Firms are going to maximize profits,
+subject to the constraints placed
+on them by the marketplace in which they have to sell.
+So they're going to maximize profits,
+subject to both the demand of consumers
+and the cost of inputs.
+So when we model producer theory,
+it's going to be harder than modeling consumer theory.
+Consumers are somewhat easier to model.
+it's just, I make myself as happy as possible
+subject to what I have.
+Firms maximize their profits.
+But they care about both the whims of consumers
+and the cost of their inputs.
+So producer theory's a little bit more complicated
+than consumer theory.

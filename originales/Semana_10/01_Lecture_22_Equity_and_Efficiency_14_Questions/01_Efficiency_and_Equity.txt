@@ -1,0 +1,114 @@
+
+OK, why don't we get started?
+I know it's a little bit confusing in the back.
+I'm sorry about having the the problem sets handed in today,
+but we have to do that with Thanksgiving.
+What we're going to now do this week, for these two lectures,
+is turn to a topic I've sort of hinted at and discussed
+a bit throughout the semester but we
+haven't spent nearly enough time on,
+which is the topic of equity.
+This course has really been largely focused on efficiency,
+on maximizing the size of the pie,
+on maximizing the sum of consumer and producer surplus.
+But we haven't really focused on the other question,
+which is fairness and how things should be shared in society.
+This I think is brought to light most vividly
+when we consider two outcomes.
+Consider a perfectly competitive market and a perfectly price
+discriminating monopolist.
+Both outcomes, as we said, are efficiency maximizing.
+Yet, it'd be weird to say they were the same outcome, to say
+that a world with a perfectly competitive market
+delivers the same outcome as the world of perfectly price
+discriminating monopolist.
+In one world, you split consumer and producer surplus.
+In the other one, producers get everything.
+But without the tools of equity, we're
+helpless in distinguishing those two worlds, because they're
+equal in terms of efficiency.
+They both maximize total welfare.
+So that's why we need to turn to thinking about equity as well
+as efficiency.
+So we need to think about efficiency and equity.
+Because in life, typically, we will
+have choices across outcomes which differentiate efficiency
+and equity.
+In particular, what we'll typically find
+is there's a trade-off between maximizing the size of the pie
+and how the shares of the pie are distributed.
+There's typically an equity versus efficiency trade-off.
+So typically, there's an equity/efficiency trade-off
+that in trying to distribute the pie more equally,
+the process of doing so will shrink the pie.
+And how do we think about whether it's worth it?
+Well, I want to start with the general sort of overview
+to think about, and I'll come back later
+to the actual economics.
+But the most helpful overview is through the concept
+of the leaky bucket, which is due to an economist named
+Arthur Okun in the 1970s.
+Okun said, look, think of redistribution of resources
+in society as having rich people put
+money in a bucket that then gets carried and given
+to poor people.
+Okun's question was, if redistribution
+is the money from the rich to the poor, efficiency is how
+much leaks out along the way.
+For example, let's say that I could tell you
+that every dollar Bill Gates puts in the bucket
+gets to a homeless guy, dollar for dollar.
+Then probably almost all of us in this room
+would say that's a good thing to do,
+that $1 taken from Bill Gates becoming $1 to a homeless guy
+is a good thing to do.
+But let's say I told you that only $0.50 of that dollar made
+it to the homeless guy, that $0.50 leaked out along the way.
+Well, then, maybe some of us would say it's a good idea.
+Maybe some of us would say it wouldn't.
+Let's say only $0.10 got left in a bucket,
+that for the dollar Bill Gates put in, by the time I carried
+it to the homeless guy, only $0.10 was left.
+Then probably very few of us would say it's a good thing,
+but some still might.
+Indeed, some might say that even if that dollar fully leaks out,
+it's still a good thing, because at least we redistributed away
+from the rich.
+At least the rich have less money.
+So the bottom line is our feeling
+about this trade-off is really summarized by our feeling
+about how leaky a bucket we're willing to put up with.
+Are we willing to put up with a very leaky bucket in that I
+just really care about getting some money to the poor?
+I'm willing to of say, look, if the money's going
+to be efficiently distributed from rich to poor, let's
+not bother.
+And so that is basically what we're
+going to focus on today in the next lecture in four steps.
+So we'll proceed in four steps.
+The first step is we're going to talk about,
+how do we think about the optimal allocation of resources
+in society?
+How do we think about valuing transfers
+from one person to another person?
+We haven't talked about that so far.
+We just talked about the pie.
+We haven't talked about how we think about different slices
+of the pie.
+The second is we're going to give some facts on how
+has this distribution of resources changed over time.
+What has happened to the distribution
+of resources over time?
+The third is we're going to talk about how you model
+this leakage, where leakage arises from,
+and how it affects distribution.
+That will all be today.
+And the next time, we'll hit the fourth topic,
+which is, in practice, how does society go about transferring
+resources from rich to poor?
+Both by taxing the rich, and having redistributive programs
+for the poor.
+How does that work in practice, and what effects does it have?
+So that's what we'll talk about in the next two lectures.
+So these next two lectures will be devoted to this broader
+topic of equity.

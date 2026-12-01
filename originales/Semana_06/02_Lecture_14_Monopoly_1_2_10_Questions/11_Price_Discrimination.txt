@@ -1,0 +1,115 @@
+
+So that's why we choose welfare last time.
+Last time, they proved that first fundamental theorem,
+which is that perfect competition maximizes welfare.
+Here, we're showing an application of that-- monopoly
+doesn't maximize welfare.
+Monopoly causes a deadweight loss.
+Now-- or does it?
+
+Not necessarily, because I didn't just
+have this about monopoly, I made one important
+additional assumption.
+I also assumed uniform pricing.
+But now, let's bend that assumption.
+Let's allow the monopolist to price discriminate.
+
+And let's go to extreme, which is,
+let's say we had a perfectly price discriminating
+monopolist.
+What that means is that monopolists
+charge every consumer whatever price they want.
+So the other extreme-- one extreme has uniform pricing,
+every consumer has to pay the same.
+Now, I'm going to charge every consumer whatever
+price I want to charge them-- perfectly price discriminating.
+Well, now, let's ask how that firm would behave.
+Go to Figure 14-6.
+
+You're a perfectly price discriminating monopolist.
+Same curves as before, but now, you're
+perfectly price discriminating.
+If you sell the first unit, you sell it at what price?
+What price do you sell the very first unit at?
+You sell it at-- the 0-th unit a 24, the first unit at 23,
+the second unit at 22.
+In that case, where do you stop?
+You go all the way to the eighth unit.
+That is, you end up at the competitive outcome.
+You're at the competitive outcome why?
+Why does a perfectly price discriminating monopolist
+end up at the competitive outcome?
+What's different?
+
+Yeah?
+Doesn't lose that-- doesn't lose the profit from all the others.
+Exactly, there's no poisoning effect.
+You don't lose the profit on the early units,
+because you don't charge a different price to them.
+The reason you lost profit on the earlier unit,
+it's because you had to lower the price to them
+to sell to the next guy.
+Now, you don't have to.
+So if I want to sell to the seventh guy,
+I use to have to lower my price to 17 on all the previous guys.
+Now I don't.
+I can keep the price at 24, 23, 22, 21, 20, 19, 18.
+So on the seventh guy, I just worry about the next guy.
+I don't worry about those previous guys,
+because I get to charge them whatever I want.
+So perfectly price discriminating monopolist
+does not have a poisoning effect.
+A perfectly price discriminating monopolist
+will sell until marginal cost equals
+price, which is going to be the competitive outcome,
+because there's no poisoning effect,
+because they don't have to adjust their earlier
+prices to sell the next unit.
+What does that mean for welfare?
+How does the social welfare compare to perfect competition?
+How does social welfare compare with a perfectly priced
+discriminating monopolist?
+Social welfare, yeah?
+It's the same.
+It's the same.
+It's the same, but what's the difference?
+[INAUDIBLE] decreasing.
+Exactly.
+Social welfare, which is producer surplus plus consumer
+surplus, is the same as perfect competition.
+That's a little bit mind-blowing if you think about it.
+At one extreme, you have a market
+with infinite producers competing like mad
+to produce a good.
+The other extreme, you have one guy
+who gets to charge every person whatever
+they want-- the ultimate in market power, if you will.
+And it delivers the same welfare outcomes.
+The reason is because we define welfare
+as simply the linear sum of consumer surplus plus producer
+surplus.
+And this highlights why efficiency is not
+the only thing that matters.
+Because if economic efficiency was all that matters,
+we'd be indifferent between perfect competition
+and a perfectly price discriminating monopolist.
+Society would be indifferent.
+So if you're someone who's just about making the pie as
+big as possible, you should be indifferent
+between perfect competition and a perfectly price
+discriminating monopolist.
+But we're not.
+We wouldn't like a world where producers got all the surplus,
+consumers got none.
+At least, some of us wouldn't.
+So that's why equity is going to matter.
+And we'll get to that.
+That's why later on we're going to spend some time talking
+about, not just how big the pie is, but how you slice it up.
+But this is what motivates that.
+This is what motivates caring, not just
+about the size of the pie, but how you slice it up,
+because we get the same size of the pie
+but a very, very different outcome
+that some people might not be happy with.
+Questions about that?

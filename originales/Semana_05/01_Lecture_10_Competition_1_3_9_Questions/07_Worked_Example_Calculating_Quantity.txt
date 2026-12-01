@@ -1,0 +1,149 @@
+
+So let's consider an example.
+
+Let's go to figure 10-2.
+
+And let's do the case where we've got a firm with a cost
+curve that's the same as we used last time,
+10 plus 0.75q squared.
+That's their cost function.
+Fixed cost of 10, and a variable cost of 0.75q.
+It's got a fixed cost of 10, and it's got this variable cost
+piece as well.
+And let's just assume, to make life easier,
+the market price is 9.
+In this example, let's just assume
+the price is 9 for our example.
+
+So now let's look-- what we've graphed here
+is we've graphed the total cost curve for this firm.
+We've graphed the total cost curve for this firm.
+Well, the average total cost to this firm is concave.
+What that means is at first, total costs
+are rising slowly because fixed costs dominate.
+Over time, total costs rise more quickly because the fixed
+costs eventually get used up.
+So basically-- and we're going to assume the price of the good
+is 9.
+So let's think about the profit maximization decision.
+Let's think about the firm's decision
+to produce the first unit.
+You set up this firm and decide should I produce one unit?
+Well, if I produce one unit, what's my cost?
+
+What's my cost?
+10.75, $10.75.
+What's my revenue?
+9.
+I lose money.
+So if I produce one unit, I'm losing money.
+The first unit has a marginal profit of 0.
+Now let's go to the second unit.
+So now I'm producing what I'm going
+to produce the second unit.
+What I want to ask is, what's the marginal cost
+of producing that second unit?
+Well, we can solve for marginal cost
+by differentiating this equation.
+And that says that the marginal cost in this example,
+marginal cost here is simply 1.5q,
+if I just differentiate this equation.
+So that says that for my second unit,
+the marginal cost is 1.5 times 2, or 3.
+So my marginal cost is 3.
+But what do I sell it for?
+9.
+So should I produce that?
+Definitely.
+I sell it for 9.
+It only cost me 3.
+Now let's go to the third unit.
+Marginal cost, 4 and 1/2, price 9.
+Sell.
+Fourth unit, marginal cost 6, price 9.
+Sell.
+Fifth unit.
+Marginal cost 7 and 1/2, price 9.
+Sell.
+Six unit, marginal cost 9, price 9.
+Sell, or I'm indifferent.
+I'm indifferent basically.
+I could sell.
+I could not sell.
+I don't care.
+But we'll say sell.
+Now we go to the seventh unit.
+Now on the seventh unit, the marginal cost--
+the seventh unit, what's the total cost of the seventh unit?
+Total cost of seven units is 10 plus 0.75 times 49.
+10 plus 0.75 times 49.
+So the seventh unit, the total cost
+is 10 plus 0.75 times 49, or about $42, something like that.
+What's the revenue?
+What's my revenue when I tell when I sell the seventh unit?
+
+What's my revenue?
+I'm selling seven units.
+The price is 9, so it's 63.
+So my revenue is 63.
+My total costs are 42.
+So you think, well, gee, I'm making money.
+Now I ought to sell it.
+You think, I'm making money on that.
+I ought to sell it.
+But the answer is, you don't sell it.
+That's not profit maximizing.
+It's not profit maximizing because while overall you're
+making money, on that unit you're losing money.
+Think about the decision to produce the seventh unit.
+What's the marginal cost of the seventh unit?
+It's 7 times 1 and 1/2, or 10.5.
+What's the marginal revenue gained
+from selling the seventh unit?
+9.
+So you lose 1 and 1/2.
+And that's why we care about marginal, not total.
+Yes, you're still making money overall, but on that last unit
+you've lost money.
+Because look, what are your profits
+if you stop at the sixth unit?
+If you stop at the sixth unit, your total costs
+are 10 plus 0.75 times 36, which is 37, 37.
+Your revenues, if you sell six units, are 54.
+
+So basically-- no.
+Your revenue's 54.
+What did I do wrong here?
+Total costs, total costs-- I did something wrong here.
+Total cost of six units.
+Total cost, 10 plus 0.75 times 36 is 37.
+Did I do this wrong?
+What's 0.75 times 40--
+That's 46.75.
+That's 46.75.
+That's what I did wrong.
+This is about 47.
+So your profits here are only 16.
+But your profits here are 17.
+That's what I did wrong.
+So this-- on your seventh unit, your total profits
+that you've made are 16.
+If you sell six units, the total profit you've made
+is 17 roughly.
+So your profits have actually shrunk
+producing the seventh unit.
+Producing the seventh unit has lowered your profits.
+
+So the key thing, this is the key difference.
+This is what's basically going to separate-- people understand
+this from don't in this class.
+It's about the marginal incentives to produce.
+The fact that you're still making money at seven units
+is irrelevant.
+The question is, did the seventh unit make you money?
+And the answer is no, the seventh unit lost you money.
+And that's why you want to stop at six units.
+So you're climbing this profit hill,
+and you want to stop when this profit hill is maximized.
+That profit hill is maximized at the sixth unit.
+Questions about that?

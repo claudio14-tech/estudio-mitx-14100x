@@ -1,0 +1,253 @@
+
+The second way monopolies could arise
+is through government actions.
+
+In particular, the classic example being a patent.
+
+A patent creates a monopoly.
+OK?
+So basically, this is essentially government action.
+Now there's other ways government creates a monopoly.
+
+That's the most frequent example.
+A better, historical example is literally
+government provision of the service,
+like the postal service.
+
+Or many countries provide all the banking services
+in their country.
+But now, in fact, those things are often very competitive.
+We have competitors with the postal service, et cetera.
+So really, the main government action today
+that really creates a barrier to entry is a patent.
+And here, in some sense, you could think of it
+like an actual monopoly where the fixed cost is the idea.
+
+If you have something with a very big idea and a relatively
+low marginal cost, that's kind of like a natural monopoly
+where the fixed cost is the idea.
+OK?
+Now traditionally in the US, we issue patents
+with the patent length of around 17 years.
+So what a patent means is if you're approved for a patent,
+you have a monopoly on providing that good for about 17 years.
+OK?
+Now what that means, going back to the last lecture,
+is we have created a deadweight loss.
+By issuing a patent, we create a deadweight loss
+for those 17 years.
+Because we say for those 17 years,
+we're not going to let a competitor come in
+and compete with you, even though the marginal cost is
+low.
+We're going to let you charge above marginal cost price,
+give you market power, and create
+a deadweight loss for 17 years.
+OK?
+So why does the government do this?
+Somebody raise their hand and tell me.
+Yeah.
+There's no incentive to invent things otherwise.
+Yeah.
+Basically to promote invention, to promote innovation.
+The idea is look, if the world was
+all everybody got their marginal cost,
+no one would have any incentive to invent anything other
+than ego.
+Because you wouldn't make any money off it.
+But if we give you a monopoly for 17 years, that's
+a long enough period of time you can make a bunch of money.
+You can get rich, as you happened to invent something,
+even though after 17 years you won't make money
+off it anymore.
+OK?
+So the idea is that patents embed a trade off.
+Patents embed a trade off.
+On the one hand, you create inefficient monopoly.
+
+On the other hand, you promote innovation.
+
+And that's the trade off with granting a patent.
+OK?
+So to see this, let's look at two examples.
+OK?
+Figure 15-2a and b.
+15-2a is a case where creating a monopoly increases welfare.
+This is the case of my favorite obsolete technology--
+the challenge I've given to this class every year for 15 years
+that no one has quite solved yet,
+although steps in that direction, which
+is building a better umbrella.
+Umbrellas are totally obsolete and frustrating technology.
+Right?
+If it's windy, they don't work.
+They explode on you.
+They're terrible.
+OK?
+No one has ever invented-- we had some bubble
+umbrellas in the 70s, but they didn't really
+work very well either.
+No one's really invented a better umbrella-- some way
+to actually stay dry that works regardless of the conditions.
+OK?
+Now last year, someone sent me an e-mail.
+It was a Kickstarter fund at that time
+to invest in this cool thing, which essentially would use air
+pressure to divert the water.
+So you'd hold it up and it essentially
+would send air pressure out strong enough
+to sort of divert the water.
+So that's kind of an interesting idea.
+That might work.
+I don't know if that'd really protect your shoes.
+But that's kind of an interesting idea.
+But the bottom line is, there's massive under investment
+in umbrella technology.
+OK?
+Umbrellas suck and something needs to be done about it.
+Well, let's say, for example, one of you
+clever people figured out something to do about it.
+And as a result, the government gave you a patent.
+What effect would that have on welfare?
+Well let's look at figure 15-2a.
+Imagine we start initially with the marginal cost
+of producing umbrellas as this low marginal cost.
+It's fixed.
+And the initial demand is line D1.
+So initially, we're in a competitive umbrella market.
+Got to think umbrella market's pretty competitive, right?
+It would meet all the conditions for a competitive market.
+You can always go to the store and buy an umbrella for $5
+at the supermarket or whatever.
+So it's pretty competitive.
+So where umbrellas are sold at their marginal cost.
+And therefore, there's an initial consumer surplus
+of the dotted area, CS1.
+OK?
+There's initial consumer surplus dotted area, CS1.
+Which is basically consumers capture all the surplus
+in this market.
+Production happens at minimum average cost,
+which is marginal cost.
+We're done.
+Now let's say I invent a better umbrella that shifts the demand
+for umbrellas out to D2.
+But the government, at the same time,
+issues me a monopoly patent for that good.
+Well that has two effects.
+On the one hand, the consumer demand shifted out to D2.
+On the other hand, what that would
+mean in a perfectly competitive market, we'd sell QC2 umbrellas
+and have a huge consumer surplus.
+On the other hand, the government's
+issued me a monopoly patent.
+That means I'm not going to sell QC2.
+I'm going to sell QM.
+I'm going to sell where my marginal revenue equals
+marginal cost, not where demand equals marginal cost.
+That's going to mean that it's going
+to create a producer surplus of PS2
+and a deadweight loss of DWL2.
+
+OK?
+So by introducing the monopoly, I've
+created this deadweight loss.
+But look.
+The remaining consumer surplus, CS2,
+which is this sort of light gray area,
+is still bigger than the original consumer surplus.
+Now it's not as big as it would be
+if we had a competitive market for this new type of umbrella.
+So in 17 years, when the patent runs out,
+we'll get the entire triangle for consumers.
+But in the meantime, consumers are better off
+and producers are better off.
+Producers are now making some profit.
+Consumers get a big consumer surplus.
+Yeah, there's some deadweight loss,
+but that's relative to still having this better product
+out there.
+This is a case where issuing the patent,
+this trade off favored issuing the patent.
+Because if we hadn't had the patent,
+no one would have had the incentive to invest and build
+a better umbrella.
+And therefore, would have stuck with the old CS1, which
+was smaller.
+OK?
+So this is the case where the trade off is worth it.
+By issuing a patent and promoting invention of a better
+umbrella, we have enlarged both consumer surplus and producer
+surplus, relative to today.
+OK?
+Questions about that.
+Now let's go to the opposite example.
+The opposite example is a little bit harder to explain.
+I'm asking you to sort of bend your thinking a little bit
+here and bear with me.
+OK?
+So for the opposite example, let's imagine
+that there's a drug to treat high blood pressure.
+Let's imagine the market for drugs
+that treat high blood pressure.
+OK?
+Which is very competitive-- the patents
+have run out on most of the drugs
+to treat high blood pressure.
+It's a very competitive market.
+And as a result, you've got firms selling at demand curve
+D1 at a price, MC, at a price of PC, which is the marginal cost.
+So with initial consumer surplus at CS1.
+OK?
+So that's the initial consumer surplus.
+Now let's say-- and this is where
+we have to bend reality a little bit,
+but it's not, unfortunately, that far from reality--
+imagine a new blood pressure medicine comes out
+that's a little bit better.
+And because it comes out, it wipes out
+the market for the existing drug heart medicine.
+Now this is the tricky part, because it wouldn't really
+wipe it out.
+Some people would still take it.
+But just imagine that essentially, this new drug is,
+although it's only a little better in reality,
+it's considered so much better that all the other firms
+shut down.
+The firms are like, oh no one's going
+to want our product anymore.
+This new product's out there.
+It's better.
+We're just going to shut down.
+It's not real, but let's just imagine that was the case.
+So imagine this new product comes along.
+It's a little bit better so demand shifts out
+from D1 to D2.
+Not a whole lot better.
+But as a result of having it, all the other firms go away.
+And this guy gets a monopoly.
+Well in that case, his monopoly now
+yields this much smaller consumer surplus CS2.
+
+And as a result, consumers are way worse off
+from this new product.
+So the bottom line is we don't know which
+of these is going to dominate.
+We don't know which is going to dominate.
+It depends, essentially, on how much the demand curve shifts
+out from the promotion of innovation
+versus how much the deadweight loss is created from creating
+the inefficient monopoly.
+And we know the answer ex ante.
+And ideally, monopolies would be like the first case.
+But in practice, we don't know which way it's going to go.
+OK?
+So we can end up with surplus going up
+or surplus going down depending on this trade off.
+And that's what I want to say about where
+monopolies come from.
+They either come from natural resources
+or they come from government actions.
+In particular, patents is the relative example
+in today's economy.
+All right?

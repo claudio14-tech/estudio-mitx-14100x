@@ -1,0 +1,241 @@
+
+So today we're going to finish up,
+sort of, the first component of the course.
+The first component of the course-- this course,
+in some sense, works in two levels.
+We first, sort of, introduce the basics of supply and demand,
+how you use them, what you do with them,
+basically them as a fundamental economic tool.
+Then we're going to go back, starting next lecture,
+and we're going to get underneath what
+creates the supply and demand curves based
+on the principles of individual utility maximization and firm
+profit maximization.
+But today, we'll finish up the supply and demand
+section of the course.
+And we'll do so by talking about the shapes of supply and demand
+curves.
+The shapes.
+Now, we've talked so far about supply and demand curves
+and what they are and what shifts them
+and what happens when they shift.
+But that's all been qualitative.
+It's all been well, demand falls or price rises.
+It hasn't been quantitative.
+It hasn't been talking about, well, how much does price rise?
+Or how much does quantity fall when there's
+a shock to demand and supply?
+To understand that, we need to think much more
+about the shapes of the underlying demand and supply
+curves.
+OK?
+So what we're going to do is start
+with some illustrated examples and then
+talk about a general understanding of what drives
+the shapes of these curves.
+So, let's consider two extreme examples of a supply shift.
+OK?
+So we've gotten Figure 3.1.
+We're back to our boring pork market.
+And we've got a standard market equilibrium.
+We start in equilibrium at point e_1.
+That's where demand equals supply,
+where all the trades that make people happy are being made.
+There's then a drought.
+That leads to an inward supply shift because the price of hogs
+rises.
+So suppliers need to get more for their pork
+in order to justify selling it.
+So there's that inward shift and that
+leads to a higher price and a lower quantity of pork
+being sold, a new equilibrium.
+OK?
+And we talked last time about how you get there.
+Now, let's imagine that the demand curve look differently.
+In particular, let's turn to the case
+of what we call perfectly inelastic demand in Figure 3.2.
+Perfectly inelastic demand.
+So Figure 3.2 is perfectly inelastic.
+What do I mean by that?
+Well, think about the word means.
+That means it does not change.
+Inelastic demand means demand is not at all sensitive to price.
+Inelastic means insensitive to price.
+OK.
+So the demand curve in that situation
+is perfectly vertical.
+The quantity demanded is going to be the same at any price.
+And we call that a perfectly inelastic demand curve.
+Now in this case, what happens when the supply shifts?
+Well now, when the price of hogs rises,
+and suppliers need a higher price,
+they're going to sell the same quantity as before.
+And they're just going to raise the price by exactly the amount
+the supply curve shifted up.
+So it's not going to be this back and forth compromise
+between suppliers and demanders and here
+is where the price ends up.
+Basically, demanders have no say because they're
+going to buy Q no matter what.
+Suppliers get to say fine, the price of hogs went up.
+So we're just going to raise our price by the amount
+the price of hogs went up.
+OK?
+Now, so that's what's going to happen in this case.
+Now, now when is demand likely to be perfectly inelastic?
+Yeah?
+Life-saving drugs.
+Life-saving drugs.
+But more general-- that's a good example-- more generally, Yeah.
+Insulin.
+Well, that's not going be as inelastic
+but I'm not going to press an example.
+What's a general principle under which?
+Something that consumers are going to buy the same amount
+no matter what.
+No matter what because there's no what?
+What?
+There's no substitute.
+Something with no substitute is going to be-- so life-saving.
+Gasoline is somewhat inelastic, because there's not
+great substitutes.
+But you can walk or ride a bike.
+Insulin, there's not a great substitute.
+OK?
+Because you take it or you die, if you're diabetic.
+So perfectly inelastic demand is going
+to be something where there is no substitute.
+And once again, in general with these things,
+I want you to understand good examples like insulin,
+but remember the underlying principles as well.
+That's why I like getting answers
+which are examples, but also answers which are more general,
+which are the situation-- because that more
+general answer will let you figure out the class of goods.
+Now once again, no goods are ever perfectly inelastic.
+People could decide to suffer or something
+and not take their insulin.
+But it's about degrees.
+Perfectly inelastic sort of extreme.
+Now let's go to the other extreme in Figure 3.3.
+Let's go to the case of perfectly elastic demand.
+Perfectly elastic demand.
+Perfectly elastic demand is demand-- it's
+a little harder to understand.
+But it's demand where people are willing to pay a given price.
+And that's all they'll pay.
+And if you charge one cent more than that price,
+they won't buy anything.
+And if you charge one cent less--
+and if you charge one cent more, they won't buy anything.
+If you charge one cent less, they'll buy an infinite amount.
+So essentially, you can think of this-- this is
+hard to think of as a market.
+It's more easy to think about as a firm.
+OK.
+It's hard to think about a market
+where the price is one penny less,
+people will buy an infinite amount.
+But it's more to think about sort of a firm.
+Think about, for example, a fast food restaurant, OK,
+in a group with a bunch of other fast food restaurants that
+are equivalent.
+If they try to charge a little bit more
+than other restaurants, people can just go next door
+and get the same crap.
+OK?
+If they charge a little bit less,
+everyone will come to them.
+So that's perfectly elastic demand.
+A bit harder to think about, but it's basically
+a situation where people are very, very price sensitive.
+Now in that case, when-- imagine pork was this way.
+Imagine people were pretty much indifferent
+between pork and beef.
+People are really indifferent.
+Imagine they sat side by side at the supermarket.
+Well in that case, what happens when the price of hogs rises?
+Well, the pork producer says, I'm going to raise my prices.
+But he can't.
+Because if he raises his prices one penny, nobody buys.
+They all shift to beef.
+So what he has to do is to keep his prices the same, which
+means quantity falls a lot.
+OK?
+So in the perfectly inelastic case, quantity didn't change,
+price went up a lot.
+Here, price doesn't change quantity, falls a lot.
+OK.
+So basically, and this is going to be
+the case, perfectly inelastic is the case with no substitutes.
+Perfectly elastic case is going to be with perfect substitutes.
+More generally, we'll be between these cases.
+We're generally what will define the shape of any curve,
+a demand or-- the shape of the demand curve,
+will be what we call the price elasticity of demand.
+So it's going to define the shape the demand curve,
+it's going to be the price elasticity of demand,
+OK, which we're going to call epsilon,
+which is going to be delta Q over Q over delta P over P. OK.
+Now we're going to go back forth between continuous and real,
+between deltas and derivatives here.
+And once again, we're going to be a bit loose about that.
+Technically, it's really a derivative of Q
+with respect to P, but it will be easier
+to think about sometimes as actual percentage changes,
+because we're going to work with discrete numbers
+here, not with continuous intervals.
+OK.
+So if you think about it in terms of discrete numbers is,
+it the percentage change in Q, over the percentage
+change in P, is the elasticity of demand.
+So basically, if for every 1% increase in price,
+the quantity purchased falls by 2%,
+that would be elasticity of demand of negative 2.
+Now based on everything we've seen about demand curves
+so far, through the first three lectures,
+what restriction do you think we can put
+on this elasticity of demand?
+Based on we've seen about demand for so far,
+what restriction could we put in the elasticity of demand?
+Negative.
+It's non-positive, OK.
+We just saw a case where it's zero,
+but it's basically non-positive.
+OK?
+Zero would be inelastic.
+OK, now we'll talk about cases later,
+although that's not necessarily true,
+but by and large, it's a rule we'll
+impose this semester is that it's non-positive.
+Perfectly inelastic demand, will be epsilon equal to zero.
+That is, doesn't matter, quantity
+doesn't change matter no matter the price.
+Perfectly elastic demand would be
+epsilon equal negative infinity, which
+is a tiny change in a price has an infinite effect on quantity.
+And so this is sort of the general formula
+you need to keep in mind when we're
+thinking about price elasticity and we're
+thinking about the shape of the demand curve.
+Now likewise, this entire, this is the elasticity of demand.
+There's also an elasticity of supply,
+which is how the quantity supplied changes
+when the price changes.
+That will typically be positive.
+OK.
+This is saying, when the price gets higher,
+consumers want less.
+How rapidly they want less is the slope of the demand curve.
+OK.
+That's elasticity of demand.
+The other side of the equation is as the price goes up,
+providers want to provide more.
+How rapidly they want to provide more
+is the slope of the supply curve.
+And that would be the elasticity of supply.
+OK.
+So it's the same principle on both sides of the scissors
+of demand and supply.
+All right.
+Questions about that.

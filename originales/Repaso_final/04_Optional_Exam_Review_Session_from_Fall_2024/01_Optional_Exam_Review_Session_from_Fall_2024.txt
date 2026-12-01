@@ -1,0 +1,460 @@
+All right. Since it's already 8:02, we'll go ahead, or at least in eastern time in the United States. It might be different times where you all are. But three minutes past the hour, let's go ahead and get started so we have time to cover everything. Thanks everyone for coming and thank you, Aisha, as always, for doing such a good job in preparing for these sessions.
+Take it away.
+Thank you, Davis. Welcome everyone to the review session for the Microeconomics course this semester. So we are basically going to be going over topics that learners submitted that they would like to would like us to go over in this session to help prepare for the proctored exam.
+And so, in this session we will be, I just want to add that we're going to be covering topics that were submitted before 1pm yesterday, universal time. So if anyone submitted something later than that, then I will write a written response.
+I will post a written response for that, but unfortunately in this session that will not be covered.
+So, let's begin. Our first topic is about shifts of demand and supply, and particularly this question from the first midterm.
+So, when we discuss shifts in general, you have to distinguish that is the movement that we're talking about. Is it movement along the demand and supply curves? So whenever we are discussing something about price and quantity and in that case that is movement along the demand and supply curves because it's the two variables.
+That are on the plane and are encapsulated in the demand and supply equations. So those are your laws of demand and supply when the inverse relationship between price and quantity demanded and the positive relationship between supply and price.
+So then, shocks are something exogenous or external to the market that happens and once you're given a shock in your questions and you have to incorporate that into your equations, you have to think about it very methodically.
+So you have to think that okay there are two forces, price and quantity, and so there is an extraneous shock to the market. Now, how is that shock manifesting? Is it manifesting through price?
+So that could be that minimum wage has been imposed so then that shock would be manifesting through the price of labour, which is wages, or if there is a natural disaster.
+So that would constrict supply, so then in that case the shock is manifesting in quantity and then algebraically when you're doing that you have to deal with it accordingly. So through this example from the first midterm exam we're going to see how we can go about doing that.
+So in this question, we have that consider a positive shock to labour demand and Texaco has discovered a new technology that increases their value from each worker so they are willing to pay X dollars more per worker.
+Find the minimum X such that the minimum wage is nonbinding. So for context in earlier parts of this question, a minimum wage of $40 had been imposed, and so our job is to find out what is the minimum salary increment that the minimum wage stops being binding.
+And if we draw upon our knowledge from earlier content in the course, we know that the only situation where a minimum wage would be binding is if it's higher than the equilibrium wage rate in the market.
+Otherwise, so what we have to do is that we have to incorporate into the supply equation, the new wage rate in such a way with the increment that we are able to get the supply curve to shift upwards and outwards.
+So let's see how we're going to do that. So the further context about this is that the demand for labour is given by this equation, 100 minus 2p, and supply of labour is given by then plus p, p is wage.
+So then minimum wage is set at $40. And so we have to find what the minimum increment is in terms of X.
+Now, because they are increasing salary, they're considering a salary increment, that means this extraneous shock is going to manifest through the price of labour.
+So what we do, I mean, there are different ways of doing it, but a very straightforward way of incorporating this is to, first of all, move the variable that it manifests through to the left hand side and express, get an expression for it in terms of the other variable.
+So let's do that, it's simple algebraic manipulation that we have S minus 10p equals S minus 10.
+And then, sorry, this would not be for supply, this would actually be for demand, because that is what they are, Texaco is doing this, right.
+So let's isolate our variable of interest. And that is the price, which is the wage rate. So let's work with this. So we have 2p equals 100 minus D, and then that simplifies to 50 minus D over 2.
+And then, because it is wage that is being increased by X, so we are going to add X to the right hand side. So this is how we're going to incorporate the shock by adding it to the right hand side.
+So then this will also be subsumed into this, our variable of interest that the shock is manifesting through. So this is, we have this expression now.
+And since we have to find our equilibrium wage rate now, given this changed condition, so our variable of interest is the new wage rate in terms of X, we have to take this equation.
+And we have to restate it in terms of quantity of labor demanded, so we have to restate it by moving D to the left hand side.
+So once we do that algebraic manipulation in terms of X, we have 100 plus 2x minus 2p. And now we have to find the equilibrium wage in terms of X. So we just said D equals S.
+D is 100 plus 2x minus 2p. And S is 100 plus p, it does not change. So we do algebraic manipulation and we have to now isolate p again.
+So we do our algebraic manipulation, we get 2x equals 3p, then 3p equals 90 plus 2x, p equals 30 plus two thirds of X.
+So now remember that the federally imposed minimum wage for in order for to no longer be binding, the new equilibrium wage rate has to be at least 40.
+So we're basically coming up with a benchmark, essentially. So what we can do is we can go ahead and write 40 instead of p over here, we're going to write 40.
+And then we solve this equation. So then that is going to give us 40 equals 90 plus 2x, because we have exact values for everything now, except for X, then that makes it all that much easier to back out the exact value for X as well.
+So, then we're going to do 120, 90 plus 2x, 2x equals 30, X equals 15. So the increment has to be at least 15 in order for the minimum wage to no longer be binding.
+Okay, now in the same long question, we have another part further down that also deals with shifts. So we're going to go over that as well.
+This is the sixth part of the third section in midterm one. So the government noticed that when taxes on workers went up, wages also went up. Suppose that instead of a $40 minimum wage, the government taxes each worker by Z dollars, where Z is greater than zero, to raise worker wages.
+Express the equilibrium take-home post-tax wage as a function of Z, where Z is equal to alpha plus beta Z.
+So, now this is a bit tricky because the thing that is being affected over here of our two forces is the gross or pre-tax wage.
+So, P on the supply side, that is our gross or pre-tax wage that workers are receiving before they deduct taxes from it and send that check to the government.
+So now we're looking at the supply of labor. Okay, so let's work through this. Okay, so now we have our labor supply. Again, let me reiterate that P is our wage.
+Now Z, we are going to add Z as a component, we're going to think of Z as a component of pre-tax wage. So the pre-tax wage that worker receives pre-taxes the part that is going to be deducted from it as tax is still a part of it when it's pre-tax.
+So, keeping that in mind, let's work with this. So, we are again isolating our affected variable, which is P.
+Now we're going to incorporate Z into it and Z we are going to add because the consumer hasn't paid taxes yet because P is their pre-tax wage.
+That is why we are adding Z over here. Okay. Now to find equilibrium, we again have to bring S to the left hand side because we are backing out our equilibrium wage rate in order to do our subsequent calculations.
+So in order to do that, we have to express both demand and supply equations where quantity is on the left hand side so that we can set them equal to each other. So let's do that again.
+So we have S equals P plus 10 minus Z. So we have our labor supply equation with Z implemented in it. Now, let's find the equilibrium wage and quantity of labor.
+That is just a matter of setting D equals S. So we have 100 minus 2P equals P plus 10 minus Z.
+And so this is going to become 90 equals 3P minus Z. 3P equals 90 plus Z. P equals 30 plus Z over 3. This is pre-tax wage.
+So we have pre-tax wage now. Now what we have to do is calculate post-tax wage. Post-tax wage means that we take this and we subtract the amount of tax from it.
+So we know that the tax is Z. So all we have to do is subtract Z from it. And then this becomes post-tax. So this is going to become post-tax once we take this and subtract Z from it.
+So this is going to give us 30 minus 2Z over 3. So now we have post-tax wage as a function of Z.
+Where our alpha is 30 and beta is minus 2 over 3 multiplied by Z. And this also tells us that because the full amount of tax is Z.
+So consumers or people who are supplying labor, workers, they have responded to the tax by curtailing their supply of labor in the market.
+And in that process, they have passed some of the burden to the employer, but not all of it, just one third of it. So they are still paying two thirds of the tax. So that is their incidence of the tax.
+Now, before we move on to our next topic, which is related to shifts and elasticity.
+Does anyone have any questions about what we just discussed?
+Hi Ayesha, thank you so much for organizing this.
+Why do you have to subtract Z again, can you repeat that? So once you find P = 30 + Z over 3, why do you have to subtract that again?
+So because when we were working with P before, P is actually pre-tax wage. So we're working with pre-tax wage. And then in order to make it post-tax, we subtract Z from it.
+OK, and then in the set up of the problem, you have P = S - 10 + Z. Just intuitively, it's not quite clicking with me why you added Z there.
+So, of course, when we rearrange our labor supply equation, where we take P to the left hand side, that is wage, and then we have an expression for wage in terms of labor supply, right quantity of labor supply.
+And so when we have our wage, because the P is pre-tax wage, right? So in pre-tax wage under the new conditions where the taxes being levied, when it is pre-tax before tax, then the part that is eventually going to be deducted in taxes is a part of it, of the pre-tax wage.
+Got it. Would it be correct to set it up such that it's S = 10 + P - Z?
+Of course, absolutely.
+Yeah, absolutely.
+Yeah, P - Z is what you get at the end.
+Yeah, it would definitely give you the same answer. And I'm really glad that Valeria brought this up, because it just goes to show that with these things, especially there are multiple ways of doing it. And so if there is another way that seems intuitively more clear to you, then you know I definitely would encourage you to go ahead and do it that way, because the way that she's describing it, that is absolutely correct.
+As well, when I, towards the end of this, solving this question when I said when we discussed incidents that consumer labour supply workers are going to respond to the tax by curtailing their supply and try passing some of that incident on to the employers.
+So, yeah, so the another way that it is manifesting, but indirectly is that they are reducing their labour supply. So if you were to have supply on the left hand side when you began with this and then subtracted Z from it, then that is you mathematically doing it that way that they're curtailing your labour supply.
+So absolutely you can do that.
+Okay, thank you, Ayesha.
+You're welcome.
+Okay, so let's move on to our next topic which is about shifts and elasticity.
+So, now this is a question from the first midterm as well, and it deals with both shifts and elasticity. So we're going to discuss that. Now, in 1998 the Kenyan government confiscated and burnt 12 tonnes of elephant ivory in a gesture to persuade the world to halt the ivory trade.
+They hope that the gesture would reduce demand for ivory by bringing attention to illegal poaching. Assume that demand and supply are neither perfectly elastic nor perfectly inelastic.
+What is the effect on price in the ivory market if the gesture is effective? Now, first of all, I want to distinguish here what is meant by the gesture being effective versus it not being effective.
+So the first thing that's going to happen, let's suppose that the gesture is effective, then what are the implications of that? So what's going to happen is that first, because supply, this is an external shock that has constricted the supply of ivory.
+So then what has happened is that it has caused the supply curve to shift inward. That's the first thing. And then because this has happened, then consumers have noticed that there is illegal poaching going on.
+And then because of them taking notice, they reduce their demand for ivory, elephant ivory. Because of this action by the government, they have effectively reduced their ivory consumption causing their demand curve to shift outwards.
+So there are actually two exogenous things that are going on. The government took a stance and they made this very public decision of demolishing a huge number of elephant ivory.
+And then that got the attention of consumers and they said, okay, illegal poaching is wrong, we should not be consuming it. So then that reduced the demand for it.
+So that is what the gesture being effective means. But it being non-effective is that for sure, definitely the supply of the elephant ivory is going to decrease because the government has burnt it. So it has decreased, but it fails to bring any attention on the
+consumer's part to illegal poaching. So nothing happens to demand. It does not shift inwards. And so the demand curve stays where it is. So that is what the gesture being non-effective means.
+Okay. So what is the effect on price in the ivory market if the gesture is effective? So with the price, it would be that
+the effect on price is ambiguous. And the reason for that it being ambiguous is that when supply reduces, we know that demand has reduced, but we don't know by what extent it has reduced. Maybe the
+magnitude of effect for demand, it might be lower than that for supply, or it might be greater than that. If it is lower, then that means the price would increase because that is what happens
+when supply reduces is that you have a higher equilibrium price to deal with. And so some of the demand getting reduced would curtail some of that effect. But in the end, you would end up with a higher price than before. And conversely, if the
+demand effect is larger in magnitude, then you would end up with a lower price because if you have a lower demand, then you end up with a lower equilibrium price. So we cannot make a meaningful conclusion about what is going to happen to price, but quantity, of course, is definitely going to reduce.
+So that's one thing. And then another thing is we definitely know what is happening to quantity on the market. The quantity that is traded or the quantity that is available, they're all unambiguously going in the direction of being reduced. But with if you have both forces acting, which is the case with
+the gesture being effective, then we cannot conclude what's going to happen to price because you have two effects that are opposing and you don't know which one is larger than the other, or they could even cancel each other out. We don't know that. So that is something to keep in mind. Now let's
+look at some more questions in this that if the gesture is effective,
+Ivery's price elasticity of demand can or cannot be estimated from this shock. So if the gesture is effective, then we are working with two demand curves over here.
+So we have first this point of intersection that we are observing and then we are observing this point of intersection. Unfortunately, the problem is, even though they are two data points, but we are observing them on two completely different demand curves.
+So in order to estimate elasticity of demand, you have to be on the same demand curve. Otherwise, you're trying to hit a moving target. So it's not going to work.
+It is basically illogical to do it this way because it's just not the same demand curve. It's a different demand curve. You wouldn't be able to do it if the points were on the same demand curve, which is what we see in this case where the gesture is not effective.
+But it is intersecting it at two different points, but it's the same demand curve and we have an external shock to the market that is not operating through these. So there isn't any endogeneity in it.
+And we can definitely conclude you know cause and effect. So then we can do price elasticity of demand using these two data points because there is nothing else going on. It's a clean, you know, we have two data points on the same demand curve.
+And we have this region, essentially, that is going to allow us to empirically derive the price elasticity of demand.
+Okay. So does anyone have any questions about this?
+Aisha, could you please tell me, so what's the elasticity elasticity in this question?
+Well, in this question, we would need some numbers in order to do elasticity. So we know that quantity has reduced of the supply curve. We can quantify how much the supply curve shift is, but because we need more information on the curves themselves.
+And even if not that, then at least we need to know what the price is, which we don't. But if we did, all we would have to do is see quantity demanded before, quantity demanded after, and that would give us our change in quantity demanded.
+And then the difference between these two points over here, that is on our vertical axis that would give us the change, that would be delta P, and then this point would be our P and Q. So we just, it's a matter of plugging them in into the elasticity of demand equation, which is delta Q over delta P, P over Q.
+And if we have those data points realized, we can just plug them in and get elasticity of demand.
+Does that answer your question?
+Yes. Yes.
+Okay, perfect.
+So now, one of the students wanted to discuss when is it in a country's own best interest to trade. So when we discussed comparative advantage and the benefits of specialization, according to your comparative advantage, then there is, you know, at a larger level, there is definitely a benefit to doing that, that, you know,
+there is a larger quantity that is being produced overall and there is more efficient production across both countries. But for an individual country itself, is it in its own best interest to specialize or not?
+So, here's how I would recommend thinking about this.
+So we do when we're looking at the production possibilities of two different countries, as you're given in your questions, where you're asked to look at comparative advantage, be it in the form of how much could be produced or how much resources are required to produce something.
+So, when you are given that information, sometimes you might come across cases where one country clearly has an absolute advantage compared to the other one. And so an absolute advantage basically means that the country is, you know, for any given level of resources, it's just better
+at production. So it's able to get more done than the other country and it could be, you know, because maybe they have better technology or, you know, better production processes or something like that.
+So, if a country has absolute advantage, would it be in its own best interest to trade? And so again, here comes the aspect of comparative advantage. So comparative advantage is distinct from absolute advantage because we are talking about opportunity cost.
+So opportunity cost is even though it's not exactly a monetary cost, but it is telling you what you're foregoing for producing something.
+Right, so it is a cost in a way. And so if you are in a situation where the country, even if it has an absolute advantage, if the other country has a lower opportunity cost for producing a certain good, then yes, it is in that country's own best interest to trade with that country and to specialize in the good that it itself
+has a comparative advantage in, let the other countries specialize in the good that it has a comparative advantage in. Because in any country's point of view there are also the consumer base of that country.
+And first of all, there is, you know, the aspect of having more supply available for everyone. So, the domestic consumers for the other good would be facing a lower price for that.
+And they're able to consume more so their production possibilities have increased as well. So then that would result in overall larger welfare for everybody.
+So by virtue of its implications for welfare it is even in a country's own best interest to trade when the other country that it's thinking of,
+you know, if it's thinking of abolishing an autarky situation and it wants to specialize and trade with another country, if the situation is such that the other country has a comparative advantage, that it has a lower opportunity cost for producing a certain good,
+then it is in the country's own best interests irrespective of it having an absolute advantage to specialize in the good that it has an comparative advantage on its own and let the other countries specialize in the good that it has a comparative advantage in.
+So, does anyone have any questions about that?
+Okay.
+Perfect. So, let's move on to costs. So now,
+this, the topic that was submitted to us, it was basically about distinguishing,
+algebraically between fixed costs and variable costs. So there are a few things to keep in mind. You are going to face fixed costs whenever you have a situation where at least one of your inputs is not variable, where your input, one of your inputs is fixed,
+then that is going to be a situation where there will be fixed costs. And if you are in a situation where you are able to choose an input mix,
+so you're able to vary how much of either input or all your inputs that you're able to use, then all your costs are going to be variable.
+So, when this topic was submitted to us, the learner pointed out handout six, which has this cost function that is of the following form,
+that you have Q squared plus one, and the setup of this is that the firm can vary both its capital and labor. So it's using two inputs capital and labor, and it's able to vary both of them. But then the question
+or the explanation also makes it clear that this one over here is not a fixed cost. It is a variable cost. So how can that be? So let's discuss that a bit. So generally when you have a cost equation,
+right, it could be I mean there could be variations of this, but essentially, it's like this that you have A plus BQ. So A is a constant and that is usually your fixed cost, okay.
+Given a situation where at least one of the inputs is fixed and cannot be varied, then this is the fixed cost, which is a constant. And then the variable cost has a coefficient associated with it.
+And because it has Q or any Q term with it, so then you know it varies with the level of production that is going on. And if Q is equal to zero, if there is no production going on, even then A is still being incurred.
+Okay, so that is how you know that this is fixed cost. Then why is this one over here not a fixed cost?
+So the thing is that we were saying if production is zero, this still has to be paid. And in that setup, they made it clear that if production is zero, this is not going to be paid.
+So this, what the way that you I recommend thinking about this is that when one of your product, one of your inputs is fixed, you will be incurring a fixed cost because of that input.
+And you should think of it in terms of ranges. So if I am paying a cost even if my production is zero, I mean that means that you've set everything up, but you're not producing anything.
+And then if you were to start producing then, you know, the Q terms would factor into this. So even if you're producing nothing, you're still paying rent for this piece or you're still paying the rent on your capital because you have to.
+So if you are doing that, even if your production is zero, then that is your fixed cost. And if you are, and your fixed costs can actually vary by how much you are employing of the other input.
+And this especially comes into play when you have when you're working with substitutes. So with substitutes, you know, you could have something that is more productive than the other, but because you're not able to vary one of your inputs.
+So you are confined to using a mix of them where one of them is fixed. And so in that case, if one of them is more productive that could even have implications for the fixed costs that you end up with.
+So it is. Here's the bottom line. If you have an input that is fixed, you are going to have fixed costs, but that fixed cost itself. The equation that you have would vary when your input has the other input you're waiting the quantity of how much you're employing of that.
+When that changes, whether you're producing nothing or you are producing something.
+And so it's always helpful to look at both of these factors.
+So that is the discussion on fixed costs versus variable costs. And another thing, a way to think about this is that whenever you are looking at your VC or variable costs from an equation, then you are looking at those terms where you have Q with them.
+So it could be any coefficient with Q squared or you know anything with Q that is going to be a variable cost. And with that, what you have to do is you can also think of it in the way that it's affecting marginal cost.
+So when you take the derivative of your cost function, then you are basically only dealing with those terms that have Q with them because it's varying with production.
+So when you're producing an additional unit, you're still paying the rent. There's not going to be any effect on that. But the variable inputs that you have, they are going to have an implication for what your marginal cost is going to be for that additional unit that you produce.
+So does anyone have any questions about that before I start discussing the firm shutdown conditions?
+So Aisha, so in this problem, one is the fixed cost, am I right?
+No, one is not the fixed cost because first we have established. So the place where this comes from is handout six and over there, they said that both your inputs are variable.
+So the firm is able to choose how much it is using of capital and labor. And because of that, it is not fixed cost, because even if they were not producing something, they don't still have to pay this one.
+Another way to think about this is that this equation actually, what we should do here is that this equation applies for a range. So we could say that C of Q equals Q squared plus one.
+If Q is greater than zero and C of Q equals zero, if Q equals zero.
+So then that tells us because when production is zero, they are not paying that one. So then it is not the one is not a fixed cost.
+Does that make it? Does that answer your question?
+Yes, yes.
+Perfect. Okay, so with the firms shutdown conditions, it's very simple that when you are in the short run. So we define the short run as a period. Generally, we define the short run as a period where you're one of your inputs, at least one of your inputs is fixed and you're not able to vary that.
+So in those situations, firms want to cover at least their variable costs that they have in terms of the revenue that they're getting.
+So their shutdown rule would be if the price that they have is lower than their average variable cost. And so you might have seen situations and we are going to discuss a question like this, where this comes into play, that we have firms or producers who are supplying, even though they're making a negative profit.
+And that is because they are in a situation where they're in the short run. So they're still holding on till they're able to vary all of their input, because there is a possibility that they might earn a profit or break even in the long run.
+They will take a loss. They will still take a loss in the short run, as long as they are getting a price that is greater than their average variable cost. If it is lower than that, then they're going to exit in the short run as well.
+And then with the long run, you basically want, because all costs are variable. So we just say, I mean you could say the same thing, but you want that the firm is covering its average total costs.
+But all costs are variable in the long run. So the firm has to at least cover its average total costs, otherwise it's going to exit. So when you are deriving a firm's supply curve, then you have to think that for what region of prices is the firm going to supply.
+And if you ever have a price where it is lower than their average total cost, then you can put in a condition that till this point of price, is the firm going to supply a nonzero quantity and any price below that, then the supply is going to be 0.
+So that is a way of expressing the supply curve.
+Okay.
+So does anyone have any questions about this?
+Hi Aisha.
+Hi, question. Yes. Yeah. So you mentioned that in the short run, the firm tries to keep, like though it has one of the fixed cost, but then it still keeps trying to vary its cost till it can. Does that what you said?
+So, if I understand it correctly, the firm incurs a loss in the short run. But also that because in the long run there are other production possibilities that will be available to the firm.
+So if you think about the long run average cost curve, it was enveloping several possibilities. So maybe the firm has to operate on a different scale than what is available to it right now.
+So if it is able to vary that in the future by the time that the future comes, then it is possible that it might be making a profit, or it could be breaking even. So if it is able to collect a price that is higher than average variable cost, but because of fixed cost, it's still making a loss, as we're going to see in an example, then it's still going to remain.
+In business, and then in the long run, if it is still making negative profits, then it's going to exit.
+Okay, thank you.
+Okay.
+Now, yes. So here we are on that topic. So we're going to discuss negative profits now, okay. So, this is a question that is from the second midterm.
+This is the long question about the hot dog sellers. So now suppose that Fenway Park has space for another potential hot dog seller who can make the same hot dogs with the same marginal cost as you. So the question begins with you as a hot dog seller, and it does discuss another venue but
+for the purposes of this question we're just going to focus on one of the venues, which is Fenway Park, and has to pay the same amount of rent so that rent is $100
+for the space, and the marginal cost is $2. Okay. And so, the person, the other hot dog seller,
+who's would be our competition or maybe a duopolist with us, we'll see that person has an identical cost structure to us. Okay. So customers will always buy from the cheaper seller but when the price is the same they are indifferent and buy randomly, that is, each seller gets off of the customers.
+In the questions that are part of this problem assume hot dog sellers are competing over price, not quantity. If you and the other hot dog seller agreed to charge the same price that maximizes each's profit, what would this price be?
+So, let's see that. So first, for context, the demand at Fenway is $100 minus $5p. So this is essentially our market demand.
+And then because the marginal cost for each seller is $2, so you could think of it as a horizontal line, the supply curve is a horizontal line at price $2. Okay.
+And so, renting the space costs $100, which is a fixed cost since it is the same regardless of the quantity of hot dogs produced, if both sellers cooperate they are acting as a monopoly. The quantity they jointly decide to produce is determined at the following point.
+So, we know this, it's when if the sellers are acting together to maximize their joint profits they're colluding they're cooperating so they are going to jointly act as a monopoly and the monopoly decides that the price is the quantity that it's going to produce is determined at the point where marginal revenue equals marginal cost, right?
+So, we know marginal cost is 2. And then for marginal revenue, we know that marginal revenue is the derivative of total revenue with respect to quantity.
+So we are going to take our quantity. I'm just replacing the Q_Fenway overhead with a small Q, and so it's going to be $100 minus $5p. So, because recall that our total revenue is equal to price into quantity, right?
+So, we're bringing it into a format where we get it in terms of quantity. We want an expression for price in terms of quantity. So once we rearrange that we get p equals 20 minus Q over 5.
+So let's multiply this throughout by Q and that is going to give us our total revenue. So that is going to be 20Q minus Q squared over 5 and the derivative of this, which is our marginal revenue is going to be 20 minus 2Q over 5.
+Let's set it equal to marginal cost. So that is going to give us 2 equals 20 minus 2Q over 5. And once you solve this for Q, it gives you Q equals 45.
+So this is the quantity that they're both jointly going to produce. So the half of this 22.5 because they are jointly acting as a monopoly.
+So they're each and their cost structures are identical. So they are going to produce half and half. So each is going to produce 22.5 because there is an assumption in the setup of this question that you can sell fractions of hot dogs.
+So then we have the price at which consumers are willing to demand 45 hot dogs. So you have to take this quantity and plug this into the demand equation, the market demand equation, and that gives you a market price of 11.
+Because remember, even though the marginal cost curve is the supply curve, but they end, they do use the intersection of marginal revenue and marginal cost to determine how much they're going to sell.
+But monopolists always obey the demand curve. So they are going to charge the price where this touches the demand curve because monopolists are price makers. They have the market power to do that. So that's why we get this from the demand curve.
+So this is our market price. So then we have to see what the profits are going to be. And because this is a duopoly, the two sellers, duopoly means that there are two actors and it's an oligopoly, but it's a cooperative oligopoly.
+So they're both acting together as a monopolist. So as this is a duopoly, the two sellers will split their profits equally and they will each produce 22.5 as we discuss. And so what are their individual profits are going to be. So we can denote profits as pi and just the letter pi, not the numerical value of pi.
+So we have price 11, each seller is producing 22.5 hot dogs. This is revenue. And then they are the costs that they're incurring because each hot dog costs $2 to make so it's 2 multiplied by 22.5.
+And then they are also paying rent. Each of them is paying rent. So then once you solve all of this, you end up with 102.5. So that is going to be individual sellers profit.
+Now with this profit and is often a problem with collusive oligopolies is that they are unstable because parties have an incentive to cheat. And in this case, they definitely do. So the question asks you that are you going to cheat?
+And yes, you you would because you are able to get all the market share even if you reduce the price by one cent. So even if you were selling the hot dogs for $10.99, you would get the whole market share.
+And then your the other party with you, the other hot dog seller, they're going to be making zero. So that is definitely going to happen. So then once two producers engage in a price competition.
+And the but but trans style price competition, then they are going to keep undercutting each other until they get to the point where price is equal to marginal cost.
+And so we that is the natural conclusion of this that both hot dog sellers are going to end up at the point where the price that they're charging is just hovering at their marginal cost, which is $2.
+So they will be making their revenues are going to cancel be canceled out exactly because of their costs. In that way, they are breaking even.
+But they are going to be making a negative profit because they have to pay rent anyway.
+This is the short run. Right. Because one of their inputs, the space that they're renting is fixed.
+So they will be taking that loss in the short run. So both of them will end up in a situation where they are making a loss of minus 100. So a negative profit.
+Okay. Does anyone have any questions about this?
+Okay.
+Perfect. So now our next topic is about oligopoly's. This is from the final this question. So you are asked to determine whether a group of private schools are behaving like a cartel.
+Demand for private schools is given by this equation Q equals 3000 minus P and schools are charging a price of P equals 1000.
+So there are no taxes or subsidies given this is it is clear that schools are. So we have to determine whether they are, are they or are they not behaving like a cartel.
+So it does seem like we have we're working with a limited amount of information. But we have to see that with this information, are we able to draw a meaningful conclusion out of this?
+So we have to draw on theory that we have learned. And we also have to use these few empirical points that they've given us to see what the implications are.
+So let me talk you through that. So let's first think of what a cartel means.
+So schools are jointly if they were acting like a cartel, they would be jointly acting like a monopoly. And what do monopolies do when they are charging prices?
+So we have discussed this in the recitation for week six where we did a derivation that was about the relationship between price marginal revenue and the elasticity of demand for monopolists.
+OK, so cartel, we are straight away thinking of monopolist behavior. So marginal revenue is equal to price into one plus one over elasticity of demand.
+OK, so this is the marginal revenue. And because of with monopolists, because they are price makers, they are able to charge a markup, given what the elasticity is.
+So this is what this function is. This expression is basically illustrating. And if you would like to see how this is derived, then I recommend having a look at the notes for recitation six.
+So now we have this. Now, the rule for determining quantity to produce is as we just discussed marginal revenue equals marginal cost. So we have this expression for marginal revenue.
+So let's plug that in. So we have marginal cost equals. I'm just multiplying the P with these two terms inside. So we have P plus.
+P over epsilon sub D.
+And then once we rearrange this, we can get an expression for the markup above the marginal cost.
+So the markup above the marginal cost, that is basically like the proportion of the price that is over and above the marginal cost.
+And once you rearrange this, you see that it can also be expressed in terms of elasticity as minus one over elasticity of demand.
+And so elasticity of demand is conventionally negative. So if you're working with this formula, then you should retain its sign for elasticity of demand, as I'm going to show you.
+So we have. Now, one thing that I'm just going to point out here is that elasticity of demand.
+We know that the elasticity of demand in case of perfect competition is infinity, right? So if this were, sorry, it's negative infinity.
+So if this were negative infinity, we would end up with zero markup. Right. So in perfect competition, the markup is zero.
+OK. So with that prelude, let's continue. So in economics, in microeconomics, it is always very helpful to think of extreme cases and to think of benchmarks and then draw them.
+And then draw implications from them. So let's think of an extreme case. Let's think that what would happen if elasticity of demand were perfectly inelastic.
+So if it were equal to zero. Right. So let's plug that in here. Then what would we get? We would get minus one over zero, which would be negative infinity.
+So that means that they are earning in if demand is perfectly inelastic, then they're getting a negatively infinite markup. Right.
+OK, so this is a no-go. This is not right. It wouldn't be rational to operate here. So then let's think of a case where elasticity of demand is unitary.
+So it is equal to minus one. So then let's substitute that into our markup equation. So it is minus one over epsilon sub d.
+So let's do that. Minus one over minus one. That gives us one. So there is no markup. But that, I mean, there is a markup and it is exactly, you know, what is happening is that the producer is able to earn a positive markup in this case.
+So then we have one over here. And then in case of perfectly elastic demand.
+So we're thinking of and the next extreme case, which we just discussed in case of perfect competition, if our elasticity of demand is negative infinity, then we end up with a markup of.
+Exactly zero. OK, so now the monopolist has an incentive to operate on the elastic region of the demand curve.
+So we discussed this in the first week's recitation that when you have a demand curve, the elasticity on different points of it is not constant.
+It varies by point. And if you think of the elasticity formula, you have quantity delta q over delta P and P over Q.
+So even if the slope of the demand curve is constant, because P and Q change and they do oppose each other. So if one increases, the other decreases. And if one decreases, the other increases.
+Right. So for higher prices and lower quantities, you have in absolute terms a more elastic region of the demand curve and for regions where quantity is higher and.
+Price is lower you have inelastic. And so when we have looked at all our extreme cases, we have seen that it is not conducive for the monopolist to operate in the region of the demand curve where there would be inelastic, where there would be.
+Elastic demand that is not right for the for the monopolist. Right. So then the monopolist has to.
+Where it would not the monopolist, it's not conducive for the monopolist to operate on the inelastic region of the demand curve, but they have every incentive to operate in the elastic region of the demand curve.
+So that is the implication from doing this whole exercise. Now we have some data on the schools. So let's use that to see that the schools what region of the demand curve are they operating on.
+Right. So we have our.
+Demand equation.
+Let's.
+Clear this page, and so we have our demand equation, which is.
+Quantity equals 3000 minus P.
+Okay, so now we can see from this that delta Q over delta P the slope of the demand curve that is.
+Minus one. Okay.
+Okay, so we know that it's minus one, and then let's think of substituting this into the elasticity of demand equation. So we have elasticity of demand is delta Q or delta P multiplied by P over Q.
+So then this is going to be, we don't, we know what this part of it is, this part. So that's minus one. And then we can see how changing the points would affect it.
+So we have a situation where we have minus P over Q.
+And we would have unitary elasticity. When P and Q are exactly equal to each other. Okay, so this makes things much easier for us because we can come up with a benchmark. So unitary elasticity with that.
+When we did the exercise of looking at extreme values, then we deduced that the monopolist would like to operate on the elastic region of the demand curve. So the elastic region of the demand curve is from.
+It's from elasticity being unitary to negative infinity. So minus one to negative infinity in this region, the monopolist is going to operate.
+But it's not going to operate in the inelastic region where you have elasticities that are lower in absolute terms from one.
+Okay, so then given this information, let's see what the schools are doing. So the schools are charging a thousand.
+And if we were to get to a point where there would be unitary elasticity, what would that be on the demand curve? So we want a point where P and Q are equal.
+So we can just take this demand equation and we can instead of P, we can add Q because as they're equal, as they are equal.
+Q can be a placeholder for P. Okay, and then you can back out the amount that would be applicable to both of them. And so in this case, that is going to be two Q equals 3000, Q equals 1500.
+So we get Q equals 1500. We get price equals 1500. Now, notice this is the unitary point. Okay, so points below this price means that it is the inelastic region of the demand curve.
+Okay, so we see that the schools are charging below the unitary point. Below the unitary point is the inelastic region of the demand curve.
+Okay, so we are charging over there. So we can conclude with this information that the schools are not behaving like a cartel, because a monopolist would never or a cartel acting like a monopoly would never charge a price that is in the inelastic region of the demand curve.
+So we can make this conclusion definitively and answer is that the schools are not behaving like a cartel.
+So does anyone have any questions about this?
+Then let's move on to our next topic, which is on production quotas. So this is from the second midterm.
+And in this, we have a question that let's give some context as well. So suppose instead of implementing a price ceiling, the mayor decides to increase the number of licenses for fixie producers to 70.
+So previously there was a quota imposed in this market that the government was only giving out 25 licenses, so only 25 fixie producers were allowed to operate and now what's happening is that the government is relaxing that quota and now 70 producers are allowed to operate.
+So then we are, let's give some context. So the market demand for fixies is given by this equation, which is Q sub D equals 8.5 minus 2p.
+And then the long run cost function for each producer of fixies is C of Q equals 2Q plus 5Q squared.
+And so from this, we can derive the marginal cost, which is the derivative of this with respect to quantity and that is going to be 2 plus 10Q.
+So then we have to see first, we have to get the aggregate supply curve and the aggregate supply curve. So we have the marginal cost, as we've discussed before, marginal cost is the supply curve of a firm.
+And in order to get market supply now we know what the number of suppliers in the market is, so it's 70 suppliers, we just have to aggregate quantity all over them.
+But first, what we have to do is that I'm just putting S over here instead of MC. So you have S plus 10Q.
+But all we have to do is get an expression for Q, sorry, it's not S, it should be price. So we're going to get an expression for Q in terms of price.
+So then let's do that. So we will, once we algebraically manipulate it, take Q to the left hand side. We are ending up with P over 10 minus 1 over 5.
+So then our aggregate supply curve would just be 70 multiplied by this.
+So once we multiply through this by 70, we are going to have 7P minus 14. Now we take this market supply curve and we equate it to our market demand to see what the price is going to be, what the prevailing equilibrium price is going to be in this market.
+So that is going to be D equals S, and that is 8.5 minus 2P equals 7P minus 14 and that is going to be 9P equals 22.5.
+And so we end up with a market equilibrium price of 2.5. So what is the quantity that each firm produces at this price?
+Well, all we have to do is plug this into the individual supply function or the individual marginal cost function, which is over here. So once we do that, we have, so we have price equals 2 plus 10Q.
+And so price is 2.5 equals 2 plus 10Q. And then that finally gives us Q equals .005. So that is going to be our quantity produced by each firm or each fixie producer and then the quantity demanded in the market.
+So we have the price and all we have to do to find the market demanded quantity. We just have to plug it into our market demand equation.
+So that is going to be we have Q sub D equals 8.5 minus 2P and then we have 8.5 minus 2, 2.5 and this becomes 8.5 minus 5 equals 3.5.
+OK, so we know that the quantity demanded is going to be 3.5 in the market. And then you want to see what the quantity supplied at this price is.
+So you could take the price and put that into the aggregate supply function or you could just multiply the individual supply levels with the number of producers. So that would be .005 multiplied by 70 and that is going to give you 3.5.
+So quantity supplied and quantity demanded exactly equal each other and the market is in equilibrium.
+So the next question is about welfare from this quota. So remember, I told you that in this long question, we previously had a situation where there were only 25 fixie producers.
+So 25 to 70 fixie producers, what is the consumer surplus producer surplus and change in total welfare going to be?
+So now, things are quite easy at this point because you already have your demand equation, you have your supply equation. So all you have to do in order to get these points is that you have to find the intercept of the equations, the y intercept.
+And for that you just have to set quantity equals zero. So you will get the value where the demand curve cuts the vertical axis.
+And if you the market supply curve equation that you have, you can set that quantity in that equal to zero. So you'll see where it cuts the vertical axis.
+So the reason why we need both of these values is because our consumer surplus is our consumer surplus Cs is this triangle over here.
+So it is the area under the demand curve that is encapsulated by the price that is being charged. So it is the surplus for the consumers over and above what they pay.
+So what are they willing to pay the surplus of that over and above the price that they actually end up paying? That is their surplus. That is the consumer's welfare.
+And then for producers, we are looking at their profit. Right. So it's going to be the area above the supply curve, encapsulated by the price area above the supply curve, because the supply curve is their cost.
+And so what is the revenue above their cost that they are getting from this? And that is going to be their surplus. So that is going to be producer surplus over here.
+And so we it's just a matter of finding these areas, which you can do with simple geometric formula. So we just have to apply to formula for these triangles and we're done.
+So let's see that. So with consumer surplus, we have this area between 4.25 and 2.5, which is the base of the triangle. Then we have the length of the triangle that is 3.5 because that is the quantity that is being produced at equilibrium.
+And the price at equilibrium is 2.5. So we have all of this information. We just need to plug it in. And that is going to give us our consumer surplus, which is half into base into height.
+So we have half and then our base is 4.25 minus 2.5. That is 1.75 multiplied by 3.5, which is the height of this triangle. So that is going to be 3.5.
+And we end up with 3.0625. This is an exact decimal. It has a finite number of decimal places. So you can enter it exactly like this with all of its decimal places without rounding it off.
+And then the area above the supply curve encased by the market price. So in the same manner, we have the base of the triangle, this PS triangle over here, which is going to be 2.5 minus 2.
+So that is 0.5 and the height of the triangle, which is the same as before. So it's 3.5. So that is going to give us half into 0.5 multiplied by 3.5.
+And that is going to finally give us 0.875. Now this question also discusses that what is the total welfare from the quota change of 25 to 70 fixie producers?
+Now, here's the thing. You can, just to be sure, get the exact numerical value. So in much in the same manner as we aggregated over 70 fixie producers, you could aggregate over 25 fixie producers, get a market supply curve, do this whole exercise, and see what the surplus is going to be from that.
+But there is an even more essential intuitive way of thinking about this.
+We can definitively conclude that welfare is going to increase without doing the calculations. And why can we conclude that? Because think about it.
+When you are horizontally summing your supply curve, so first you had only 25 producers, then you have 70 producers. So if you plot those two supply curves, 25 producers versus 70 producers, you're going to have a flatter supply curve.
+And what do we know about one of the more ideal market structures in terms of efficiency and total surplus? That is perfect competition. In perfect competition, we have horizontal supply curves, which is, you know, as flat as a supply curve can be.
+And so if you have a situation like that, you are going towards maximizing total welfare.
+Right. And so if you think about a supply curve with 25 producers and then, you know, lower slope gentle, more towards a flatter curve that you're thinking of for supply, then you are moving towards a situation of perfect competition.
+So when 70 fixie producers gives you a situation that is closer to perfect competition than 25 fixie producers is. So by that virtue, of course, total welfare is going to be higher in this situation with more fixie producer licenses, then less.
+Okay. So does anyone have any questions about this?
+Okay.
+Then let's move on to our second last topic. So this is from the 10th problem set.
+So suppose an entire economy consists of two markets, tobacco and other goods in this economy secondhand smoke is known to be harmful and reduce the ability of all consumers to earn income.
+Still for the few individuals who consume it tobacco yields very high utility levels. What is the name of the phenomena by which consumer income in the other goods market decreases as a function of Q sub T, the exchanged quantity in the tobacco market.
+So there are a few things here, right. The phrase in the question income in the other goods market is, you know, directly referring to non smoking consumers, right, because they are.
+They have, you know, a certain level of income, they are not smoking, they're going to spend their income in the other goods market. Now, what is happening is that
+Secondhand smoke is harmful to people who don't smoke right. So it is a cost that is being incurred by those individuals who are essentially a third party. So smokers are enjoying their utility levels. They pay
+The price that they pay at the market for cigarettes, but there is an other cost to it in form in the form of secondhand smoke that is being incurred by the third party.
+And so with that, it impinges on their income, because it is harmful to them. And as the question sees that it does reduce their ability to earn income, the secondhand smoke does that to them.
+So it is reducing their income, it is impinging on their income. So once it's doing that, it is a third party cost. Whenever there is a third party cost that is not being paid by the direct party, then you have an externality.
+Okay, so this phenomena is externalities. We would call this externalities. Okay, whenever there is, you know, secondhand smoke is a negative, it's a classic example of a negative externality.
+And conversely, you could think of a positive externality as herd immunity. So if, you know, someone gets vaccinated against, you know, a viral infection, then even those who are not vaccinated benefit from that, because the people that they the vaccinated people, they seize to be vectors of transmission.
+So even though the third parties did not incur directly the cost of getting the vaccination done, but there's still there is a spillover benefit to them. So that is a positive externality. And over here we have a negative externality.
+So then the next question that we get in this part is the global tobacco industry has become increasingly concentrated in recent decades.
+Currently, the top three firms control 91% of the market, what will happen to this economy if the cigarette industry becomes a monopoly?
+So we know that when a market structure tends to go towards monopoly, like if you have a spectrum of perfect competition to monopoly.
+So whenever there is a move towards monopoly, then quantity is reducing the quantity available in the market is going to reduce. OK. So on one hand, supply is going to contract.
+If these tobacco industry goes towards being a monopoly, then definitely supply is going to be constricted.
+So there are two opposing effects of that. There is less cigarettes to go around. So then this is going to reduce the surplus of smokers.
+The high utility levels that they were getting for smoking cigarettes just by virtue of there being less quantity available of cigarettes, their surplus is going to reduce.
+So we have two parties, we have smokers and non smokers. We know one of the parties, their utility is taking a hit, so their welfare is reducing.
+OK, then the other effect is that the amount of income that is available to yes.
+Hi, I'm sorry I just missed it. Like how does the consumer surplus will decrease?
+The consumer surplus for the smokers is going to decrease because they, as it has been specified to us in the set up of the question, that the smoking party gains very high utility levels from smoking.
+So when the market goes towards becoming a monopoly that is going to reduce supply. So there are fewer cigarettes to go around.
+So because smokers do not have as much to smoke because the quantity available to them has reduced, that is going to reduce their surplus.
+OK, got it. Sorry, I missed that part. Thank you. No problem.
+OK, so then on the other hand, the other effect. So we have one effect that is, you know, reducing surplus.
+Then we have an opposing effect and that is on the individuals who are non smokers.
+So non smokers, as we discussed earlier, they have an income and the secondhand smoke is impinging on their income.
+So they have fewer. They have lesser income to go around in the other goods market.
+They're not interested in smoking, but they were facing the secondhand smoke and it was reducing their income.
+So they were facing an externality being a third party in this.
+Then the amount of cigarettes reduces. So the amount of secondhand smoke also reduces.
+And so the hit that their income was taking from the secondhand smoke is also reducing.
+So that negative externality is reducing as well. So their welfare of the non smoking party is increasing.
+Right. So we have two things on one hand for one party.
+Our surplus is reducing and for the other party, the non smoking party, their surplus is increasing.
+So what is going to happen to total welfare?
+We don't know what the magnitude of the effects are.
+We don't know that how large the smoking party is and how large the non smoking party is.
+And we also don't know that in the societal welfare function, what is the value that they place on the utility of either party?
+So because we don't have this information and because we have two opposing effects that are working against each other, maybe they could cancel each other out.
+Maybe one is overpowering the other. We don't know that.
+So therefore, the effect on total welfare is going to be ambiguous.
+We do not have enough information to draw a meaningful conclusion about what is going to happen to total surplus.
+So does anyone have any questions about that?
+OK. Now we move on to our final topic, which is about leakages. So leakages.
+When we discuss leakages in this course, we are, you know, talking about redistribution.
+So when we redistribute resources, redistributing income for distributive justice and the government,
+whatever policies that it comes up with in terms of taxes or transfers, et cetera, to support its citizens.
+So in those policies, whenever there is a redistribution involved, there can be some leakages.
+So with redistribution, you take an amount and you want as a policymaker for that amount to go to a party that is more deserving or is in need of that money or that income.
+And in the process of that, depending on how it is implemented, that money could leak.
+It could. What we end up with is something lesser than what was set off for reallocation.
+So those would be our leakages. Now, leakages could manifest in terms of administrative errors or any administrative issues.
+So there could be leakages from that. And then the leakage that we want to focus on particularly is for when there is a redistributive policy and it changes the behavior of citizens.
+So when it changes the behavior, that can also result in a leakage.
+So we're going to talk about that. That is what is depicted in this diagram.
+When we are modeling leakages, we are basically modeling the equity and efficiency tradeoff.
+So the intention of reallocation is equity, but it can compromise efficiency as well.
+So we're going to see how that might happen.
+So we have here a policy that is going to change individuals behavior, and we're going to see how.
+So we have three individuals. This is a figure from the modeling leakage lecture sequence for week 10.
+So this is the same figure as that. So we have three individuals, A, B and C.
+OK, so they had this budget line in black initially. That is what was available to them.
+And then the government decided that there should be a transfer to individuals that everyone should have.
+The transfer is such that everyone should have at least $10,000 available for consumption.
+So if an individual is not doing any work, if they're spending all of their time in leisure, even then.
+So the original budget line is black and then the new budget line, the segments of that are given in red.
+So it's this point over here, the red, then the black one still applies and then we have this red one again.
+So it's a segmented budget line. That's the new budget line.
+And so we have a situation where the government says that everyone should be consuming at least $10,000.
+And in order to fund this transfer, we are going to tax individuals who are working.
+So it is going to be like a progressive tax on individuals, the more that they earn, the more that they're going to be taxed.
+So what implications does it have for the choices that they're going to make after that because it is going to change their behavior.
+So let's start with individual A first. Individual A was working a bit and then they did have a level of consumption, but it was lower than $10,000.
+But then they noticed that with the new policy, they're able to get that much more leisure.
+And if you can see here, so we have this indifference curve D that is tangent to the new budget line segment over here that is near to individual A.
+So it's tangent over here. This means that this is now accessible to individual A and clearly it has way more utility for them than if they had stayed on their original budget line.
+So they have no incentive to work as little as they were doing before. They're getting so much more utility from spending all of their time in leisure.
+So they are going to move towards point D where they're just getting $10,000 from the government as a transfer and they're spending all of their time in leisure.
+Now, let's look at individual B. So individual B was also working and they were working, I think they were getting about $11,000.
+So then the policy causes the budget line to change.
+Now, you can see that for this individual, their original indifference curve is intersecting the new budget line. So it's not tangent to it.
+It is intersecting it. That means that their ratio for marginal utility per leisure over the price of leisure, which is wage, because it is the opportunity cost of leisure.
+Now, that has increased the marginal utility of leisure per the price of leisure because the price of the opportunity cost of leisure has decreased because of this new policy.
+Right. So there is an imbalance in the ratios and for optimality, we want to go to a point where the marginal utility of consumption per price of consumption is equal to the marginal utility of leisure per price of leisure because it has increased.
+They are going to equalize it by increasing their leisure and moving to point D. So individual B is going to do that, that they are also going to move to point D.
+So clearly, these two individuals, they were working a little bit and you know, it's not that unreasonable to think that, okay, so this is the implication that they're both going to increase their leisure.
+They're not going to work at all, even the little that they were doing before they are not even going to do that.
+So that little work that they were doing before, of course, it was good for the economy.
+But because of this policy of the government, where their intention was to redistribute income to those who needed has, you know, resulted in a leakage from the economy that this productivity that they had from these two individuals has also reduced because they're just waiting.
+Waiting for the transfer and they're getting so much more utility from that.
+So their behavior has changed and it has resulted in a leakage.
+Now, yes, Kashish. Yeah, so are you saying that leakage is not only about the redistribution of the funds like, you know, the leakage in that, but it also means the productivity loss?
+Yeah, exactly, exactly. Yeah.
+Okay. So then whenever there is a trade off. So when we say efficiency, we are talking about, you know, maximizing surplus as well.
+And in surplus, we have producer surplus, consumer surplus, all of those things. So, of course, we want, you know, more productivity in the economy. And with this redistribution, we unfortunately have an equity efficiency trade off where we're aiming for more equity by introducing this transfer, but it has resulted in an efficiency loss.
+Okay, so that's what's going on here. Now, let's look at another individual. So individual C, okay.
+So they were working a decent amount. They were getting, you know, $34,000 and they were working.
+Okay. And so with this individual, unfortunately, the problem is that this region.
+So individuals like individual C, now the impact on them from this policy is that they have to pay the more that the word the higher taxes they are paying to fund that transfer that the government is making.
+So given that now this is not available. This region of the budget line that they were on before it's not even available to them.
+Okay, so they have to operate on the skink red part. And then what this individual is going to do is that they are going to reduce the amount that they are working because they are not get that same level of utility is not accessible to them anymore.
+So their welfare has reduced. And so in response to that, they're going to say, Okay, well, then I'm not going to work as hard. Definitely I'm not going to spend all that time working.
+Because, you know, that it was a hair that the inverse of this is the amount that they were spending working. So they're going to increase their leisure hours in response to how the tax is impinging on their income and how their welfare has effectively reduced because of this policy.
+So then we are having even more productivity loss. So this kind of leakage is demonstrating the equity efficiency trade off from redistribution and how this is working through is the mechanism of changing individuals behavior.
+So it has changed their behavior of labor leisure choice. Okay, so then we are having productivity losses so we are having effectively less labor supply in the economy. So this is a leakage.
+Okay, so these are all our topics.
+For this session, if anyone has any questions, please let me know.
+Also, if you had any questions that came to us after that came to us after 1pm on yesterday, 1pm Universal time yesterday, then I was not able to get to them but I will post a written response to those.
+So, yeah, if anyone has any questions, please ask about what we covered today.
+Let me have a look at the chat.
+Can I have a quick question on leakage itself.
+Of course. Okay, so, you know, like, as per this diagram, this figure, we have to say like we will say that the society as a whole is worse off with this policy.
+And then definitely, you know, consumers, e, sorry like, as in the person E and C, so the person C is also worse off. But what about person A and B like should we say that you know they are well off or should we say that they are worst off because ideally they are getting more, you know, from this policy but they are not producing.
+Yeah, so that is that is a great question. So if we, you know, it again comes to the point of how they're factoring into the societal welfare function.
+So if we have a Rawlsian situation where, you know, these two individuals are, you know, being more valued their utilities being valued higher, more higher than, you know, an individual like individual C, then, of course, we would say that welfare, societal welfare has increased because of this policy but as we have discussed that
+the Rawlsian way of thinking or the Rawlsian rationale is not the most efficient one, necessarily. So
+what we can definitively conclude from this is that society has become less efficient and that there is a leakage in terms of reduced labor supply. And then when it comes to a question of societal welfare, then it depends on how society,
+and what weight does it place on the utility of individuals, such as A and B, as opposed to individuals like individual C.
+Okay, thank you.
+Very welcome. Does anyone else have any questions?
+Okay.
+Okay, so I'm going to conclude this review session, and thank you everyone for being here. Thank you for submitting your questions. I hope that this is helpful to you and you know I wish you the very best of luck for the proctored exam.
+And also thank you Aisha for this wonderful, wonderful presentation.
+It's, you know, it's gone on for almost two hours and I think I speak for all of us when I say, you know, we really appreciate it. We really appreciate it. So, not only for this session but for all the sessions you've done this term.
+It's, it's, it's been really special.
+All right, just echoing what Aisha said.
+I hope all the studying goes well, reach out as always if you have any questions, and I hope you have a great rest of your week.
+Thank you everyone. Bye.
+Thank you so much.
+Bye.
+My name is TrAcE.
+[BLANK_AUDIO]

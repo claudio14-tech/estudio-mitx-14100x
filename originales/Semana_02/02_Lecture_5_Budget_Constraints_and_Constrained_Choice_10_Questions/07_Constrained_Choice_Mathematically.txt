@@ -1,0 +1,220 @@
+
+Now let's show that mathematically.
+OK, now to remember this, we want
+to come back to the kind of marginal logic we were using
+last time, which is that the idea is
+you want to choose a point.
+You want to choose a point.
+You're thinking about the marginal decision
+over the next unit.
+You're trying to think, should I have that next pizza?
+Should I have that next movie?
+You're not coming and saying-- you don't immediately jump in
+and say six pizzas and three movies or whatever.
+You say should I have the next pizza?
+Should I have the next movie?
+And you keep doing that until you achieve a point where
+utilities maximize.
+That's how you think about these decisions.
+We do marginal decision making in this class.
+You think about should I have the next pizza
+or should I have the next movie?
+OK?
+So now we want to ask is, how do you
+feel about trading off the next pizza for the next movie?
+Well, the way you feel about it we represented last time
+by the marginal rate of substitution.
+Your marginal rate of substitution,
+which is minus marginal utility of movies
+over marginal utility of pizza.
+That's how you feel about trading off
+the next pizza for the next movie.
+Well, the market is telling you the rate at which you
+can trade off the next pizza for the next movie,
+and that is the ratio of the prices of pizzas to movies.
+And if we take the negative of that,
+we get the marginal rate of transformation.
+So at the optimum, we set the marginal rate of substitution
+equal to the marginal rate of transformation.
+Or more intuitively, we set the rate
+at which you'd like to trade off pizza for movies
+to the rate at which the market is allowing you to trade off
+pizza for movies.
+So in other words, think of this as a benefit cost calculus.
+This is your marginal benefit of the next pizza
+in terms of movies.
+This is the marginal cost of the next pizza in terms of movies.
+And so you are setting them equal, OK?
+And that's a general lesson we'll
+see in this class in number of contexts.
+You want to set marginal benefits
+equal to marginal costs.
+Now, I find the intuition easier if you rewrite this.
+A lot of this class is just how you capture the intuition
+but I find it easier if we rewrite this
+as follows-- the marginal utility of movies
+over the price of movies equals the marginal utility of pizza
+over the price of pizza.
+I find that easier because I think
+of this as sort of a bang for the buck equation.
+This is saying that, look, per dollar spent,
+you want your marginal utilities to be equal.
+Well, the marginal utility of movies over the price of movies
+is the per dollar utility, marginal utility of a movie.
+The marginal utility of pizza or the price of pizza
+is the per dollar marginal utility of a pizza.
+So the marginal value of the next dollar
+is the same spent either way at the best choice.
+
+Well, the negatives-- this is negative and this is negative.
+The negatives drop out.
+I just divided them.
+So to fix this idea-- OK, question about that?
+
+OK, so to fix this idea, suppose you're
+in a situation where the marginal rate of substitution,
+which equals the marginal utility of movies
+over the marginal utility of pizza--
+where that was-- with the marginal rate of substitution--
+let's use an absolute value now-- where an absolute value--
+the margin rate of substitution was greater
+than an absolute value, the price ratio.
+So an absolute value-- the margin of rate of substitution
+was greater than the price ratio.
+So in other words, the slope of the indifference curve
+is steeper than the slope of the budget constraint.
+So that point is like point A. Point
+A is a point where the slope of the indifference curve
+is greater than the slope of the budget constraint.
+What is true at point A in English?
+How do we think about what's happening at point A?
+Can someone tell me sort of in English
+what's happening at point A?
+Why is pointing A not in equilibrium?
+
+What's happened?
+Yeah.
+You can buy more movies and less pizza [INAUDIBLE]
+Yeah.
+And why would you want to?
+Because you'll move to a better indifference curve.
+You'd want to buy-- I'm sorry, more movies and less pizza.
+In other words, the point is-- the marginal benefit
+of the next movie, in terms of pizzas, to you,
+is greater than what the market's demanding.
+At that point A, you are willing to give up more pizza
+to get movies than the market's asking for,
+so you want to do it.
+So at that point, you're going to want to move.
+So let's look at this numerically.
+At point A, you have two movies and five pizza.
+So utility, which is a square root of P times M,
+so it's the square root of 10.
+What's your marginal utility?
+Your marginal utility for pizzas equals derivative utility
+with respect to number of pizzas,
+which equals 0.5 times M over square root of P times M.
+That's 0.5 times M over the square root of P times M, which
+equals 5 over the square root of 10.
+And at that point, the margin utility
+for movies, which is dU/dM equals 0.5 times P
+over square root of P times M, which equals 2
+over square root of 10.
+I'm sorry-- 0.5.
+0.5.
+dU-- you're getting two pizzas, so it equals 1
+over square root of 10.
+You're getting two pizzas, so 0.5 times P
+is 1 over square root of 10.
+So at this point, what is your marginal rate of substitution?
+The marginal rate of substitution
+is minus-- MU_M let's go back up here.
+Minus MU_M over MU_P, or in absolute value,
+it is 1 over square root of 10 over 5, over square root of 10.
+
+That's wrong.
+Yeah, you're right.
+I'm sorry.
+I was looking at the wrong thing.
+It's my bad, guys.
+Let's go back for a second.
+My bad.
+I was looking at the wrong example.
+We have at point A-- I was doing point B. At point A,
+we have five pizzas and two movies, right?
+So half of the movies is 1 over square root of 10,
+and half of the pizza is just 2.5.
+So this is 2.5-- I got this backwards, sorry-- 2.5
+and that's 1.
+So the marginal rate of substitution is 2.5.
+OK, it's 2.5.
+So once again, let me back up.
+I flipped it because I was on the wrong example.
+We're at five pizzas and two movies.
+So we differentiate this utility function.
+The marginal utility with respect to pizzas is 1/2 times
+the number of movies, which is 1 over square root of 10.
+Marginal utility of movies is 1/2 times
+the number of pizza, which is 2.5 of the square root of 10.
+The marginal rate of substitution is 2.5.
+So what that means is you would give up
+2.5 pizzas to get a movie.
+You want to give up 2.5 pizzas to get a movie at that point.
+How many pizzas does the market tell you
+you have to give up to get a movie?
+We're going to do raising hands, OK?
+Sorry.
+Half a pizza.
+So you won't give up-- you want a movie
+so badly, you would give up 2.5 pizzas to get a movie,
+but the market's telling you you only
+have to give up half a pizza to get a movie.
+So what do you do?
+You consume less pizza.
+You consume more movies.
+You move down away from pizzas towards movies.
+And that's why point A is not at equilibrium.
+Now, let's go to the example I was doing in my notes
+inappropriately.
+Let's look at point B and I'll get it right this time.
+Let's look at point B. OK, point B, where you
+have 10 movies in one pizza.
+P equals 1, M equals ten.
+Well, now the marginal utility of pizzas
+is 0.5 times M over square root of P times M, which
+is 5 over square root of 10.
+The marginal utility of movies is 0.5 times
+P over square root of P times M, which
+is 0.5 over square root of 10.
+So marginal rate of substitution, in this case,
+is 0.1, in absolute value.
+0.1-- in other words, you are seeing so many movies--
+and I can't even name, literally, I
+can't even name 10 movies that are out now--
+you are seeing so many movies that at that point,
+you would only give up a tenth of a pizza
+to get another movie-- give up a tenth of a pizza.
+But once again, how much-- or in other words--
+flip it around-- you would happily give up a movie just
+to get a tenth of a pizza, but if you have a movie,
+how much of a pizza do you get?
+It's half a pizza, right?
+So if you have a movie, you get half a pizza.
+So you want to say, gee, I want to give up some movies,
+and you will move back up towards point D.
+So that's why point A and point B do not make you happy.
+Because at those points, you are basically--
+your tastes are not meeting the rate of trade
+that the market's demanding.
+So basically-- once again, we're never actually trading
+movies for pizzas, but the idea is
+that point A-- since your marginal rate of substitution
+is greater in absolute value than the market price ratio,
+you want to essentially trade pizza for movies.
+That is, get less pizza and more movies.
+But if you go all the way to point B, then at that point,
+you've gone too far.
+You're saying, I'm sick of movies,
+so I'm to go back and trade some movies in to get some pizza.
+OK?
+Questions about that.

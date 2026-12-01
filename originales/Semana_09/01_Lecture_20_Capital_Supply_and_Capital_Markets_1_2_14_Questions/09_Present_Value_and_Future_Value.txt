@@ -1,0 +1,266 @@
+
+Now let's then move on to the next topic, which
+is talking about present value.
+
+So what we've talked about so far
+is the first half of what we need to know here.
+The first half of what we need to know here
+is-- where does capital come from?
+Where capital comes from is my decision
+to divert today's consumption to future consumption-- puts money
+into a pool that firms borrow from.
+They pay me an interest rate to borrow from that pool,
+and that's the return I get for that diversion.
+And as interest rate goes up, I may save more, I may save less.
+We typically think you save more.
+
+Now we're going to take this and apply this concept
+to asking a different question, which
+is how do you as a consumer think about $1
+received today versus $1 received tomorrow?
+How do you, a consumer, given this set up--
+how do you as a consumer think about $1
+received today versus a $1 received tomorrow?
+Can someone tell me why $1 received today
+is worth more than $1 received tomorrow-- next year?
+Why is a $1 received today-- ignoring inflation.
+Imagine it to be no inflation like there is now in the US--
+pretty much no inflation-- ignoring that.
+Why is $1 today worth more?
+Because you could save it.
+There's an opportunity cost to getting it tomorrow.
+If I get $1 today, I can save and have more than $1 tomorrow.
+If I get it tomorrow, I just have $1.
+What that means is dollars in different periods
+are not the same thing.
+You can't just add them up.
+You can't just say, well, if I have
+$10 today and $10 next year and $10 the year after that's $30.
+You can't do that.
+It's like saying if I have a pound of apples,
+a pound of steak, and a pound of gold, I have three pounds.
+That's ridiculous.
+You don't have three pounds.
+They're very different concepts.
+Likewise, you can say $10 today, $10 next year, $10 the year
+after is $30-- that's not right.
+Dollars in different periods of time
+are worth different amounts because dollars
+received earlier can be invested and yield more the next period.
+So the way we deal with this is we translate all future dollars
+into today's dollars through the tool of present value.
+
+The present value of $1 is the value
+of a payment in today's terms-- the value
+of a payment in today's terms.
+So for example, let's say that the interest rate is 10%,
+and you want to have $100 next year.
+Your target savings-- you've got your eyes on this whatever.
+It's $100 for next year.
+You want to have $100 next year.
+The interest rate's 10%.
+How much you have to save today?
+Well, we could say if you save an amount Y today,
+then tomorrow, you'll have Y times 1 plus I. So
+the future value-- so that's what you'll have tomorrow.
+That's the future value.
+So basically, more generally, the present value of any money
+is equal to the future value over 1 plus the interest rate.
+The present value of any money is
+equal to future value over 1 plus the interest rate.
+So if I want $100 today and the interest rate is 10%,
+then the present-- then I have to save $90.9 today.
+If I save $90.9 dollars today, it goes up at 10%,
+I will have $100 tomorrow.
+Now that's sort of fairly straightforward to see.
+But in fact, in life we don't just have money today
+and tomorrow, we have it in entire feature periods.
+Well, the basic concept is the same,
+which is essentially, what you do
+is if I give you a stream of payment at different times,
+you weight each payment downwards by how
+far into the future it is.
+So in other words, let's say that you
+say hey, Professor Gruber, loan me $30.
+I'll pay you $10 back each of the next three years.
+I'm a freshman.
+I'm good for the next three years.
+Well, what is that worth to me?
+Well, when you pay me back next year
+$10-- and let's say the interest rate
+is 10 that's worth $10 over 1.1 to me.
+What about when you pay me $10 two years from now?
+Well, if I have that $10 today, I
+could have invested it and then invested it again.
+So $10 two years from now is worth 1.1 squared.
+And $10 three years from now is worth 10 over 1.1 to the third.
+So actually, if you pay me $10 each the next three periods
+that is only worth $24.87 to me.
+Because that $30 today I could have invested,
+and I could have had that much money after three periods.
+
+So basically I'm giving you $30, and I'm
+getting back a stream of payments worth only $24.87.
+So I'd not make that loan to you.
+So more generally, the formula for the present value
+is the present value of any stream of payments
+is equal to payment in period 1 over 1
+plus I plus payment in period two over 1 plus I
+squared plus payment in period N over 1 plus I to the Nth.
+That is the present value of any stream of payments.
+You take each year's payment and discount it back to today
+based on the interest rate.
+And the further in the future it is, the less it's worth.
+
+Questions about that?
+
+Now that form is a total pain in the ass
+to work with, unless you're like John Nash
+and you do this stuff in your head.
+If any of you read A Beautiful Mind,
+there's a scene where he's in the math club at Princeton
+University and like doing these problems in their head.
+It's crazy.
+So I can't.
+Many of you probably can't.
+It's very hard when you have 20 periods
+to do that in your head.
+So one convenient shortcut we use in this class,
+and in general economics, is we talk about a perpetuity.
+
+A perpetuity is a payment that's a constant amount forever.
+Or approximately forever-- 50, 100 years.
+The value of a perpetuity, the present value of a perpetuity
+is equal to the payment over the interest rate.
+It's just the infinite sum of that series.
+So the infinite sum of that series,
+if there's one fixed payment, will
+be that fixed payment over the interest rate
+and that makes it easy.
+So if I say to you, what's the present value
+of $10 forever at an interest rate of 10%?
+It's $100.
+And that's what you get if you do the infinite sum of this
+of $10 forever.
+It's just the limit of the infinite sum of that series.
+
+So basically, the perpetuity is a convenient shortcut we use,
+but generally, you need to understand this formula.
+The present value is all those future values
+discounted back to today.
+
+Now the flip side of this is we could compute the future value.
+We could say, well, given you have money today, how
+much is it worth in the future.
+If I save $10 now how much will I have after N years?
+
+Well, if you save $10 today at 10%,
+then next year you have $11.
+
+But then you save that entire $11 and the next year you have
+$12.10 and so on.
+So basically what's interesting here
+is that the second year's savings is worth more
+than the first year's savings.
+Why is that?
+Because you're saving your savings.
+And this is called "compounding."
+You're saving your savings.
+This is called compounding.
+That the longer you leave the money in, the more you'll have.
+Indeed, the general formula for the future value of any payment
+is the payment times 1 plus the interest rate
+to N, which is the number of years you leave it.
+So this is the power of compounding.
+And this is where I get to be the parent.
+I have kids about your age, so I get to be the parent now--
+which is to tell you this illustrates why you guys
+need to save when you're young.
+This is why it is so important to be thinking
+about retirement savings even when
+you get your very first job.
+And let me explain why.
+Let's do a simple example.
+Imagine you intend to work from age 22 to age 70.
+You're going to work from 22 to 70.
+
+Let's say that's going to your working life.
+And let's say that the interest rate is 7%.
+Let's say we just know forever the interest
+rates going to be 7%.
+Now consider two different savings plans you might have.
+Plan one is you're going to save $3,000 a year for 15
+years and then nothing.
+15 years only just until you're 37 then you're done.
+
+So what does that mean?
+That means that after 15 years, by our formula,
+you're going to have $75,387.
+So using the actual formula writing it out,
+you'd have $75,387 in the bank after 15 years.
+Not $45,000, which is 15 times $3,000,
+because you earn interest on it.
+Then you're going to take that $75,000 and you're going
+to leave it alone.
+You're going to let it sit in the bank for the next 33 years
+till you retire.
+What are you going to have then?
+Well, you're going to have $75,387 times 1.07 times
+to the 33.
+Or you're going to have $703,010.
+Think about that.
+You saved $3,000 for 15 years.
+And by the time you retire, you have $703,000.
+That's you.
+You're the smart MIT student.
+Now let's take the impatient Harvard student.
+The impatient Harvard student-- they follow a different plan.
+They don't do anything for the first 15 years.
+But after 15 years-- so they do in 0 for 15 years
+and then they do $3,000 for 33 years.
+So they do the opposite of you.
+Nothing for 15 years and $3,000 for 33 years.
+What do they have when they retire?
+They have half as much-- $356,800.
+They have half as much as you.
+Think about it.
+They saved for twice as many years
+and they have half as much as you do.
+All because of compounding.
+
+Here's the way I like to explain it to my kids.
+How many folks here have been to the science museum?
+In the science museum-- you probably
+haven't been to the part I take my kids.
+There's a playground the top, and they
+have this cool thing where you drop a ball
+down ramps of different shapes.
+And what you learn is you drop a ball down a ramp that's
+steep and then flat versus one that's flat and then steep,
+you get there much faster with the steep and then flat.
+Why?
+Because of compounding.
+Because when it's steeper and then flat,
+you get to benefit from the accumulated
+velocity on the steep part during the flat part.
+Flat you go slow and then you go fast.
+Who cares?
+You're already beaten at the end.
+You want to go fast then slow.
+And that's what this plan does.
+That's compounding.
+OK and that's why you guys need to start saving.
+When you get to your jobs they'll offer you a 401(k)
+and you will take it.
+I will find you.
+I'll hunt you down and make sure you take it.
+Because that-- we'll talk later about how 401(k)s are an extra
+good deal.
+But just through compounding, you're going to want to do it.
+Later I'm going to explain why even more you want to do it.
+But just the virtue of compounding.
+You want to start early and start off
+with retirement savings.
+And you'll thank me when I'm long dead and you're retired.
+
+Questions about how this works?

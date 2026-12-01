@@ -1,0 +1,321 @@
+
+I'm going to draw two important distinctions that I
+need you to focus on, OK?
+The first is theoretical versus empirical economics.
+
+Theoretical versus empirical economics.
+
+Theoretical economics is the process of building models
+to try to explain economic phenomena, OK?
+It's the process of building models
+to try to explain economic phenomena, OK?
+Empirical economics is the process
+of testing models to see if they actually
+do explain economic phenomena and to understand
+how changes that theory predicts actually
+play out in the real world, OK?
+So basically, if you think about our case
+of the tax on fatty foods.
+We want to say, well, if you have
+a tax on fatty foods, that'll cause people to eat
+less Doritos and more apples.
+Well, theoretical economics is writing down
+the model which shows you-- and I'll
+show you why a price change would have these effects,
+and we'll show you that.
+We'll study that even starting next lecture, why the price
+change has that effect.
+Empirical economics would ask, well, how big is that effect?
+Is there going to be a tiny drop in Dorito consumption?
+A tiny increase in apple consumption?
+Or a huge shift away from one to the other?
+OK?
+So theoretical economics is about developing the underlying
+understanding of how things work.
+Empirical economics is about testing those models
+and understand their importance and application the real world.
+OK?
+Now the key once I said with theoretical economics
+is this tension of building models
+that are complicated enough that they can explain
+a wide variety of real world phenomena,
+but simple enough that you can actually write them down
+with relatively few assumptions and relatively simple math, OK?
+Now the assumptions in economics are
+going to be more or less appropriate
+in different situations.
+But what makes economics great, and quite frankly
+what makes us the highest-paid of the social sciences,
+is that we can, with very few pretty basic assumptions,
+explain a wide variety of phenomena in the real world,
+OK?
+We're never going to get it perfectly,
+but you'll be amazed at how the small number of assumptions
+we need to make to explain an enormous number of things.
+And that's the power of economics.
+And that's why a lot of economics profession
+is resistant to getting too complicated.
+Because in some sense, once we get too complicated
+we lose our power.
+OK?
+That basically our power comes from the fact
+that with relatively simple tools
+we can explain a wide variety of phenomena.
+So that's the first distinction.
+The second distinction is positive
+versus normative economics, OK?
+Positive economics is the study of the way things are,
+while normative economics is the study
+of the way things should be.
+Once again, positive economics is the study
+of the way things are, whereas normative economics
+is the study of the way things should be.
+It is very important you don't get these mixed up.
+It's going to be hard not to.
+But it's very important we keep track of these
+and understand when we're just trying to explain something
+and when we're actually trying to make
+a statement with some policy content
+or some content about well-being.
+So a great example in how to think
+about this, one of the best examples of microeconomics
+at work in my lifetime, is eBay.
+Auctions on eBay.
+Now auctions are a great example of what we call
+a perfectly competitive market.
+And we'll get into perfectly competitive markets
+starting in about five or six lectures.
+After the first mid-term when we start doing producer theory,
+we'll start to talk about perfectly competitive markets,
+OK?
+Perfectly competitive markets are
+markets where producers offer a variety of goods,
+and consumers get to choose freely
+from a bunch of producers and find the match that
+works best for them.
+And that's really eBay.
+It's low shopping cost, easy to compare a lot of options,
+and you can choose the option works best for you.
+OK?
+What this does is this allows the market-- in this case,
+eBay-- to allocate goods to the consumers who
+value them the most.
+To basically say, look, if I really want that,
+in the words of Weird Al, that Alf lunchbox.
+OK?
+You guys don't even know who Alf is.
+You guys remember the Weird Al song
+made from The Backstreet Boys?
+"I Bought it on eBay?"
+God, so old.
+I'm so old.
+OK, whatever.
+So you want to buy something on eBay,
+and you want it more than someone else,
+you'll outbid them, you'll get it.
+It's a great example of markets at work.
+People who want things the most get them,
+because they bid the highest.
+And there's sniping and little things
+which make it a little tricky, but roughly speaking,
+someone who wants it the most gets it.
+So it's a great example of the market at work.
+And this is obviously very popular among consumers.
+eBay's an enormously valuable company at this point, OK?
+Now one example of an eBay-- a long time
+ago, early in eBay days-- of an eBay auction that
+got a lot of attention was someone
+put their kidney up on eBay.
+Someone said, I'm willing to auction off,
+I have two kidneys, I only need one to live.
+There are people out there who need
+a kidney to live, their kidneys aren't working,
+I will auction off my kidney.
+So what happened?
+They put it on.
+The bidding started at $25,000.
+And by the time eBay shut it down,
+saying this isn't really something we're meant to do,
+the bidding had gotten up to $5 million for that kidney.
+And then eBay shut the bidding down.
+Now let's talk about the positive
+and the normative analysis of that example.
+The positive analysis is, why did the price
+get to $5 million?
+This is $5 million like 15 years ago.
+Why did it get so high?
+Why did the price get so high?
+Well, as you'll start to learn on Friday,
+this is because prices in the market
+are determined by the twin forces of supply and demand.
+Once again, familiar terms to all of you,
+especially those who took high school economics.
+OK?
+Now the first example of using supply and demand,
+the first well-known example, was Adam Smith,
+who in the 18th century developed
+the diamond-water paradox.
+The diamond-water paradox was, look,
+diamonds are essentially useless.
+I mean, they have some industrial uses,
+but they're largely-- at that point
+they didn't have really industrial uses,
+they're pretty useless.
+Water is the most fundamental thing in the world.
+We can't live without it.
+And yet water was cheap or free, and diamonds
+are very expensive.
+And Smith asked, how could that be?
+And the answer is because it's what I've just
+described as the demand side of the market, which
+is how much people want it.
+People want water more than diamonds.
+But there's also supply side of the market, which
+is there's an infinite supply of water-- at least at the time
+there was, viewed to be-- and a limited supply of diamonds.
+And therefore, the fact that there's this limited supply
+means that the price gets high even though the demand may not
+be as high.
+So he called this-- and we're going
+to go through in the section on Friday
+how this works graphically.
+Now in this case, the demand for a kidney from someone
+who's dying is going to be pretty high.
+If you're a rich guy who will die without a kidney,
+you would pay approximately your wealth, if not more,
+to get one.
+And the supply is pretty limited because it's
+the only kidney for sale.
+OK?
+And so it's not surprising the price went through the roof,
+and would have gone even higher if eBay hadn't shut it down.
+So the positive analysis is pretty straightforward.
+And by the end of the section on Friday
+you'll be able understand it.
+I want to mention one other point, actually,
+about teaching style.
+Just pause here.
+We're going to try to do everything
+in this course three ways.
+And it's not overkill.
+We'll get intuitively, graphically and mathematically.
+So we would like you to understand
+all the basic concepts in this course at all three levels.
+Intuitively, graphically and mathematically, OK?
+So for instance, I just talked about some intuition supply
+and demand.
+On Friday the TAs will go through the theory
+and the graphics and the mathematics
+of supply and demand.
+But the goal for you, if you're really to understand the topic,
+is that you understand it all three ways,
+and that's our goal in this class.
+Now back to the example at hand.
+So the positive analysis, as you'll see on Friday,
+is pretty straightforward.
+High demand, limited supply, high price.
+The normative is a lot more interesting, which is,
+should we allow people to sell their body parts on eBay?
+OK, that's much more interesting.
+Now on the one hand, free market economists
+would say, why the heck not?
+OK?
+There are people dying all the time
+because the wait list for organs, kidneys and livers,
+is in the tens of thousands.
+There are people who die all the time
+because there isn't enough of a supply of kidneys and livers.
+There are many people who are reluctant to give them away
+but who would happily sell them for $500,000 or a million
+dollars.
+Think of it.
+Think of some poor person who's perfectly healthy,
+they're 40, 45 years old.
+The odds they'll need both of their kidneys
+the rest of their life are pretty low, OK?
+One should do it.
+And they might get a million bucks for it.
+Think about life-changing that could be for them.
+Someone living on $30,000 a year could get a million bucks.
+Whereas someone else might die without it,
+think about how life-changing that would be for them.
+So the free market argument would be, why not?
+Why not allow this market?
+You could make both sides better off.
+And that's the idea of competitive economics,
+is to allow trades that make both parties better off.
+That's the basic principle of competitive economics.
+And clearly, this is a trade that has the potential
+to make both sides better off.
+So why not?
+Why not?
+You tell me.
+Why not allow these kidneys to be sold?
+What are the counterarguments?
+Yeah, blue shirt.
+We don't necessarily believe that people
+who can afford to pay millions should be the ones to get it.
+So one argument against it is the equity argument.
+This makes economists really squeamish.
+So we're going to learn in this class about efficiency
+and equity.
+Efficiency is about maximizing the size of the economic pie,
+producing as many goods and services as possible.
+Equity is about how you slice up that pie and distribute it.
+We are much more comfortable talking about the former
+than the latter.
+It's reflective of that fact that most of this course
+will be on the former and relatively little
+will be on the latter.
+OK?
+Nonetheless, in the real world equity matters a lot
+and probably the leading argument
+against doing this is that it's unfair that poor people would
+have to be cut up and rich people would
+get to live longer, OK?
+So that's one argument.
+What's another argument against this?
+What's another reason?
+Yeah.
+You don't necessarily want people
+selling their body parts or their family's body parts
+to make money, or you could end up with some sketchy dealings,
+like people selling off their spouses' organs.
+Right.
+So the second problem, we've gotten
+to the second fundamental problem
+with markets working, which is what we call market failure.
+
+Which is that in a market that works perfectly well, what
+we will prove this semester, is in a well-functioning market,
+indeed, we should leave it alone and let it function.
+In a market with no failure, where
+we're not considering equity, we should not intervene.
+The argument to intervene, which I'll talk about a little
+bit this semester and is the focus of my course 14.41,
+is when that market is failing to deliver
+the outcome that's the best, most efficient outcome.
+That might happen for a number of reasons here.
+It might happen because people are
+criminal in their activities.
+It might happen because you can't
+monitor the quality of the body parts that are sold on eBay.
+You can't really leave feedback when they've got
+one kidney to sell, you know?
+It might happen because people are misinformed.
+Maybe I don't understand that actually there's
+a nontrivial probability I'll need that second kidney.
+OK?
+All of these are reasons why the market might fail.
+And in these cases we might not want
+kidneys to be sold on eBay, OK?
+So basically the positive argument
+is about why the price goes so high.
+The normative stuff-- which is much more interesting,
+but unfortunately we'll spend less time on this semester
+because you've got to understand the positive
+to understand the normative-- is about, well, basically,
+should we let the market rip, or should we want to interfere?
+And we've just covered both sides of that argument.
+OK?
+Questions about that?

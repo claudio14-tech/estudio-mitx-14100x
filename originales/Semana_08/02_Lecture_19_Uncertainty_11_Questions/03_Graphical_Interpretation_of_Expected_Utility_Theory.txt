@@ -1,0 +1,245 @@
+
+Let's go slow through figure 19.1.
+We haven't really seen a figure like this before.
+So here, we have--
+on the x-axis, we have your wealth
+or your money or your income.
+You consume all your income, so consumption and income
+are the same thing.
+Consumption, income, wealth-- it's all the same thing.
+Just consume whatever you have.
+On the y-axis, you have utility.
+So this is a descriptive graph of how utility changes based
+on your consumption.
+If you consume zero, your utility is zero.
+If you consume 100, utility's 10-- that's point A, OK?
+Now, let's think about this gamble did.
+This gamble gave you a 50% chance
+of being at 0 and a 50% chance of being at 225, right?
+The square root of 225 is 15.
+So this gamble gave you a 50% chance of utility of zero
+and a 50% chance of utility at 15.
+The averages can be found by just drawing a cord from zero
+to point B and the average of the midpoint
+on that cord, which is point C. Point C is the average of what
+you get.
+That's the expected value, right, is 112.5.
+Your expected value is going to end up with 112.5.
+Well, what's the utility of that?
+The utility of that is if you draw
+that point over to the expected utility line, the utility
+of that gamble is only 7.5, OK?
+So basically, what you see here is that essentially, what you
+see is the point which is the halfway point between these two
+gives you a utility of only 7.5.
+You are worse off.
+And you're worse off because look at it graphically.
+Just follow your finger along from A to B.
+You're getting somewhat happier.
+Now go from A back down to zero.
+You're getting way sadder, OK?
+The concavity means that losing that $100 makes
+you way sadder than winning the 100-- even the $125
+makes you happier even though it's $25 more.
+You're so-- there's so much concavity that that's
+not worth it to you, OK?
+Questions about that.
+
+Let me go further.
+Imagine this is your utility function.
+And I said to you, here is a more than fair gamble
+which I, your professor, will force
+you to take unless you pay me.
+OK, think about that for a second.
+I'm going to say I'm going to force
+you to take a more than fair gamble unless you pay me.
+Indeed if this is a utility function
+and these are the conditions, how much
+would you pay me to not force you to take that gamble?
+OK, I want to figure that.
+That's pretty hard.
+How much would you pay me?
+OK, well, if you take the gamble, what's your utility?
+
+7 and 1/2-- if you don't take the gamble, what's
+your utility?
+10.
+10.
+So how much will you pay me?
+56.25.
+Well, 56.25 is your utility.
+56.25 is utility if you do take the gamble,
+which is 7 and 1/2 squared, 100 utility if you don't.
+So you'll pay me 43.75 Because utility
+if you do take the gamble, utility with the gamble--
+utility with the gamble is 56.25, utility with the gamble,
+is 56.25.
+Utility with no gamble is 100.
+So you will pay me 43.75.
+Think about that for a second.
+I am offering you a fantastic deal
+and you will pay me almost half your entire wealth
+to not take that fantastic deal.
+
+How crazy is that?
+OK, that is all because of the concavity of the utility
+function.
+Because the utility function is so concave that I'm making you
+$43.75 worse off by offering you this more than fair gamble, OK?
+So, let's think about this another way.
+Stop and think about this.
+How big-- let's say I'm offering the same deal.
+Lose, lose 100.
+Win, you win X.
+How big does X have to be before you take the gamble?
+Can anyone answer that?
+Lose, you lose 100.
+Win, you win X.
+How big an X would you need before you'd
+take this gamble if this was your utility
+function-- square root of C?
+[INAUDIBLE]
+What?
+[INAUDIBLE]
+Explain why.
+[INAUDIBLE] utility to be 20.
+Right, you need the utility to be 20
+because you want the average of those utilities to be 10.
+So if the gamble was 300, win 300, then if you win,
+you end up with this square root of 400, which is 20.
+If you lose you end up with zero, the average of those
+is 10.
+OK, once again if I give you a chance to win 300, if you win,
+your utility is square root of 400, which is 20.
+If you lose, utility is zero.
+The average of 20 and 0 is 10.
+So you're indifferent between taking that gamble
+and not taking the gamble.
+How crazy is that?
+I have to offer you the most insane deal in the world.
+
+Lose, you lose 100.
+Win, you win 300.
+That's how good the deal has to be before you take it.
+And that's the power of risk aversion.
+And that's why a quarter of you-- only a quarter of you
+raised your hands when I offered you this pretty good deal, OK?
+Questions about that-- where the numbers come from,
+how this works.
+
+OK, so let's now, since everyone understands that so
+well-- there's no questions?
+So everyone understands that so well,
+let's move on to a couple of extensions to think about--
+to help understand more richly how this works.
+First, let's change utility function.
+Imagine utility function was, instead of square root of C,
+it was 0.1 times C. I chose this function because if C0 is 100,
+U0 is also 10.
+So your starting point is the same--
+same starting point but a new utility function.
+How does that affect your preferences?
+Well let-- your behavior.
+Let's look at figure 19.2.
+Now you are what we call risk neutral.
+Linear utility is risk neutrality,
+which means you now only care about expected
+value because expected utility is expected value because why?
+Why is expected utility the same as expected value with-- yeah,
+why?
+Because the graph's linear because you
+don't have decreasing marginal utility.
+You don't have diminishing margin of utility anymore.
+You're indifferent in winning and losing.
+Getting 100 is the same as losing 100 to you.
+Getting 100 makes you as happy as losing 100 makes you sad.
+You can see that in figure 192.
+But basically, since my utility is linear, then basically,
+I am better off with the gamble than without it.
+So I'll take the gamble even though I have
+the same initial conditions.
+I will take this gamble, OK?
+Because what's my expected utility?
+Well, it's 1/2 times 0.
+And 1/2 times-- what's my expect utility with the gamble?
+My expect utility with the gamble is 1/2 times 0.1 times
+225, OK?
+1/2 times 0.1 times 225 plus 1/2 times 0.1 times 0.
+If I win, I get 0.
+If I win, I get 225.
+I'm sorry.
+If I lose, I get 0.
+Work this out and you get 11.25.
+So you are happier with the gamble.
+Why?
+Because if your utility is linear, risk neutral,
+then you just do what's mathematically--
+what gives you the highest expected value, OK?
+Now, imagine instead that your utility function
+was of a different form.
+Suppose utility function was of the form u
+equals c squared over 1,000, once again chosen
+so that if C0 equals 100, U0 0 equals 10.
+I chose this to have the same starting point.
+Look what this does now.
+Look at figure 19.3.
+Now, instead of a concave function,
+we have a convex function, OK?
+Because this is a situation of individuals who are at risk
+loving.
+This is the opposite of what we've
+worked with this semester.
+This is the opposite diminishing marginal utility.
+The more you get, the happier you get.
+That is, getting $1 makes you even happier than losing $1
+makes you sad.
+It's the opposite of diminishing marginal utility.
+It's increasing margin utility.
+We don't think utility functions behave this way,
+but let's say they did, OK?
+Then, you have a situation like this.
+Here's your choice.
+Your choice is between 0 or 225.
+Your initial utility is 10.
+Well, if I get--
+let's look at my expected utility
+if I take the gamble now.
+My expected utility of the gamble is 0.5 times 225 squared
+over 1,000 plus 0.5 times 0.
+You work that out, you actually get 25.3.
+You expected utility is a ton higher
+than it was without the gamble.
+So it goes the opposite way.
+You actually would pay me to take this gamble, OK?
+
+So basically, what's changed is that essentially now
+you would pay me.
+Indeed, you'd even take an unfair gamble.
+Imagine I'd offer you the following gamble.
+Win, you win 75.
+Lose, you lose 100.
+Now, I don't think any of you would have taken that gamble
+if I'd offered it unless you wanted
+to curry favor with me, OK?
+Yet this risk loving person would take that gamble.
+If you do the math, that has an expected value for him
+an expected utility of 15.3.
+That is an expected utility of 15.3.
+So the risk loving person would even take an unfair gamble.
+Here's the intuition.
+Once again, not technically correct, but here's
+how I like to think about it.
+Think about risk aversion as actually in utility function,
+you're made sad by risk.
+Think about risk loving as a utility function.
+You're made happy by risk.
+Someone is made happy by risk, they actually value the risk.
+So they're willing to take an unfair gamble just because they
+want that risk.
+They get the joy of the risk itself.
+So they'll take an unfair gamble.
+Someone who doesn't like risk, they won't even
+take a fair gamble because they just don't
+want to be involved with that.
+They just don't want to be in that space, OK?
+Questions about that?

@@ -1,0 +1,193 @@
+
+All right.
+Now, the last thing I want to cover
+is to recognize that these kinds of agency problems
+and incentives problems don't only
+exist in the private sector.
+They also exist in the public sector.
+
+There's also an issue with public sector incentives.
+
+And let's focus for a little bit on how we pay teachers.
+
+Now, the US has an educational problem, not higher education.
+Our higher education is of the best in the world.
+That's not a problem.
+But we have a problem with our primary and secondary education
+systems in the sense we spend a lot
+and don't seem to get a lot for it.
+You can see that in figure 12-2.
+This shows education spending per student
+by country on average and scores on international eighth grade
+math test.
+What you see is there's a large dispersion in spending.
+The US spends, for example, twice as much
+as the Czech Republic.
+But our students do no better on math exams.
+Generally speaking, US students do no better or worse
+on most international assessments despite the fact
+that we spend the most in the world per student on education.
+
+And one reason, one failing people
+see in our educational system is that teachers in schools
+are not incentivized to help students perform.
+After all, if you're the local school,
+you have what we call a monopoly.
+We'll come and talk about monopoly next time
+or in two lectures.
+We call monopoly on education.
+Every student has to go to you in the town.
+So why do you care so much about whether you
+give a good education or how they do ultimately
+on their test scores?
+As a result, there was a big movement under President Bush
+to move toward school accountability
+through what was called the No Child Left Behind Act, the No
+Child Left Behind Act.
+This an act passed early in the Bush presidency, which
+essentially said, we're going to start sending money to schools,
+not just based on how many students they have,
+but actually based on how well their students are doing.
+We're going to hold schools accountable for their student
+performance.
+And the way we did this was by setting up high stakes testing,
+essentially, having a series of tests
+that students had to take.
+Most of you guys probably took various tests at various grades
+in high school.
+And these tests determined what kind of funding levels
+schools got.
+Schools that did well received extra funding.
+Schools that did poorly received less funding.
+And basically, the broad evidence is that it worked.
+Despite all the sort of [INAUDIBLE] about school
+testing, the broad evidence is that the school accountability
+movement did improve school outcomes,
+that states which have added these tests as they added
+their tests, their students did do better
+in terms of broad measures of student outcomes.
+Obviously, the students did better on those tests
+because that's what the teachers were teaching to.
+But the students actually did better on all tests,
+that these sort of testing regimes-- and in particular,
+they appeared to improve outcomes
+at the worst performing schools, schools which served--
+typically schools of minority or disadvantaged students seemed
+to benefit the most from these kinds of rigorous testing
+regimes.
+They seemed to be the ones who were
+letting down their students the most beforehand.
+Yeah
+Did schools get money based on much test scores improved
+or just the absolute value [INAUDIBLE]?
+Great question.
+Different types of systems work differently.
+Obviously, you prefer the former.
+Right?
+If you just do it based on how the students do
+and not how they improve, then the problem is, for example,
+if you have just students who are not--
+you could be a grade school working really hard
+and have dumb students, and you have bad test scores.
+That's not your fault. You really want improvement.
+But a lot of them did it typically
+on the level on how the students did.
+And this led to some problems.
+This led to some agency problems,
+which is that basically, here the owner is the voter.
+The manager is the school district or the principal.
+The voter, or the parent, would like the school
+to produce good education for their kids.
+But it's hard to monitor.
+So we set up incentives to solve this agency problem.
+So it's just like the corporate case.
+It's not stockholders setting up incentives for their managers.
+It's voters and parents setting up incentives for the teachers.
+It's the same kind of agency problem, same kind of solution.
+So we set up incentives.
+And the idea is that we incentivized.
+The problem is that you run to exactly the kind of issues
+that will run into a private sector incentives.
+So one problem that you run into I already mentioned, which
+is teaching to the test, which is
+if you're graded on the test, teachers
+are going to teach to that test.
+And that might not be represent the best education modality.
+That might not represent the best way to teach students.
+Now, it turns out that is true, but on average has not
+been a huge problem.
+On average, quite frankly, the bottom line
+is these bad schools were doing so badly that teaching
+that test at least improved the way kids are getting education.
+So that's not been a huge problem.
+But there have been other problems.
+Now, I would say perhaps your greatest weakness
+as a class, I've inferred so far,
+is you're woefully under-educated in The Simpsons,
+which is the most important television show in US history.
+What?
+South Park.
+South Park's funny.
+But it's not The Simpsons.
+Come on.
+Imagine if The Simpsons could swear.
+Think of how much funnier it would be than South Park
+because South Park's funny because they can swear.
+So basically-- and there's a great episode of The Simpsons
+where it's testing day at school.
+And they say to Bart and the other misfits, hey, guys.
+You get a special prize.
+You get to go on this plane to a special place.
+And they take them outside and load them on the plane.
+It turns out that it's just a paper mache thing over the bus
+and they're just busing them out of there
+because they don't want those kids taking
+the test because they're stupid and they'll do badly.
+Turns out that happens.
+Turns out there's lots of studies of schools suspending
+the least talented kids on test day
+because they wanted those kids not to drag down
+the average test score.
+But that's not all schools did.
+Of course, you all know the other thing
+schools did from Freakonomics, which is they cheated.
+They gave students the answers to the tests so they do well.
+That's another problem they face.
+But there's tons of examples.
+Maybe my favorite example of all is
+schools in North Carolina actually manipulated
+the cafeteria menu to improve test scores.
+It turns out we all do better on tests
+if we've got some carbs and sugars in our system.
+But that might not be the best thing for us to eat.
+So what the school did on test days,
+for the grades that had tests, they'd carboload the kids.
+They would literally on the menu on those days
+have these carboloaded carbs and sugar, and not for other grades
+and not for other days.
+It's pretty amazing.
+So these problems exist anywhere.
+The bottom line is this is the kind of-- I
+talked about at the beginning of the class I'd be frustrated.
+There's not easy answers.
+Yeah?
+That carboloading or whatever, is that
+actually against the rules?
+No.
+It was not illegal at all, not illegal at all.
+They were not illegal about it.
+It's just a little squishy, squeamish morally,
+I guess, you might say.
+But the bottom line is-- and what worries you
+about it is we want to get a measure of how well they're
+teaching, not how well they're feeding.
+OK.
+So that's the problem with it.
+So basically, look.
+This is one of those things I said would
+be frustrating in this class.
+There's no easy answer.
+There is no easy answer to these agency problem situations,
+which is that on the one hand, you want to incentivize people.
+On the other hand, incentivizing leads to these kinds
+of bad behaviors.

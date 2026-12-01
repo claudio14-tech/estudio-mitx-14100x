@@ -1,0 +1,190 @@
+
+Let me do one other application before we stop today, which
+is a very exciting application of policy sense-- which
+is studying child labor.
+Now, child labor is an enormous problem around the world.
+We had a huge problem child labor in the U.S.
+until the early 20th century passed
+laws saying the kids below a certain age couldn't work.
+They had to be in school.
+But it's a big problem worldwide,
+especially in developing countries
+where kids basically at young ages
+work instead of going to school.
+I mean, they have no opportunity for advancement.
+If you're going working, making textiles at age 7,
+there's no way you're going to end up not making textiles,
+like zero chance.
+Unless you get schooling, there's
+no way you can advance in life, OK.
+So it's a huge problem worldwide.
+And indeed, one of the major arguments
+of the anti-globalization movement,
+the sort of fair trade, not free trade movement,
+OK, is that it will increase child labor.
+And the argument is look, if you allow more of these goods
+to be shipped out of Bangladesh to the U.S.,
+then that's more kids who are going
+to go to work making them.
+So actually we shouldn't allow such free trade
+between these countries.
+Because then that's just going to put more of these poor kids
+to work making stuff for U.S. consumers, OK.
+We should just let the Bangladeshis make goods
+for the Bangladeshis and not make goods for the U.S.
+and putting more of these Bangladeshis kids
+to work making them, OK.
+In fact, that argument is a bit naive.
+And we're going to talk about why now.
+This is where economics can be so powerful in pointing out
+the naivete of somewhat seemingly sensible arguments.
+We're going look at the case of Vietnam, OK.
+So let's look at figure 7-5.
+
+Before 1989-- and we're looking at the market for rice
+in Vietnam.
+Before 1989, people in Vietnam were only
+allowed to sell rice domestically.
+So what that meant was there was a quota at Q_V,
+which is the amount of rice demanded domestically
+in Vietnam.
+What that meant was firms set their demand,
+the demand curve domestically equaled their supply curve,
+and they produce Q_V units of rice.
+After 1989, Vietnam liberalized trade.
+They got rid of this quota and said, no, you can sell rice
+anywhere in the world.
+What that meant was a large shift out in the demand
+curve for rice from Vietnam and a big increase in the desired
+production, as well as an increase in the price.
+Demand goes up, the price for Vietnamese rice
+went up because there's more demand for it
+and the quantity produced went up, OK.
+Now, what are the effects of this
+on the market for child labor?
+
+Let's think about this in figure 7-6.
+It's a complicated figure, so let's
+just follow along here and stop me if I go too fast, OK.
+This is the market for child labor in Vietnam.
+Initially, before 1989, when they could only produce rice
+for Vietnamese consumption, the demand for child labor
+was the curve D_1 and the supply was the curve S_1.
+There are S_1 kids willing to work--
+that was supply of kids willing to work-- as you raise
+the wage, more kids would work.
+And think of working as meaning not being in school, OK.
+That's sort of the trade-off here.
+It's not like if they didn't work,
+they played around in the streets.
+They were in school.
+So basically, as the wage went up kids,
+were willing to drop out of school and join to make money.
+But as the wage was down, they figured
+they might as well go to school.
+That's a supply curve.
+Supply curve, I could've drawn the underlying kids decision.
+Actually, Donghee, maybe we should add that next year,
+get a little graph the underlying kids decision
+to work.
+In the underlying kids decision to work,
+you can see that as long as education and leisure
+are normal goods, OK.
+Then basically, when the wage goes up,
+they'll drop out of school and work.
+So you've got a supply curve and you've got a demand curve,
+and you're at point 1, OK.
+Questions about that?
+Now, let's say we liberalize trade.
+Well, what that does is that increases the demand
+for child labor because suddenly the world wants more rice.
+You've got to have these kids help make the rice-- not
+just kids, everyone.
+But all labor demand goes up in the country,
+including for kids.
+So that means demand curve shifts to D_2.
+There's more demand for child labor
+because more rice is getting produced.
+That means the wage is higher and more kids are working.
+And this is the argument that's made
+by people who are against trade liberalization.
+The arguments say by liberalizing trade,
+Vietnam increased child labor.
+Because the amount of child labor
+is increased from L_1 to L_2 because there's
+more rice that you produce.
+So they said kids, we'll pay you more, drop out of school
+and come join us.
+They did, and those kids can never advance.
+They're a little bit more making rice, picking rice,
+but they're never going to advance in life.
+Now, what did this argument miss?
+I mean, you can see it graphically.
+You can see what's going to happen graphically, but tell
+me why it's going to happen.
+What does this argument miss?
+Yeah?
+[INAUDIBLE]
+
+They want what?
+They want to work more?
+No, that's the normal supply curve.
+That's the wage more working more along.
+But why is supply curve itself going to shift?
+Their parents are making more so they don't need to work.
+Exactly, their parents are now richer.
+And when you're rich, you can buy all of more normal goods.
+And a normal good is your kids' education.
+So the parents say, yes, the wage is higher.
+You described the movement along the labor supply curve.
+The wage is high so you want to work more, kid.
+But I'm richer, I want you to work less.
+And that is a shift in the labor supply curve.
+In other words, parents are letting their kids work less
+because parents are richer.
+At any given wage, kids want to work more.
+The supply curve still slopes up.
+But there's fewer kids in the markets.
+Parents get richer and pull their kids out of the market.
+So the supply curve shifts in, leading to an offsetting
+reduction in child labor.
+Now, that reduction could offset partially as at point L_3.
+Or it could offset more than fully.
+You could see a drop in child labor.
+You could move from L_1 to L_4.
+Because the income effect on parents
+is so large from getting richer and selling
+this rice to Americans, that they reduce the amount of labor
+supplied by their kids.
+So in fact, it's not obvious at all
+what will happen in child labor when you liberalize trade.
+Questions about that?
+OK, well we've only a couple minutes.
+Let me get to the bottom line.
+There's a great study that looked
+at this, a wonderful study.
+And the way they looked at it is they--
+it's a really clever study.
+They noticed that this trade shock, this liberalization,
+affected different areas of Vietnam differently.
+If you live by the coast, you're much more
+likely to export your rice to America.
+So it's a big shock for you.
+If you lived in the middle of the country,
+it wasn't much of a shock.
+Because the transportation costs to the coasts were so high,
+you weren't exporting to America anyway.
+So to compare what happened to child labor of people living
+on the coast who had the big exports,
+living in the middle, who weren't affected by this.
+So think of people on the coast as seeing the big shock.
+And the middle country is not seeing a shock.
+And what they found was child labor on the coast went down--
+were more like case L_4.
+That actually parents are made so much richer,
+the child labor actually went down.
+This is a beautiful example of why economics is important.
+Because the intuition is just wrong.
+The intuition you get without the economics is wrong.
+And that's why you need the solid economics
+to get it right.

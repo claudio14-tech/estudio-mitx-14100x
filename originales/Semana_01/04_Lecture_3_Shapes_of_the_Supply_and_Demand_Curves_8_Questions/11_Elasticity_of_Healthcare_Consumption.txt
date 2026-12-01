@@ -1,0 +1,230 @@
+
+So we need two things to estimate an elasticity.
+We need a supply curve shifter, and we
+need to isolate a supply curve shifter that
+only operates on that market.
+OK?
+We need a supply curve shifter that
+only operates in that market.
+Likewise, flipping it around, if wanted
+to think about estimating the elasticity of supply,
+we need a demand curve shifter that only
+operated on that market, OK?
+Well, in fact, we actually have an excellent example
+of that in reality, which is taxes.
+A market-specific tax is exactly what
+you'd like to estimate an elasticity of demand.
+Let's look at figure 3-9.
+
+Now, we're going to do it with real numbers.
+Imagine an initial equilibrium in the pork market with 220
+million kilograms of pork being sold at a price of $3.30, OK?
+Now imagine I levy a pork-specific tax of $1.05.
+What public policy concern I can possibly be serving,
+I don't know.
+But let's imagine I did, OK?
+A pork-specific tax of $1.05.
+What does that do to the market?
+Well, that shifts up the supply curve, because firms now
+need $1.05 higher price for every quantity they're
+going to sell.
+And it has no other effect, because there's
+no effect in the market for beef and stuff like that.
+OK?
+There's no effect through the market for beef.
+OK?
+There's no effect through the market for beef.
+So this will simply mean the supply curve shifts.
+And let's say in this case that leads to a new equilibrium
+price of $4.
+Well, now we can estimate the elasticity of demand.
+And what is it?
+Well, the percentage change in quantity is minus 6.4%.
+
+The percentage change in price is 21%.
+So the elasticity is minus 0.3.
+So this curve has a slope-- in other words,
+this curve has a slope of minus 0.3.
+Now, you should immediately say to yourselves,
+something's worrying here, which is
+arc elasticities versus point elasticities,
+and a constant elasticity curve versus a non-constant
+elasticity curve.
+And this is a problem we're going
+to have moving the math to the graphics in this course.
+We'll talk about this in section on Friday.
+OK?
+I've drawn what looks like a linear demand curve, OK?
+But if the elasticity's everywhere minus 0.3,
+then that's not linear.
+That's a constant elasticity.
+That's linear log space.
+That's a constant elasticity curve.
+So basically the minus 0.3 is just a local estimate.
+That says that if I raise the price from $4 to $4.70,
+I'd get a different answer on this curve,
+because it's a linear curve.
+So we'll talk about that in section
+on Friday, the difference between linear curves
+and log linear curves and local elasticities
+versus global elasticities.
+But right now I just want you to understand the general concept,
+which is this tax shift can be used to estimate
+at least this local elasticity.
+At least this elasticity.
+At least we can say the tax of $1.05, but in that range,
+will have that elasticity.
+And that's what I do.
+That's what empirical economics is all about.
+It's about finding ways to isolate shocks
+to certain markets so you can estimate
+how those markets will respond.
+OK?
+So let me give one example before we stop, which
+is to come back to my area of specialty,
+which is health care economics.
+Let's say you wanted to ask what is the elasticity of demand
+for doctors' visits?
+That is, you want to ask, if I charge people more money
+to go to the doctor, how much less will they go?
+Now, you might think it's inelastic.
+In fact, back in the '60s we thought,
+people go to the doctor when they're sick.
+Who cares about price, OK?
+But in reality, price might matter.
+So how do we get at that?
+Well, for many years people said,
+gee, there's a great way to get at that, which
+is insurance coverage varies.
+So let's say at MIT Donghee has an insurance coverage
+which only costs him $10 for every doctor's visit.
+I have insurance coverage which costs me
+$20 for every doctor's visit.
+Well, there's a perfect price differential, right?
+Suddenly we just shifted just the price of a doctor's visit
+from $10 to $20.
+So we can look at how much less I go to the doctor
+than Donghee does, OK?
+Can anyone think of what's wrong with that?
+In reality, what would be wrong with trying to use that method?
+Well, it's subtle.
+Yeah?
+Different incomes?
+Different incomes.
+More generally, why do we have different insurance policies?
+Because we might have different tastes or different incomes.
+Maybe I'm a healthy guy and Donghee's a sickly guy.
+No offense.
+And basically I don't want to-- I don't go to the doctor much,
+so I don't mind having an insurance plan that
+charges me $20 to go to the doctor
+because the premium's lower.
+The more the insurance plan charges me to go to the doctor,
+the cheaper the insurance plan's going to be.
+So I may be someone who wants the cheap insurance
+plan that makes you pay a lot at the doctor.
+Donghee may be someone who wants an expensive insurance
+plan that doesn't make him pay much at the doctor
+because he goes a lot.
+So we're going to get an answer that the people who
+pay the most go the least.
+But it's not necessarily because of the price.
+It's because the people who are the sickest
+choose to pay the most.
+It was their choice.
+This is a key thing.
+It's not like apples in the supermarket, OK?
+With insurance, you get to choose the price you pay,
+because you choose from a menu of things,
+especially now in our new Obamacare exchanges.
+You choose from a menu of options
+with this varying price for different generosity.
+So another difficulty we face in empirical economics
+is we say prices are what we call endogenous.
+Prices are our choice variable.
+Well, geeze, when price is a choice variable,
+what do we do then?
+That really makes it difficult.
+And the answer is we need to find
+things which move people's price independent of their tastes.
+So we need something-- what we'd like to do
+is we'd like to run a random-- what do doctors do?
+They run a randomized trial.
+What we'd like to do is we'd like to take Donghee and say,
+we are going to take your $10 price
+and we're going to randomly raise it to $20.
+But for Roman, who's in the same insurance plan,
+we're going to leave yours at $10.
+And then we could say, well, look,
+since we've randomly moved Donghee's price to $20,
+then we can study what effect it has.
+Because it's independent of his taste.
+We've just imposed it on him.
+OK?
+Well, in fact we did this exact thing in the 1970s.
+It was a very famous social experiment called the RAND--
+the RAND Corporation.
+You might have heard of it.
+It does a lot of defense work-- the RAND Health Insurance
+Experiment.
+Run in the '70s.
+And what the RAND Health Insurance Experiment did
+was randomize people across insurance coverage.
+They signed people up and then randomly gave
+them different generosity of insurance coverage.
+That gives you exactly the shifter you want,
+because for reasons independent of me,
+I'm paying different prices for doctors' visits.
+That's what you need.
+You need a shift in the price it's independent of my tastes.
+And that's what a randomized trial does, just
+like a randomized trial of drugs.
+Why wouldn't we turn around and try drugs and just
+say, OK, some people take the drug, some people don't, let's
+see what happens?
+Because people who choose to take it may be different than
+the ones who don't.
+What we do is we run a trial.
+We randomize and randomly say, you get to take it, you don't.
+And then we study what happens.
+Well, what did RAND find?
+A couple interesting things.
+First of all, it found that demand for medical care
+is actually somewhat elastic.
+But it's still primarily inelastic.
+The elasticity's about minus 0.2.
+So every 10% more you pay to go to the doctor,
+you'll consume about 2% less doctors' visits.
+OK?
+So it's not zero, as some people might imagine,
+but it's not huge.
+OK, it's fairly inelastic?
+Did they measure that based on price or visits?
+They measured on total expenditures
+is where you get the 0.2.
+But you get the similar thing other ways of measuring it.
+They also found, not surprisingly,
+which things do you think were most elastic?
+What types of medical care?
+We're out of time, so I'm just going to tell you.
+What types of medical care were most classic
+were most discretionary-- prescription drugs,
+mental health care.
+Whereas things like inpatient hospitalization
+were much less elastic.
+OK?
+Things that are most discretionary.
+Finally, here's what's most interesting-- if you want
+to learn more about this, you can take my other class--
+they found that the people who were in the expensive health
+insurance plans that didn't see the doctor as much
+were no less healthy.
+They got much less health care, and their health
+was the same, which led to an enormous revolution in health
+care.
+It makes us understand how much we waste in our health care
+system in unnecessary health care.
+So you can chew on that.
+If you want to talk more about that,
+we can talk more about it.
+Or you can take my other class.
